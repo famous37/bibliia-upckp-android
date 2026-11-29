@@ -1,0 +1,167 @@
+name: Expanded Ukrainian Chrysostom commentary edition
+on:
+  push:
+    branches: [feature/chrysostom-commentaries]
+    paths:
+      - '.github/workflows/chrysostom-expanded.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  native:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: chrysostom-uk-corpus-and-report
+          run-id: 46314546123
+          github-token: ${{ github.token }}
+          path: baseline
+      - run: pip install beautifulsoup4==4.13.4
+      - name: Retain native Ukrainian corpus and retry missed pages
+        run: |
+          python tools/import_chrysostom_web.py --baseline baseline/app/src/main/assets/reader/data/offline-commentaries.json --retry-missing-only || true
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('app/src/main/assets/reader/data/offline-commentaries.json')
+          if not p.exists():
+              p.write_bytes(Path('baseline/app/src/main/assets/reader/data/offline-commentaries.json').read_bytes())
+          assert len(json.loads(p.read_text())['entries'])>=462
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ukrainian-baseline
+          path: |
+            app/src/main/assets/reader/data/offline-commentaries.json
+            chrysostom-import-report.json
+          if-no-files-found: error
+  translate:
+    needs: native
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        cycle: [john, acts, romans, cor1, cor2, gal, eph, phil, col, thess1, thess2, tim1, tim2, titus, philemon, isaiah, daniel]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: ukrainian-baseline
+          path: baseline
+      - name: Install local translation engine
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install 'transformers==4.48.3' 'ctranslate2==4.6.0' sentencepiece sacremoses beautifulsoup4
+          ct2-transformers-converter --model Helsinki-NLP/opus-mt-ru-uk --output_dir ct2-model --quantization int8 --force
+      - name: Translate missing complete numbered works
+        run: |
+          python tools/translate_chrysostom_cycles.py "${{ matrix.cycle }}" --baseline baseline/app/src/main/assets/reader/data/offline-commentaries.json --model ct2-model --output translated/${{ matrix.cycle }}.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: translated-${{ matrix.cycle }}
+          path: translated/${{ matrix.cycle }}.json
+          if-no-files-found: warn
+  assemble:
+    needs: [native, translate]
+    if: always() && needs.native.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with:
+          name: ukrainian-baseline
+          path: baseline
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: translated-*
+          path: translated
+          merge-multiple: true
+      - name: Merge Ukrainian texts and verified translation outputs
+        run: |
+          pip install beautifulsoup4==4.13.4
+          python - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          from sys import path
+          path.insert(0,'tools')
+          from translate_chrysostom_cycles import CYCLES
+          out=Path('app/src/main/assets/reader/data/offline-commentaries.json')
+          base=json.loads(Path('baseline/app/src/main/assets/reader/data/offline-commentaries.json').read_text())
+          entries={e['id']:e for e in base['entries']}
+          assert len(entries)>=462
+          counts=[]
+          for cycle,spec in CYCLES.items():
+              f=Path('translated')/(cycle+'.json')
+              expected=spec[3]
+              if not f.exists():
+                  counts.append({'cycle':cycle,'expected':expected,'missing_artifact':True})
+                  continue
+              d=json.loads(f.read_text())
+              accepted=[]
+              for e in d['entries']:
+                  assert e['translation']=='machine' and e['source']=='Азбука віри'
+                  assert e['paragraphs'] and all(e['paragraphs'])
+                  assert hashlib.sha256('\n'.join(e['paragraphs']).encode()).hexdigest()==e['sha256']
+                  assert e['url'].startswith('https://azbyka.ru/otechnik/Ioann_Zlatoust/')
+                  assert e['id'] not in entries
+                  entries[e['id']]=e
+                  accepted.append(e['number'])
+              counts.append({'cycle':cycle,'expected':expected,'retained':d['retained'],'translated':accepted,'errors':d['errors'],'missing':sorted(set(range(1,expected+1))-set(accepted)-set(d['retained']))})
+          base['entries']=list(entries.values())
+          out.write_text(json.dumps(base,ensure_ascii=False,separators=(',',':')))
+          report={'native_works':len(entries)-sum(len(c.get('translated',[])) for c in counts),'total_works':len(entries),'cycles':counts}
+          Path('coverage.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          print('Embedded works:',len(entries))
+          PY
+        env:
+          PYTHONUTF8: '1'
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - run: '"$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37.0" "build-tools;36.0.0"'
+      - name: Compile and validate
+        run: |
+          python3 tools/check_edition.py
+          node --check app/src/main/assets/reader/reader.js
+          ./gradlew --console=plain :app:lintRelease :app:assembleDebug
+          mkdir -p dist
+          cp app/build/outputs/apk/debug/app-debug.apk dist/Bibliia-UPCKP-3.0.0-rc.2-expanded.apk
+          python3 - <<'PY'
+          import json,zipfile
+          from pathlib import Path
+          with zipfile.ZipFile('dist/Bibliia-UPCKP-3.0.0-rc.2-expanded.apk') as z:
+              embedded=z.read('assets/reader/data/offline-commentaries.json')
+          assert embedded==Path('app/src/main/assets/reader/data/offline-commentaries.json').read_bytes()
+          print(len(json.loads(embedded)['entries']),'embedded works')
+          PY
+          (cd dist && sha256sum *.apk > SHA256SUMS.txt)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bibliia-chrysostom-expanded-rc2
+          path: |
+            dist/
+            coverage.json
+          if-no-files-found: error
+      - name: Refuse to label incomplete coverage as final
+        run: |
+          python3 - <<'PY'
+          import json
+          report=json.load(open('coverage.json'))
+          assert all(not c.get('missing_artifact') and not c.get('missing') and not c.get('errors') for c in report['cycles']), 'Incomplete corpus: see coverage.json'
+          PY
