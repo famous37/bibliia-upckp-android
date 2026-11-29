@@ -3,8 +3,9 @@
 const $ = id => document.getElementById(id);
 const page = $('page'), main = $('main'), nav = $('nav'), overlay = $('overlay'), sheet = $('sheet');
 const sections = {old:'Старий Завіт',new:'Новий Завіт',app:'Додатки'};
-const tabs = {reader:'Читання',books:'Книги',search:'Пошук',saved:'Закладки'};
+const tabs = {reader:'Читання',books:'Книги',search:'Пошук',saved:'Закладки',fathers:'Отці'};
 const icons = {
+  fathers:'<path d="M4 5h16v15H4zM12 5v15M8 8v6m-3-3h6"/>',
   reader:'<path d="M2 5q5-2 10 1.4Q17 3 22 5v13.5q-5-2-10 1.4-5-3.4-10-1.4zM12 6.4v13.5"/>',
   books:'<path d="M3.5 4h4v16h-4zM10 4h3.6v16H10zM15.8 6l3.3-1 4.1 14.3-3.3 1z"/>',
   search:'<circle cx="10.4" cy="10.4" r="6.8"/><path d="m16 16 4.8 4.8"/>',
@@ -48,9 +49,40 @@ let section='old',filter='',query='',limit=45;
 let searchRun=0,searchTimer,placeTimer,toastTimer,lastSearch=null;
 let sheetFocus,selectedRow,pickerBook,scan=1057,zoom=false;
 const historyStack=[], books=new Map(), indexed=new Map();
-let commentaryEntries=[], commentaryAuthor='Святитель Іоан Золотоустий';
+let commentaryEntries=[], commentaryIndex=[], fatherQuery='', fatherLimit=60, commentaryAuthor='Святитель Іоан Золотоустий';
 
 async function jsonFile(path){const res=await fetch(path);if(!res.ok)throw Error('Missing edition asset');return res.json();}
+function isOffline(e){return Array.isArray(e.paragraphs)&&e.paragraphs.length>0&&!!e.license;}
+function normalizePack(pack){
+  if(!pack||pack.schema!==1||!Array.isArray(pack.entries))return [];
+  return pack.entries.filter(e=>e&&typeof e.id==='string'&&typeof e.title==='string'&&typeof e.edition==='string'&&isOffline(e)&&e.paragraphs.every(p=>typeof p==='string'&&p.trim())&&
+    (e.book==null||(byId.has(e.book)&&Number.isInteger(e.from)&&Number.isInteger(e.to)&&e.from>=1&&e.to>=e.from&&e.to<=byId.get(e.book).count))&&
+    (!e.verses||(e.from===e.to&&Array.isArray(e.verses)&&e.verses.length===2&&e.verses.every(Number.isInteger)&&e.verses[0]>=1&&e.verses[0]<=e.verses[1]))&&
+    (!e.chapters||(Array.isArray(e.chapters)&&e.chapters.every(c=>Number.isInteger(c)&&c>=e.from&&c<=e.to))));
+}
+async function loadOffline(){
+  const packs=await Promise.all(['data/offline-commentaries.json','data/imported-commentaries.json'].map(p=>jsonFile(p).catch(()=>null)));
+  const merged=new Map(commentaryIndex.map(e=>[e.id,e]));
+  for(const pack of packs)for(const e of normalizePack(pack))merged.set(e.id,e);
+  commentaryEntries=[...merged.values()];
+}
+window.commentaryImportComplete=async ok=>{
+  if(!ok){showToast('Не вдалося імпортувати збірку.');return;}
+  await loadOffline();goTab('fathers');showToast('Збірку збережено на пристрої');
+};
+function showFathers(){
+  page.innerHTML=heading('Святі отці')+'<p class="label">'+esc(commentaryAuthor)+'</p>'+
+    '<p class="sub">Повні тексти, збережені на пристрої. Без підключення до інтернету.</p>'+
+    (window.BibleAndroid&&typeof BibleAndroid.importCommentaries==='function'?actButton('import-commentaries','Імпортувати збірку JSON','btn','books'):'')+
+    field('father-query','Знайти бесіду або текст',fatherQuery)+'<div id="father-list"></div>';listFathers();
+}
+function listFathers(){
+  const term=fold(fatherQuery),all=commentaryEntries.filter(isOffline);
+  const matched=all.filter(e=>!term||fold(e.title+' '+(e.volume||'')).includes(term)||e.paragraphs.some(p=>fold(p).includes(term)));
+  $('father-list').innerHTML='<p class="label">'+plural(matched.length,'твір','твори','творів')+'</p>'+
+    (matched.length?matched.slice(0,fatherLimit).map(e=>'<button class="row" data-action="commentary-text:'+commentaryEntries.indexOf(e)+'"><span class="row-main"><span class="row-title">'+esc(e.title)+'</span><span class="sub">'+esc(e.volume||e.edition)+'</span></span>'+icon('next','end')+'</button>').join(''):'<p class="sub">'+(all.length?'Немає збігів.':'Офлайн-збірку ще не додано. Імпортуйте підготовлений JSON із повними текстами.')+'</p>')+
+    (matched.length>fatherLimit?actButton('father-more','Показати ще','btn more'):'');
+}
 function commentaryMatches(b,c,v=0){
   return commentaryEntries.filter(e=>e.book===b&&c>=e.from&&c<=e.to&&(!e.chapters||e.chapters.includes(c))&&(!e.verses||v===0||v>=e.verses[0]&&v<=e.verses[1]));
 }
@@ -64,14 +96,13 @@ function showCommentaries(verse=false){
   const render=e=>{
     const i=commentaryEntries.indexOf(e);
     return '<div class="commentary-card"><p class="row-title">'+esc(e.title)+'</p><p class="sub">'+esc(e.edition)+'</p>'+
-      (e.paragraphs&&e.license?actButton('commentary-text:'+i,'Читати повний текст офлайн','action','reader'):'')+
-      '<button class="action" data-commentary-source="'+i+'">'+icon('next')+'Читати у джерелі · '+esc(e.source)+'</button></div>';
+      (isOffline(e)?actButton('commentary-text:'+i,'Читати повний текст офлайн','action','reader'):(e.url?'<button class="action" data-commentary-source="'+i+'">'+icon('next')+'Читати у джерелі · '+esc(e.source)+'</button>':''))+'</div>';
   };
   let html='<p class="label">'+esc(commentaryAuthor)+'</p><p class="ref">'+esc(ref(b,ch.n,v))+'</p>';
   if(!entries.length)html+='<p class="sub">Для цього місця ще немає перевірених посилань на тлумачення.</p>';
   if(exact.length)html+='<p class="label">'+(v>0?'Пов’язані бесіди':'Бесіди до глави')+'</p>'+exact.map(render).join('');
   if(general.length)html+='<p class="label">Зміст і повні бесіди до книги</p><p class="sub">Посилання на збірки, а не точні тлумачення кожного вірша.</p>'+general.map(render).join('');
-  html+='<p class="sub">Покажчик працює без інтернету. Для читання на сайті джерела потрібне підключення.</p>';
+  if(entries.some(e=>!isOffline(e)))html+='<p class="sub">Для матеріалів, не доданих до офлайн-збірки, доступні лише посилання на джерела.</p>';
   if(verse)html+=actButton('commentary-back','До вірша','action','prev');
   sheetOpen('Святоотцівські тлумачення',html);
 }
@@ -120,6 +151,7 @@ function goTab(v){
   if(v==='books'){const last=byId.get(place.b);section=last?last.section:'old';filter='';showBooks();}
   if(v==='search'){showSearch();$('query').focus();}
   if(v==='saved')showMarks();
+  if(v==='fathers')showFathers();
 }
 function sheetOpen(title,body){
   if(overlay.hidden)sheetFocus=document.activeElement;
@@ -312,6 +344,8 @@ function queueSearch(){
 function act(a){
   if(a.startsWith('commentary-text:')){showCommentaryText(Number(a.split(':')[1]));return;}
   switch(a){
+    case 'import-commentaries':if(window.BibleAndroid)BibleAndroid.importCommentaries();break;
+    case 'father-more':fatherLimit+=60;listFathers();break;
     case 'chapter-commentary':showCommentaries();break;
     case 'verse-commentary':showCommentaries(true);break;
     case 'commentary-back':selectVerse(selectedRow);break;
@@ -346,7 +380,8 @@ document.addEventListener('click',e=>{
   if(attr){pref[attr]=attr==='size'?pref.size+Number(d.size):d[attr];apply();put('settings',pref);settings();const x=sheet.querySelector('[data-'+attr+'="'+d[attr]+'"]');if(x&&!x.disabled)x.focus({preventScroll:true});}
 });
 document.addEventListener('input',e=>{
-  if(e.target.id==='filter'){filter=e.target.value;listBooks();}
+  if(e.target.id==='father-query'){fatherQuery=e.target.value;fatherLimit=60;listFathers();}
+  else if(e.target.id==='filter'){filter=e.target.value;listBooks();}
   else if(e.target.id==='query'){query=e.target.value;limit=45;queueSearch();}
   else return;
   e.target.parentElement.querySelector('[data-clear]').hidden=!e.target.value;
@@ -359,7 +394,7 @@ window.readerBack=()=>{
   if(prev){
     savePlace();section=prev.section;filter=prev.filter;query=prev.query;scan=prev.scan;
     if(prev.view==='reader')openChapter(prev.place.b,prev.place.c,prev.place.r,{y:prev.place.y});
-    else{enter(prev.view);if(view==='books')showBooks();if(view==='search')showSearch();if(view==='saved')showMarks();if(view==='scans')showScans();main.scrollTop=prev.scroll;}
+    else{enter(prev.view);if(view==='books')showBooks();if(view==='search')showSearch();if(view==='saved')showMarks();if(view==='scans')showScans();if(view==='fathers')showFathers();main.scrollTop=prev.scroll;}
     return true;
   }
   if(view!=='reader'){goTab('reader');return true;}savePlace();return false;
@@ -375,7 +410,7 @@ document.addEventListener('keydown',e=>{
 });
 async function start(){
   $('logo').innerHTML=icon('logo');$('about').innerHTML=icon('info');apply();markNav();
-  try{catalog=await jsonFile('data/catalog.json');byId=new Map(catalog.map(b=>[b.id,b]));try{const data=await jsonFile('data/commentaries.json');if(data.schema===1&&Array.isArray(data.entries)){commentaryEntries=data.entries;commentaryAuthor=data.author;}}catch(_){}await openChapter(place.b,place.c,place.r,{y:place.y});}
+  try{catalog=await jsonFile('data/catalog.json');byId=new Map(catalog.map(b=>[b.id,b]));try{const data=await jsonFile('data/commentaries.json');if(data.schema===1&&Array.isArray(data.entries)){commentaryIndex=data.entries;commentaryEntries=data.entries;commentaryAuthor=data.author;}}catch(_){}await loadOffline();await openChapter(place.b,place.c,place.r,{y:place.y});}
   catch(_){page.innerHTML=empty('reader','Не вдалося відкрити видання','Закрийте застосунок і відкрийте його ще раз.');}
 }
 start();
