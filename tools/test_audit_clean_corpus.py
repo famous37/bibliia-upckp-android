@@ -1,5 +1,5 @@
 import unittest
-from audit_clean_corpus import clean_paragraph
+from audit_clean_corpus import clean_paragraph, audit, digest
 class Clean(unittest.TestCase):
     def test_nav(self):
         for p in ("Бесіда 3 | Зміст | Бесіда 5","| Зміст | Бесіда 2","Коментарі закриті.","Бесіда 1 2 3 4 5","Порядок Божественної Літургії | Зміст | Про нове воскресіння і про апостола Фому"):
@@ -13,4 +13,13 @@ class Clean(unittest.TestCase):
     def test_editor(self):
         self.assertEqual(clean_paragraph("Абзацы в тексті розставлені нами — Редакція « Азбуки Вери»"),"")
         self.assertEqual(clean_paragraph("Слово перше ↑"),"Слово перше")
+    def test_unindexed_supplementary_genesis(self):
+        p=["Текст."]
+        e={"id":"supplement","paragraphs":p,"sha256":digest(p),
+           "referenceSchema":1,"verseRanges":[],"seriesBook":0,
+           "seriesVerified":True,"number":1,"cycleTitle":"Вісім слів на книгу Буття"}
+        r=audit([e],{})
+        self.assertEqual(r["unindexed"],1)
+        self.assertEqual(r["unindexed_ids"],["supplement"])
+        self.assertEqual(r["cycles"][0]["present"],0)
 if __name__=="__main__":unittest.main()
