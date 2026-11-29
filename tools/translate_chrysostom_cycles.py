@@ -180,7 +180,7 @@ def full_homily(heading,next_boundary=None):
         # Keep source text and substantive footnotes, not surrounding site chrome.
         if t.startswith(("Христианский портал","Информация о первоисточнике")):break
         paras.append(t)
-        if re.search(r"\bАминь[.!]?\s*$",t,re.I):ended=True
+        if re.search(r"\bАминь[.!?\s]*[)\]»”\u0022]*[.!?]*\s*$",t,re.I):ended=True
     if len(paras)<3 or sum(map(len,paras))<1200:raise ValueError("Insufficient homily text")
     if not ended:raise ValueError("Missing ending doxology; manual source review needed")
     return clean(heading.get_text(" ",strip=True)),paras
@@ -212,7 +212,8 @@ def xi_mirror(cycle,num):
             # ordinal alone. Philemon is also printed as verse-only references.
             abbr=CYCLES[cycle][5]
             if cycle in ("thess1","thess2"):abbr=abbr+r"|"+("1" if cycle=="thess1" else "2")+r"\s*Сол"
-            if not any(re.search(r"(?<!\w)(?:"+abbr+r")\.?\s*(?:\d|ст\.)",x,re.I) for x in p[:4]):
+            is_intro=cycle=="thess2" and num==1 and any(re.match(r"ВВЕДЕНИЕ\.?\s*БЕСЕДА\s+1\b",x,re.I) for x in p[:3])
+            if not is_intro and not any(re.search(r"(?<!\w)(?:"+abbr+r")\.?\s*(?:\d|ст\.)",x,re.I) for x in p[:4]):
                 raise ValueError("Missing expected epistle in opening source")
             ident=hs[idx][0].get("id") or ""
             url=PRAVMIR_XI+("#"+ident if re.fullmatch(r"[\w.-]+",ident) else "")
