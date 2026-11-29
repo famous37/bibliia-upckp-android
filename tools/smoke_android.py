@@ -55,6 +55,11 @@ def launch():
 def main():
     launch()
     find("Буття")
+    tap("Про видання")
+    tap("Джерела")
+    find("Наша Парафія")
+    tap("Закрити")
+    print("Source attribution sheet passed", flush=True)
     tap("На початку створив Бог")
     tap("Тлумачення вірша")
     find("Бесіда 2")
