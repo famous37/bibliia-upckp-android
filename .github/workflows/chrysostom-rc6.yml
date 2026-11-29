@@ -1,0 +1,120 @@
+name: Chrysostom RC6 incremental editorial test
+on:
+  push:
+    branches: [feature/chrysostom-commentaries]
+    paths:
+      - '.github/workflows/chrysostom-rc6.yml'
+      - 'tools/prepare_rc6_editorial.py'
+      - 'tools/audit_clean_corpus.py'
+      - 'tools/test_audit_clean_corpus.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4
+      - name: Regression tests
+        run: |
+          python tools/check_edition.py
+          python tools/test_strict_commentary_refs.py
+          python tools/test_audit_clean_corpus.py
+          python -m py_compile tools/prepare_rc6_editorial.py
+          node --check app/src/main/assets/reader/reader.js
+          node tools/test_reader_commentary.js
+      - uses: actions/download-artifact@v4
+        with:
+          name: bibliia-chrysostom-rc5-test
+          run-id: 46323613113
+          github-token: ${{ github.token }}
+          path: previous
+      - name: Prepare incremental editorial corpus
+        run: |
+          python tools/prepare_rc6_editorial.py --previous previous/dist/Bibliia-UPCKP-3.0.0-rc.5.apk --out app/src/main/assets/reader/data/offline-commentaries.json --report corpus-audit.json --queue editorial-review-queue.json
+          sed -i "s/versionCode 8/versionCode 9/; s/3.0.0-rc.5/3.0.0-rc.6/" app/build.gradle
+          grep -F "versionName '3.0.0-rc.6'" app/build.gradle
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Install Android 17 SDK
+        run: |
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'platforms;android-37.0' 'build-tools;36.0.0' 'platform-tools' 'emulator' 'system-images;android-37.0;google_apis;x86_64'
+      - name: Build and lint
+        run: ./gradlew --console=plain :app:lintRelease :app:assembleDebug
+      - name: Verify embedded corpus and unchanged Scripture
+        run: |
+          mkdir -p dist
+          cp app/build/outputs/apk/debug/app-debug.apk dist/Bibliia-UPCKP-3.0.0-rc.6.apk
+          python - <<'PY'
+          import zipfile
+          from pathlib import Path
+          with zipfile.ZipFile('dist/Bibliia-UPCKP-3.0.0-rc.6.apk') as z, zipfile.ZipFile('previous/dist/Bibliia-UPCKP-3.0.0-rc.5.apk') as old:
+              assert z.testzip() is None
+              assert z.read('assets/reader/data/offline-commentaries.json')==Path('app/src/main/assets/reader/data/offline-commentaries.json').read_bytes()
+              bible=[n for n in old.namelist() if n.startswith('assets/reader/data/') and (n.rsplit('/',1)[-1].split('.')[0].isdigit() or n.endswith('/catalog.json'))]
+              assert len(bible)>=78
+              assert all(z.read(n)==old.read(n) for n in bible)
+          PY
+          (cd dist && sha256sum *.apk > SHA256SUMS.txt)
+      - name: Launch reader on Android 17
+        run: |
+          export PATH="$ANDROID_HOME/platform-tools:$PATH"
+          export ANDROID_USER_HOME="$RUNNER_TEMP/bible-android"
+          export ANDROID_AVD_HOME="$ANDROID_USER_HOME/avd"
+          mkdir -p "$ANDROID_AVD_HOME"
+          sudo setfacl -m "u:$(id -un):rw" /dev/kvm
+          image='system-images;android-37.0;google_apis;x86_64'
+          echo no | "$ANDROID_HOME/cmdline-tools/latest/bin/avdmanager" create avd --name bible --package "$image" --device pixel_6 --path "$ANDROID_AVD_HOME/bible.avd"
+          test -s "$ANDROID_AVD_HOME/bible.avd/config.ini"
+          if [ ! -s "$ANDROID_AVD_HOME/bible.ini" ]; then
+            printf 'avd.ini.encoding=UTF-8\npath=%s/bible.avd\ntarget=android-37.0\n' "$ANDROID_AVD_HOME" > "$ANDROID_AVD_HOME/bible.ini"
+          fi
+          "$ANDROID_HOME/emulator/emulator" -avd bible -no-window -noaudio -no-boot-anim -no-snapshot -gpu swiftshader_indirect >"$RUNNER_TEMP/emulator.log" 2>&1 &
+          emulator_pid=$!
+          trap 'kill "$emulator_pid" 2>/dev/null || true' EXIT
+          adb start-server
+          for attempt in {1..160}; do
+            kill -0 "$emulator_pid" 2>/dev/null || { cat "$RUNNER_TEMP/emulator.log"; exit 1; }
+            if adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' | grep -qx 1; then break; fi
+            sleep 2
+          done
+          adb shell getprop sys.boot_completed | tr -d '\r' | grep -qx 1 || { tail -100 "$RUNNER_TEMP/emulator.log"; exit 1; }
+          adb root
+          adb wait-for-device
+          adb shell input keyevent KEYCODE_WAKEUP
+          adb shell wm dismiss-keyguard
+          adb shell settings put system screen_off_timeout 1800000
+          adb shell settings put global window_animation_scale 0
+          adb shell settings put global transition_animation_scale 0
+          adb shell settings put global animator_duration_scale 0
+          adb install app/build/outputs/apk/debug/app-debug.apk
+          python3 tools/smoke_android.py
+          python3 tools/smoke_commentary_android.py
+      - name: Upload RC6 incremental test
+        uses: actions/upload-artifact@v4
+        with:
+          name: bibliia-chrysostom-rc6-incremental-test
+          path: |
+            dist/
+            corpus-audit.json
+            editorial-review-queue.json
+            screenshots/
+          if-no-files-found: error
+      - name: Upload diagnostics on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rc6-diagnostics
+          path: |
+            corpus-audit.json
+            editorial-review-queue.json
+            screenshots/
+          if-no-files-found: ignore
