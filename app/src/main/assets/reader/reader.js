@@ -50,7 +50,7 @@ let place=get('position',{b:0,c:1,r:null,y:0});
 let catalog=[],byId=new Map(),current=null,view='reader',version=0,freezing=false;
 let section='old',filter='',query='',limit=45;
 let searchRun=0,searchTimer,placeTimer,toastTimer,lastSearch=null;
-let sheetFocus,selectedRow,pickerBook,scan=1057,zoom=false,commentaryFromVerse=false;
+let sheetFocus,selectedRow,pickerBook,scan=1057,zoom=false,commentaryFromVerse=false,commentaryAuthorSelected=null;
 const historyStack=[], books=new Map(), indexed=new Map();
 let commentaryEntries=[], commentaryIndex=[], fatherQuery='', fatherLimit=60, fatherPath=[], fatherScroll=[], commentaryAuthor='Святитель Іоан Золотоустий';
 
@@ -171,16 +171,31 @@ function commentaryMatches(b,c,v=0){
     return exact||(e.referenceSchema===1&&e.chapterReference?.evidence==='explicit-heading'&&e.chapterReference.book===b&&e.chapterReference.chapter===c);
   }).sort(naturalWorks);
 }
-function showCommentaries(verse=false){
+function commentaryAuthors(entries){
+  const groups=new Map();
+  for(const e of entries){
+    const key=e.authorId||'chrysostom',name=e.author||commentaryAuthor;
+    if(!groups.has(key))groups.set(key,{key,name,entries:[]});
+    groups.get(key).entries.push(e);
+  }
+  return [...groups.values()].sort((a,b)=>a.name.localeCompare(b.name,'uk'));
+}
+function showCommentaries(verse=false,author=null){
   if(!current)return;
   const {b,ch}=current;
   commentaryFromVerse=verse;
   const v=verse?current.ch.rows[selectedRow][0]:0;
   const entries=commentaryMatches(b.id,ch.n,v);
+  const groups=commentaryAuthors(entries),selected=groups.find(g=>g.key===author);
+  commentaryAuthorSelected=selected?selected.key:null;
   let html='<p class="ref">'+esc(ref(b,ch.n,v))+'</p>';
-  html+=entries.map(e=>workRow(e,true)).join('')||'<p class="sub">Немає точних тлумачень.</p>';
-  if(verse)html+=actButton('commentary-back','До вірша','action','prev');
-  sheetOpen(verse?'Тлумачення вірша':'Тлумачення глави',html);
+  if(selected){
+    html+=actButton('commentary-authors','До отців','action','prev')+selected.entries.map(e=>workRow(e,true)).join('');
+  }else{
+    html+=groups.map(g=>fatherGroupRow('commentary-author:'+encodeURIComponent(g.key),g.name,'',g.entries.length)).join('')||'<p class="sub">Немає точних тлумачень.</p>';
+    if(verse)html+=actButton('commentary-back','До вірша','action','prev');
+  }
+  sheetOpen(selected?selected.name:verse?'Тлумачення вірша':'Тлумачення глави',html);
 }
 function workBody(e){return '<article class="commentary-text">'+e.paragraphs.map(p=>'<p>'+esc(p)+'</p>').join('')+'</article>';}
 function openCommentarySource(i){
@@ -338,7 +353,7 @@ function settings(){
     '<p class="sample">На початку створив Бог небо і землю.</p>');
 }
 function about(){
-  sheetOpen('Про застосунок','<p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="label">Версія</p><p>3.0.0-rc.3</p>'+actButton('sources','Джерела','action','books'));
+  sheetOpen('Про застосунок','<p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="label">Версія</p><p>3.0.0-rc.4</p>'+actButton('sources','Джерела','action','books'));
 }
 function showSources(){
   const used=new Set(commentaryEntries.filter(isOffline).map(e=>e.source));
@@ -444,12 +459,14 @@ function queueSearch(){
   searchTimer=setTimeout(()=>findText(id,q).catch(failed),160);
 }
 function act(a){
+  if(a.startsWith('commentary-author:')){showCommentaries(commentaryFromVerse,decodeURIComponent(a.slice('commentary-author:'.length)));return;}
   if(a.startsWith('commentary-text:')){showCommentaryText(Number(a.split(':')[1]));return;}
   if(a.startsWith('father-volume:')||a.startsWith('father-cycle:')){fatherGo(decodeURIComponent(a.slice(a.indexOf(':')+1)));return;}
   switch(a){
     case 'father-author':fatherGo('chrysostom');break;
     case 'father-back':fatherBack();break;
-    case 'commentary-list-back':showCommentaries(commentaryFromVerse);break;
+    case 'commentary-list-back':showCommentaries(commentaryFromVerse,commentaryAuthorSelected);break;
+    case 'commentary-authors':showCommentaries(commentaryFromVerse);break;
     case 'sources':showSources();break;
     case 'about-back':about();break;
     case 'source-parafia':openSourceUrl('https://parafia.org.ua/biblioteka/svyatoottsivski-tvory/ioan-zolotoustyj-povne-zibrannya-tvorin-u-12-tomah/');break;
@@ -461,7 +478,7 @@ function act(a){
     case 'chapter-commentary':showCommentaries();break;
     case 'verse-commentary':showCommentaries(true);break;
     case 'commentary-back':selectVerse(selectedRow);break;
-    case 'close':if(sheet.classList.contains('reading-sheet')&&current)showCommentaries(commentaryFromVerse);else closeSheet();break;
+    case 'close':closeSheet();break;
     case 'picker':picker(current.b);break;
     case 'contents':closeSheet(false);pushHistory();section=view==='scans'?'app':current?current.b.section:section;filter='';enter('books');showBooks();break;
     case 'scans':pushHistory();enter('scans');showScans();break;
@@ -501,7 +518,7 @@ document.addEventListener('input',e=>{
 document.addEventListener('change',e=>{if(e.target.id==='scan-page'){scan=Number(e.target.value);zoom=false;showScans();}});
 $('shade').addEventListener('click',()=>closeSheet());
 window.readerBack=()=>{
-  if(!overlay.hidden){if(sheet.classList.contains('reading-sheet')&&current){showCommentaries(commentaryFromVerse);return true;}closeSheet();return true;}
+  if(!overlay.hidden){if(sheet.classList.contains('reading-sheet')&&current){showCommentaries(commentaryFromVerse,commentaryAuthorSelected);return true;}if(current&&commentaryAuthorSelected&&sheet.querySelector('[data-action="commentary-authors"]')){showCommentaries(commentaryFromVerse);return true;}closeSheet();return true;}
   if(view==='fathers'&&fatherBack())return true;
   const prev=historyStack.pop();
   if(prev){
