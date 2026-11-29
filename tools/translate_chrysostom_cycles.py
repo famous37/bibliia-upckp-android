@@ -72,29 +72,60 @@ def extract(soup,num,chapter=False):
         if len(out)>=2 and sum(map(len,out))>=600 and any(len(p)>=150 for p in out):
             return heading_text,out
     raise ValueError("No substantial numbered work text")
+# Marian's positional embeddings only cover positions 0..511.
+# Leave room for BOS/EOS; never accept output that touches the generation cap.
+INPUT_LIMIT=240
+OUTPUT_LIMIT=480
+def encode(text,tokenizer):
+    return tokenizer.convert_ids_to_tokens(tokenizer(text,add_special_tokens=True,truncation=False)["input_ids"])
+def divide(text):
+    # Split at a nearby whitespace boundary, or at a character boundary
+    # for unusually long individual tokens. No source characters are dropped.
+    mid=len(text)//2
+    space=[m.start() for m in re.finditer(r"\s+",text) if len(text)//4<=m.start()<=3*len(text)//4]
+    cut=min(space,key=lambda i:abs(i-mid)) if space else mid
+    return [p.strip() for p in (text[:cut],text[cut:]) if p.strip()]
 def segments(paragraph,tokenizer):
-    # No truncation: split sentences then split long units by words.
     units=re.split(r"(?<=[.!?;])\s+",paragraph)
     result=[]
-    for unit in units:
-        words=unit.split()
-        while words:
-            size=min(len(words),110)
-            while size>1 and len(tokenizer(" ".join(words[:size]),add_special_tokens=True)["input_ids"])>380:
-                size//=2
-            result.append(" ".join(words[:size]));words=words[size:]
+    def add(text):
+        if not text.strip():return
+        if len(encode(text,tokenizer))<=INPUT_LIMIT:
+            result.append(text);return
+        parts=divide(text)
+        if len(parts)!=2:raise ValueError("Cannot split oversized input")
+        for p in parts:add(p)
+    for unit in units:add(unit)
     return result
 def translate(paragraphs,tokenizer,translator):
     groups=[segments(p,tokenizer) for p in paragraphs]
     flat=[s for group in groups for s in group]
-    tokens=[tokenizer.convert_ids_to_tokens(tokenizer(s,add_special_tokens=True)["input_ids"]) for s in flat]
-    out=[]
-    for i in range(0,len(tokens),24):
-        results=translator.translate_batch(tokens[i:i+24],beam_size=2,max_input_length=0,max_decoding_length=600)
-        for inp,r in zip(tokens[i:i+24],results):
-            decoded=tokenizer.decode(tokenizer.convert_tokens_to_ids(r.hypotheses[0]),skip_special_tokens=True).strip()
-            if not decoded or len(r.hypotheses[0])>=599:raise ValueError("Empty or truncated translation")
+    def batch(items):
+        if not items:return []
+        try:
+            tokens=[encode(t,tokenizer) for t in items]
+            assert all(len(t)<=INPUT_LIMIT for t in tokens)
+            results=translator.translate_batch(tokens,beam_size=2,max_input_length=0,max_decoding_length=OUTPUT_LIMIT)
+            if len(results)!=len(items):raise ValueError("Translation result count mismatch")
+        except Exception:
+            if len(items)>1:
+                m=len(items)//2
+                return batch(items[:m])+batch(items[m:])
+            parts=divide(items[0])
+            if len(parts)!=2:raise
+            return [" ".join(batch(parts))]
+        out=[]
+        for text,r in zip(items,results):
+            hypothesis=r.hypotheses[0]
+            decoded=tokenizer.decode(tokenizer.convert_tokens_to_ids(hypothesis),skip_special_tokens=True).strip()
+            if not decoded or len(hypothesis)>=OUTPUT_LIMIT-2:
+                parts=divide(text)
+                if len(parts)!=2:raise ValueError("Unresolved truncated translation")
+                decoded=" ".join(batch(parts))
             out.append(decoded)
+        return out
+    out=[]
+    for i in range(0,len(flat),24):out.extend(batch(flat[i:i+24]))
     if len(out)!=len(flat):raise ValueError("Translation segment count mismatch")
     ans=[];offset=0
     for group in groups:
