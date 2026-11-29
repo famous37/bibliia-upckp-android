@@ -5,7 +5,7 @@ import argparse, hashlib, json, re
 from collections import Counter
 from pathlib import Path
 from urllib.parse import urlsplit
-from strict_commentary_refs import chapter_tables, expanded_ranges, PATTERNS
+from strict_commentary_refs import chapter_tables, expanded_ranges, PATTERNS, first_lemma
 
 NAV_HEAD=r"(?:Том\s+[ІIVXХ]+[.]?\s*(?:Книга\s+\d+[.]?\s*)?|(?:П’ять|Вісім)\s+слів\s+[^|]{1,55}[.]?\s*)?(?:Бесіда|Беседа|Слово|Глава|Післямова|Передмова|Том|Зміст|Содержание)"
 NAV=re.compile(r"(?:^|(?<=[.!?])\s+)(?:"+NAV_HEAD+r"[^|]{0,140})?\s*\|\s*(?:Зміст|Содержание)\s*\|[^|]{0,180}$",re.I)
@@ -19,7 +19,17 @@ EXPECTED={0:67,60:88,61:90,87:55,73:32,74:44,75:30,76:6,77:24,78:15,79:12,80:11,
 NAMES={0:"Буття",60:"Іоана",61:"Матфея",87:"Діяння",73:"Римлян",74:"1 Коринф’ян",75:"2 Коринф’ян",76:"Галатів",77:"Ефесян",78:"Филип’ян",79:"Колосян",80:"1 Солунян",81:"2 Солунян",82:"1 Тимофія",83:"2 Тимофія",84:"Тита",85:"Филимона",86:"Євреїв",34:"Ісаї"}
 def digest(ps):return hashlib.sha256("\n".join(ps).encode()).hexdigest()
 def clean_paragraph(p):
-    p=NAV.sub("",p).strip()
+    if NAV_ANY.search(p):
+        # Actual residual footer variants verified in RC3. Preserve any
+        # preceding author text and editorial footnote markers.
+        tail=re.search(r"(?<=\.)\s+(?:\d+\s+)?(?:Бесіда\s+\d+\.|На слова:|Його ж слово про лагідність|Дві молитви Іоана Золотоустого|Про терпіння, кінець цього віку)[^|]*\|\s*(?:Зміст|Содержание)\s*\|[^|]*$",p,re.I)
+        if not tail:
+            tail=re.search(r"(?<=[.!?])\s+\d+\s+Бесіда\s+\d+\.[^|]*\|\s*(?:Зміст|Содержание)\s*\|[^|]*$",p,re.I)
+        if tail:p=p[:tail.start()].strip()
+        else:
+            p=NAV.sub("",p).strip()
+            if NAV_ANY.search(p) and re.match(r"^(?:Псалом Давида про день восьмий|На решту із 50-го псалма|Бесіда па псалом 92|Порядок Божественної Літургії|Про нове воскресіння і про апостола Фому|Бесіда 3\.)",p) and len(p)<400:
+                p=""
     if CLOSED.fullmatch(p) or NUM_NAV.fullmatch(p):return ""
     if re.fullmatch(r"(?:←\s*→|→\s*←|↑|↓|←|→)",p):return ""
     if re.fullmatch(r"(?:Умовляння|Слова|Бесіди|Глави):(?:\s+\d+){2,}",p,re.I):return ""
@@ -112,6 +122,7 @@ def main():
         # Correct the one misspelled ordinal after verifying its exact original URL and title.
         if e["source"]=="Наша Парафія" and e["volume"]=="Том IV, книга 1" and urlsplit(e["url"]).path.endswith("/besida-dvadtsyat-persha") and e["title"].rstrip(".")=="Бесіда двадцята перша":
             e.update(seriesBook=0,seriesVerified=True,number=21,cycleTitle="Бесіди на книгу Буття")
+            if not e["verseRanges"]:e["verseRanges"]=expanded_ranges(first_lemma(e["title"],e["paragraphs"],0),tables)
         added+=add_explicit_toc(e,toc,tables)
     report=audit(d["entries"],tables)
     report.update(changed_paragraphs=cleaned,additional_explicit_indexed_works=added,toc_failures=failures)
