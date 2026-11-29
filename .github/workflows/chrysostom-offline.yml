@@ -1,0 +1,86 @@
+name: Build Ukrainian Chrysostom offline edition
+on:
+  push:
+    branches: [feature/chrysostom-commentaries]
+    paths:
+      - 'tools/import_chrysostom_web.py'
+      - '.github/workflows/chrysostom-offline.yml'
+      - 'app/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install importer dependency
+        run: python -m pip install beautifulsoup4==4.13.4
+      - name: Import authorized texts
+        id: corpus
+        continue-on-error: true
+        run: python tools/import_chrysostom_web.py
+      - name: Upload corpus and coverage report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: chrysostom-uk-corpus-and-report
+          path: |
+            app/src/main/assets/reader/data/offline-commentaries.json
+            chrysostom-import-report.json
+          if-no-files-found: warn
+      - name: Validate nonempty corpus and original references
+        run: |
+          python - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          p=Path('app/src/main/assets/reader/data/offline-commentaries.json')
+          d=json.loads(p.read_text())
+          assert d['authorId']=='chrysostom'
+          assert len(d['entries'])>0
+          assert len({e['id'] for e in d['entries']})==len(d['entries'])
+          for e in d['entries']:
+              assert e['url'].startswith(('https://parafia.org.ua/','https://blagovist.info/'))
+              assert e['license'] and e['edition'] and e['paragraphs']
+              assert hashlib.sha256('\n'.join(e['paragraphs']).encode()).hexdigest()==e['sha256']
+          print(len(d['entries']), 'works validated')
+          PY
+          python tools/check_edition.py
+          python tools/check_commentaries.py
+          python tools/test_chrysostom_pack.py
+          node --check app/src/main/assets/reader/reader.js
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Install Android SDK
+        run: |
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'platforms;android-37.0' 'build-tools;36.0.0'
+      - name: Build and lint offline APK
+        run: ./gradlew --console=plain :app:lintRelease :app:assembleDebug :app:assembleRelease
+      - name: Confirm corpus embedded in APK
+        run: |
+          python - <<'PY'
+          import zipfile,json
+          from pathlib import Path
+          with zipfile.ZipFile('app/build/outputs/apk/debug/app-debug.apk') as z:
+              embedded=z.read('assets/reader/data/offline-commentaries.json')
+          assert embedded==Path('app/src/main/assets/reader/data/offline-commentaries.json').read_bytes()
+          print('Embedded works:',len(json.loads(embedded)['entries']))
+          PY
+      - name: Upload test APK and import report
+        uses: actions/upload-artifact@v4
+        with:
+          name: bibliia-chrysostom-offline-test
+          path: |
+            app/build/outputs/apk/debug/app-debug.apk
+            chrysostom-import-report.json
+      - name: Report incomplete source coverage
+        if: steps.corpus.outcome != 'success'
+        run: |
+          echo "::error::Some source pages could not be imported. Test APK may be partial; inspect corpus report."
+          exit 1
