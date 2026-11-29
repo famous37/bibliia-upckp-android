@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "author": "Святитель Іоан Золотоустий",
+  "entries": [
+    {
+      "id": "gen1",
+      "book": 0,
+      "from": 1,
+      "to": 18,
+      "title": "Бесіди на Буття · том IV, книга 1",
+      "source": "Наша Парафія",
+      "edition": "УПЦ КП, 2009; переклад прот. Михайла Марусяка, редакція Патріарха Філарета",
+      "url": "https://parafia.org.ua/biblioteka/svyatoottsivski-tvory/ioan-zolotoustyj-povne-zibrannya-tvorin-u-12-tomah/tvorinnya-svyatoho-ioana-zolotoustoho-tom-iv-knyha-1/"
+    },
+    {
+      "id": "gen2",
+      "book": 0,
+      "from": 18,
+      "to": 50,
+      "title": "Бесіди на Буття · том IV, книга 2",
+      "source": "Наша Парафія",
+      "edition": "УПЦ КП, 2009; переклад прот. Михайла Марусяка, редакція Патріарха Філарета",
+      "url": "https://parafia.org.ua/biblioteka/svyatoottsivski-tvory/ioan-zolotoustyj-povne-zibrannya-tvorin-u-12-tomah/tvorinnya-svyatoho-ioana-zolotoustoho-tom-iv-knyha-2/"
+    },
+    {
+      "id": "gen-2",
+      "book": 0,
+      "from": 1,
+      "to": 1,
+      "verses": [
+        1,
+        1
+      ],
+      "title": "Бесіда 2 · Бут. 1:1",
+      "source": "Наша Парафія",
+      "edition": "УПЦ КП, 2009; переклад прот. Михайла Марусяка, редакція Патріарха Філарета",
+      "url": "https://parafia.org.ua/biblioteka/svyatoottsivski-tvory/ioan-zolotoustyj-povne-zibrannya-tvorin-u-12-tomah/tvorinnya-svyatoho-ioana-zolotoustoho-tom-iv-knyha-1/besida-druha/"
+    },
+    {
+      "id": "gen-6",
+      "book": 0,
+      "from": 1,
+      "to": 1,
+      "verses": [
+        14,
+        14
+      ],
+      "title": "Бесіда 6 · Бут. 1:14",
+      "source": "Наша Парафія",
+      "edition": "УПЦ КП, 2009; переклад прот. Михайла Марусяка, редакція Патріарха Філарета",
+      "url": "https://parafia.org.ua/biblioteka/svyatoottsivski-tvory/ioan-zolotoustyj-povne-zibrannya-tvorin-u-12-tomah/tvorinnya-svyatoho-ioana-zolotoustoho-tom-iv-knyha-1/besida-shosta/"
+    },
+    {
+      "id": "ps1",
+      "book": 27,
+      "from": 1,
+      "to": 150,
+      "title": "Тлумачення вибраних псалмів · том V, книга 1",
+      "source": "Наша Парафія",
+      "edition": "УПЦ КП, 2009; переклад прот. Михайла Марусяка, редакція Патріарха Філарета",
+      "url": "https://parafia.org.ua/biblioteka/svyatoottsivski-tvory/ioan-zolotoustyj-povne-zibrannya-tvorin-u-12-tomah/tvorinnya-svyatoho-ioana-zolotoustoho-tom-v-knyha-1/",
+      "chapters": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        41,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        119,
+        120
+      ]
+    },
+    {
+      "id": "ps2",
+      "book": 27,
+      "from": 48,
+      "to": 48,
+      "title": "Бесіди на Псалом 48 · том V, книга 2",
+      "source": "Наша Парафія",
+      "edition": "УПЦ КП, 2009; переклад прот. Михайла Марусяка, редакція Патріарха Філарета",
+      "url": "https://parafia.org.ua/biblioteka/svyatoottsivski-tvory/ioan-zolotoustyj-povne-zibrannya-tvorin-u-12-tomah/tvorinnya-svyatoho-ioana-zolotoustoho-tom-v-knyha-2/"
+    },
+    {
+      "id": "ps145",
+      "book": 27,
+      "from": 145,
+      "to": 145,
+      "title": "Бесіда на Псалом 145 · том V, книга 2",
+      "source": "Наша Парафія",
+      "edition": "УПЦ КП, 2009; переклад прот. Михайла Марусяка, редакція Патріарха Філарета",
+      "url": "https://parafia.org.ua/biblioteka/svyatoottsivski-tvory/ioan-zolotoustyj-povne-zibrannya-tvorin-u-12-tomah/tvorinnya-svyatoho-ioana-zolotoustoho-tom-v-knyha-2/"
+    },
+    {
+      "id": "ps3",
+      "book": 27,
+      "from": 3,
+      "to": 3,
+      "title": "Бесіда на Псалом 3",
+      "source": "Наша Парафія",
+      "edition": "УПЦ КП, 2009; переклад прот. Михайла Марусяка, редакція Патріарха Філарета",
+      "url": "https://parafia.org.ua/biblioteka/svyatoottsivski-tvory/ioan-zolotoustyj-povne-zibrannya-tvorin-u-12-tomah/tvorinnya-svyatoho-ioana-zolotoustoho-tom-v-knyha-1/besida-na-psalom-3/",
+      "direct": true
+    },
+    {
+      "id": "mt",
+      "book": 61,
+      "from": 1,
+      "to": 28,
+      "title": "Бесіди на Євангеліє від Матфея",
+      "source": "Благовіст",
+      "edition": "Український текст; перекладача не встановлено",
+      "url": "https://blagovist.info/dukhovna-literatura/ioann-zlatoust/besidy-na-yevanheliie-vid-matfeia"
+    },
+    {
+      "id": "jn",
+      "book": 60,
+      "from": 1,
+      "to": 21,
+      "title": "Бесіди на Євангеліє від Іоана",
+      "source": "Благовіст",
+      "edition": "Український текст; перекладача не встановлено",
+      "url": "https://blagovist.info/sviate-pysmo-novoho-zavitu/besidy-na-yevanheliie-vid-ioanna-bohoslova"
+    },
+    {
+      "id": "heb",
+      "book": 86,
+      "from": 1,
+      "to": 13,
+      "title": "Тлумачення на послання до Євреїв · том XII, книга 1",
+      "source": "Наша Парафія",
+      "edition": "УПЦ КП, 2009; переклад прот. Михайла Марусяка, редакція Патріарха Філарета",
+      "url": "https://parafia.org.ua/biblioteka/svyatoottsivski-tvory/ioan-zolotoustyj-povne-zibrannya-tvorin-u-12-tomah/tvorinnya-svyatoho-ioana-zolotoustoho-tom-xii-knyha-1/"
+    },
+    {
+      "id": "heb-1",
+      "book": 86,
+      "from": 1,
+      "to": 1,
+      "verses": [
+        1,
+        2
+      ],
+      "title": "Бесіда 1 · Євр. 1:1–2",
+      "source": "Наша Парафія",
+      "edition": "УПЦ КП, 2009; переклад прот. Михайла Марусяка, редакція Патріарха Філарета",
+      "url": "https://parafia.org.ua/biblioteka/svyatoottsivski-tvory/ioan-zolotoustyj-povne-zibrannya-tvorin-u-12-tomah/tvorinnya-svyatoho-ioana-zolotoustoho-tom-xii-knyha-1/besida-1/"
+    }
+  ]
+}
