@@ -127,13 +127,73 @@ def first_lemma(title,paragraphs,series):
         a=explicit_lemma(text,series)
         if a:return a
     return None
-def reindex(e,chapters,fetch_original=None):
+TOC_URL="https://azbyka.org/otechnik/Ioann_Zlatoust/sobranie-sochinenij/"
+RU_ORDINALS={"первая":1,"вторая":2,"третья":3,"четвертая":4,"пятая":5,"шестая":6,"седьмая":7,"восьмая":8,"девятая":9,"десятая":10,"одиннадцатая":11,"двенадцатая":12,"тринадцатая":13,"четырнадцатая":14,"пятнадцатая":15,"шестнадцатая":16,"семнадцатая":17,"восемнадцатая":18,"девятнадцатая":19,"двадцатая":20,"тридцатая":30,"сороковая":40}
+def roman_int(word):
+    if not re.fullmatch(r"[IVXLCDM]+",word,re.I):return None
+    val={"I":1,"V":5,"X":10,"L":50,"C":100,"D":500,"M":1000}
+    total=0;last=0
+    for ch in reversed(word.upper()):
+        n=val[ch];total+=-n if n<last else n;last=max(last,n)
+    return total if 1<=total<=150 else None
+def toc_number(word):
+    word=" ".join(word.strip().lower().split())
+    if word.isdigit():return int(word)
+    if word in RU_ORDINALS:return RU_ORDINALS[word]
+    for prefix,n in (("двадцать ",20),("тридцать ",30),("сорок ",40)):
+        if word.startswith(prefix) and word[len(prefix):] in RU_ORDINALS:return n+RU_ORDINALS[word[len(prefix):]]
+    return roman_int(word)
+def parse_toc_line(line):
+    t=" ".join(line.split())
+    m=re.match(r"^(?:(\d+)\.\s*)?БЕСЕДА\s+(.+?)\s*\.?\s*\(?\s*(?:на|к)\s+(.+)$",t,re.I)
+    if not m:return None
+    n=toc_number(m[2])
+    if not n or m[1] and int(m[1])!=n:return None
+    rest=m[3]
+    # Only the citation immediately after 'на/к', never a later reference in a synopsis.
+    for book,pattern in PATTERNS.items():
+        hit=pattern.match(rest)
+        if not hit:continue
+        raw=hit.group(0)
+        if hit.end()<len(rest) and rest[hit.end()] in ":–—-":return None
+        a=explicit_lemma(raw,book)
+        if a:return (book,n),a
+    return None
+def read_toc():
+    from urllib.request import Request,urlopen
+    from bs4 import BeautifulSoup
+    with urlopen(Request(TOC_URL,headers={"User-Agent":"Bibliia-UPCKP/3.0 (editorial reference index)"}),timeout=35) as response:
+        if urlsplit(response.geturl()).hostname not in ("azbyka.org","www.azbyka.org"):raise ValueError("Unexpected index redirect")
+        raw=response.read(8*1024*1024+1)
+    if len(raw)>8*1024*1024:raise ValueError("Index too large")
+    soup=BeautifulSoup(raw,"html.parser")
+    result={};conflicts=set()
+    for tag in soup.find_all(["p","li","h2","h3","h4"]):
+        if tag.find(["p","li","h2","h3","h4"]):continue
+        item=parse_toc_line(tag.get_text(" ",strip=True))
+        if not item:continue
+        key,anchor=item
+        if key in result and result[key][:5]!=anchor[:5]:conflicts.add(key)
+        else:result[key]=anchor
+    return {k:v for k,v in result.items() if k not in conflicts}
+def corroborated_anchor(toc,legacy,series,num):
+    # Earlier importer retained direct explicit source citations, but also
+    # produced loose associations. Only exact agreement with the independent
+    # scholarly contents permits reuse; no interval is ever extrapolated.
+    if not toc or not legacy.get("direct") or legacy.get("book")!=series or not isinstance(num,int):return None
+    a=toc.get((series,num));v=legacy.get("verses")
+    if not a or not isinstance(v,list) or len(v)!=2:return None
+    if a[:5]!=(series,legacy.get("from"),v[0],legacy.get("to"),v[1]):return None
+    return a
+def reindex(e,chapters,fetch_original=None,toc=None):
+    legacy={k:e.get(k) for k in ("book","from","to","verses","direct")}
     series=identify(e)
     title=e.get("title","")
     pars=e.get("paragraphs",[])
     e["referenceSchema"]=1
     e["verseRanges"]=[]
     e.pop("chapterReference",None)
+    e.pop("referenceSource",None)
     # Remove legacy guesses: chapter mentions, broad series ranges and old direct flags.
     for key in ("book","from","to","verses","chapters","direct"):e.pop(key,None)
     if e.get("translation")=="machine":
@@ -141,7 +201,12 @@ def reindex(e,chapters,fetch_original=None):
         original=e.get("originalAnchor")
         if not original and fetch_original:
             original=fetch_original(e)
-        if not original:return
+        if not original:
+            a=corroborated_anchor(toc,legacy,series,e.get("number"))
+            if a:
+                e["verseRanges"]=expanded_ranges(a,chapters)
+                if e["verseRanges"]:e["referenceSource"]=TOC_URL
+            return
         title=original["heading"]
         pars=original["opening"]
     a=first_lemma(title,pars,series)
@@ -167,11 +232,16 @@ def main():
     p.add_argument("--pack",type=Path,default=DATA/"offline-commentaries.json")
     p.add_argument("--report",type=Path,default=ROOT/"reference-coverage.json")
     p.add_argument("--fetch-originals",action="store_true")
+    p.add_argument("--scholarly-toc",action="store_true")
     args=p.parse_args()
     pack=json.loads(args.pack.read_text(encoding="utf-8"))
     assert pack["authorId"]=="chrysostom"
     tables=chapter_tables()
     failures=[]
+    toc={}
+    if args.scholarly_toc:
+        try:toc=read_toc();print("Independent scholarly contents anchors:",len(toc),flush=True)
+        except Exception as ex:failures.append({"id":"scholarly-toc","reason":str(ex)})
     def original(e):
         if not args.fetch_originals:return None
         try:
@@ -186,7 +256,7 @@ def main():
             return None
     def process(e):
         assert e["paragraphs"] and hashlib.sha256("\n".join(e["paragraphs"]).encode()).hexdigest()==e["sha256"]
-        reindex(e,tables,original)
+        reindex(e,tables,original,toc)
     with ThreadPoolExecutor(max_workers=4) as pool:
         list(pool.map(process,pack["entries"]))
     counts=Counter(r["book"] for e in pack["entries"] for r in e["verseRanges"])
