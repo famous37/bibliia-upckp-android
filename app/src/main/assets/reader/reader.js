@@ -369,6 +369,7 @@ function showSources(){
   const translated=commentaryEntries.filter(e=>isOffline(e)&&e.translation==='machine');
   if(translated.length){const cycles=[...new Set(translated.map(e=>byId.get(e.seriesBook??e.book)?.title).filter(Boolean))];html+='<p class="sub">Переклад з російського видання: '+esc(cycles.join(', '))+'. Не проходив богословської редактури.</p>';}
   if(commentaryEntries.some(e=>isOffline(e)&&e.referenceSource==='https://azbyka.org/otechnik/Ioann_Zlatoust/sobranie-sochinenij/'))html+='<section class="commentary-card"><p class="row-title">Зміст зібрання творінь Іоана Золотоустого</p>'+actButton('source-toc','azbyka.org','action','next')+'</section>';
+  if(commentaryEntries.some(e=>isOffline(e)&&typeof e.referenceSource==='string'&&e.referenceSource.startsWith('https://www.newadvent.org/fathers/')))html+='<section class="commentary-card"><p class="row-title">Nicene and Post-Nicene Fathers, First Series</p><p>Philip Schaff (ed.), 1888–1889. New Advent.</p><p class="sub">newadvent.org</p></section>';
   for(const name of used)if(name&&!sources.some(s=>s[0]===name))html+='<p>'+esc(name)+'</p>';
   sheetOpen('Джерела',html+actButton('about-back','Назад','action','prev'));
 }
