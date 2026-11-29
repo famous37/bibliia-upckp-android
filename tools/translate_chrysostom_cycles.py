@@ -158,6 +158,7 @@ def main():
     p.add_argument("--output",type=Path,required=True)
     p.add_argument("--baseline",type=Path,required=True)
     p.add_argument("--model",type=Path,required=True)
+    p.add_argument("--resume",type=Path)
     args=p.parse_args()
     book,slug,volume,total,title,abbr=CYCLES[args.cycle]
     cat={b["id"]:b for b in json.loads((DATA/"catalog.json").read_text())}
@@ -170,6 +171,21 @@ def main():
     tasks=[n for n in range(1,total+1) if n not in existing]
     args.output.parent.mkdir(parents=True,exist_ok=True)
     entries=[];errors=[]
+    if args.resume and args.resume.exists():
+        prior=json.loads(args.resume.read_text(encoding="utf-8"))
+        if prior.get("authorId")!="chrysostom" or prior.get("cycle")!=args.cycle:
+            raise ValueError("Wrong cycle checkpoint")
+        done=set()
+        for e in prior["entries"]:
+            n=e["number"]
+            if n in done or n in existing or not 1<=n<=total:continue
+            if e["id"]!=f"historical-{args.cycle}-{n}" or not e["paragraphs"] or not all(e["paragraphs"]):
+                raise ValueError("Invalid work checkpoint")
+            if hashlib.sha256("\n".join(e["paragraphs"]).encode()).hexdigest()!=e["sha256"]:
+                raise ValueError("Checkpoint checksum mismatch")
+            entries.append(e);done.add(n)
+        tasks=[n for n in tasks if n not in done]
+        print("Retained translations",len(entries),"remaining",len(tasks),flush=True)
     def save():
         args.output.write_text(json.dumps({"schema":1,"authorId":"chrysostom","cycle":args.cycle,"expected":total,"retained":sorted(existing),"errors":errors,"entries":entries},ensure_ascii=False),encoding="utf-8")
     if not tasks:save();return
