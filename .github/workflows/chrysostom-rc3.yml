@@ -1,0 +1,135 @@
+name: RC3 offline reader and exact verse index
+on:
+  push:
+    branches: [feature/chrysostom-commentaries]
+    paths:
+      - '.github/workflows/chrysostom-rc3.yml'
+      - 'tools/strict_commentary_refs.py'
+      - 'tools/test_strict_commentary_refs.py'
+      - 'tools/test_reader_commentary.js'
+      - 'tools/prepare_rc3_corpus.py'
+      - 'tools/smoke_commentary_android.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4
+      - name: Regression tests
+        run: |
+          python tools/check_edition.py
+          python tools/test_strict_commentary_refs.py
+          node --check app/src/main/assets/reader/reader.js
+          node tools/test_reader_commentary.js
+      - uses: actions/download-artifact@v4
+        with:
+          name: bibliia-chrysostom-expanded-rc2
+          run-id: 46315920134
+          github-token: ${{ github.token }}
+          path: previous
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: translated-*
+          run-id: 46316742661
+          github-token: ${{ github.token }}
+          path: checkpoints
+          merge-multiple: true
+      - name: Prepare and verify offline reference index
+        run: |
+          mkdir -p checkpoints
+          python tools/prepare_rc3_corpus.py --apk previous/dist/Bibliia-UPCKP-3.0.0-rc.2-expanded.apk --checkpoints checkpoints --output app/src/main/assets/reader/data/offline-commentaries.json --report corpus-coverage.json
+          python tools/strict_commentary_refs.py --scholarly-toc
+          python - <<'PY'
+          import json
+          p=json.load(open('app/src/main/assets/reader/data/offline-commentaries.json'))
+          assert len(p['entries'])>=740
+          assert all(e['referenceSchema']==1 and 'verseRanges' in e for e in p['entries'])
+          first=[e for e in p['entries'] if any(r['book']==0 and r['chapter']==1 and r['first']<=1<=r['last'] for r in e['verseRanges'])]
+          assert any(e['title'].startswith('Бесіда друга') for e in first)
+          assert any(e['title'].startswith('Бесіда третя') for e in first)
+          assert not any(e['title'].startswith('Бесіда шоста') and e.get('cycleTitle')=='Бесіди на книгу Буття' for e in first)
+          print('Genesis 1:1 exact matches:',[e['title'] for e in first])
+          PY
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Install Android 17 SDK
+        run: |
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'platforms;android-37.0' 'build-tools;36.0.0' 'platform-tools' 'emulator' 'system-images;android-37.0;google_apis;x86_64'
+      - name: Build and lint exact-reference APK
+        run: ./gradlew --console=plain :app:lintRelease :app:assembleRelease :app:assembleDebug
+      - name: Verify embedded reference index
+        run: |
+          mkdir -p dist
+          cp app/build/outputs/apk/debug/app-debug.apk dist/Bibliia-UPCKP-3.0.0-rc.3.apk
+          python - <<'PY'
+          import zipfile
+          from pathlib import Path
+          with zipfile.ZipFile('dist/Bibliia-UPCKP-3.0.0-rc.3.apk') as z:
+              assert z.read('assets/reader/data/offline-commentaries.json')==Path('app/src/main/assets/reader/data/offline-commentaries.json').read_bytes()
+          PY
+          (cd dist && sha256sum *.apk > SHA256SUMS.txt)
+      - name: Launch reader on Android 17
+        run: |
+          export PATH="$ANDROID_HOME/platform-tools:$PATH"
+          export ANDROID_USER_HOME="$RUNNER_TEMP/bible-android"
+          export ANDROID_AVD_HOME="$ANDROID_USER_HOME/avd"
+          mkdir -p "$ANDROID_AVD_HOME"
+          sudo setfacl -m "u:$(id -un):rw" /dev/kvm
+          image='system-images;android-37.0;google_apis;x86_64'
+          echo no | "$ANDROID_HOME/cmdline-tools/latest/bin/avdmanager" create avd --name bible --package "$image" --device pixel_6 --path "$ANDROID_AVD_HOME/bible.avd"
+          test -s "$ANDROID_AVD_HOME/bible.avd/config.ini"
+          if [ ! -s "$ANDROID_AVD_HOME/bible.ini" ]; then
+            printf 'avd.ini.encoding=UTF-8\npath=%s/bible.avd\ntarget=android-37.0\n' "$ANDROID_AVD_HOME" > "$ANDROID_AVD_HOME/bible.ini"
+          fi
+          "$ANDROID_HOME/emulator/emulator" -avd bible -no-window -noaudio -no-boot-anim -no-snapshot -gpu swiftshader_indirect >"$RUNNER_TEMP/emulator.log" 2>&1 &
+          emulator_pid=$!
+          trap 'kill "$emulator_pid" 2>/dev/null || true' EXIT
+          adb start-server
+          for attempt in {1..160}; do
+            kill -0 "$emulator_pid" 2>/dev/null || { cat "$RUNNER_TEMP/emulator.log"; exit 1; }
+            if adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' | grep -qx 1; then break; fi
+            sleep 2
+          done
+          adb shell getprop sys.boot_completed | tr -d '\r' | grep -qx 1 || { tail -100 "$RUNNER_TEMP/emulator.log"; exit 1; }
+          adb root
+          adb wait-for-device
+          adb shell input keyevent KEYCODE_WAKEUP
+          adb shell wm dismiss-keyguard
+          adb shell settings put system screen_off_timeout 1800000
+          adb shell settings put global window_animation_scale 0
+          adb shell settings put global transition_animation_scale 0
+          adb shell settings put global animator_duration_scale 0
+          adb install app/build/outputs/apk/debug/app-debug.apk
+          python3 tools/smoke_android.py
+          python3 tools/smoke_commentary_android.py
+      - name: Upload verified APK and reference coverage
+        uses: actions/upload-artifact@v4
+        with:
+          name: bibliia-chrysostom-rc3-verified
+          path: |
+            dist/
+            corpus-coverage.json
+            reference-coverage.json
+            screenshots/
+          if-no-files-found: error
+      - name: Upload diagnostic reports on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rc3-diagnostics
+          path: |
+            corpus-coverage.json
+            reference-coverage.json
+            screenshots/
+          if-no-files-found: warn
