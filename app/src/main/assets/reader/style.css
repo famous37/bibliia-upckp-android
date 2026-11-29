@@ -105,3 +105,31 @@ blockquote{margin:13px 0;font:1.18rem/1.55 var(--face);overflow-wrap:anywhere}.a
 .commentary-card .sub{margin:4px 0;overflow-wrap:anywhere}
 .commentary-card .action{min-height:44px}
 .commentary-text p{font:var(--size)/var(--leading) var(--face);margin:0 0 1em;overflow-wrap:anywhere}
+
+/* Shared typography, navigation and scripture/commentary reading surface. */
+:root{--ui:system-ui,Roboto,"Noto Sans",sans-serif;--face:Georgia,"Noto Serif",serif;--title-size:clamp(27px,5.8vw,38px);--radius:12px;--tap:48px}
+.brand{font:650 24px/1.2 var(--ui);letter-spacing:-.035em}
+h1{font:650 var(--title-size)/1.23 var(--ui);letter-spacing:-.025em;overflow-wrap:break-word}
+.sheet-head h2{font:650 1.12rem/1.35 var(--ui);letter-spacing:-.015em;min-width:0;overflow-wrap:anywhere}
+.hero h1{font-family:var(--ui);font-weight:650}
+.view-head{margin:4px 0 16px}
+.type,.icon-button,.btn,.action,.grid button,.seg button{min-height:var(--tap)}
+.type,.icon-button{min-width:var(--tap)}
+.nav-item{min-height:58px;min-width:0;padding:4px 1px;line-height:1.2;font-size:clamp(.65rem,2.9vw,.78rem)}
+.nav-symbol{width:min(48px,90%);height:30px}
+.row{padding:14px 4px;min-height:60px;gap:12px}
+.row-title{font-family:var(--ui);font-weight:600;font-size:1rem;overflow-wrap:anywhere}
+.row .sub{font-size:.84rem;line-height:1.45;overflow-wrap:anywhere}
+.father-group .count{font-variant-numeric:tabular-nums;font-weight:500}
+.father-back{margin-bottom:15px;max-width:100%;text-align:start;justify-content:flex-start}
+.work-head{margin:0 0 18px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.work-head h1{font-size:clamp(24px,5.6vw,34px);margin-bottom:8px}
+.work-head .ref,.work-cycle+.ref{margin-top:7px}
+.commentary-text{padding-top:15px;max-width:66ch;margin-inline:auto}
+.commentary-text p,.words,.sample{font-family:var(--face);font-size:var(--size);line-height:var(--leading);font-weight:400}
+.commentary-text p{margin:0 0 .95em;white-space:pre-wrap;overflow-wrap:break-word}
+blockquote{font-family:var(--face);font-size:var(--size);line-height:var(--leading)}
+#sheet.reading-sheet{max-height:96dvh;width:min(100%,760px)}
+#sheet.reading-sheet .sheet-body{padding-inline:clamp(16px,5vw,34px)}
+@media(max-width:355px){.tools{gap:0}.top-inner{padding-inline:10px}.nav-item{font-size:.63rem}.row{gap:7px}.count{font-size:.75rem}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation-duration:0s!important;transition-duration:0s!important}}
