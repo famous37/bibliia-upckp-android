@@ -257,7 +257,27 @@ function settings(){
     '<p class="sample">На початку створив Бог небо і землю.</p>');
 }
 function about(){
-  sheetOpen('Про видання','<p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="label">Версія</p><p>2.0.1</p>');
+  sheetOpen('Про застосунок','<p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="label">Версія</p><p>2.0.1</p>'+actButton('sources','Джерела','action','books'));
+}
+function showSources(){
+  const groups=new Map();
+  for(const e of commentaryEntries.filter(isOffline)){
+    const source=e.source||'Локальна збірка', key=JSON.stringify([source,e.edition,e.license,e.language||'']);
+    const old=groups.get(key);
+    if(old)old.count++;else groups.set(key,{source,edition:e.edition,license:e.license,language:e.language||'',count:1});
+  }
+  const rows=[...groups.values()].map(g=>'<section class="commentary-card"><p class="row-title">'+esc(g.source)+'</p><p>'+esc(g.edition)+'</p><p class="sub">'+esc(g.license)+(g.language?' · '+esc(g.language):'')+' · '+plural(g.count,'твір','твори','творів')+'</p></section>').join('');
+  sheetOpen('Джерела',
+    '<p class="label">Святе Письмо</p><p>Біблія в перекладі Святійшого Патріарха Філарета. Видання Української Православної Церкви Київського Патріархату.</p>'+
+    '<p class="label">Святоотцівські твори · офлайн</p>'+(rows||'<p class="sub">Повнотекстові збірки ще не встановлено.</p>')+
+    '<p class="label">Джерела покажчика та бібліографії</p>'+
+    '<section class="commentary-card"><p class="row-title">Наша Парафія</p><p>Святитель Іоан Золотоустий. Повне зібрання творінь у 12 томах. Переклад протоієрея Михайла Марусяка, під редакцією Патріарха Філарета. Видавничий відділ УПЦ КП.</p><p class="sub">parafia.org.ua</p>'+actButton('source-parafia','Відкрити бібліотеку','action','next')+'</section>'+
+    '<section class="commentary-card"><p class="row-title">Благовіст</p><p>Українськомовна бібліотека святоотцівських тлумачень.</p><p class="sub">blagovist.info</p>'+actButton('source-blagovist','Відкрити бібліотеку','action','next')+'</section>'+
+    actButton('about-back','Про застосунок','action','prev'));
+}
+function openSourceUrl(url){
+  if(window.BibleAndroid&&typeof BibleAndroid.openCommentarySource==='function')BibleAndroid.openCommentarySource(url);
+  else window.open(url,'_blank','noopener,noreferrer');
 }
 function showBooks(){page.innerHTML=heading('Книги')+segments(sections,section,'section')+field('filter','Знайти книгу',filter)+'<div id="list"></div>';listBooks();}
 function listBooks(){
@@ -344,6 +364,10 @@ function queueSearch(){
 function act(a){
   if(a.startsWith('commentary-text:')){showCommentaryText(Number(a.split(':')[1]));return;}
   switch(a){
+    case 'sources':showSources();break;
+    case 'about-back':about();break;
+    case 'source-parafia':openSourceUrl('https://parafia.org.ua/biblioteka/svyatoottsivski-tvory/ioan-zolotoustyj-povne-zibrannya-tvorin-u-12-tomah/');break;
+    case 'source-blagovist':openSourceUrl('https://blagovist.info/');break;
     case 'import-commentaries':if(window.BibleAndroid)BibleAndroid.importCommentaries();break;
     case 'father-more':fatherLimit+=60;listFathers();break;
     case 'chapter-commentary':showCommentaries();break;
