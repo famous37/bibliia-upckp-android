@@ -152,6 +152,80 @@ def make_refs(key,num,heading,paragraphs,book,abbr,catalog):
         return result
     chs=sorted({int(m[1]) for p in paragraphs for m in regex.finditer(p) if 1<=int(m[1])<=count})
     return {"book":book,"from":chs[0],"to":chs[-1],"chapters":chs} if chs else {}
+
+# Independent historical-edition mirrors. A mirror must provide a complete
+# numbered homily, never a search snippet or a reconstructed text.
+MSTUD_INDEX="https://mstud.org/library/i/in-zlat/08/john/000.html"
+PRAVMIR_XI="https://lib.pravmir.ru/library/readbook/1100"
+XI_ORDER=[("thess1",11),("thess2",5),("tim1",18),("tim2",10),("titus",6),("philemon",3)]
+_cache={}
+def mirror_page(url,allowed):
+    host=urlsplit(url).hostname
+    if host not in allowed:raise ValueError("Unexpected mirror hostname")
+    if url not in _cache:
+        with urlopen(Request(url,headers={"User-Agent":"Bibliia-UPCKP/3.0 (historical text import)"}),timeout=45) as r:
+            if urlsplit(r.geturl()).hostname not in allowed:raise ValueError("Unexpected mirror redirect")
+            raw=r.read(16*1024*1024+1)
+        if len(raw)>16*1024*1024:raise ValueError("Oversized mirror page")
+        _cache[url]=BeautifulSoup(raw,"html.parser")
+    return _cache[url]
+def full_homily(heading,next_boundary=None):
+    paras=[];ended=False
+    for node in heading.find_all_next(["h1","h2","h3","h4","p","blockquote"]):
+        if node is next_boundary or node.name in ("h1","h2"):break
+        if node.find(["p","blockquote"]):continue
+        t=clean(node.get_text(" ",strip=True))
+        if not t:continue
+        if re.search(r"\|\s*(?:содержание|предыд\. беседа|след\.)",t,re.I) or re.fullmatch(r"(?:Об авторе|Комментарии закрыты\.?)",t,re.I):break
+        # Keep source text and substantive footnotes, not surrounding site chrome.
+        if t.startswith(("Христианский портал","Информация о первоисточнике")):break
+        paras.append(t)
+        if re.search(r"\bАминь[.!]?\s*$",t,re.I):ended=True
+    if len(paras)<3 or sum(map(len,paras))<1200:raise ValueError("Insufficient homily text")
+    if not ended:raise ValueError("Missing ending doxology; manual source review needed")
+    return clean(heading.get_text(" ",strip=True)),paras
+def john_mirror(num):
+    soup=mirror_page(MSTUD_INDEX,{"mstud.org","www.mstud.org"})
+    links=[a for a in soup.find_all("a",href=True) if re.fullmatch(r"БЕСЕДА\s+"+str(num),clean(a.get_text(" ",strip=True)),re.I)]
+    if len(links)!=1:raise ValueError("Ambiguous homily link")
+    url=urljoin(MSTUD_INDEX,links[0]["href"])
+    if not urlsplit(url).path.startswith("/library/i/in-zlat/08/john/"):raise ValueError("Unexpected work link")
+    page=mirror_page(url,{"mstud.org","www.mstud.org"})
+    hs=[h for h in page.find_all("h2") if re.fullmatch(r"БЕСЕДА\s+"+str(num)+r"\.?",clean(h.get_text(" ",strip=True)),re.I)]
+    if len(hs)!=1:raise ValueError("Unexpected work heading")
+    h,p=full_homily(hs[0])
+    return url,"My Studies",h,p
+def xi_mirror(cycle,num):
+    page=mirror_page(PRAVMIR_XI,{"lib.pravmir.ru"})
+    hs=[]
+    for h in page.find_all("h2"):
+        m=re.fullmatch(r"БЕСЕДА\s+(\d+)\.?",clean(h.get_text(" ",strip=True)),re.I)
+        if m:hs.append((h,int(m[1])))
+    expected=[n for _,count in XI_ORDER for n in range(1,count+1)]
+    if [n for _,n in hs]!=expected:raise ValueError("Volume XI numbered sequence mismatch")
+    pos=0
+    for key,count in XI_ORDER:
+        if key==cycle:
+            idx=pos+num-1
+            h,p=full_homily(hs[idx][0])
+            # Check explicit book identity in opening lemma rather than using
+            # ordinal alone. Philemon is also printed as verse-only references.
+            abbr=CYCLES[cycle][5]
+            if cycle in ("thess1","thess2"):abbr=abbr+r"|"+("1" if cycle=="thess1" else "2")+r"\s*Сол"
+            if not any(re.search(r"(?<!\w)(?:"+abbr+r")\.?\s*(?:\d|ст\.)",x,re.I) for x in p[:4]):
+                raise ValueError("Missing expected epistle in opening source")
+            ident=hs[idx][0].get("id") or ""
+            url=PRAVMIR_XI+("#"+ident if re.fullmatch(r"[\w.-]+",ident) else "")
+            return url,"Правмир",h,p
+        pos+=count
+    raise ValueError("Unsupported XI cycle")
+def source_work(cycle,num,url):
+    # Use the independent edition first where its contents are verified.
+    if cycle=="john":return john_mirror(num)
+    if any(key==cycle for key,_ in XI_ORDER):return xi_mirror(cycle,num)
+    h,p=extract(fetch(url),num,cycle in CHAPTER_CYCLES)
+    return url,"Азбука віри",h,p
+
 def main():
     p=argparse.ArgumentParser()
     p.add_argument("cycle",choices=CYCLES)
@@ -166,6 +240,8 @@ def main():
     existing=set()
     for e in baseline:
         if e.get("seriesBook",e.get("book"))==book:
+            if e.get("seriesVerified") and isinstance(e.get("number"),int):existing.add(e["number"]);continue
+            if e.get("id","").startswith("historical-"+args.cycle+"-") and isinstance(e.get("number"),int):existing.add(e["number"]);continue
             match=re.match(r"^(?:Бесіда|Глава)\s*(\d+)\b",e["title"],re.I)
             if match:existing.add(int(match[1]))
     tasks=[n for n in range(1,total+1) if n not in existing]
@@ -196,10 +272,10 @@ def main():
     for num in tasks:
         url=f"{BASE}{slug}/{num}"
         try:
-            heading,source=extract(fetch(url),num,args.cycle in CHAPTER_CYCLES)
+            url,source_name,heading,source=source_work(args.cycle,num,url)
             translated=translate(source,tokenizer,translator)
             prefix="Глава" if args.cycle in CHAPTER_CYCLES else "Бесіда"
-            e={"id":f"historical-{args.cycle}-{num}","title":f"{title}. {prefix} {num}","volume":f"Том {volume}","source":"Азбука віри","url":url,"edition":EDITION,"license":"Суспільне надбання (історичний переклад)","language":"Українська","translation":"machine","translationModel":MODEL,"seriesBook":book,"number":num,"paragraphs":translated,"sourceSha256":hashlib.sha256("\n".join(source).encode()).hexdigest(),"sha256":hashlib.sha256("\n".join(translated).encode()).hexdigest()}
+            e={"id":f"historical-{args.cycle}-{num}","title":f"{title}. {prefix} {num}","volume":f"Том {volume}","source":source_name,"url":url,"edition":EDITION,"license":"Суспільне надбання (історичний переклад)","language":"Українська","translation":"machine","translationModel":MODEL,"seriesBook":book,"number":num,"paragraphs":translated,"sourceSha256":hashlib.sha256("\n".join(source).encode()).hexdigest(),"sha256":hashlib.sha256("\n".join(translated).encode()).hexdigest()}
             e["originalAnchor"]={"heading":heading,"opening":source[:4]}
             e.update(make_refs(args.cycle,num,heading,source,book,abbr,cat))
             entries.append(e)
