@@ -31,7 +31,7 @@ CYCLE_NAMES={0:"Бесіди на книгу Буття",27:"Тлумаченн�
 def number(title):
     match=re.search(r"(?:^|[.]\s*)(?:Бесіда|Беседа|Слово|Глава)\s+(\d+)\b",title,re.I)
     if match:return int(match[1])
-    m=re.match(r"Бесіда\s+([а-яіїєґ’' ]+)",title.lower())
+    m=re.match(r"бесіда\s+([а-яіїєґ’' ]+)",title.lower())
     if not m:return None
     t=m[1].replace("’","").replace("'","").strip()
     if t in ORDINALS:return ORDINALS[t]
