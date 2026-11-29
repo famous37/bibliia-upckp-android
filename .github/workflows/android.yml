@@ -16,6 +16,7 @@ jobs:
         run: |
           python3 tools/check_edition.py
           python3 tools/check_commentaries.py
+          python3 tools/test_chrysostom_pack.py
           node --check app/src/main/assets/reader/reader.js
       - name: Install Android 17 SDK
         run: |
