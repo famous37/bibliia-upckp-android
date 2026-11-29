@@ -11,22 +11,27 @@ permissions:
 jobs:
   native:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Wait for previous cycle checkpoints
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh run watch 46315920134 --repo "${{ github.repository }}" --interval 30
       - uses: actions/download-artifact@v4
         with:
-          name: chrysostom-uk-corpus-and-report
-          run-id: 46314546123
+          name: ukrainian-baseline
+          run-id: 46315920134
           github-token: ${{ github.token }}
           path: baseline
       - run: pip install beautifulsoup4==4.13.4
-      - name: Retain native Ukrainian corpus and retry missed pages
+      - name: Preserve validated Ukrainian corpus
         run: |
-          python tools/import_chrysostom_web.py --baseline baseline/app/src/main/assets/reader/data/offline-commentaries.json --retry-missing-only || true
+          cp baseline/app/src/main/assets/reader/data/offline-commentaries.json app/src/main/assets/reader/data/offline-commentaries.json
+          cp baseline/chrysostom-import-report.json chrysostom-import-report.json
           python - <<'PY'
           import json
           from pathlib import Path
@@ -60,14 +65,44 @@ jobs:
         with:
           name: ukrainian-baseline
           path: baseline
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: translated-${{ matrix.cycle }}
+          run-id: 46315920134
+          github-token: ${{ github.token }}
+          path: checkpoint
+      - name: Check whether all numbered works already exist
+        id: checkpoint
+        run: |
+          pip install beautifulsoup4==4.13.4
+          python - <<'PY'
+          import hashlib, json, os, sys
+          from pathlib import Path
+          sys.path.insert(0, "tools")
+          from translate_chrysostom_cycles import CYCLES
+          cycle=os.environ["CYCLE"]
+          p=Path("checkpoint")/(cycle+".json")
+          complete=False
+          if p.exists():
+              d=json.loads(p.read_text())
+              entries=d["entries"]
+              valid=all(e["paragraphs"] and hashlib.sha256("\n".join(e["paragraphs"]).encode()).hexdigest()==e["sha256"] for e in entries)
+              complete=valid and d["cycle"]==cycle and not d["errors"] and set(d["retained"])|{e["number"] for e in entries}==set(range(1,CYCLES[cycle][3]+1))
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+              f.write("complete="+str(complete).lower()+"\n")
+          PY
+        env:
+          CYCLE: ${{ matrix.cycle }}
       - name: Install local translation engine
+        if: steps.checkpoint.outputs.complete != 'true'
         run: |
           pip install torch --index-url https://download.pytorch.org/whl/cpu
           pip install 'transformers==4.48.3' 'ctranslate2==4.6.0' sentencepiece sacremoses beautifulsoup4
           ct2-transformers-converter --model Helsinki-NLP/opus-mt-ru-uk --output_dir ct2-model --quantization int8 --force
       - name: Translate missing complete numbered works
         run: |
-          python tools/translate_chrysostom_cycles.py "${{ matrix.cycle }}" --baseline baseline/app/src/main/assets/reader/data/offline-commentaries.json --model ct2-model --output translated/${{ matrix.cycle }}.json
+          python tools/translate_chrysostom_cycles.py "${{ matrix.cycle }}" --baseline baseline/app/src/main/assets/reader/data/offline-commentaries.json --model ct2-model --resume checkpoint/${{ matrix.cycle }}.json --output translated/${{ matrix.cycle }}.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
