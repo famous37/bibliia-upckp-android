@@ -200,6 +200,7 @@ def main():
             translated=translate(source,tokenizer,translator)
             prefix="Глава" if args.cycle in CHAPTER_CYCLES else "Бесіда"
             e={"id":f"historical-{args.cycle}-{num}","title":f"{title}. {prefix} {num}","volume":f"Том {volume}","source":"Азбука віри","url":url,"edition":EDITION,"license":"Суспільне надбання (історичний переклад)","language":"Українська","translation":"machine","translationModel":MODEL,"seriesBook":book,"number":num,"paragraphs":translated,"sourceSha256":hashlib.sha256("\n".join(source).encode()).hexdigest(),"sha256":hashlib.sha256("\n".join(translated).encode()).hexdigest()}
+            e["originalAnchor"]={"heading":heading,"opening":source[:4]}
             e.update(make_refs(args.cycle,num,heading,source,book,abbr,cat))
             entries.append(e)
             print(args.cycle,num,"OK",len(translated),flush=True)
