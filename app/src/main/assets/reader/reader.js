@@ -71,10 +71,10 @@ window.commentaryImportComplete=async ok=>{
   await loadOffline();goTab('fathers');showToast('Збірку збережено на пристрої');
 };
 function workVolume(e){
-  if(e.seriesBook===61||e.book===61||/Матфея/i.test(e.volume||''))return 'Том VII';
-  if(e.seriesBook===60||e.book===60||/Євангеліє від Іоан/i.test(e.volume||''))return 'Том VIII';
-  if(e.seriesBook===86)return 'Том XII, книга 1';
-  return /^Том\s+[IVX]+(?:,\s*книга\s*\d+)?$/i.test(e.volume||'')?e.volume:'';
+  if(/^Том\s+[IVX]+(?:,\s*книга\s*\d+)?$/i.test(e.volume||''))return e.volume;
+  const book=e.seriesBook??e.book;
+  const volumes={34:'VI',40:'VI',61:'VII',60:'VIII',87:'IX',73:'IX',74:'X',75:'X',76:'X',77:'XI',78:'XI',79:'XI',80:'XI',81:'XI',82:'XI',83:'XI',84:'XI',85:'XI',86:'XII'};
+  return volumes[book]?'Том '+volumes[book]:'';
 }
 function workCitation(e){
   const parts=[workVolume(e)];
@@ -282,14 +282,16 @@ function about(){
 function showSources(){
   const used=new Set(commentaryEntries.filter(isOffline).map(e=>e.source));
   const sources=[
-    ['Наша Парафія','Повне зібрання творінь святителя Іоана Золотоустого. 12 томів. Видання УПЦ КП.','parafia.org.ua','source-parafia'],
+    ['Наша Парафія','Іоан Золотоустий. Повне зібрання творінь у 12 томах. Пер. прот. Михайла Марусяка; ред. Патріарха Філарета. Видання УПЦ КП.','parafia.org.ua','source-parafia'],
     ['Благовіст','Бесіди святителя Іоана Золотоустого.','blagovist.info','source-blagovist'],
-    ['OrthodoxBible','Творіння святителя Іоана Золотоустого. Санкт-Петербурзька духовна академія, 1895–1906. Український машинний переклад, без богословської редактури.','orthodoxbible.ru','source-orthodoxbible']
+    ['Азбука віри','Творіння святителя Іоана Золотоустого. Санкт-Петербурзька духовна академія, 1895–1906. Український машинний переклад (цикли, відсутні в українських виданнях).','azbyka.ru','source-azbyka']
   ];
   let html='<p class="row-title">Святе Письмо</p><p>Біблія. Переклад Патріарха Філарета. Видання УПЦ КП.</p>';
   for(const [name,edition,domain,action] of sources){
     if(used.has(name))html+='<section class="commentary-card"><p class="row-title">'+esc(name)+'</p><p>'+esc(edition)+'</p>'+actButton(action,domain,'action','next')+'</section>';
   }
+  const translated=commentaryEntries.filter(e=>isOffline(e)&&e.translation==='machine');
+  if(translated.length){const cycles=[...new Set(translated.map(e=>byId.get(e.seriesBook??e.book)?.title).filter(Boolean))];html+='<p class="sub">Переклад з російського видання: '+esc(cycles.join(', '))+'. Не проходив богословської редактури.</p>';}
   for(const name of used)if(name&&!sources.some(s=>s[0]===name))html+='<p>'+esc(name)+'</p>';
   sheetOpen('Джерела',html+actButton('about-back','Назад','action','prev'));
 }
@@ -385,7 +387,7 @@ function act(a){
     case 'sources':showSources();break;
     case 'about-back':about();break;
     case 'source-parafia':openSourceUrl('https://parafia.org.ua/biblioteka/svyatoottsivski-tvory/ioan-zolotoustyj-povne-zibrannya-tvorin-u-12-tomah/');break;
-    case 'source-orthodoxbible':openSourceUrl('https://orthodoxbible.ru/zlatoust.php');break;
+    case 'source-azbyka':openSourceUrl('https://azbyka.ru/otechnik/Ioann_Zlatoust/');break;
     case 'source-blagovist':openSourceUrl('https://blagovist.info/');break;
     case 'import-commentaries':if(window.BibleAndroid)BibleAndroid.importCommentaries();break;
     case 'father-more':fatherLimit+=60;listFathers();break;
