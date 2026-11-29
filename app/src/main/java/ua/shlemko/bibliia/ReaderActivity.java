@@ -21,9 +21,17 @@ import android.widget.FrameLayout;
 import android.window.OnBackInvokedDispatcher;
 import java.io.*;
 import java.util.Collections;
+import java.util.HashSet;
+import java.nio.charset.StandardCharsets;
+import android.util.AtomicFile;
+import org.json.JSONArray;
+import org.json.JSONObject;
 
 public final class ReaderActivity extends Activity {
     private static final String HOST = "appassets.androidplatform.net";
+    private static final int IMPORT_COMMENTARIES = 411;
+    private static final int MAX_PACK_BYTES = 48 * 1024 * 1024;
+    private volatile boolean importing;
     private FrameLayout root;
     private WebView reader;
     private boolean handlingBack;
@@ -84,6 +92,94 @@ public final class ReaderActivity extends Activity {
         int mask = View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR | View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
         decor.setSystemUiVisibility(dark ? flags & ~mask : flags | mask);
     }
+    private AtomicFile commentaryFile() {
+        return new AtomicFile(new File(getFilesDir(), "chrysostom-pack.json"));
+    }
+    private void pickCommentaryFile() {
+        if (importing) return;
+        Intent intent = new Intent(Intent.ACTION_OPEN_DOCUMENT);
+        intent.addCategory(Intent.CATEGORY_OPENABLE);
+        intent.setType("application/json");
+        intent.putExtra(Intent.EXTRA_MIME_TYPES, new String[]{"application/json", "text/plain", "application/octet-stream"});
+        try { startActivityForResult(intent, IMPORT_COMMENTARIES); }
+        catch (android.content.ActivityNotFoundException ex) {
+            android.widget.Toast.makeText(this, "Не знайдено засобу вибору файлів.", android.widget.Toast.LENGTH_LONG).show();
+        }
+    }
+    @Override @SuppressWarnings("deprecation")
+    protected void onActivityResult(int request, int result, Intent data) {
+        super.onActivityResult(request, result, data);
+        if (request != IMPORT_COMMENTARIES || result != RESULT_OK || data == null || data.getData() == null || importing) return;
+        importing = true;
+        final Uri uri = data.getData();
+        new Thread(() -> {
+            boolean success = false;
+            try (InputStream input = getContentResolver().openInputStream(uri);
+                 ByteArrayOutputStream buffer = new ByteArrayOutputStream()) {
+                if (input == null) throw new IOException("No input");
+                byte[] block = new byte[32768];
+                int n;
+                while ((n = input.read(block)) != -1) {
+                    if (buffer.size() + n > MAX_PACK_BYTES) throw new IOException("Pack exceeds size limit");
+                    buffer.write(block, 0, n);
+                }
+                byte[] bytes = buffer.toByteArray();
+                validateCommentaries(bytes);
+                AtomicFile file = commentaryFile();
+                FileOutputStream output = file.startWrite();
+                try { output.write(bytes); file.finishWrite(output); }
+                catch (IOException error) { file.failWrite(output); throw error; }
+                success = true;
+            } catch (Exception ignored) { /* Preserve previous pack after unsuccessful validation. */ }
+            final boolean ok = success;
+            runOnUiThread(() -> {
+                importing = false;
+                if (reader != null && !isDestroyed()) reader.evaluateJavascript("window.commentaryImportComplete && window.commentaryImportComplete(" + ok + ")", null);
+            });
+        }, "chrysostom-import").start();
+    }
+    private void validateCommentaries(byte[] bytes) throws Exception {
+        JSONObject pack = new JSONObject(new String(bytes, StandardCharsets.UTF_8));
+        if (pack.getInt("schema") != 1 || !"chrysostom".equals(pack.optString("authorId"))) throw new IOException("Unsupported pack");
+        JSONArray entries = pack.getJSONArray("entries");
+        if (entries.length() == 0 || entries.length() > 5000) throw new IOException("Invalid size");
+        JSONArray catalog;
+        try (InputStream input = getAssets().open("reader/data/catalog.json");
+             ByteArrayOutputStream buffer = new ByteArrayOutputStream()) {
+            byte[] block = new byte[4096]; int n;
+            while ((n = input.read(block)) != -1) buffer.write(block, 0, n);
+            catalog = new JSONArray(buffer.toString("UTF-8"));
+        }
+        java.util.HashMap<Integer, Integer> counts = new java.util.HashMap<>();
+        for (int i = 0; i < catalog.length(); i++) {
+            JSONObject book = catalog.getJSONObject(i);
+            if (!"app".equals(book.optString("section"))) counts.put(book.getInt("id"), book.getInt("count"));
+        }
+        HashSet<String> ids = new HashSet<>();
+        for (int i = 0; i < entries.length(); i++) {
+            JSONObject entry = entries.getJSONObject(i);
+            String id = entry.getString("id");
+            if (id.trim().isEmpty() || !ids.add(id) || entry.getString("title").trim().isEmpty() ||
+                    entry.getString("edition").trim().isEmpty() || entry.getString("license").trim().isEmpty()) throw new IOException("Invalid metadata");
+            JSONArray paragraphs = entry.getJSONArray("paragraphs");
+            if (paragraphs.length() == 0) throw new IOException("Empty work");
+            for (int j = 0; j < paragraphs.length(); j++)
+                if (!(paragraphs.get(j) instanceof String) || paragraphs.getString(j).trim().isEmpty()) throw new IOException("Empty paragraph");
+            if (!entry.isNull("book")) {
+                Integer count = counts.get(entry.getInt("book"));
+                int from = entry.getInt("from"), to = entry.getInt("to");
+                if (count == null || from < 1 || to < from || to > count) throw new IOException("Invalid chapter range");
+                if (entry.has("verses")) {
+                    JSONArray v = entry.getJSONArray("verses");
+                    if (from != to || v.length() != 2 || v.getInt(0) < 1 || v.getInt(1) < v.getInt(0)) throw new IOException("Invalid verse range");
+                }
+                if (entry.has("chapters")) {
+                    JSONArray chapters = entry.getJSONArray("chapters");
+                    for (int j = 0; j < chapters.length(); j++) if (chapters.getInt(j) < from || chapters.getInt(j) > to) throw new IOException("Invalid chapter list");
+                }
+            }
+        }
+    }
     private final class LocalEdition extends WebViewClient {
         @Override public boolean onRenderProcessGone(WebView view, RenderProcessGoneDetail detail) {
             if (reader != view) return true;
@@ -116,6 +212,15 @@ public final class ReaderActivity extends Activity {
             String path = url.getPath();
             if ("GET".equals(request.getMethod()) && "https".equals(url.getScheme()) && HOST.equals(url.getHost())
                     && path != null && path.startsWith("/reader/") && !path.contains("..")) {
+                if ("/reader/data/imported-commentaries.json".equals(path)) {
+                    try {
+                        WebResourceResponse response = new WebResourceResponse("application/json", "utf-8", commentaryFile().openRead());
+                        response.setResponseHeaders(Collections.singletonMap("Cache-Control", "no-store"));
+                        return response;
+                    } catch (IOException ignored) {
+                        return new WebResourceResponse("text/plain", "utf-8", 404, "Not Found", Collections.emptyMap(), new ByteArrayInputStream(new byte[0]));
+                    }
+                }
                 String mime = path.endsWith(".html") ? "text/html" : path.endsWith(".js") ? "application/javascript" :
                     path.endsWith(".css") ? "text/css" : path.endsWith(".json") ? "application/json" :
                     path.endsWith(".png") ? "image/png" : null;
@@ -129,6 +234,7 @@ public final class ReaderActivity extends Activity {
         }
     }
     public final class Actions {
+        @JavascriptInterface public void importCommentaries() { runOnUiThread(ReaderActivity.this::pickCommentaryFile); }
         @JavascriptInterface public void openCommentarySource(String value) {
             if (value == null) return;
             Uri uri = Uri.parse(value);
