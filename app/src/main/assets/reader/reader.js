@@ -92,7 +92,7 @@ function workCitation(e){
     if(first.chapter!==last.chapter)r+='–'+last.chapter+':'+last.last;
     else if(first.first!==last.last)r+='–'+last.last;
     parts.push(r);
-  }else if(e.referenceSchema===1&&e.chapterReference&&byId.has(e.chapterReference.book)){
+  }else if(e.referenceSchema===1&&e.chapterReference?.evidence==='explicit-heading'&&byId.has(e.chapterReference.book)){
     const r=e.chapterReference;parts.push(ref(byId.get(r.book),r.chapter,0));
   }
   return parts.filter(Boolean).join(' · ');
@@ -124,7 +124,7 @@ function fatherBack(){
 }
 function showFathers(){
   const depth=fatherPath.length,all=scopedFathers();
-  const back=depth?actButton('father-back',depth===1?'Отці':depth===2?commentaryAuthor:'Том '+fatherPath[1],'btn father-back','prev'):'';
+  const back=depth?actButton('father-back',depth===1?'Отці':depth===2?commentaryAuthor:depth===4?fatherPath[2]:(fatherPath[1]==='other'?'Інші видання':'Том '+fatherPath[1]),'btn father-back','prev'):'';
   if(depth===4){
     const e=commentaryEntries.find(x=>x.id===fatherPath[3]&&isOffline(x));
     if(!e){fatherBack();return;}
@@ -160,7 +160,7 @@ function commentaryMatches(b,c,v=0){
     if(!isOffline(e))return false;
     const exact=checkedRanges(e).some(r=>r.book===b&&r.chapter===c&&(v===0||(v>=r.first&&v<=r.last)));
     if(v>0)return exact;
-    return exact||(e.referenceSchema===1&&e.chapterReference?.book===b&&e.chapterReference.chapter===c);
+    return exact||(e.referenceSchema===1&&e.chapterReference?.evidence==='explicit-heading'&&e.chapterReference.book===b&&e.chapterReference.chapter===c);
   }).sort(naturalWorks);
 }
 function showCommentaries(verse=false){
