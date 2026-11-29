@@ -348,6 +348,7 @@ function showSources(){
   }
   const translated=commentaryEntries.filter(e=>isOffline(e)&&e.translation==='machine');
   if(translated.length){const cycles=[...new Set(translated.map(e=>byId.get(e.seriesBook??e.book)?.title).filter(Boolean))];html+='<p class="sub">Переклад з російського видання: '+esc(cycles.join(', '))+'. Не проходив богословської редактури.</p>';}
+  if(commentaryEntries.some(e=>isOffline(e)&&e.referenceSource==='https://azbyka.org/otechnik/Ioann_Zlatoust/sobranie-sochinenij/'))html+='<section class="commentary-card"><p class="row-title">Зміст зібрання творінь Іоана Золотоустого</p>'+actButton('source-toc','azbyka.org','action','next')+'</section>';
   for(const name of used)if(name&&!sources.some(s=>s[0]===name))html+='<p>'+esc(name)+'</p>';
   sheetOpen('Джерела',html+actButton('about-back','Назад','action','prev'));
 }
@@ -447,6 +448,7 @@ function act(a){
     case 'sources':showSources();break;
     case 'about-back':about();break;
     case 'source-parafia':openSourceUrl('https://parafia.org.ua/biblioteka/svyatoottsivski-tvory/ioan-zolotoustyj-povne-zibrannya-tvorin-u-12-tomah/');break;
+    case 'source-toc':openSourceUrl('https://azbyka.org/otechnik/Ioann_Zlatoust/sobranie-sochinenij/');break;
     case 'source-azbyka':openSourceUrl('https://azbyka.ru/otechnik/Ioann_Zlatoust/');break;
     case 'source-blagovist':openSourceUrl('https://blagovist.info/');break;
     case 'import-commentaries':if(window.BibleAndroid)BibleAndroid.importCommentaries();break;
