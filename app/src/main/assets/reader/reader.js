@@ -54,7 +54,7 @@ let commentaryEntries=[], commentaryIndex=[], fatherQuery='', fatherLimit=60, co
 async function jsonFile(path){const res=await fetch(path);if(!res.ok)throw Error('Missing edition asset');return res.json();}
 function isOffline(e){return Array.isArray(e.paragraphs)&&e.paragraphs.length>0&&!!e.license;}
 function normalizePack(pack){
-  if(!pack||pack.schema!==1||!Array.isArray(pack.entries))return [];
+  if(!pack||pack.schema!==1||pack.authorId!=='chrysostom'||!Array.isArray(pack.entries))return [];
   return pack.entries.filter(e=>e&&typeof e.id==='string'&&typeof e.title==='string'&&typeof e.edition==='string'&&isOffline(e)&&e.paragraphs.every(p=>typeof p==='string'&&p.trim())&&
     (e.book==null||(byId.has(e.book)&&Number.isInteger(e.from)&&Number.isInteger(e.to)&&e.from>=1&&e.to>=e.from&&e.to<=byId.get(e.book).count))&&
     (!e.verses||(e.from===e.to&&Array.isArray(e.verses)&&e.verses.length===2&&e.verses.every(Number.isInteger)&&e.verses[0]>=1&&e.verses[0]<=e.verses[1]))&&
@@ -84,7 +84,8 @@ function listFathers(){
     (matched.length>fatherLimit?actButton('father-more','Показати ще','btn more'):'');
 }
 function commentaryMatches(b,c,v=0){
-  return commentaryEntries.filter(e=>e.book===b&&c>=e.from&&c<=e.to&&(!e.chapters||e.chapters.includes(c))&&(!e.verses||v===0||v>=e.verses[0]&&v<=e.verses[1]));
+  const found=commentaryEntries.filter(e=>e.book===b&&c>=e.from&&c<=e.to&&(!e.chapters||e.chapters.includes(c))&&(!e.verses||v===0||v>=e.verses[0]&&v<=e.verses[1]));
+  const local=found.filter(isOffline);return local.length?local:found;
 }
 function showCommentaries(verse=false){
   if(!current)return;
@@ -101,7 +102,7 @@ function showCommentaries(verse=false){
   let html='<p class="label">'+esc(commentaryAuthor)+'</p><p class="ref">'+esc(ref(b,ch.n,v))+'</p>';
   if(!entries.length)html+='<p class="sub">Для цього місця ще немає перевірених посилань на тлумачення.</p>';
   if(exact.length)html+='<p class="label">'+(v>0?'Пов’язані бесіди':'Бесіди до глави')+'</p>'+exact.map(render).join('');
-  if(general.length)html+='<p class="label">Зміст і повні бесіди до книги</p><p class="sub">Посилання на збірки, а не точні тлумачення кожного вірша.</p>'+general.map(render).join('');
+  if(general.length)html+='<p class="label">Пов’язані матеріали</p><p class="sub">Згадки біблійного місця або покажчик збірки; не обов’язково пряме тлумачення вірша.</p>'+general.map(render).join('');
   if(entries.some(e=>!isOffline(e)))html+='<p class="sub">Для матеріалів, не доданих до офлайн-збірки, доступні лише посилання на джерела.</p>';
   if(verse)html+=actButton('commentary-back','До вірша','action','prev');
   sheetOpen('Святоотцівські тлумачення',html);
@@ -112,9 +113,9 @@ function openCommentarySource(i){
   else if(/^https:\/\/(?:parafia\.org\.ua|blagovist\.info)\//.test(entry.url))window.open(entry.url,'_blank','noopener,noreferrer');
 }
 function showCommentaryText(i){
-  const e=commentaryEntries[i];if(!e||!Array.isArray(e.paragraphs)||!e.license)return;
+  const e=commentaryEntries[i];if(!e||!isOffline(e))return;
   sheetOpen(e.title,'<p class="label">'+esc(commentaryAuthor)+'</p><p class="sub">'+esc(e.edition)+' · '+esc(e.license)+'</p>'+
-    '<article class="commentary-text">'+e.paragraphs.map(p=>'<p>'+esc(p)+'</p>').join('')+'</article>'+actButton('close','Закрити','action','close'));
+    '<article class="commentary-text">'+e.paragraphs.map(p=>'<p>'+esc(p)+'</p>').join('')+'</article>'+(e.url?'<p class="label">Джерело</p><p class="sub">'+esc(e.url)+'</p><button class="action" data-commentary-source="'+i+'">'+icon('next')+'Відкрити оригінальну публікацію</button>':'')+actButton('close','Закрити','action','close'));
 }
 function getBook(id){
   if(!books.has(id)){
