@@ -34,6 +34,8 @@ def clean_paragraph(p):
     if re.fullmatch(r"(?:←\s*→|→\s*←|↑|↓|←|→)",p):return ""
     if re.fullmatch(r"(?:Умовляння|Слова|Бесіди|Глави):(?:\s+\d+){2,}",p,re.I):return ""
     p=EDITOR.sub("",p).strip()
+    if re.fullmatch(r"Переклад\s+П\.\s*Юнгерова\s*[-—–]\s*Редакція\s*[«\"“]?\s*Азбуки\s+В[еі]р[иы][»\"”]?[.]?",p,re.I):return ""
+    p=re.sub(r"\s*[-—–]\s*Редакція\s*[«\"“]?\s*Азбуки\s+В[еі]р[иы][»\"”]?[.]?$","",p,flags=re.I).strip()
     p=ARROWS.sub("",p).strip()
     return p
 def apply_cleanup(e):
