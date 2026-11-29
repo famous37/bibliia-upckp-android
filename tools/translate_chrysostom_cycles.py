@@ -1,0 +1,164 @@
+"""Fetch historical (1895–1906) Chrysostom Russian editions and translate missing cycles.
+No source text is paraphrased or summarized. Each paragraph is translated in bounded
+segments; all original metadata is retained. Generated translation requires review.
+"""
+import argparse, hashlib, json, re, time
+from pathlib import Path
+from urllib.request import Request, urlopen
+from urllib.parse import urlsplit, urljoin
+from bs4 import BeautifulSoup
+from concurrent.futures import ThreadPoolExecutor
+
+ROOT=Path(__file__).resolve().parents[1]
+DATA=ROOT/"app/src/main/assets/reader/data"
+BASE="https://azbyka.ru/otechnik/Ioann_Zlatoust/"
+EDITION="Творіння святителя Іоана Золотоустого. Санкт-Петербурзька духовна академія, 1895–1906"
+MODEL="Helsinki-NLP/opus-mt-ru-uk"
+# book ID, slug, volume, expected numbered units, Ukrainian cycle name, Russian abbreviation
+CYCLES={
+"john":(60,"besedy-na-evangelie-ot-ioanna","VIII",88,"Євангеліє від Іоана",r"Ин|Иоан"),
+"acts":(87,"besedy-na-dejanija-apostolskie","IX",55,"Діяння апостолів",r"Деян"),
+"romans":(73,"besedy-na-poslanie-k-rimljanam","IX",32,"Послання до римлян",r"Римл?"),
+"cor1":(74,"besedy-na-1-e-poslanie-k-korinfjanam","X",44,"Перше послання до коринф’ян",r"1\s*Кор"),
+"cor2":(75,"tolkovanie-na-2-e-poslanie-k-korinfjanam","X",30,"Друге послання до коринф’ян",r"2\s*Кор"),
+"gal":(76,"tolkovanie-na-poslanie-k-galatam","X",6,"Послання до галатів",r"Гал"),
+"eph":(77,"besedy-na-poslanie-k-efesjanam","XI",24,"Послання до ефесян",r"Еф"),
+"phil":(78,"besedy-na-poslanie-k-filippijtsam","XI",15,"Послання до филип’ян",r"Фил"),
+"col":(79,"tolkovanie-na-poslanie-k-kolossjanam","XI",12,"Послання до колосян",r"Кол"),
+"thess1":(80,"tolkovanie-na-pervoe-poslanie-k-fessalonikijtsam","XI",11,"Перше послання до солунян",r"1\s*Фес"),
+"thess2":(81,"tolkovanie-na-vtoroe-poslanie-k-fessalonikijtsam","XI",5,"Друге послання до солунян",r"2\s*Фес"),
+"tim1":(82,"tolkovanie-na-pervoe-poslanie-k-timofeju","XI",18,"Перше послання до Тимофія",r"1\s*Тим"),
+"tim2":(83,"tolkovanie-na-vtoroe-poslanie-k-timofeju","XI",10,"Друге послання до Тимофія",r"2\s*Тим"),
+"titus":(84,"tolkovanie-na-poslanie-k-titu","XI",6,"Послання до Тита",r"Тит"),
+"philemon":(85,"tolkovanie-na-poslanie-k-filimonu","XI",3,"Послання до Филимона",r"Флм"),
+"isaiah":(34,"tolkovanie-na-proroka-isajju","VI",64,"Тлумачення на книгу пророка Ісаї",r"Ис"),
+"daniel":(40,"tolkovanie-na-knigu-proroka-daniila","VI",12,"Тлумачення на книгу пророка Даниїла",r"Дан"),
+}
+CHAPTER_CYCLES={"gal","isaiah","daniel"}
+def fetch(url):
+    for attempt in range(3):
+        try:
+            with urlopen(Request(url,headers={"User-Agent":"Bibliia-UPCKP/3.0 historical edition importer"}),timeout=40) as response:
+                if urlsplit(response.geturl()).hostname not in {"azbyka.ru","www.azbyka.ru"}:
+                    raise ValueError("Unexpected redirect")
+                raw=response.read(8*1024*1024+1)
+            if len(raw)>8*1024*1024:raise ValueError("Oversized page")
+            return BeautifulSoup(raw,"html.parser")
+        except Exception as e:
+            if getattr(e,"code",None) in (401,403,404) or attempt==2:raise
+            time.sleep(2**attempt)
+def clean(t):
+    return re.sub(r"\s+"," ",t.replace("\u00ad","")).strip()
+def extract(soup,num,chapter=False):
+    # Require numbered work heading and actual continuous text, not TOC or annotation.
+    for bad in soup.select("script,style,nav,footer,aside,form,button,.comments,.annotation,.book-annotation,.breadcrumb,.breadcrumbs,.share,.social,.pagination"):
+        if bad.parent:bad.decompose()
+    regex=re.compile(r"^(?:Беседа|Глава)\s*"+str(num)+r"(?:\b|[.])",re.I)
+    heading=next((h for h in soup.find_all(["h1","h2","h3","h4"]) if regex.search(clean(h.get_text(" ",strip=True)))),None)
+    if heading is None:raise ValueError("Numbered work heading not found")
+    heading_text=clean(heading.get_text(" ",strip=True))
+    for root in heading.parents:
+        if root.name in ("body","html","[document]"):break
+        out=[];started=False
+        for node in root.find_all(["h1","h2","h3","h4","p","blockquote","li"]):
+            if node is heading:started=True;continue
+            if not started:continue
+            if node.find(["p","blockquote","li"]):continue
+            t=clean(node.get_text(" ",strip=True))
+            if not t:continue
+            if re.match(r"^(Следующая|Предыдущая|Содержание$|Читайте также|Комментарии$|Оставить отзыв|Источник:|Скачать)",t,re.I):break
+            if node.name in ("h1","h2","h3","h4") and re.match(r"^(Беседа|Глава)\s+\d+\b",t,re.I):break
+            out.append(t)
+        if len(out)>=2 and sum(map(len,out))>=600 and any(len(p)>=150 for p in out):
+            return heading_text,out
+    raise ValueError("No substantial numbered work text")
+def segments(paragraph,tokenizer):
+    # No truncation: split sentences then split long units by words.
+    units=re.split(r"(?<=[.!?;])\s+",paragraph)
+    result=[]
+    for unit in units:
+        words=unit.split()
+        while words:
+            size=min(len(words),110)
+            while size>1 and len(tokenizer(" ".join(words[:size]),add_special_tokens=True)["input_ids"])>380:
+                size//=2
+            result.append(" ".join(words[:size]));words=words[size:]
+    return result
+def translate(paragraphs,tokenizer,translator):
+    groups=[segments(p,tokenizer) for p in paragraphs]
+    flat=[s for group in groups for s in group]
+    tokens=[tokenizer.convert_ids_to_tokens(tokenizer(s,add_special_tokens=True)["input_ids"]) for s in flat]
+    out=[]
+    for i in range(0,len(tokens),24):
+        results=translator.translate_batch(tokens[i:i+24],beam_size=2,max_input_length=0,max_decoding_length=600)
+        for inp,r in zip(tokens[i:i+24],results):
+            decoded=tokenizer.decode(tokenizer.convert_tokens_to_ids(r.hypotheses[0]),skip_special_tokens=True).strip()
+            if not decoded or len(r.hypotheses[0])>=599:raise ValueError("Empty or truncated translation")
+            out.append(decoded)
+    if len(out)!=len(flat):raise ValueError("Translation segment count mismatch")
+    ans=[];offset=0
+    for group in groups:
+        ans.append(" ".join(out[offset:offset+len(group)]));offset+=len(group)
+    assert len(ans)==len(paragraphs) and all(ans)
+    return ans
+def make_refs(key,num,heading,paragraphs,book,abbr,catalog):
+    count=catalog[book]["count"]
+    if key in CHAPTER_CYCLES:
+        return {"book":book,"from":num,"to":num,"direct":True} if num<=count else {}
+    regex=re.compile(r"(?<!\w)(?:"+abbr+r")\.?\s*(\d{1,3})\s*[:.]\s*(\d{1,3})(?:\s*[-–—]\s*(\d{1,3}))?",re.I)
+    m=regex.search(heading)
+    if not m:
+        for p in paragraphs[:3]:
+            if len(p)>1000:continue
+            hit=regex.search(p)
+            if hit and (hit.start()<16 or p.startswith(("«","“",'"'))):m=hit;break
+    if m and 1<=int(m[1])<=count:
+        c,v=int(m[1]),int(m[2])
+        result={"book":book,"from":c,"to":c,"direct":True}
+        verses={r[0] for r in json.loads((DATA/f"{book}.json").read_text())[c-1]["rows"] if r[0]>0}
+        end=int(m[3] or v)
+        if end>=v and set(range(v,end+1))<=verses:result["verses"]=[v,end]
+        return result
+    chs=sorted({int(m[1]) for p in paragraphs for m in regex.finditer(p) if 1<=int(m[1])<=count})
+    return {"book":book,"from":chs[0],"to":chs[-1],"chapters":chs} if chs else {}
+def main():
+    p=argparse.ArgumentParser()
+    p.add_argument("cycle",choices=CYCLES)
+    p.add_argument("--output",type=Path,required=True)
+    p.add_argument("--baseline",type=Path,required=True)
+    p.add_argument("--model",type=Path,required=True)
+    args=p.parse_args()
+    book,slug,volume,total,title,abbr=CYCLES[args.cycle]
+    cat={b["id"]:b for b in json.loads((DATA/"catalog.json").read_text())}
+    baseline=json.loads(args.baseline.read_text())["entries"]
+    existing=set()
+    for e in baseline:
+        if e.get("seriesBook",e.get("book"))==book:
+            match=re.match(r"^(?:Бесіда|Глава)\s*(\d+)\b",e["title"],re.I)
+            if match:existing.add(int(match[1]))
+    tasks=[n for n in range(1,total+1) if n not in existing]
+    args.output.parent.mkdir(parents=True,exist_ok=True)
+    entries=[];errors=[]
+    def save():
+        args.output.write_text(json.dumps({"schema":1,"authorId":"chrysostom","cycle":args.cycle,"expected":total,"retained":sorted(existing),"errors":errors,"entries":entries},ensure_ascii=False),encoding="utf-8")
+    if not tasks:save();return
+    from transformers import AutoTokenizer
+    import ctranslate2
+    tokenizer=AutoTokenizer.from_pretrained(MODEL)
+    translator=ctranslate2.Translator(str(args.model),device="cpu",compute_type="int8",inter_threads=1,intra_threads=3)
+    for num in tasks:
+        url=f"{BASE}{slug}/{num}"
+        try:
+            heading,source=extract(fetch(url),num,args.cycle in CHAPTER_CYCLES)
+            translated=translate(source,tokenizer,translator)
+            prefix="Глава" if args.cycle in CHAPTER_CYCLES else "Бесіда"
+            e={"id":f"historical-{args.cycle}-{num}","title":f"{title}. {prefix} {num}","volume":f"Том {volume}","source":"Азбука віри","url":url,"edition":EDITION,"license":"Суспільне надбання (історичний переклад)","language":"Українська","translation":"machine","translationModel":MODEL,"seriesBook":book,"number":num,"paragraphs":translated,"sourceSha256":hashlib.sha256("\n".join(source).encode()).hexdigest(),"sha256":hashlib.sha256("\n".join(translated).encode()).hexdigest()}
+            e.update(make_refs(args.cycle,num,heading,source,book,abbr,cat))
+            entries.append(e)
+            print(args.cycle,num,"OK",len(translated),flush=True)
+        except Exception as e:
+            errors.append({"number":num,"url":url,"error":str(e)})
+            print(args.cycle,num,"ERROR",str(e),flush=True)
+        save()
+    if errors:raise SystemExit("Partial cycle; consult report")
+if __name__=="__main__":main()
