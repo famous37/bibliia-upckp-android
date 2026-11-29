@@ -17,6 +17,9 @@ jobs:
           python3 tools/check_edition.py
           python3 tools/check_commentaries.py
           python3 tools/test_chrysostom_pack.py
+          python3 -m pip install --user beautifulsoup4==4.13.4
+          python3 tools/test_strict_commentary_refs.py
+          node tools/test_reader_commentary.js
           node --check app/src/main/assets/reader/reader.js
       - name: Install Android 17 SDK
         run: |
