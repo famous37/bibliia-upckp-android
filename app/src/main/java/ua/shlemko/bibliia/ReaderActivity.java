@@ -129,6 +129,20 @@ public final class ReaderActivity extends Activity {
         }
     }
     public final class Actions {
+        @JavascriptInterface public void openCommentarySource(String value) {
+            if (value == null) return;
+            Uri uri = Uri.parse(value);
+            String host = uri.getHost();
+            if (!"https".equals(uri.getScheme()) || uri.getUserInfo() != null ||
+                    !("parafia.org.ua".equals(host) || "blagovist.info".equals(host))) return;
+            runOnUiThread(() -> {
+                try { startActivity(new Intent(Intent.ACTION_VIEW, uri)); }
+                catch (android.content.ActivityNotFoundException e) {
+                    new AlertDialog.Builder(ReaderActivity.this).setMessage("Не знайдено браузера для відкриття джерела.")
+                            .setPositiveButton(android.R.string.ok, null).show();
+                }
+            });
+        }
         @JavascriptInterface public void theme(boolean dark) { runOnUiThread(() -> applyBars(dark)); }
         @JavascriptInterface public void copy(String text) {
             runOnUiThread(() -> ((ClipboardManager)getSystemService(Context.CLIPBOARD_SERVICE)).setPrimaryClip(ClipData.newPlainText("Біблія",text)));
