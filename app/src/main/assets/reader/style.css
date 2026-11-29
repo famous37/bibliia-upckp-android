@@ -100,3 +100,8 @@ blockquote{margin:13px 0;font:1.18rem/1.55 var(--face);overflow-wrap:anywhere}.a
 :root[data-size="32"]{--size:32px}
 :root[data-size="33"]{--size:33px}
 :root[data-size="34"]{--size:34px}
+
+.commentary-card{padding:12px 0;border-bottom:1px solid var(--line)}
+.commentary-card .sub{margin:4px 0;overflow-wrap:anywhere}
+.commentary-card .action{min-height:44px}
+.commentary-text p{font:var(--size)/var(--leading) var(--face);margin:0 0 1em;overflow-wrap:anywhere}
