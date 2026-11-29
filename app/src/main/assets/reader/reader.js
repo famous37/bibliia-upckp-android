@@ -70,22 +70,47 @@ window.commentaryImportComplete=async ok=>{
   if(!ok){showToast('Не вдалося імпортувати збірку.');return;}
   await loadOffline();goTab('fathers');showToast('Збірку збережено на пристрої');
 };
+function workVolume(e){
+  if(e.seriesBook===61||e.book===61||/Матфея/i.test(e.volume||''))return 'Том VII';
+  if(e.seriesBook===60||e.book===60||/Євангеліє від Іоан/i.test(e.volume||''))return 'Том VIII';
+  if(e.seriesBook===86)return 'Том XII, книга 1';
+  return /^Том\s+[IVX]+(?:,\s*книга\s*\d+)?$/i.test(e.volume||'')?e.volume:'';
+}
+function workCitation(e){
+  const parts=[workVolume(e)];
+  const b=byId.get(e.book);
+  if(b&&(e.direct||e.verses)){
+    let r=ref(b,e.from,e.verses?e.verses[0]:0);
+    if(e.verses&&e.verses[1]>e.verses[0])r+='–'+e.verses[1];
+    else if(e.to>e.from)r+='–'+e.to;
+    parts.push(r);
+  }
+  return parts.filter(Boolean).join(' · ');
+}
+function workTitle(e){
+  if(e.title&&/^(Бесіда|Беседа)\s*\d+\s*[.]?$/i.test(e.title)){
+    const b=byId.get(e.seriesBook??e.book);
+    if(b)return e.title.replace(/^Беседа/i,'Бесіда')+' · '+b.title;
+  }
+  return e.title||'';
+}
+function workRow(e){
+  return '<button class="row" data-action="commentary-text:'+commentaryEntries.indexOf(e)+'"><span class="row-main"><span class="row-title">'+esc(workTitle(e))+'</span>'+(workCitation(e)?'<span class="sub">'+esc(workCitation(e))+'</span>':'')+'</span>'+icon('next','end')+'</button>';
+}
 function showFathers(){
   page.innerHTML=heading('Святі отці')+'<p class="label">'+esc(commentaryAuthor)+'</p>'+
-    '<p class="sub">Повні тексти, збережені на пристрої. Без підключення до інтернету.</p>'+
-    (window.BibleAndroid&&typeof BibleAndroid.importCommentaries==='function'?actButton('import-commentaries','Імпортувати збірку JSON','btn','books'):'')+
     field('father-query','Знайти бесіду або текст',fatherQuery)+'<div id="father-list"></div>';listFathers();
 }
 function listFathers(){
   const term=fold(fatherQuery),all=commentaryEntries.filter(isOffline);
-  const matched=all.filter(e=>!term||fold(e.title+' '+(e.volume||'')).includes(term)||e.paragraphs.some(p=>fold(p).includes(term)));
+  const matched=all.filter(e=>!term||fold(workTitle(e)+' '+workCitation(e)).includes(term)||e.paragraphs.some(p=>fold(p).includes(term)));
   $('father-list').innerHTML='<p class="label">'+plural(matched.length,'твір','твори','творів')+'</p>'+
-    (matched.length?matched.slice(0,fatherLimit).map(e=>'<button class="row" data-action="commentary-text:'+commentaryEntries.indexOf(e)+'"><span class="row-main"><span class="row-title">'+esc(e.title)+'</span><span class="sub">'+esc(e.volume||e.edition)+'</span></span>'+icon('next','end')+'</button>').join(''):'<p class="sub">'+(all.length?'Немає збігів.':'Офлайн-збірку ще не додано. Імпортуйте підготовлений JSON із повними текстами.')+'</p>')+
+    (matched.length?matched.slice(0,fatherLimit).map(workRow).join(''):'<p class="sub">'+(all.length?'Немає збігів.':'Немає творів.')+'</p>')+
     (matched.length>fatherLimit?actButton('father-more','Показати ще','btn more'):'');
 }
 function commentaryMatches(b,c,v=0){
   const found=commentaryEntries.filter(e=>e.book===b&&c>=e.from&&c<=e.to&&(!e.chapters||e.chapters.includes(c))&&(!e.verses||v===0||v>=e.verses[0]&&v<=e.verses[1]));
-  const local=found.filter(isOffline);return local.length?local:found;
+  return found.filter(isOffline);
 }
 function showCommentaries(verse=false){
   if(!current)return;
@@ -94,16 +119,10 @@ function showCommentaries(verse=false){
   const entries=commentaryMatches(b.id,ch.n,v);
   const exact=entries.filter(e=>e.verses||e.direct);
   const general=entries.filter(e=>!e.verses&&!e.direct);
-  const render=e=>{
-    const i=commentaryEntries.indexOf(e);
-    return '<div class="commentary-card"><p class="row-title">'+esc(e.title)+'</p><p class="sub">'+esc(e.edition)+'</p>'+
-      (isOffline(e)?actButton('commentary-text:'+i,'Читати повний текст офлайн','action','reader'):(e.url?'<button class="action" data-commentary-source="'+i+'">'+icon('next')+'Читати у джерелі · '+esc(e.source)+'</button>':''))+'</div>';
-  };
-  let html='<p class="label">'+esc(commentaryAuthor)+'</p><p class="ref">'+esc(ref(b,ch.n,v))+'</p>';
-  if(!entries.length)html+='<p class="sub">Для цього місця ще немає перевірених посилань на тлумачення.</p>';
-  if(exact.length)html+='<p class="label">'+(v>0?'Пов’язані бесіди':'Бесіди до глави')+'</p>'+exact.map(render).join('');
-  if(general.length)html+='<p class="label">Пов’язані матеріали</p><p class="sub">Згадки біблійного місця або покажчик збірки; не обов’язково пряме тлумачення вірша.</p>'+general.map(render).join('');
-  if(entries.some(e=>!isOffline(e)))html+='<p class="sub">Для матеріалів, не доданих до офлайн-збірки, доступні лише посилання на джерела.</p>';
+  let html='<p class="ref">'+esc(ref(b,ch.n,v))+'</p>';
+  if(!entries.length)html+='<p class="sub">Тлумачень немає.</p>';
+  if(exact.length)html+=exact.map(workRow).join('');
+  if(general.length)html+='<p class="label">Пов’язані бесіди</p>'+general.map(workRow).join('');
   if(verse)html+=actButton('commentary-back','До вірша','action','prev');
   sheetOpen('Святоотцівські тлумачення',html);
 }
@@ -114,8 +133,8 @@ function openCommentarySource(i){
 }
 function showCommentaryText(i){
   const e=commentaryEntries[i];if(!e||!isOffline(e))return;
-  sheetOpen(e.title,'<p class="label">'+esc(commentaryAuthor)+'</p><p class="sub">'+esc(e.edition)+' · '+esc(e.license)+'</p>'+
-    '<article class="commentary-text">'+e.paragraphs.map(p=>'<p>'+esc(p)+'</p>').join('')+'</article>'+(e.url?'<p class="label">Джерело</p><p class="sub">'+esc(e.url)+'</p><button class="action" data-commentary-source="'+i+'">'+icon('next')+'Відкрити оригінальну публікацію</button>':'')+actButton('close','Закрити','action','close'));
+  sheetOpen(workTitle(e),(workCitation(e)?'<p class="ref">'+esc(workCitation(e))+'</p>':'')+
+    '<article class="commentary-text">'+e.paragraphs.map(p=>'<p>'+esc(p)+'</p>').join('')+'</article>');
 }
 function getBook(id){
   if(!books.has(id)){
@@ -258,23 +277,21 @@ function settings(){
     '<p class="sample">На початку створив Бог небо і землю.</p>');
 }
 function about(){
-  sheetOpen('Про застосунок','<p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="label">Версія</p><p>3.0.0-rc.1</p>'+actButton('sources','Джерела','action','books'));
+  sheetOpen('Про застосунок','<p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="label">Версія</p><p>3.0.0-rc.2</p>'+actButton('sources','Джерела','action','books'));
 }
 function showSources(){
-  const groups=new Map();
-  for(const e of commentaryEntries.filter(isOffline)){
-    const source=e.source||'Локальна збірка', key=JSON.stringify([source,e.edition,e.license,e.language||'']);
-    const old=groups.get(key);
-    if(old)old.count++;else groups.set(key,{source,edition:e.edition,license:e.license,language:e.language||'',count:1});
+  const used=new Set(commentaryEntries.filter(isOffline).map(e=>e.source));
+  const sources=[
+    ['Наша Парафія','Повне зібрання творінь святителя Іоана Золотоустого. 12 томів. Видання УПЦ КП.','parafia.org.ua','source-parafia'],
+    ['Благовіст','Бесіди святителя Іоана Золотоустого.','blagovist.info','source-blagovist'],
+    ['OrthodoxBible','Творіння святителя Іоана Золотоустого. Санкт-Петербурзька духовна академія, 1895–1906. Український машинний переклад, без богословської редактури.','orthodoxbible.ru','source-orthodoxbible']
+  ];
+  let html='<p class="row-title">Святе Письмо</p><p>Біблія. Переклад Патріарха Філарета. Видання УПЦ КП.</p>';
+  for(const [name,edition,domain,action] of sources){
+    if(used.has(name))html+='<section class="commentary-card"><p class="row-title">'+esc(name)+'</p><p>'+esc(edition)+'</p>'+actButton(action,domain,'action','next')+'</section>';
   }
-  const rows=[...groups.values()].map(g=>'<section class="commentary-card"><p class="row-title">'+esc(g.source)+'</p><p>'+esc(g.edition)+'</p><p class="sub">'+esc(g.license)+(g.language?' · '+esc(g.language):'')+' · '+plural(g.count,'твір','твори','творів')+'</p></section>').join('');
-  sheetOpen('Джерела',
-    '<p class="label">Святе Письмо</p><p>Біблія в перекладі Святійшого Патріарха Філарета. Видання Української Православної Церкви Київського Патріархату.</p>'+
-    '<p class="label">Святоотцівські твори · офлайн</p>'+(rows||'<p class="sub">Повнотекстові збірки ще не встановлено.</p>')+
-    '<p class="label">Джерела покажчика та бібліографії</p>'+
-    '<section class="commentary-card"><p class="row-title">Наша Парафія</p><p>Святитель Іоан Золотоустий. Повне зібрання творінь у 12 томах. Переклад протоієрея Михайла Марусяка, під редакцією Патріарха Філарета. Видавничий відділ УПЦ КП.</p><p class="sub">parafia.org.ua</p>'+actButton('source-parafia','Відкрити бібліотеку','action','next')+'</section>'+
-    '<section class="commentary-card"><p class="row-title">Благовіст</p><p>Українськомовна бібліотека святоотцівських тлумачень.</p><p class="sub">blagovist.info</p>'+actButton('source-blagovist','Відкрити бібліотеку','action','next')+'</section>'+
-    actButton('about-back','Про застосунок','action','prev'));
+  for(const name of used)if(name&&!sources.some(s=>s[0]===name))html+='<p>'+esc(name)+'</p>';
+  sheetOpen('Джерела',html+actButton('about-back','Назад','action','prev'));
 }
 function openSourceUrl(url){
   if(window.BibleAndroid&&typeof BibleAndroid.openCommentarySource==='function')BibleAndroid.openCommentarySource(url);
@@ -368,6 +385,7 @@ function act(a){
     case 'sources':showSources();break;
     case 'about-back':about();break;
     case 'source-parafia':openSourceUrl('https://parafia.org.ua/biblioteka/svyatoottsivski-tvory/ioan-zolotoustyj-povne-zibrannya-tvorin-u-12-tomah/');break;
+    case 'source-orthodoxbible':openSourceUrl('https://orthodoxbible.ru/zlatoust.php');break;
     case 'source-blagovist':openSourceUrl('https://blagovist.info/');break;
     case 'import-commentaries':if(window.BibleAndroid)BibleAndroid.importCommentaries();break;
     case 'father-more':fatherLimit+=60;listFathers();break;
