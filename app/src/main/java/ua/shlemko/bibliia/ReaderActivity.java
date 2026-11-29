@@ -240,7 +240,7 @@ public final class ReaderActivity extends Activity {
             Uri uri = Uri.parse(value);
             String host = uri.getHost();
             if (!"https".equals(uri.getScheme()) || uri.getUserInfo() != null ||
-                    !("parafia.org.ua".equals(host) || "blagovist.info".equals(host))) return;
+                    !("parafia.org.ua".equals(host) || "blagovist.info".equals(host) || "azbyka.ru".equals(host))) return;
             runOnUiThread(() -> {
                 try { startActivity(new Intent(Intent.ACTION_VIEW, uri)); }
                 catch (android.content.ActivityNotFoundException e) {
