@@ -35,6 +35,9 @@ function heading(t){return '<header class="view-head"><h1>'+esc(t)+'</h1></heade
 function showToast(s){$('toast').textContent=s;$('toast').classList.add('on');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('on'),1900);}
 const darkMedia=matchMedia('(prefers-color-scheme: dark)');
 const pref=Object.assign({theme:'system',face:'serif',size:21,spacing:'normal'},get('settings',{}));
+if(!['system','light','dark'].includes(pref.theme))pref.theme='system';
+if(!['serif','sans'].includes(pref.face))pref.face='serif';
+if(!['compact','normal','wide'].includes(pref.spacing))pref.spacing='normal';
 function apply(){
   pref.size=Math.min(34,Math.max(16,Number(pref.size)||21));
   const dark=pref.theme==='dark'||(pref.theme==='system'&&darkMedia.matches),root=document.documentElement;
@@ -115,12 +118,17 @@ function scopedFathers(){
   if(fatherPath.length>=3)items=items.filter(e=>workCycle(e)===fatherPath[2]);
   return items;
 }
-function fatherGo(value){
-  fatherScroll.push(main.scrollTop);fatherPath.push(value);fatherQuery='';fatherLimit=60;showFathers();main.scrollTop=0;
+function fatherGo(value,targetPath=null){
+  fatherScroll.push({path:fatherPath.slice(),query:fatherQuery,limit:fatherLimit,scroll:main.scrollTop});
+  fatherPath=targetPath||fatherPath.concat(value);
+  fatherQuery='';fatherLimit=60;showFathers();main.scrollTop=0;
 }
 function fatherBack(){
   if(!fatherPath.length)return false;
-  fatherPath.pop();fatherQuery='';fatherLimit=60;showFathers();main.scrollTop=fatherScroll.pop()||0;return true;
+  const prev=fatherScroll.pop();
+  if(prev){fatherPath=prev.path;fatherQuery=prev.query;fatherLimit=prev.limit;}
+  else{fatherPath=fatherPath.slice(0,-1);fatherQuery='';fatherLimit=60;}
+  showFathers();main.scrollTop=prev?.scroll||0;return true;
 }
 function showFathers(){
   const depth=fatherPath.length,all=scopedFathers();
@@ -183,10 +191,7 @@ function openCommentarySource(i){
 function showCommentaryText(i){
   const e=commentaryEntries[i];if(!e||!isOffline(e))return;
   if(view==='fathers'&&overlay.hidden){
-    if(fatherPath.length<3){
-      fatherPath=['chrysostom',volumeGroup(e),workCycle(e)];fatherScroll=[0,0,main.scrollTop];
-    }
-    fatherGo(e.id);return;
+    fatherGo(e.id,['chrysostom',volumeGroup(e),workCycle(e),e.id]);return;
   }
   sheetOpen(workTitle(e),'<p class="sub work-cycle">'+esc(workCycle(e))+'</p>'+(workCitation(e)?'<p class="ref">'+esc(workCitation(e))+'</p>':'')+workBody(e)+actButton('commentary-list-back','До тлумачень','action','prev'));
   sheet.classList.add('reading-sheet');
