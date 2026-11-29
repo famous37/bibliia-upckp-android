@@ -22,7 +22,7 @@ def clean_paragraph(p):
     if NAV_ANY.search(p):
         # Actual residual footer variants verified in RC3. Preserve any
         # preceding author text and editorial footnote markers.
-        tail=re.search(r"(?<=\.)\s+(?:\d+\s+)?(?:Бесіда\s+\d+\.|На слова:|Його ж слово про лагідність|Дві молитви Іоана Золотоустого|Про терпіння, кінець цього віку)[^|]*\|\s*(?:Зміст|Содержание)\s*\|[^|]*$",p,re.I)
+        tail=re.search(r"(?<=\.)\s+(?:\d+\s+)?(?:Бесіда\s+\d+\.|На слова:|Його ж слово про лагідність|На святу П[’']ятдесятницю|Дві молитви Іоана Золотоустого|Про терпіння, кінець цього віку)[^|]*\|\s*(?:Зміст|Содержание)\s*\|[^|]*$",p,re.I)
         if not tail:
             tail=re.search(r"(?<=[.!?])\s+\d+\s+Бесіда\s+\d+\.[^|]*\|\s*(?:Зміст|Содержание)\s*\|[^|]*$",p,re.I)
         if tail:p=p[:tail.start()].strip()
