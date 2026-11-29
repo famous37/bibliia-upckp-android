@@ -13,7 +13,10 @@ jobs:
           distribution: temurin
           java-version: '21'
       - name: Check edition
-        run: python3 tools/check_edition.py
+        run: |
+          python3 tools/check_edition.py
+          python3 tools/check_commentaries.py
+          node --check app/src/main/assets/reader/reader.js
       - name: Install Android 17 SDK
         run: |
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'platforms;android-37.0' 'build-tools;36.0.0' 'platform-tools' 'emulator' 'system-images;android-37.0;google_apis;x86_64'
