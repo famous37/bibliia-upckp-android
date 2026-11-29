@@ -353,7 +353,7 @@ function settings(){
     '<p class="sample">На початку створив Бог небо і землю.</p>');
 }
 function about(){
-  sheetOpen('Про застосунок','<p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="label">Версія</p><p>3.0.0-rc.4</p>'+actButton('sources','Джерела','action','books'));
+  sheetOpen('Про застосунок','<p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="label">Версія</p><p>3.0.0-rc.5</p><p class="sub">Тестове видання. Переклади святоотцівських творів проходять редактуру.</p>'+actButton('sources','Джерела','action','books'));
 }
 function showSources(){
   const used=new Set(commentaryEntries.filter(isOffline).map(e=>e.source));
@@ -370,7 +370,8 @@ function showSources(){
   if(translated.length){const cycles=[...new Set(translated.map(e=>byId.get(e.seriesBook??e.book)?.title).filter(Boolean))];html+='<p class="sub">Переклад з російського видання: '+esc(cycles.join(', '))+'. Не проходив богословської редактури.</p>';}
   if(commentaryEntries.some(e=>isOffline(e)&&e.referenceSource==='https://azbyka.org/otechnik/Ioann_Zlatoust/sobranie-sochinenij/'))html+='<section class="commentary-card"><p class="row-title">Зміст зібрання творінь Іоана Золотоустого</p>'+actButton('source-toc','azbyka.org','action','next')+'</section>';
   if(commentaryEntries.some(e=>isOffline(e)&&typeof e.referenceSource==='string'&&e.referenceSource.startsWith('https://www.newadvent.org/fathers/')))html+='<section class="commentary-card"><p class="row-title">Nicene and Post-Nicene Fathers, First Series</p><p>Philip Schaff (ed.), 1888–1889. New Advent.</p><p class="sub">newadvent.org</p></section>';
-  for(const name of used)if(name&&!sources.some(s=>s[0]===name))html+='<p>'+esc(name)+'</p>';
+  const additional={'Правмир':'lib.pravmir.ru','My Studies':'mstud.org'};
+  for(const name of used)if(name&&!sources.some(s=>s[0]===name))html+='<p class="row-title">'+esc(name)+'</p>'+(additional[name]?'<p class="sub">'+esc(additional[name])+'</p>':'');
   sheetOpen('Джерела',html+actButton('about-back','Назад','action','prev'));
 }
 function openSourceUrl(url){
