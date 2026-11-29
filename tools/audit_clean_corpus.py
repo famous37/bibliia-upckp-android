@@ -107,11 +107,12 @@ def audit(entries,tables):
             assert cr["evidence"]=="explicit-heading" and 1<=cr["chapter"]<=len(tables[cr["book"]])
         b,n=e.get("seriesBook"),e.get("number")
         if e.get("seriesVerified") and b in numbered and isinstance(n,int):
-            if b==0 and e["cycleTitle"]!="Бесіди на книгу Буття":continue
-            if n in numbered[b]:duplicates.append({"book":b,"number":n,"id":e["id"]})
-            numbered[b].add(n)
+            if b!=0 or e["cycleTitle"]=="Бесіди на книгу Буття":
+                if n in numbered[b]:duplicates.append({"book":b,"number":n,"id":e["id"]})
+                numbered[b].add(n)
         if not e["verseRanges"] and not e.get("chapterReference"):unverified.append(e["id"])
     cycles=[{"book":b,"name":NAMES[b],"expected":total,"present":len(numbered[b]&set(range(1,total+1))),"missing":sorted(set(range(1,total+1))-numbered[b])} for b,total in EXPECTED.items()]
+    assert len(unverified)==sum(not e["verseRanges"] and not e.get("chapterReference") for e in entries)
     return {"works":len(entries),"verse_indexed":sum(bool(e["verseRanges"]) for e in entries),"chapter_indexed":sum(bool(e.get("chapterReference")) for e in entries),"unindexed":len(unverified),"ranges_per_book":dict(counts),"cycles":cycles,"duplicate_numbers":duplicates,"complete_numbered_cycles":all(not c["missing"] for c in cycles),"unindexed_ids":unverified}
 def main():
     p=argparse.ArgumentParser()
