@@ -169,10 +169,12 @@ def mirror_page(url,allowed):
         if len(raw)>16*1024*1024:raise ValueError("Oversized mirror page")
         _cache[url]=BeautifulSoup(raw,"html.parser")
     return _cache[url]
-def full_homily(heading,next_boundary=None):
-    paras=[];ended=False
+def full_homily(heading,next_boundary=None,verified_ending=None):
+    paras=[];ended=False;reached_boundary=False
     for node in heading.find_all_next(["h1","h2","h3","h4","p","blockquote"]):
-        if node is next_boundary or node.name in ("h1","h2"):break
+        if node is next_boundary:
+            reached_boundary=True;break
+        if node.name in ("h1","h2"):break
         if node.find(["p","blockquote"]):continue
         t=clean(node.get_text(" ",strip=True))
         if not t:continue
@@ -182,7 +184,11 @@ def full_homily(heading,next_boundary=None):
         paras.append(t)
         if re.search(r"\bАминь[.!?\s]*[)\]»”\u0022]*[.!?]*\s*$",t,re.I):ended=True
     if len(paras)<3 or sum(map(len,paras))<1200:raise ValueError("Insufficient homily text")
-    if not ended:raise ValueError("Missing ending doxology; manual source review needed")
+    if not ended:
+        # Titus 4 in the published XI.2 edition ends with a prayer but no Amen.
+        # Accept only the independently checked final words AND the next heading.
+        if not (verified_ending and reached_boundary and paras[-1].endswith(verified_ending)):
+            raise ValueError("Missing ending doxology; manual source review needed")
     return clean(heading.get_text(" ",strip=True)),paras
 def john_mirror(num):
     soup=mirror_page(MSTUD_INDEX,{"mstud.org","www.mstud.org"})
@@ -207,7 +213,9 @@ def xi_mirror(cycle,num):
     for key,count in XI_ORDER:
         if key==cycle:
             idx=pos+num-1
-            h,p=full_homily(hs[idx][0])
+            boundary=hs[idx+1][0] if idx+1<len(hs) else None
+            ending="во Христе Иисусе, Господе нашем." if cycle=="titus" and num==4 else None
+            h,p=full_homily(hs[idx][0],next_boundary=boundary,verified_ending=ending)
             # Check explicit book identity in opening lemma rather than using
             # ordinal alone. Philemon is also printed as verse-only references.
             abbr=CYCLES[cycle][5]
