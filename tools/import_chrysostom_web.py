@@ -18,7 +18,7 @@ DATA = ROOT / "app/src/main/assets/reader/data"
 BASE = "https://parafia.org.ua/biblioteka/svyatoottsivski-tvory/ioan-zolotoustyj-povne-zibrannya-tvorin-u-12-tomah/"
 VOLUME = "tvorinnya-svyatoho-ioana-zolotoustoho-tom-"
 GOSPEL = "https://blagovist.info/dukhovna-literatura/ioann-zlatoust/besidy-na-yevanheliie-vid-matfeia"
-JOHN = "https://blagovist.info/vybrani-pratsi-sviatykh/besidy-na-yevanheliie-vid-ioanna-bohoslova"
+JOHN = "https://blagovist.info/sviate-pysmo-novoho-zavitu/besidy-na-yevanheliie-vid-ioanna-bohoslova"
 PERMISSION = "Дозвіл на копіювання та поширення із зазначенням джерела (повідомлено розробником)"
 SOURCES = [(BASE + VOLUME + v + "-knyha-" + str(k) + "/", f"Том {v.upper()}, книга {k}", 0 if v == "iv" else 27 if v == "v" else None)
            for v,k in [("i",1),("i",2),("ii",1),("ii",2),("iv",1),("iv",2),("v",1),("v",2),("xii",1)]]
@@ -51,7 +51,7 @@ def children(soup, parent):
     result = {}
     base = canonical(parent)
     for a in soup.find_all("a",href=True):
-        url = canonical(urljoin(parent,a["href"]))
+        url = canonical(urljoin(parent.rstrip("/")+"/",a["href"]))
         if not url or not url.startswith(base+"/") or url[len(base)+1:].count("/") != 0: continue
         title = clean(a.get_text(" ",strip=True))
         if not title or len(title)<3 or title in ("Далі","Назад"): continue
@@ -66,11 +66,11 @@ def extract(soup,title,host):
     for bad in soup.select("script,style,nav,footer,aside,form,button,#comments,.comments,.comments-area,.comment-list,.comment-respond,.sharedaddy,.post-navigation,.entry-meta,.sidebar,.breadcrumb,.breadcrumbs"):
         if bad.parent: bad.decompose()
     candidates=[]
-    for selector in (".entry-content",".post-content",".article-content",".book-content",".content-text",".chapter-content","article","main","#content",".content"):
+    for selector in (".entry-content",".post-content",".article-content",".book-content",".content-text",".chapter-content",".post-body",".entry",".text",".single-post .post","article","main","#content",".content"):
         candidates.extend(soup.select(selector))
     candidates.append(soup.body or soup)
     def blocks(root):
-        nodes=root.find_all(["p","h2","h3","h4","h5","h6","li","blockquote","dt","dd"])
+        nodes=root.find_all(["p","h1","h2","h3","h4","h5","h6","li","blockquote","dt","dd"])
         out=[]
         for n in nodes:
             if n.find(["p","li","blockquote","dt","dd"],recursive=True): continue
@@ -85,11 +85,25 @@ def extract(soup,title,host):
         # Reject summaries, menu-only and soft 404 pages.
         if len(texts)>=2 and sum(len(t) for t in texts)>=450 and any(len(t)>180 for t in texts):
             if root is soup.body or root is soup:
-                key=clean(title).rstrip(".").casefold()
-                start=next((i for i,t in enumerate(texts) if t.rstrip(".").casefold()==key),None)
+                keys={clean(title).rstrip(".").casefold()}
+                keys.update(clean(h.get_text(" ",strip=True)).rstrip(".").casefold() for h in soup.find_all("h1") if len(clean(h.get_text(" ",strip=True)))>3)
+                start=next((i for i,t in enumerate(texts) if t.rstrip(".").casefold() in keys),None)
                 if start is None: continue
                 texts=texts[start+1:]
             if sum(len(t) for t in texts)>=450: return texts
+    # Some legacy pages use an h1 followed by plain paragraphs rather than an article.
+    for h in soup.find_all("h1"):
+        heading=clean(h.get_text(" ",strip=True))
+        if not heading or len(heading)<4 or heading.casefold() in ("наша парафія","благовіст"): continue
+        root=h.parent
+        for _ in range(4):
+            if root is None or root.name in ("body","html","[document]"): break
+            texts=blocks(root)
+            if heading in texts:
+                texts=texts[texts.index(heading)+1:]
+                if len(texts)>=2 and sum(map(len,texts))>=450 and any(len(t)>180 for t in texts):
+                    return texts
+            root=root.parent
     raise ValueError("No substantial article content found")
 
 def primary(book,title,detail,catalog,paragraphs):
@@ -122,9 +136,20 @@ def main():
     p=argparse.ArgumentParser()
     p.add_argument("--output",type=Path,default=DATA/"offline-commentaries.json")
     p.add_argument("--report",type=Path,default=ROOT/"chrysostom-import-report.json")
+    p.add_argument("--baseline",type=Path)
+    p.add_argument("--retry-missing-only",action="store_true")
     args=p.parse_args()
     catalog={b["id"]:b for b in json.loads((DATA/"catalog.json").read_text(encoding="utf-8"))}
     entries=[]; report=[]; seen=set(); hashes=set()
+    if args.baseline:
+        baseline=json.loads(args.baseline.read_text(encoding="utf-8"))
+        assert baseline["authorId"]=="chrysostom"
+        for e in baseline["entries"]:
+            assert hashlib.sha256("\n".join(e["paragraphs"]).encode()).hexdigest()==e["sha256"]
+            e["url"]=canonical(e["url"]); assert e["url"]
+            entries.append(e);seen.add(e["url"]);hashes.add(e["sha256"])
+        print("Preserved baseline",len(entries),"works",flush=True)
+    elif args.retry_missing_only: raise ValueError("A baseline is required")
     for index,volume,book in SOURCES:
         status={"index":index,"volume":volume,"discovered":0,"imported":0,"errors":[]}
         report.append(status)
@@ -132,6 +157,8 @@ def main():
             links=children(fetch(index),index)
             if not links: raise ValueError("No works discovered")
             status["discovered"]=len(links)
+            status["retained"]=sum(u in seen for u in links)
+            if args.retry_missing_only: links={u:t for u,t in links.items() if u not in seen}
         except Exception as e:
             status["errors"].append(str(e));continue
         def load(item):
@@ -155,8 +182,8 @@ def main():
                 e.update(primary(book,title,detail,catalog,paragraphs))
                 if book is not None:e["seriesBook"]=book
                 entries.append(e);status["imported"]+=1
-        print(volume,status["imported"],"/",status["discovered"],flush=True)
-    args.report.write_text(json.dumps({"sources":report,"works":len(entries)},ensure_ascii=False,indent=2),encoding="utf-8")
+        print(volume,status["imported"],"new;",status.get("retained",0),"retained /",status["discovered"],flush=True)
+    args.report.write_text(json.dumps({"sources":report,"works":len(entries),"baseline":str(args.baseline.name) if args.baseline else None},ensure_ascii=False,indent=2),encoding="utf-8")
     if not entries: raise SystemExit("No texts imported; see report")
     pack={"schema":1,"authorId":"chrysostom","author":"Святитель Іоан Золотоустий","entries":entries}
     args.output.parent.mkdir(parents=True,exist_ok=True)
