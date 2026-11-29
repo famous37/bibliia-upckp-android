@@ -113,10 +113,18 @@ def primary(book,title,detail,catalog,paragraphs):
         m=re.search(r"псал(?:ом|ма|мі|му|м[аи])\s+(\d{1,3})",title,re.I)
         if m and 1<=int(m[1])<=maxch: return {"book":book,"from":int(m[1]),"to":int(m[1]),"direct":True}
         return {}
-    prefix={0:r"Бут(?:тя)?",61:r"Мф|Мт|Матф(?:ея)?",60:r"Ін|Іоан(?:на)?|Йо(?:анна)?"}[book]
+    prefix={0:r"Бут(?:тя)?",61:r"Мф|Мт|Матф(?:ея)?",60:r"Ін|Іоан(?:на)?|Йо(?:анна)?",86:r"Євр(?:еїв)?"}[book]
     pat=r"(?<!\w)(?:"+prefix+r")\.?\s*(\d{1,3})\s*[:,]\s*(\d{1,3})(?:\s*[-–—]\s*(\d{1,3})(?:\s*[:,]\s*(\d{1,3}))?)?"
     # An explicit reference in the contents/title is stronger than a quotation in the body.
     m=re.search(pat,detail,re.I)
+    if not m:
+        for first in paragraphs[:2]:
+            # A lemma at the start of a homily is an editorial anchor; ordinary
+            # citations in the body are related material, never direct commentary.
+            if len(first)>900 or first.startswith(("Зміст:", "1. ", "2. ")): continue
+            hit=re.search(pat,first,re.I)
+            if hit and (hit.start()<12 or (first.startswith(("«","“",'"')) and hit.start()<850)):
+                m=hit;break
     if m:
         c,v=int(m[1]),int(m[2])
         end=int(m[3] or v); end_ch=end if m[4] else c
@@ -147,6 +155,12 @@ def main():
         for e in baseline["entries"]:
             assert hashlib.sha256("\n".join(e["paragraphs"]).encode()).hexdigest()==e["sha256"]
             e["url"]=canonical(e["url"]); assert e["url"]
+            series=e.get("seriesBook")
+            if e.get("volume")=="Том XII, книга 1" and re.fullmatch(r"besida-(?:[1-9]|[12][0-9]|3[0-4])",e["url"].rsplit("/",1)[-1]):
+                series=86;e["seriesBook"]=86
+            if series in (0,27,60,61,86):
+                for key in ("book","from","to","verses","chapters","direct"):e.pop(key,None)
+                e.update(primary(series,e["title"],e["title"],catalog,e["paragraphs"]))
             entries.append(e);seen.add(e["url"]);hashes.add(e["sha256"])
         print("Preserved baseline",len(entries),"works",flush=True)
     elif args.retry_missing_only: raise ValueError("A baseline is required")
@@ -179,8 +193,11 @@ def main():
                    "volume":volume,"source":"Наша Парафія" if para else "Благовіст","url":url,
                    "edition":"Повне зібрання творінь, видання УПЦ КП; переклад прот. Михайла Марусяка, редакція Патріарха Філарета" if para else "Українська електронна публікація; перекладач не встановлений",
                    "license":PERMISSION,"language":"Українська","paragraphs":paragraphs,"sha256":digest}
-                e.update(primary(book,title,detail,catalog,paragraphs))
-                if book is not None:e["seriesBook"]=book
+                series=book
+                if volume=="Том XII, книга 1" and re.fullmatch(r"besida-(?:[1-9]|[12][0-9]|3[0-4])",url.rsplit("/",1)[-1]):
+                    series=86
+                e.update(primary(series,title,detail,catalog,paragraphs))
+                if series is not None:e["seriesBook"]=series
                 entries.append(e);status["imported"]+=1
         print(volume,status["imported"],"new;",status.get("retained",0),"retained /",status["discovered"],flush=True)
     args.report.write_text(json.dumps({"sources":report,"works":len(entries),"baseline":str(args.baseline.name) if args.baseline else None},ensure_ascii=False,indent=2),encoding="utf-8")
