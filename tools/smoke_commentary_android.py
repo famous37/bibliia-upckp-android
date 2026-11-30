@@ -62,8 +62,12 @@ def main():
     tap("Книги")
     tap("Додатки")
     tap("Покажчик старозавітних читань")
-    find("Преподобного Симеона")
+    find("Покажчик старозавітних читань")
     screenshot("08-lectionary-text")
+    tap("До додатків")
+    tap("Біблійний календар")
+    find("Біблійний календар")
+    screenshot("09-bible-calendar")
     print("Offline verse filtering, work navigation, back stack, appearance and textual lectionary passed",flush=True)
 
 if __name__=="__main__":main()

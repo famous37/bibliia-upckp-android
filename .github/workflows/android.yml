@@ -37,9 +37,10 @@ jobs:
           python3 tools/test_audit_clean_corpus.py
           python3 tools/test_import_theophylact.py
           python3 tools/import_theophylact.py --data app/src/main/assets/reader/data --report theophylact-audit.json
-          python3 tools/mark_scripture_quotes.py
-          sed -i "s/versionCode 8/versionCode 12/; s/3.0.0-rc.5/3.0.0-rc.9/" app/build.gradle
-          grep -F "versionName '3.0.0-rc.9'" app/build.gradle
+          python3 tools/test_import_church_appendices.py
+          python3 tools/import_church_appendices.py --data app/src/main/assets/reader/data --report appendices-audit.json
+          sed -i "s/versionCode 8/versionCode 13/; s/3.0.0-rc.5/3.0.0-rc.10/" app/build.gradle
+          grep -F "versionName '3.0.0-rc.10'" app/build.gradle
       - name: Install Android 17 SDK
         run: |
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'platforms;android-37.0' 'build-tools;36.0.0' 'platform-tools' 'emulator' 'system-images;android-37.0;google_apis;x86_64'
@@ -49,24 +50,26 @@ jobs:
         if: ${{ (github.head_ref || github.ref_name) == 'feature/chrysostom-commentaries' }}
         run: |
           mkdir -p dist
-          cp app/build/outputs/apk/debug/app-debug.apk dist/Bibliia-UPCKP-3.0.0-rc.9.apk
+          cp app/build/outputs/apk/debug/app-debug.apk dist/Bibliia-UPCKP-3.0.0-rc.10.apk
           python3 - <<'PY'
           import zipfile,json
           from pathlib import Path
-          with zipfile.ZipFile('dist/Bibliia-UPCKP-3.0.0-rc.9.apk') as z, zipfile.ZipFile('previous/dist/Bibliia-UPCKP-3.0.0-rc.5.apk') as old:
+          with zipfile.ZipFile('dist/Bibliia-UPCKP-3.0.0-rc.10.apk') as z, zipfile.ZipFile('previous/dist/Bibliia-UPCKP-3.0.0-rc.5.apk') as old:
               assert z.testzip() is None
-              assert z.read('assets/reader/data/lectionary.json')==Path('app/src/main/assets/reader/data/lectionary.json').read_bytes()
+              name='assets/reader/data/church-appendices.json'
+              assert z.read(name)==Path('app/src/main/assets/reader/data/church-appendices.json').read_bytes()
+              assert {d['id'] for d in json.loads(z.read(name))['documents']}=={'paremii','apostol','harmony','psalms','calendar'}
               name='assets/reader/data/offline-commentaries.json'
               assert z.read(name)==Path('app/src/main/assets/reader/data/offline-commentaries.json').read_bytes()
               p=json.loads(z.read(name))
               assert p['policy']=='published-ukrainian-exegesis-only'
               assert len(p['entries'])==299
-              assert any(e.get('quoteSpans') for e in p['entries'])
+              assert not any(e.get('quoteSpans') for e in p['entries'])
               name='assets/reader/data/theophylact-commentaries.json'
               assert z.read(name)==Path('app/src/main/assets/reader/data/theophylact-commentaries.json').read_bytes()
               t=json.loads(z.read(name))
               assert t['authorId']=='theophylact'
-              assert any(e.get('quoteSpans') for e in t['entries'])
+              assert not any(e.get('quoteSpans') for e in t['entries'])
               assert len({e['seriesBook'] for e in t['entries']})==26
               assert sum(bool(e.get('chapterReference')) for e in t['entries'])==238
               assert all(e['language']=='Українська' and e['authorId']=='theophylact' and e.get('translation')!='machine' for e in t['entries'])
@@ -113,15 +116,16 @@ jobs:
           if [ "${GITHUB_HEAD_REF:-$GITHUB_REF_NAME}" = "feature/chrysostom-commentaries" ]; then
             python3 tools/smoke_commentary_android.py
           fi
-      - name: Upload RC9 Ukrainian exegesis APK
+      - name: Upload RC10 Ukrainian exegesis APK
         if: ${{ (github.head_ref || github.ref_name) == 'feature/chrysostom-commentaries' }}
         uses: actions/upload-artifact@v4
         with:
-          name: bibliia-rc9-reading-text-index
+          name: bibliia-rc10-complete-appendices
           path: |
             dist/
             corpus-audit.json
             theophylact-audit.json
+            appendices-audit.json
             screenshots/
           if-no-files-found: error
       - name: Upload source import diagnostics

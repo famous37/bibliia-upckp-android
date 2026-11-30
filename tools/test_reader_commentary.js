@@ -64,5 +64,7 @@ const styles=fs.readFileSync('app/src/main/assets/reader/style.css','utf8');asse
 console.log('All four themes, native system changes, and AMOLED surfaces passed');
 
 vm.runInContext(source.slice(source.indexOf('function esc('),source.indexOf('function fold(')),ctx);
-assert.equal(vm.runInContext('quoteParagraph("А «слова» Б",[[2,9]])',ctx),'<p>А <span class="scripture-quote">«слова»</span> Б</p>');
-assert.equal(vm.runInContext('quoteParagraph("<x>",[])',ctx),'<p>&lt;x&gt;</p>');
+assert.equal(vm.runInContext('workBody({paragraphs:["<слово>"],quoteSpans:{"0":[[0,7]]}})',ctx),'<article class="commentary-text"><p>&lt;слово&gt;</p></article>');
+assert(!source.includes('scripture-quote'));
+assert(!source.includes('quoteParagraph'));
+console.log('Commentary text preserved without automatic quote styling');

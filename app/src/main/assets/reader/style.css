@@ -171,8 +171,6 @@ blockquote{font-family:var(--face);font-size:var(--size);line-height:var(--leadi
 .verse,.para{padding-block:8px;gap:12px}.num{font-size:.78rem;opacity:1}
 .words,.commentary-text p,.lectionary p{font-size:var(--size);line-height:var(--leading);font-family:var(--face)}
 .commentary-text p{margin-bottom:1.08em}
-.scripture-quote{font-family:var(--quote);font-style:italic;font-weight:500;color:var(--green);text-decoration-color:var(--gold)}
-.commentary-text p:has(> .scripture-quote:only-child){border-inline-start:2px solid var(--gold);padding-inline-start:12px}
 .lectionary-note{padding:12px 0;line-height:1.55}
 .lectionary-switch{display:grid;grid-template-columns:48px minmax(0,1fr) 48px;align-items:center;gap:8px;margin:8px 0 18px}
 .lectionary-switch select{min-height:48px;min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:6px 12px}
@@ -183,3 +181,25 @@ blockquote{font-family:var(--face);font-size:var(--size);line-height:var(--leadi
 .lectionary p{margin:5px 0;overflow-wrap:anywhere}
 @media(max-width:355px){.nav-item{font-size:.64rem}.nav-symbol .ico{width:22px;height:22px}.verse,.para{gap:7px}}
 @media(max-height:500px) and (orientation:landscape){.top-inner{min-height:44px}.nav-item{min-height:48px}}
+
+/* RC10: a single typography hierarchy, generous reading scale and a coherent icon set. */
+:root{font-size:18px;--ui:Roboto,"Noto Sans",system-ui,sans-serif;--face:"Noto Serif",Georgia,serif;--size:24px;--leading:1.62;--reading-width:65ch}
+.ico{width:26px;height:26px;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.nav-symbol .ico{width:26px;height:26px}.row .end,.btn .ico,.hero-button .ico{width:22px;height:22px}
+#logo .ico{width:32px;height:32px}.type .ico{width:27px;height:27px}
+.nav-item{min-height:70px;font-size:clamp(11px,2.8vw,14px);font-weight:650;gap:4px}.nav-symbol{height:34px}
+.brand{font-size:26px}.top-inner{min-height:64px}
+.row-title,.action,.btn{font-size:1rem;font-weight:600}.row{min-height:66px;padding-block:15px}
+.row .sub,.sub,.msg,.ref,.label,.count{font-size:.88rem;line-height:1.5}
+h1{font-size:clamp(30px,6.2vw,40px)}.sheet-head h2{font-size:1.2rem}
+.seg button,.chip{font-size:.94rem;min-height:48px}.field input{font-size:1rem}
+.words,.commentary-text p,.sample,blockquote,.note,.lectionary p{font-family:var(--face);font-size:var(--size);font-weight:400;line-height:var(--leading);color:var(--ink)}
+.num{font-size:.82rem;font-weight:650}.source-name{font:1rem/1.55 var(--ui);padding:16px 0;border-bottom:1px solid var(--line)}
+.appendix-document h2{font:650 1.2rem/1.4 var(--ui);margin:22px 0 12px}
+.appendix-document p{margin:12px 0;white-space:pre-wrap}
+.appendix-table{overflow:auto;max-width:100%;margin:14px 0;overscroll-behavior-inline:contain}
+.appendix-table table{border-collapse:collapse;min-width:100%;font-family:var(--face);font-size:calc(var(--size) * .83);line-height:1.45;color:var(--ink)}
+.appendix-table th,.appendix-table td{border:1px solid var(--line);padding:10px 12px;vertical-align:top;min-width:76px;white-space:pre-wrap}
+.appendix-table th{background:var(--tint);font-weight:650}
+@media(max-width:355px){.nav-item{font-size:11px}.nav-symbol .ico{width:23px;height:23px}.row{gap:8px}.row-title{font-size:.95rem}.brand{font-size:23px}}
+@media(max-height:500px) and (orientation:landscape){.top-inner{min-height:46px}.nav-item{min-height:48px}}
