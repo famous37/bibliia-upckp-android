@@ -26,5 +26,7 @@ class ImportTests(unittest.TestCase):
     def test_chapter_ordinals(self):
         self.assertEqual(chapter("Глава двадцять п’ята"),25)
         self.assertEqual(chapter("Глава 12"),12)
-        self.assertIsNone(chapter("Глава первая"))
+        self.assertEqual(chapter("Глава первая"),1)
+        self.assertEqual(chapter("Глава пер ша"),1)
+        self.assertEqual(chapter("Глава двадц я ть четверта"),24)
 if __name__=="__main__":unittest.main()
