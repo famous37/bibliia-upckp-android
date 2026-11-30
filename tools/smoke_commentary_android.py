@@ -1,6 +1,7 @@
 """Test the actual bundled commentary corpus while the Android emulator is offline."""
 from pathlib import Path
 import json
+import re
 import subprocess
 import time
 from smoke_android import adb,find,tap,launch,PACKAGE
@@ -65,8 +66,14 @@ def main():
     find("Покажчик старозавітних читань")
     screenshot("08-lectionary-text")
     tap("До додатків")
+    # The larger reading UI places the last appendix below the initial viewport.
+    # Scroll using the actual viewport dimensions before locating the last row.
+    size=adb("shell","wm","size")
+    w,h=map(int,re.findall(r"(\d+)x(\d+)",size)[-1])
+    adb("shell","input","swipe",str(w//2),str(int(h*.77)),str(w//2),str(int(h*.30)),"450")
+    time.sleep(.5)
     tap("Біблійний календар")
-    find("Біблійний календар")
+    find("НИСАН")
     screenshot("09-bible-calendar")
     print("Offline verse filtering, work navigation, back stack, appearance and textual lectionary passed",flush=True)
 
