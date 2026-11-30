@@ -34,8 +34,8 @@ jobs:
         run: |
           python3 tools/prepare_ukrainian_exegesis.py --previous previous/dist/Bibliia-UPCKP-3.0.0-rc.5.apk --out app/src/main/assets/reader/data/offline-commentaries.json --report corpus-audit.json
           python3 tools/test_audit_clean_corpus.py
-          sed -i "s/versionCode 8/versionCode 9/; s/3.0.0-rc.5/3.0.0-rc.6/" app/build.gradle
-          grep -F "versionName '3.0.0-rc.6'" app/build.gradle
+          sed -i "s/versionCode 8/versionCode 10/; s/3.0.0-rc.5/3.0.0-rc.7/" app/build.gradle
+          grep -F "versionName '3.0.0-rc.7'" app/build.gradle
       - name: Install Android 17 SDK
         run: |
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'platforms;android-37.0' 'build-tools;36.0.0' 'platform-tools' 'emulator' 'system-images;android-37.0;google_apis;x86_64'
@@ -45,11 +45,11 @@ jobs:
         if: ${{ (github.head_ref || github.ref_name) == 'feature/chrysostom-commentaries' }}
         run: |
           mkdir -p dist
-          cp app/build/outputs/apk/debug/app-debug.apk dist/Bibliia-UPCKP-3.0.0-rc.6.apk
+          cp app/build/outputs/apk/debug/app-debug.apk dist/Bibliia-UPCKP-3.0.0-rc.7.apk
           python3 - <<'PY'
           import zipfile,json
           from pathlib import Path
-          with zipfile.ZipFile('dist/Bibliia-UPCKP-3.0.0-rc.6.apk') as z, zipfile.ZipFile('previous/dist/Bibliia-UPCKP-3.0.0-rc.5.apk') as old:
+          with zipfile.ZipFile('dist/Bibliia-UPCKP-3.0.0-rc.7.apk') as z, zipfile.ZipFile('previous/dist/Bibliia-UPCKP-3.0.0-rc.5.apk') as old:
               assert z.testzip() is None
               name='assets/reader/data/offline-commentaries.json'
               assert z.read(name)==Path('app/src/main/assets/reader/data/offline-commentaries.json').read_bytes()
@@ -99,11 +99,11 @@ jobs:
           if [ "${GITHUB_HEAD_REF:-$GITHUB_REF_NAME}" = "feature/chrysostom-commentaries" ]; then
             python3 tools/smoke_commentary_android.py
           fi
-      - name: Upload RC6 Ukrainian exegesis APK
+      - name: Upload RC7 Ukrainian exegesis APK
         if: ${{ (github.head_ref || github.ref_name) == 'feature/chrysostom-commentaries' }}
         uses: actions/upload-artifact@v4
         with:
-          name: bibliia-rc6-ukrainian-exegesis
+          name: bibliia-rc7-theophylact
           path: |
             dist/
             corpus-audit.json
