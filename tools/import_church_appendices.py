@@ -12,7 +12,7 @@ DOCS=[
  ("paremii","pokazhchyk-starozavitnykh-chytan-tserkovnykh-paremij/",["ВЕРЕСЕНЬ","ЛИПЕНЬ","СЕРПЕНЬ","ПАРЕМІЇ ЗАГАЛЬНІ","ПАРЕМІЇ НА РІЗНІ ВИПАДКИ","На благословення дзвона"],250),
  ("apostol","pokazhchyk-ievanhelskykh-i-apostolskykh-chytan-tserkovnykh/",["АПОСТОЛИ ТА ЄВАНГЕЛІЯ НА РІЗНІ ВИПАДКИ","На погребіння немовлят","Подорожування в світ"],200),
  ("harmony","poslidovnist-ievanhelskykh-podij-za-chotyrma-ievanhelistamy/",["Пролог","Вознесіння Господа"],100),
- ("psalms","pro-numeratsiiu-psalmiv-i-nazvy-knyh/",["Нумерація деяких псалмів","Книги Царств","Ездри"],10),
+ ("psalms","pro-numeratsiiu-psalmiv-i-nazvy-knyh/",["Нумерація деяких псалмів","Книги Царств","Ездри","151","4 Царств","Четвертою книгою Ездри"],5),
  ("calendar","biblijnyj-kalendar/",["НИСАН","АДАР","Йосифа Флавія"],12),
 ]
 MONTHS="ВЕРЕСЕНЬ ЖОВТЕНЬ ЛИСТОПАД ГРУДЕНЬ СІЧЕНЬ ЛЮТИЙ БЕРЕЗЕНЬ КВІТЕНЬ ТРАВЕНЬ ЧЕРВЕНЬ ЛИПЕНЬ СЕРПЕНЬ".split()
@@ -103,6 +103,8 @@ def parse(raw,id,markers,minimum):
     rows=sum(len(b["rows"]) for b in tables)
     assert len(bs)+rows>=minimum,(id,len(bs),rows)
     if id=="paremii":assert all(key(m) in key(text) for m in MONTHS)
+    if id=="psalms":
+        assert len(text)>=1000 and sum(plain(b["runs"]).count("\n") for b in bs if b["kind"]!="table")>=20,(id,"missing comparison lines")
     if id=="calendar":assert rows>=12
     if id=="harmony":
         numbers={norm(plain(row[0]["runs"])) for b in tables for row in b["rows"] if row}
