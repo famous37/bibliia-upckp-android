@@ -5,14 +5,14 @@ const page = $('page'), main = $('main'), nav = $('nav'), overlay = $('overlay')
 const sections = {old:'Старий Завіт',new:'Новий Завіт',app:'Додатки'};
 const tabs = {reader:'Читання',books:'Книги',search:'Пошук',saved:'Закладки',fathers:'Отці'};
 const icons = {
-  "cross": "<path d=\"M12 2.5v19M8.5 6h7M5.5 10h13M8.5 15.5l7 3\"/>",
+  "cross": "<path d=\"M11.05 2H12.95V4.4H15.3V6.3H12.95V8.4H18.6V10.3H12.95V15.3L14.9 16.42V18.32L12.95 17.2V22H11.05V16.1L9.1 14.98V13.08L11.05 14.2V10.3H5.4V8.4H11.05V6.3H8.7V4.4H11.05Z\" fill=\"currentColor\" stroke=\"none\"/>",
   "exit": "<path d=\"M3.5 9H9V3.5M20.5 9H15V3.5M20.5 15H15v5.5M3.5 15H9v5.5\"/>",
-  "fullscreen": "<path d=\"M3.5 9V3.5H9M15 3.5h5.5V9M20.5 15v5.5H15M9 20.5H3.5V15M8 10h8M8 14h8\"/>",
+  "fullscreen": "<path d=\"M3.5 9V3.5H9M15 3.5h5.5V9M20.5 15v5.5H15M9 20.5H3.5V15\"/>",
   "fathers": "<path d=\"M2 12C7.5 5.8 13.7 5.5 21.5 17.2M2 12C7.5 18.2 13.7 18.5 21.5 6.8\"/>",
-  "reader": "<path d=\"M12 5.4C9.1 3.6 5.6 3.1 2.6 4.2v15c3.2-1 6.6-.6 9.4 1.4 2.8-2 6.2-2.4 9.4-1.4v-15c-3-1.1-6.5-.6-9.4 1.2Zm0 0v15.2M5.5 8.3c1.4-.1 2.6.1 3.8.7M5.5 12c1.4-.1 2.6.1 3.8.7M5.5 15.7c1.4-.1 2.6.1 3.8.7M14.7 9c1.2-.6 2.4-.8 3.8-.7M14.7 12.7c1.2-.6 2.4-.8 3.8-.7M14.7 16.4c1.2-.6 2.4-.8 3.8-.7\"/>",
-  "books": "<rect x=\"3\" y=\"4.5\" width=\"4.4\" height=\"15\" rx=\"1\"/><rect x=\"9.1\" y=\"3.3\" width=\"4.4\" height=\"16.2\" rx=\"1\"/><path d=\"m15.4 5.5 3.9-.9 3 13.8-3.9.9zM3 8h4.4m-4.4 8h4.4M9.1 7h4.4m-4.4 9h4.4m2.7-7.4 3.9-.9m-2.2 8.4 3.9-.9\"/>",
+  "reader": "<path d=\"M12 5.5C9.2 3.8 6.1 3.5 3 4.5v14.8c3.1-1 6.2-.6 9 1.2 2.8-1.8 5.9-2.2 9-1.2V4.5c-3.1-1-6.2-.7-9 1Zm0 0v15M6 8.5l3 .7M6 12l3 .7M6 15.5l3 .7M15 9.2l3-.7M15 12.7l3-.7M15 16.2l3-.7\"/>",
+  "books": "<rect x=\"3\" y=\"4\" width=\"5\" height=\"16\" rx=\"1.2\"/><rect x=\"9.5\" y=\"4\" width=\"4.5\" height=\"16\" rx=\"1.2\"/><path d=\"m16 5 4-1 3 15-4 1zM3 8h5M3 16h5M9.5 8H14M9.5 16H14\"/>",
   "search": "<circle cx=\"10.6\" cy=\"10.6\" r=\"6.8\"/><path d=\"m15.5 15.5 5.2 5.2\"/>",
-  "saved": "<path d=\"M7 3.5h10A1.5 1.5 0 0 1 18.5 5v15l-6.5-4.5L5.5 20V5A1.5 1.5 0 0 1 7 3.5ZM9 7.7h6\"/>",
+  "saved": "<path d=\"M7 3.5h10a1.5 1.5 0 0 1 1.5 1.5v15L12 15.5 5.5 20V5A1.5 1.5 0 0 1 7 3.5Z\"/>",
   "info": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M11 11h1v5.5m-1.5 0h3\"/><circle cx=\"12\" cy=\"7.5\" r=\".8\" fill=\"currentColor\" stroke=\"none\"/>",
   "next": "<path d=\"m9 5.5 6.5 6.5L9 18.5\"/>",
   "prev": "<path d=\"M15 5.5 8.5 12l6.5 6.5\"/>",
@@ -21,8 +21,8 @@ const icons = {
   "copy": "<rect x=\"8.5\" y=\"7.5\" width=\"11.5\" height=\"13\" rx=\"2\"/><path d=\"M15.5 7.5V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9.5a2 2 0 0 0 2 2h2.5\"/>",
   "share": "<path d=\"m7.6 10.9 8.4-4.6m-8.4 6.8 8.4 4.6\"/><circle cx=\"5.3\" cy=\"12\" r=\"2.6\"/><circle cx=\"18.3\" cy=\"5\" r=\"2.6\"/><circle cx=\"18.3\" cy=\"19\" r=\"2.6\"/>",
   "scan": "<path d=\"M6.5 3.5h7l5.5 5.5v9.5a2 2 0 0 1-2 2h-10a2 2 0 0 1-2-2V5.5a2 2 0 0 1 2-2ZM13.5 3.5V9H19M8.5 13h7M8.5 16.5h7\"/>",
-  "logo": "<path d=\"M7 3H19a1.5 1.5 0 0 1 1.5 1.5V18H7a2 2 0 0 0 0 4h13.5M7 3a3.5 3.5 0 0 0-3.5 3.5V20M7 3v15M8 20h11\"/><path d=\"M13.8 5.8v9.5M12 7.5h3.6M10.8 10h6M12 12.9l3.6 1.7\"/>",
-  "appearance": "<path d=\"M2.7 18.5 8.2 5l5.5 13.5M4.6 14h7.2M16 12h2.2a3 3 0 0 1 3 3v3.5h-3.5a2 2 0 1 1 0-4h3.5\"/>"
+  "logo": "<path d=\"M11.05 2H12.95V4.4H15.3V6.3H12.95V8.4H18.6V10.3H12.95V15.3L14.9 16.42V18.32L12.95 17.2V22H11.05V16.1L9.1 14.98V13.08L11.05 14.2V10.3H5.4V8.4H11.05V6.3H8.7V4.4H11.05Z\" fill=\"currentColor\" stroke=\"none\"/>",
+  "appearance": "<path d=\"M3 18 8 5l5 13M4.7 13.7h6.6M16 11.5h2.5a2.5 2.5 0 0 1 2.5 2.5v4h-3.5a2 2 0 1 1 0-4H21\"/>"
 };
 const APPENDICES=[["paremii","Покажчик старозавітних читань","Паремії · повний церковний покажчик"],["apostol","Покажчик євангельських і апостольських читань","Богослужбові читання"],["harmony","Послідовність євангельських подій за чотирма євангелістами","Зіставлення Євангелій"],["psalms","Про нумерацію псалмів і назви книг","Порівняльна нумерація"],["calendar","Біблійний календар","Місяці та свята"]];
 const artwork='<svg class="hero-art" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width=".85" stroke-linecap="round" stroke-linejoin="round">'+icons.logo+'</svg>';
@@ -30,7 +30,7 @@ const additionalIcons={
   refresh:'<path d="M20 8a8 8 0 1 0 .1 7M20 3v5h-5"/>',
   bell:'<path d="M18 8a6 6 0 0 0-12 0c0 6-2 7-2 9h16c0-2-2-3-2-9M9.5 20a2.5 2.5 0 0 0 5 0"/>'
 };
-function icon(id,extra=''){return '<svg class="ico '+extra+'" aria-hidden="true" viewBox="0 0 24 24">'+(icons[id]||additionalIcons[id]||'')+'</svg>';}
+function icon(id,extra=''){return '<svg class="ico '+extra+'" aria-hidden="true" focusable="false" viewBox="0 0 24 24">'+(icons[id]||additionalIcons[id]||'')+'</svg>';}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function fold(s){return String(s).toLowerCase().normalize('NFC').replace(/i/g,'і').replace(/h/g,'н').replace(/['’ʼ‘]/g,'').replace(/\u00ad/g,'').replace(/\s+/g,' ').trim();}
 function get(key,fallback){try{const v=JSON.parse(localStorage.getItem('bibliia.'+key));return v===null?fallback:v;}catch(_){return fallback;}}
@@ -567,10 +567,10 @@ function settings(){
     '<p class="sample">На початку створив Бог небо і землю.</p>');
 }
 function about(){
-  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.0.1-beta.4';
+  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.0.1-beta.5';
   const automatic=bridge?.automaticUpdates?.()??false;
   const updateInfo='<p class="label">Оновлення</p><p class="sub" id="update-status" aria-live="polite">'+esc(bridge?.updateStatus?.()||'Перевірка доступна в Android-застосунку')+'</p>'+(bridge?actButton('check-updates','Перевірити оновлення','action','refresh')+'<div class="step update-step"><span>Автоматична перевірка<small class="sub">Раз на добу</small></span><button class="update-toggle" data-action="toggle-updates" role="switch" aria-label="Автоматична перевірка оновлень" aria-checked="'+automatic+'"><span class="switch-track"></span><span class="switch-label">'+(automatic?'Увімкнено':'Вимкнено')+'</span></button></div>'+actButton('update-notifications','Сповіщення про оновлення','action','bell'):'');
-  sheetOpen('Про застосунок','<div class="about-brand"><img src="bibliia-brand.webp" alt="" width="68" height="68"><span><strong>Біблія</strong><span class="sub">'+esc(version)+'</span></span></div><p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="sub">Публічна бета-версія. Тлумачення доступні за наявності перевірених посилань.</p>'+actButton('sources','Джерела','action','books')+updateInfo);
+  sheetOpen('Про застосунок','<div class="about-brand"><span class="brand-tile" aria-hidden="true">'+icon('logo')+'</span><span><strong>Біблія</strong><span class="sub">'+esc(version)+'</span></span></div><p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="sub">Публічна бета-версія. Тлумачення доступні за наявності перевірених посилань.</p>'+actButton('sources','Джерела','action','books')+updateInfo);
 }
 window.refreshUpdateStatus=()=>{const node=$('update-status');if(node&&window.BibleAndroid)node.textContent=BibleAndroid.updateStatus();};
 function showSources(){

@@ -85,7 +85,9 @@ const iconCtx=vm.createContext({});
 vm.runInContext(source.slice(iconStart,iconEnd)+';globalThis.iconSet=icons',iconCtx);
 assert.equal(Object.keys(iconCtx.iconSet).length,18);
 assert.match(iconCtx.iconSet.fathers,/M2 12C/);
-assert.match(iconCtx.iconSet.cross,/M8.5 6h7M5.5 10h13M8.5 15.5l7 3/);
+assert.equal(iconCtx.iconSet.cross,iconCtx.iconSet.logo);
+assert.match(iconCtx.iconSet.cross,/M11\.05 2H12\.95/);
+assert.match(iconCtx.iconSet.cross,/fill="currentColor" stroke="none"/);
 assert(source.includes('const top=readingTop()'));
 assert(source.includes("case 'retry':openChapter("));
 console.log('Icon set, chapter bounds, exact excerpt fallback and reader recovery checks passed');
@@ -136,9 +138,9 @@ assert(source.includes("function syncAppendixScroll()"));
 console.log('All 1361 canonical chapter pairs, testament boundary, appendix isolation and reading position guards passed');
 
 assert.match(styles,/\.focus-reading \.hero,\.focus-reading \.chapter-commentary,\.focus-reading #exit-fullscreen\{display:none!important\}/);
-assert.match(iconCtx.iconSet.logo,/M13\.8 5\.8v9\.5/);
+assert.match(iconCtx.iconSet.logo,/M11\.05 2H12\.95/);
 assert(source.includes("icons.logo+'</svg>'"));
-console.log('Unified closed-book logo and immersive chrome suppression passed');
+console.log('Unified Orthodox cross logo and immersive chrome suppression passed');
 
 const tapStart=source.indexOf('function canExitByTap('),tapEnd=source.indexOf('function immersiveReadingAnchor(',tapStart);
 assert(tapStart>=0&&tapEnd>tapStart);
@@ -152,3 +154,8 @@ assert.equal(vm.runInContext('canExitByTap(null,0)',tapCtx),true);
 assert(!source.includes('Для виходу —'));
 assert(source.includes("e.preventDefault();e.stopImmediatePropagation();"));
 console.log('Single tap, drag cancellation, long press and accessibility exit checks passed');
+
+assert(source.includes('class="brand-tile"'));
+assert(!source.includes('src="bibliia-brand.webp"'));
+assert.match(styles,/\.about-brand \.brand-tile\{/);
+console.log('Launcher brand and internal cross identity verified');
