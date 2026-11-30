@@ -6,13 +6,13 @@ const sections = {old:'Старий Завіт',new:'Новий Завіт',app:
 const tabs = {reader:'Читання',books:'Книги',search:'Пошук',saved:'Закладки',fathers:'Отці'};
 const icons = {
   "cross": "<path d=\"M12 2.5v19M8.5 6h7M5.5 10h13M8.5 15.5l7 3\"/>",
-  "exit": "<path d=\"M9 3.5v5.5H3.5M15 3.5v5.5h5.5M20.5 15H15v5.5M3.5 15H9v5.5\"/>",
-  "fullscreen": "<path d=\"M3.5 9V3.5H9M15 3.5h5.5V9M20.5 15v5.5H15M9 20.5H3.5V15M8 10h8M8 14h8\"/>",
-  "fathers": "<path d=\"M2 12C7.3 5 14.2 5.1 21.8 17.2M2 12c5.3 7 12.2 6.9 19.8-5.2\"/>",
+  "exit": "<path d=\"M4 9h5V4M20 9h-5V4M20 15h-5v5M4 15h5v5\"/>",
+  "fullscreen": "<path d=\"M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5M8 10h8M8 14h8\"/>",
+  "fathers": "<path d=\"M2 12C7.7 5.6 14.3 5.7 21.5 17.1M2 12C7.7 18.4 14.3 18.3 21.5 6.9\"/>",
   "reader": "<path d=\"M12 5.5C9.2 3.6 5.9 3.3 2.8 4.1V19c3.2-.8 6.5-.4 9.2 1.5 2.7-1.9 6-2.3 9.2-1.5V4.1c-3.1-.8-6.4-.5-9.2 1.4Zm0 0v15M5.7 8.5c1.3-.1 2.4.1 3.6.6M5.7 12c1.3-.1 2.4.1 3.6.6M5.7 15.5c1.3-.1 2.4.1 3.6.6M14.7 9.1c1.2-.5 2.3-.7 3.6-.6M14.7 12.6c1.2-.5 2.3-.7 3.6-.6M14.7 16.1c1.2-.5 2.3-.7 3.6-.6\"/>",
   "books": "<rect x=\"3.1\" y=\"4.4\" width=\"4.5\" height=\"15.2\" rx=\".8\"/><rect x=\"9.2\" y=\"3.3\" width=\"4.5\" height=\"16.3\" rx=\".8\"/><path d=\"m15.3 5.5 4.2-1 3.1 14.1-4.2 1zM3.1 7.9h4.5m-4.5 8.4h4.5m1.6-9h4.5m-4.5 9h4.5m2.4-7.5 4.2-1m-2.4 8.5 4.2-1\"/>",
   "search": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.7\"/><path d=\"m15.3 15.3 5.3 5.3\"/>",
-  "saved": "<path d=\"M7 3.5h10a1 1 0 0 1 1 1V20l-6-4.1L6 20V4.5a1 1 0 0 1 1-1ZM9 7h6\"/>",
+  "saved": "<path d=\"M7 3.5h10a1.5 1.5 0 0 1 1.5 1.5v15l-6.5-4.5L5.5 20V5A1.5 1.5 0 0 1 7 3.5ZM9 7.5h6\"/>",
   "info": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M10.9 11h1.1v5.3m-1.6 0h3.2\"/><circle cx=\"12\" cy=\"7.6\" r=\".8\" fill=\"currentColor\" stroke=\"none\"/>",
   "next": "<path d=\"m9 6 6 6-6 6\"/>",
   "prev": "<path d=\"m15 6-6 6 6 6\"/>",
@@ -271,8 +271,13 @@ function getBook(id){
 let focusReading=false;
 window.readerInsets=(top,bottom)=>{
   const root=document.documentElement;
-  root.style.setProperty('--safe-top',Math.max(0,Number(top)||0)+'px');
-  root.style.setProperty('--safe-bottom',Math.max(0,Number(bottom)||0)+'px');
+  const t=Math.max(0,Number(top)||0)+'px',b=Math.max(0,Number(bottom)||0)+'px';
+  if(root.style.getPropertyValue('--safe-top')===t&&root.style.getPropertyValue('--safe-bottom')===b)return;
+  const edge=readingTop(),row=current&&view==='reader'&&!freezing&&main.scrollTop>2?Array.from(page.querySelectorAll('[data-row]')).find(e=>e.offsetHeight&&e.getBoundingClientRect().bottom>edge+1):null;
+  const offset=row?row.getBoundingClientRect().top-edge:0;
+  root.style.setProperty('--safe-top',t);
+  root.style.setProperty('--safe-bottom',b);
+  if(row&&row.isConnected)main.scrollTop+=row.getBoundingClientRect().top-readingTop()-offset;
 };
 function readingTop(){
   if(focusReading)return $('exit-fullscreen').getBoundingClientRect().bottom;
@@ -283,23 +288,25 @@ function setFocusReading(enabled){
   const previousTop=readingTop(), row=main.scrollTop>2?Array.from(page.querySelectorAll('[data-row]')).find(e=>e.offsetHeight&&e.getBoundingClientRect().bottom>previousTop+1):null;
   const offset=row?row.getBoundingClientRect().top-previousTop:0;
   focusReading=!!enabled;
+  const enter=$('fullscreen'),exit=$('exit-fullscreen');
+  // Move keyboard/accessibility focus before removing the currently focused control.
+  if(focusReading){exit.hidden=false;exit.focus({preventScroll:true});}
   document.body.classList.toggle('focus-reading',focusReading);
-  $('fullscreen').setAttribute('aria-pressed',String(focusReading));
-  $('fullscreen').innerHTML=icon(focusReading?'exit':'fullscreen');
-  $('exit-fullscreen').hidden=!focusReading;
+  enter.setAttribute('aria-pressed',String(focusReading));
+  if(!focusReading){enter.focus({preventScroll:true});exit.hidden=true;}
   const bridge=window.BibleAndroid;
   if(bridge&&typeof bridge.immersive==='function')bridge.immersive(focusReading);
   if(row)main.scrollTop+=row.getBoundingClientRect().top-readingTop()-offset;
-  (focusReading?$('exit-fullscreen'):$('fullscreen')).focus({preventScroll:true});
-  animateReading(focusReading?$('exit-fullscreen'):document.querySelector('.top'),'chrome');
+  // Keep the exit control stationary and immediately operable during native inset changes.
   savePlace();
 }
 function animateReading(element,kind='page'){
-  if(!element?.animate||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  if(!element?.animate)return;
   for(const a of element.getAnimations())a.cancel();
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   const sheetMotion=kind==='sheet',chrome=kind==='chrome';
-  const distance=sheetMotion?16:chrome?3:5;
-  element.animate([{opacity:sheetMotion?.72:.90,transform:'translateY('+distance+'px)'},{opacity:1,transform:'translateY(0)'}],{duration:sheetMotion?250:chrome?170:200,easing:'cubic-bezier(.22,1,.36,1)'});
+  const distance=sheetMotion?12:chrome?0:4;
+  element.animate([{opacity:sheetMotion?.88:.96,transform:'translateY('+distance+'px)'},{opacity:1,transform:'translateY(0)'}],{duration:sheetMotion?220:chrome?140:160,easing:'cubic-bezier(.2,.75,.25,1)',fill:'none'});
 }
 function markNav(){
   if(!nav.children.length)nav.innerHTML=Object.keys(tabs).map(k=>'<button class="nav-item" data-tab="'+k+'" aria-label="'+esc(tabs[k])+'" title="'+esc(tabs[k])+'" '+(view===k||view==='scans'&&k==='books'?'aria-current="page"':'')+'><span class="nav-symbol">'+icon(k)+'</span></button>').join('');
