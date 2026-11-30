@@ -59,6 +59,11 @@ def main():
     screenshot("07-light")
     tap("Системна")
     tap("Закрити")
-    print("Offline verse filtering, work navigation, back stack and appearance passed",flush=True)
+    tap("Книги")
+    tap("Додатки")
+    tap("Покажчик старозавітних читань")
+    find("Преподобного Симеона")
+    screenshot("08-lectionary-text")
+    print("Offline verse filtering, work navigation, back stack, appearance and textual lectionary passed",flush=True)
 
 if __name__=="__main__":main()

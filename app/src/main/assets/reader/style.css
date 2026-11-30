@@ -156,3 +156,30 @@ blockquote{font-family:var(--face);font-size:var(--size);line-height:var(--leadi
 .verse,.para{gap:12px}.num{min-width:30px;width:30px;font-size:.79rem;text-align:end}
 @media(max-width:355px){.nav-item{font-size:.66rem}.nav-symbol .ico{width:22px;height:22px}.verse,.para{gap:7px}.num{min-width:25px;width:25px}}
 @media(max-height:500px) and (orientation:landscape){.nav-item{min-height:48px}.nav-symbol{height:30px}}
+
+/* RC9 — coherent reading rhythm, icon geometry, and text-only appendix. */
+:root{--ui:Roboto,"Noto Sans",system-ui,sans-serif;--quote:"Noto Serif",Georgia,serif;--reading-width:66ch}
+.ico{stroke-width:2.25;stroke-linecap:round;stroke-linejoin:round;width:24px;height:24px;vector-effect:non-scaling-stroke}
+#logo .ico{width:30px;height:30px}.nav-symbol .ico{width:24px;height:24px}
+.nav-symbol{height:34px;width:52px;max-width:95%;border-radius:12px}
+.nav-item{gap:5px;font-size:clamp(.65rem,2.7vw,.79rem);letter-spacing:0;min-height:64px}
+.nav-item[aria-current="page"] .nav-symbol{outline:none;background:var(--tint)}
+.nav-item[aria-current="page"]{font-weight:750}
+.top-inner{min-height:62px}.brand{font-size:23px;letter-spacing:-.02em}
+.hero{border-radius:16px}.hero h1{letter-spacing:-.02em}
+.passage,.commentary-text,.lectionary{max-width:var(--reading-width);margin-inline:auto}
+.verse,.para{padding-block:8px;gap:12px}.num{font-size:.78rem;opacity:1}
+.words,.commentary-text p,.lectionary p{font-size:var(--size);line-height:var(--leading);font-family:var(--face)}
+.commentary-text p{margin-bottom:1.08em}
+.scripture-quote{font-family:var(--quote);font-style:italic;font-weight:500;color:var(--green);text-decoration-color:var(--gold)}
+.commentary-text p:has(> .scripture-quote:only-child){border-inline-start:2px solid var(--gold);padding-inline-start:12px}
+.lectionary-note{padding:12px 0;line-height:1.55}
+.lectionary-switch{display:grid;grid-template-columns:48px minmax(0,1fr) 48px;align-items:center;gap:8px;margin:8px 0 18px}
+.lectionary-switch select{min-height:48px;min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:6px 12px}
+.lectionary h2{font-size:1.35rem;padding-block:10px;border-bottom:1px solid var(--line)}
+.lectionary section{padding:19px 0;border-bottom:1px solid var(--line)}
+.lectionary h3{font:650 1.08rem/1.45 var(--ui);margin-bottom:9px}
+.lectionary h4{font:600 .94rem/1.4 var(--ui);color:var(--green);margin:12px 0 5px}
+.lectionary p{margin:5px 0;overflow-wrap:anywhere}
+@media(max-width:355px){.nav-item{font-size:.64rem}.nav-symbol .ico{width:22px;height:22px}.verse,.para{gap:7px}}
+@media(max-height:500px) and (orientation:landscape){.top-inner{min-height:44px}.nav-item{min-height:48px}}
