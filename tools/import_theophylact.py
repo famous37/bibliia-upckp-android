@@ -24,14 +24,14 @@ def chapter(t):
     k=m[1].lower().replace("'","’").replace("ʼ","’")
     return int(k) if k.isdecimal() else NUM.get(k)
 def russian_boundary(t):
-    return bool(re.match(r"^(?:Предисловие|Введение|Глава\s+первая|Русский текст|Русская версия)(?:\s|$)",t,re.I))
+    return bool(re.match(r"^(?:Предисловие|Введение|Содержание послания|Описание послания|Глава\s+первая|Русский текст|Русская версия)(?:\s|$)",t,re.I))
 def fetch(url):
     with urlopen(Request(url,headers={"User-Agent":"Bibliia-UPCKP/3.0 (authorized Ukrainian edition import)"}),timeout=60) as f:
         if urlsplit(f.geturl()).hostname not in ("blagovist.info","www.blagovist.info"):raise ValueError("Unexpected redirect")
         raw=f.read(16*1024*1024+1)
     if len(raw)>16*1024*1024:raise ValueError("Oversize")
     return raw
-def blocks(raw,count):
+def blocks(raw,count,book):
     soup=BeautifulSoup(raw,"html.parser")
     for n in soup.select("script,style,nav,footer,aside,form,button,.comments-area,.comment-respond,.entry-meta,.breadcrumb,.breadcrumbs,.sharedaddy,.social-share"):
         if n.parent:n.decompose()
@@ -41,8 +41,12 @@ def blocks(raw,count):
     # Find the smallest ancestor containing the entire Ukrainian chapter sequence.
     # A separate language panel is preferred; if not available, stop explicitly
     # before the Russian heading, never append the second translation.
-    for first in soup.find_all(["h1","h2","h3","h4","h5","h6"]):
-        if chapter(norm(first.get_text(" ",strip=True)))!=1:continue
+    heads=[n for n in soup.find_all(["h1","h2","h3","h4","h5","h6"]) if chapter(norm(n.get_text(" ",strip=True)))==1]
+    # 3 John and Jude have no numbered heading in this edition. Their initial
+    # explicit 1:1 lemma is the independently identifiable chapter boundary.
+    if count==1 and not heads:
+        heads=[n for n in leaves(soup) if (m:=lemma(norm(n.get_text(" ",strip=True)),book,1,set(range(1,100)))) and m[0]==1]
+    for first in heads:
         for root in first.parents:
             if root.name in ("html","[document]"):break
             out=[];seq=[];started=False;valid=True
@@ -53,7 +57,7 @@ def blocks(raw,count):
                 if heading and russian_boundary(t):
                     if started:break
                     out=[];continue
-                c=chapter(t) if heading else None
+                c=chapter(t) if heading else (1 if n is first and count==1 else None)
                 if c is not None:
                     if not started and n is not first:continue
                     if c==1 and started:break
@@ -65,11 +69,11 @@ def blocks(raw,count):
                     continue
                 # Before chapter 1, retain only material after an explicit introduction.
                 if not started:
-                    if heading and re.match(r"^(?:Передмова|Вступ|Введення|Вступні відомості|Загальні відомості)",t,re.I):
+                    if heading and re.match(r"^(?:Передмова|Вступ|Введення|Вступні відомості|Загальні відомості|Зміст послання|Опис послання)",t,re.I):
                         out.append((0,t));continue
                     if not out:continue
                 out.append((c,t))
-            if valid and seq==list(range(1,count+1)):
+            if valid and seq==list(range(1,count+1)) and sum(len(t) for _,t in out)>300:
                 return out
     raise ValueError("Complete Ukrainian chapter sequence not found")
 def lemma(t,book,c,valid):
@@ -99,7 +103,7 @@ def sections(ps,book,c,valid):
 def import_book(b,info,data):
     url=URLS[b]; raw=fetch(url)
     chunks={0:[]};c=0
-    for n,t in blocks(raw,info["count"]):
+    for n,t in blocks(raw,info["count"],b):
         if n is not None and n>0:c=n;chunks[c]=[]
         chunks[c].append(t)
     assert sorted(k for k in chunks if k)==list(range(1,info["count"]+1))
