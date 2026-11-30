@@ -79,6 +79,23 @@ window.commentaryImportComplete=async ok=>{
   await loadOffline();goTab('fathers');showToast('Збірку збережено на пристрої');
 };
 const CYCLE_NAMES={0:'Бесіди на книгу Буття',27:'Тлумачення псалмів',34:'Тлумачення на книгу пророка Ісаї',40:'Тлумачення на книгу пророка Даниїла',61:'Бесіди на Євангеліє від Матфея',60:'Бесіди на Євангеліє від Іоана',87:'Бесіди на Діяння апостолів',73:'Бесіди на Послання до римлян',74:'Бесіди на Перше послання до коринф’ян',75:'Бесіди на Друге послання до коринф’ян',76:'Тлумачення на Послання до галатів',77:'Бесіди на Послання до ефесян',78:'Бесіди на Послання до филип’ян',79:'Тлумачення на Послання до колосян',80:'Тлумачення на Перше послання до солунян',81:'Тлумачення на Друге послання до солунян',82:'Тлумачення на Перше послання до Тимофія',83:'Тлумачення на Друге послання до Тимофія',84:'Тлумачення на Послання до Тита',85:'Тлумачення на Послання до Филимона',86:'Бесіди на Послання до євреїв'};
+// Published Ukrainian edition: link metadata only; no offline redistribution licence established.
+// Keep online book-level references separate from the verified offline verse index.
+const THEOPHYLACT_AUTHOR='Блаженний Феофілакт Болгарський';
+const THEOPHYLACT_INDEX='https://blagovist.info/dukhovna-literatura/feofilakt-bolharskyy';
+const THEOPHYLACT_LINKS=new Map([[61,"https://blagovist.info/arkhiiepyskop-okhrydskyy/tlumachennia-na-yevanheliie-vid-matfeia"],[62,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-yevanheliie-vid-marka"],[59,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-yevanheliie-vid-luky"],[60,"https://blagovist.info/arkhiiepyskop-okhrydskyy/tlumachennia-na-yevanheliie-vid-ioanna"],[87,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-diiannia-sviatykh-apostoliv"],[65,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-pershe-soborne-poslannia-apostola-yakova"],[66,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-1-e-poslannia-apostola-petra"],[67,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-2-he-poslannia-sviatoho-apostola-petra"],[68,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-1-e-poslannia-sviatoho-apostola-ioanna"],[69,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-2-he-poslannia-sviatoho-apostola-ioanna"],[70,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-3-tie-poslannia-sviatoho-apostola-ioanna"],[71,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-sviatoho-apostola-iudy"],[73,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-rymlian-sviatoho-apostola-pavla"],[74,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-1-e-poslannia-do-korynfian-sviatoho-apostola-pavla"],[75,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-2-he-poslannia-do-korynfian-sviatoho-apostola-pavla"],[76,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-halativ-sviatoho-apostola-pavla"],[77,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-efesian-sviatoho-apostola-pavla"],[78,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-filippiytsiv-sviatoho-apostola-pavla"],[79,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-kolosian-sviatoho-apostola-pavla"],[80,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-1-e-poslannia-do-fessalonikiytsiv-sviatoho-apostola-pavla"],[81,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-2-he-poslannia-do-fessalonikiytsiv-sviatoho-apostola-pavla"],[82,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-1-e-poslannia-do-tymofiia-sviatoho-apostola-pavla"],[83,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-2-he-poslannia-do-tymofiia-sviatoho-apostola-pavla"],[84,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-tyta"],[85,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-sviatoho-apostola-pavla-do-fylymona"],[86,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-yevreiv"]]);
+function theophylactAvailable(b){return THEOPHYLACT_LINKS.has(b);}
+function theophylactBookRow(b){
+  const book=byId.get(b);
+  return book&&theophylactAvailable(b)?fatherGroupRow('theophylact-book:'+b,book.title,'Благовіст · онлайн'):'';
+}
+function showTheophylactLibrary(){
+  page.innerHTML=actButton('father-back','Отці','btn father-back','prev')+heading(THEOPHYLACT_AUTHOR)+'<p class="sub">Українське видання «Благовіст». Для читання потрібен інтернет.</p>'+[...THEOPHYLACT_LINKS.keys()].map(theophylactBookRow).join('')+actButton('theophylact-index','Усі твори на Благовісті','action','next');
+}
+function showTheophylactReference(){
+  if(!current||!theophylactAvailable(current.b.id))return;
+  sheetOpen(THEOPHYLACT_AUTHOR,'<p class="ref">'+esc(ref(current.b,current.ch.n,0))+'</p><p class="sub">Відкривається повне тлумачення книги на сайті «Благовіст». Точні посилання на окремі вірші ще не індексовано.</p>'+theophylactBookRow(current.b.id)+actButton('commentary-authors','До отців','action','prev'));
+}
 const VOLUME_ORDER=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
 function workVolume(e){
   if(/^Том\s+[IVX]+(?:,\s*книга\s*\d+)?$/i.test(e.volume||''))return e.volume;
@@ -136,6 +153,7 @@ function fatherBack(){
   showFathers();main.scrollTop=prev?.scroll||0;return true;
 }
 function showFathers(){
+  if(fatherPath[0]==='theophylact'){showTheophylactLibrary();return;}
   const depth=fatherPath.length,all=scopedFathers();
   const back=depth?actButton('father-back',depth===1?'Отці':depth===2?commentaryAuthor:depth===4?fatherPath[2]:(fatherPath[1]==='other'?'Інші видання':'Том '+fatherPath[1]),'btn father-back','prev'):'';
   if(depth===4){
@@ -145,7 +163,7 @@ function showFathers(){
     return;
   }
   const title=depth===0?'Святі отці':depth===1?commentaryAuthor:depth===2?(fatherPath[1]==='other'?'Інші видання':'Том '+fatherPath[1]):fatherPath[2];
-  page.innerHTML=back+heading(title)+(depth===0?fatherGroupRow('father-author',commentaryAuthor,'',all.length):field('father-query','Знайти твір',fatherQuery)+'<div id="father-list"></div>');
+  page.innerHTML=back+heading(title)+(depth===0?fatherGroupRow('father-author',commentaryAuthor,'',all.length)+fatherGroupRow('theophylact-author',THEOPHYLACT_AUTHOR,'Благовіст · онлайн',THEOPHYLACT_LINKS.size):field('father-query','Знайти твір',fatherQuery)+'<div id="father-list"></div>');
   if(depth)listFathers();
 }
 function listFathers(){
@@ -197,7 +215,8 @@ function showCommentaries(verse=false,author=null){
   if(selected){
     html+=actButton('commentary-authors','До отців','action','prev')+selected.entries.map(e=>workRow(e,true)).join('');
   }else{
-    html+=groups.map(g=>fatherGroupRow('commentary-author:'+encodeURIComponent(g.key),g.name,'',g.entries.length)).join('')||'<p class="sub">Немає точних тлумачень.</p>';
+    html+=groups.map(g=>fatherGroupRow('commentary-author:'+encodeURIComponent(g.key),g.name,'',g.entries.length)).join('')||'<p class="sub">Немає точних офлайн-тлумачень.</p>';
+    if(theophylactAvailable(b.id))html+=fatherGroupRow('theophylact-reference',THEOPHYLACT_AUTHOR,'Тлумачення книги · онлайн');
     if(verse)html+=actButton('commentary-back','До вірша','action','prev');
   }
   sheetOpen(selected?selected.name:verse?'Тлумачення вірша':'Тлумачення глави',html);
@@ -300,7 +319,7 @@ async function openChapter(id,n,r=null,opts={}){
       content+='<button class="'+(v?'verse':'para')+(saved.has(i)?' marked':'')+'" data-row="'+i+'" data-select="'+i+'">'+(v?'<span class="num">'+v+'</span>':'')+'<span class="words">'+esc(t)+'</span></button>';
     });
     if(inNotes)content+='</details>';
-    page.innerHTML='<section class="hero">'+artwork+'<p class="eyebrow">'+icon('reader')+sections[b.section]+'</p><h1>'+esc(title)+'</h1><button class="hero-button" data-action="'+(app?'contents':'picker')+'">'+(app?'Усі додатки':b.id===27?'Обрати псалом':chap(b,n)+esc(ch.mark))+' '+icon('down')+'</button></section>'+(commentaryMatches(b.id,n).length?actButton('chapter-commentary','Тлумачення глави','action','books'):'')+'<article class="passage'+(app?' appendix':'')+'">'+content+'</article>'+turns();
+    page.innerHTML='<section class="hero">'+artwork+'<p class="eyebrow">'+icon('reader')+sections[b.section]+'</p><h1>'+esc(title)+'</h1><button class="hero-button" data-action="'+(app?'contents':'picker')+'">'+(app?'Усі додатки':b.id===27?'Обрати псалом':chap(b,n)+esc(ch.mark))+' '+icon('down')+'</button></section>'+((commentaryMatches(b.id,n).length||theophylactAvailable(b.id))?actButton('chapter-commentary','Тлумачення глави','action','books'):'')+'<article class="passage'+(app?' appendix':'')+'">'+content+'</article>'+turns();
     const row=r!==null&&Number(r)>=0?page.querySelector('[data-row="'+Number(r)+'"]'):null;
     if(row&&row.closest('details'))row.closest('details').open=true;
     requestAnimationFrame(()=>{
@@ -333,7 +352,7 @@ function selectVerse(r){
   selectedRow=r;
   const c=current,[v,t]=c.ch.rows[r];
   const found=marks.some(x=>x.b===c.b.id&&x.c===c.ch.n&&x.r===r);
-  sheetOpen(ref(c.b,c.ch.n,v),'<blockquote>'+esc(t)+'</blockquote>'+actButton('mark',found?'Прибрати із закладок':'Додати до закладок','action','saved')+actButton('copy','Скопіювати уривок','action','copy')+actButton('share','Поділитися','action','share')+(v>0&&commentaryMatches(c.b.id,c.ch.n,v).length?actButton('verse-commentary','Тлумачення вірша','action','books'):''));
+  sheetOpen(ref(c.b,c.ch.n,v),'<blockquote>'+esc(t)+'</blockquote>'+actButton('mark',found?'Прибрати із закладок':'Додати до закладок','action','saved')+actButton('copy','Скопіювати уривок','action','copy')+actButton('share','Поділитися','action','share')+(v>0&&(commentaryMatches(c.b.id,c.ch.n,v).length||theophylactAvailable(c.b.id))?actButton('verse-commentary','Тлумачення вірша','action','books'):''));
 }
 function markOrSend(a){
   const {b,ch}=current,r=selectedRow,[v,t]=ch.rows[r], title=ref(b,ch.n,v);
@@ -364,7 +383,7 @@ function showSources(){
   const used=new Set(commentaryEntries.filter(isOffline).map(e=>e.source));
   const sources=[
     ['Наша Парафія','Іоан Золотоустий. Повне зібрання творінь у 12 томах. Пер. прот. Михайла Марусяка; ред. Патріарха Філарета. Видання УПЦ КП.','parafia.org.ua','source-parafia'],
-    ['Благовіст','Бесіди святителя Іоана Золотоустого.','blagovist.info','source-blagovist'],
+    ['Благовіст','Бесіди святителя Іоана Золотоустого; українські тлумачення блаженного Феофілакта Болгарського (онлайн).','blagovist.info','source-blagovist'],
     ['Азбука віри','Творіння святителя Іоана Золотоустого. Санкт-Петербурзька духовна академія, 1895–1906. Український машинний переклад (цикли, відсутні в українських виданнях).','azbyka.ru','source-azbyka']
   ];
   let html='<p class="row-title">Святе Письмо</p><p>Біблія. Переклад Патріарха Філарета. Видання УПЦ КП.</p>';
@@ -469,7 +488,11 @@ function act(a){
   if(a.startsWith('commentary-author:')){showCommentaries(commentaryFromVerse,decodeURIComponent(a.slice('commentary-author:'.length)));return;}
   if(a.startsWith('commentary-text:')){showCommentaryText(Number(a.split(':')[1]));return;}
   if(a.startsWith('father-volume:')||a.startsWith('father-cycle:')){fatherGo(decodeURIComponent(a.slice(a.indexOf(':')+1)));return;}
+  if(a.startsWith('theophylact-book:')){const url=THEOPHYLACT_LINKS.get(Number(a.slice('theophylact-book:'.length)));if(url)openSourceUrl(url);return;}
   switch(a){
+    case 'theophylact-author':fatherGo('theophylact');break;
+    case 'theophylact-reference':showTheophylactReference();break;
+    case 'theophylact-index':openSourceUrl(THEOPHYLACT_INDEX);break;
     case 'father-author':fatherGo('chrysostom');break;
     case 'father-back':fatherBack();break;
     case 'commentary-list-back':showCommentaries(commentaryFromVerse,commentaryAuthorSelected);break;
