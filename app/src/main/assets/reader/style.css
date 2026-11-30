@@ -133,3 +133,26 @@ blockquote{font-family:var(--face);font-size:var(--size);line-height:var(--leadi
 #sheet.reading-sheet .sheet-body{padding-inline:clamp(16px,5vw,34px)}
 @media(max-width:355px){.tools{gap:0}.top-inner{padding-inline:10px}.nav-item{font-size:.63rem}.row{gap:7px}.count{font-size:.75rem}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation-duration:0s!important;transition-duration:0s!important}}
+
+/* RC8: shared, high-contrast surfaces and responsive navigation. */
+:root{--ui:Roboto,"Noto Sans",system-ui,sans-serif;--face:"Noto Serif",Georgia,serif;--radius:14px;--tap:48px}
+:root[data-theme="amoled"]{color-scheme:dark;--paper:#000;--panel:#000;--ink:#f5f5f5;--muted:#c1c7c3;--line:#383d3a;--green:#b8e5ca;--tint:#18271f;--gold:#efd092;--hero:#000;--cream:#fff}
+:root[data-theme="amoled"] .hero{border:1px solid var(--line)}
+:root[data-theme="amoled"] .hero-art{opacity:.28}
+:root[data-theme="amoled"] #sheet{border:1px solid var(--line)}
+:root[data-theme="amoled"] .hero-button{background:#111}
+.ico{stroke-width:2.45;width:24px;height:24px}
+.nav-symbol .ico{width:24px;height:24px}
+.nav-item{color:var(--ink);font-weight:600;min-height:64px}
+.nav-item[aria-current="page"]{font-weight:750;color:var(--green)}
+.nav-item[aria-current="page"] .nav-symbol{outline:1px solid var(--green);outline-offset:-1px}
+.nav-symbol{height:32px}
+.type{font:700 21px/1 var(--ui);letter-spacing:-.04em}
+.btn .ico,.hero-button .ico,.row .end{width:20px;height:20px}
+.action,.btn,.row-title{font-weight:650}
+.seg:has([data-theme]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.seg [aria-pressed="true"]{outline:1px solid var(--green);outline-offset:-1px}
+.words,.commentary-text p,.sample,blockquote,.note{font-family:var(--face);font-size:var(--size);line-height:var(--leading)}
+.verse,.para{gap:12px}.num{min-width:30px;width:30px;font-size:.79rem;text-align:end}
+@media(max-width:355px){.nav-item{font-size:.66rem}.nav-symbol .ico{width:22px;height:22px}.verse,.para{gap:7px}.num{min-width:25px;width:25px}}
+@media(max-height:500px) and (orientation:landscape){.nav-item{min-height:48px}.nav-symbol{height:30px}}

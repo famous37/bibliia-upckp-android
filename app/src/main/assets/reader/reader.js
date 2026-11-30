@@ -5,7 +5,7 @@ const page = $('page'), main = $('main'), nav = $('nav'), overlay = $('overlay')
 const sections = {old:'Старий Завіт',new:'Новий Завіт',app:'Додатки'};
 const tabs = {reader:'Читання',books:'Книги',search:'Пошук',saved:'Закладки',fathers:'Отці'};
 const icons = {
-  fathers:'<path d="M4 5h16v15H4zM12 5v15M8 8v6m-3-3h6"/>',
+  fathers:'<path d="M12 3v18M8 7h8M5 11h14M9 17l6 2"/>',
   reader:'<path d="M2 5q5-2 10 1.4Q17 3 22 5v13.5q-5-2-10 1.4-5-3.4-10-1.4zM12 6.4v13.5"/>',
   books:'<path d="M3.5 4h4v16h-4zM10 4h3.6v16H10zM15.8 6l3.3-1 4.1 14.3-3.3 1z"/>',
   search:'<circle cx="10.4" cy="10.4" r="6.8"/><path d="m16 16 4.8 4.8"/>',
@@ -16,7 +16,7 @@ const icons = {
   copy:'<rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h3"/>',
   share:'<circle cx="6" cy="12" r="2.5"/><circle cx="17" cy="5.5" r="2.5"/><circle cx="17" cy="18.5" r="2.5"/><path d="m8 11 7-4m-7 6 7 4"/>',
   scan:'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8m-8 4h5"/>',
-  logo:'<path d="M2 6q5.5-1.5 10 2.2Q17 4.5 22 6v13q-5.5-1.5-10 2.2Q7 17.5 2 19zM12 8.2v13M6.8 9v6m-2-4 4 1"/>'
+  logo:'<path d="M3 5q5-1 9 2 4-3 9-2v14q-5-1-9 2-4-3-9-2zM12 7v14M7.5 9v7M5.5 11h4M15.5 10h3M15.5 14h3"/>'
 };
 const artwork='<svg class="hero-art" viewBox="0 0 145 140" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><g transform="rotate(-8 83 84)"><path d="M17 45q28-8 53 9 27-15 56-6v61q-30-7-55 7-25-16-54-10zM20 110q25-5 51 10 27-15 56-8M70 54l1 62M25 41q21-5 42 9m9 1q22-13 46-7M92 61v28m-10-18h20M29 58q13-1 27 5m-27 5q13-1 27 5m-27 5q13-1 27 5m-27 5q13-1 27 5"/></g></svg>';
 function icon(id,extra=''){return '<svg class="ico '+extra+'" aria-hidden="true" viewBox="0 0 24 24">'+icons[id]+'</svg>';}
@@ -35,15 +35,20 @@ function heading(t){return '<header class="view-head"><h1>'+esc(t)+'</h1></heade
 function showToast(s){$('toast').textContent=s;$('toast').classList.add('on');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('on'),1900);}
 const darkMedia=matchMedia('(prefers-color-scheme: dark)');
 const pref=Object.assign({theme:'system',face:'serif',size:21,spacing:'normal'},get('settings',{}));
-if(!['system','light','dark'].includes(pref.theme))pref.theme='system';
+if(!['system','light','dark','amoled'].includes(pref.theme))pref.theme='system';
 if(!['serif','sans'].includes(pref.face))pref.face='serif';
 if(!['compact','normal','wide'].includes(pref.spacing))pref.spacing='normal';
 function apply(){
   pref.size=Math.min(34,Math.max(16,Number(pref.size)||21));
-  const dark=pref.theme==='dark'||(pref.theme==='system'&&darkMedia.matches),root=document.documentElement;
-  root.dataset.dark=dark?'1':'0';root.dataset.face=pref.face;root.dataset.size=String(pref.size);root.dataset.spacing=pref.spacing;
-  if(window.BibleAndroid)BibleAndroid.theme(dark);
+  const bridge=window.BibleAndroid;
+  const systemDark=bridge&&typeof bridge.systemDark==='function'?bridge.systemDark():darkMedia.matches;
+  const mode=pref.theme==='system'?(systemDark?'dark':'light'):pref.theme,root=document.documentElement;
+  const dark=mode!=='light';
+  root.dataset.theme=mode;root.dataset.dark=dark?'1':'0';root.dataset.face=pref.face;root.dataset.size=String(pref.size);root.dataset.spacing=pref.spacing;
+  if(bridge&&typeof bridge.themeMode==='function')bridge.themeMode(mode);
+  else if(bridge&&typeof bridge.theme==='function')bridge.theme(dark);
 }
+window.refreshSystemTheme=apply;
 if(darkMedia.addEventListener)darkMedia.addEventListener('change',apply);else darkMedia.addListener(apply);
 let marks=get('marks',[]);if(!Array.isArray(marks))marks=[];
 let place=get('position',{b:0,c:1,r:null,y:0});
@@ -273,7 +278,7 @@ function enter(v){
   clearTimeout(placeTimer);clearTimeout(searchTimer);searchRun++;version++;view=v;current=null;freezing=false;main.scrollTop=0;markNav();
 }
 function goTab(v){
-  if(!catalog.length)return;
+  if(!catalog.length||v===view)return;
   savePlace();closeSheet(false);historyStack.length=0;
   if(v==='reader'){openChapter(place.b,place.c,place.r,{y:place.y});return;}
   enter(v);
@@ -380,14 +385,14 @@ function markOrSend(a){
   closeSheet();
 }
 function settings(){
-  sheetOpen('Вигляд читання','<p class="label">Тема</p>'+segments({system:'Системна',light:'Світла',dark:'Темна'},pref.theme,'theme')+
+  sheetOpen('Вигляд читання','<p class="label">Тема</p>'+segments({system:'Системна',light:'Світла',dark:'Темна',amoled:'AMOLED'},pref.theme,'theme')+
     '<p class="label">Шрифт</p>'+segments({serif:'Із зарубками',sans:'Без зарубок'},pref.face,'face')+
     '<div class="step"><span>Розмір тексту</span><span class="counter"><button data-size="-1" aria-label="Зменшити шрифт" '+(pref.size<=16?'disabled':'')+'>−</button><output>'+pref.size+'</output><button data-size="1" aria-label="Збільшити шрифт" '+(pref.size>=34?'disabled':'')+'>+</button></span></div>'+
     '<p class="label">Міжрядковий інтервал</p>'+segments({compact:'Щільний',normal:'Звичайний',wide:'Широкий'},pref.spacing,'spacing')+
     '<p class="sample">На початку створив Бог небо і землю.</p>');
 }
 function about(){
-  sheetOpen('Про застосунок','<p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="label">Версія</p><p>3.0.0-rc.5</p><p class="sub">Тестове видання. Переклади святоотцівських творів проходять редактуру.</p>'+actButton('sources','Джерела','action','books'));
+  sheetOpen('Про застосунок','<p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="label">Версія</p><p>3.0.0-rc.8</p><p class="sub">Тестове видання. Українські опубліковані тлумачення; точні посилання наведено лише за наявності підтверджених діапазонів.</p>'+actButton('sources','Джерела','action','books'));
 }
 function showSources(){
   const used=new Set(commentaryEntries.filter(isOffline).map(e=>e.source));
@@ -559,7 +564,7 @@ document.addEventListener('input',e=>{
 document.addEventListener('change',e=>{if(e.target.id==='scan-page'){scan=Number(e.target.value);zoom=false;showScans();}});
 $('shade').addEventListener('click',()=>closeSheet());
 window.readerBack=()=>{
-  if(!overlay.hidden){if(sheet.classList.contains('reading-sheet')&&current){showCommentaries(commentaryFromVerse,commentaryAuthorSelected);return true;}if(current&&commentaryAuthorSelected&&sheet.querySelector('[data-action="commentary-authors"]')){showCommentaries(commentaryFromVerse);return true;}closeSheet();return true;}
+  if(!overlay.hidden){if(sheet.classList.contains('reading-sheet')&&current){showCommentaries(commentaryFromVerse,commentaryAuthorSelected);return true;}if(current&&commentaryAuthorSelected&&sheet.querySelector('[data-action="commentary-authors"]')){showCommentaries(commentaryFromVerse);return true;}if(current&&sheet.querySelector('[data-action="commentary-back"]')){selectVerse(selectedRow);return true;}closeSheet();return true;}
   if(view==='fathers'&&fatherBack())return true;
   const prev=historyStack.pop();
   if(prev){

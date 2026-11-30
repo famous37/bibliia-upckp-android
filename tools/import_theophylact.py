@@ -165,8 +165,12 @@ def main():
         (a.report.parent/"theophylact-partial.json").write_text(json.dumps({"schema":1,"authorId":"theophylact","entries":entries},ensure_ascii=False),encoding="utf-8")
         raise SystemExit("Incomplete corpus: refusing to build APK")
     entries.sort(key=lambda e:(list(URLS).index(e["seriesBook"]),e["number"]))
+    # Verify the exact bundled corpus, including paragraph slices used by the reader.
+    from verify_exegesis import verify
+    integrity=verify(a.data, entries)
+    print("Exegesis integrity:",json.dumps(integrity,ensure_ascii=False),flush=True)
     assert len({e["id"] for e in entries})==len(entries)
     assert sum(bool(e.get("chapterReference")) for e in entries)==sum(cat[b]["count"] for b in URLS)
     (a.data/"theophylact-commentaries.json").write_text(json.dumps({"schema":1,"authorId":"theophylact","entries":entries},ensure_ascii=False,separators=(",",":")),encoding="utf-8")
-    a.report.write_text(json.dumps({"books":26,"chapters":sum(r["chapters"] for r in reports),"entries":len(entries),"verse_ranges":sum(len(e["verseRanges"]) for e in entries),"details":reports},ensure_ascii=False,indent=2),encoding="utf-8")
+    a.report.write_text(json.dumps({"books":26,"chapters":sum(r["chapters"] for r in reports),"entries":len(entries),"verse_ranges":sum(len(e["verseRanges"]) for e in entries),"details":reports,"integrity":integrity},ensure_ascii=False,indent=2),encoding="utf-8")
 if __name__=="__main__":main()

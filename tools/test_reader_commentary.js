@@ -49,3 +49,16 @@ assert.equal(vm.runInContext('theophylactAvailable(0)',ctx),false);
 // Book-level online links must not become verified offline verse matches.
 assert.deepEqual(ids('commentaryMatches(61,1,16)'),[]);
 console.log('Theophylact online index: 26 books, correct canonical IDs, separate from exact verse matches');
+
+// Exercise the real appearance function with all four modes and live system changes.
+const appearanceStart=source.indexOf('const darkMedia='),appearanceEnd=source.indexOf('let marks=',appearanceStart);
+const dataset={},nativeModes=[];let systemDark=false,listener;
+const bridge={systemDark:()=>systemDark,themeMode:m=>nativeModes.push(m)};
+const themes=vm.createContext({matchMedia:()=>({matches:false,addEventListener:(_,f)=>listener=f}),get:()=>({}),document:{documentElement:{dataset}},window:{BibleAndroid:bridge}});
+vm.runInContext(source.slice(appearanceStart,appearanceEnd),themes);
+const setMode=m=>vm.runInContext('pref.theme='+JSON.stringify(m)+';apply()',themes);
+setMode('system');assert.equal(dataset.theme,'light');systemDark=true;listener();assert.equal(dataset.theme,'dark');
+setMode('light');assert.equal(dataset.dark,'0');setMode('dark');assert.equal(dataset.dark,'1');setMode('amoled');assert.equal(dataset.theme,'amoled');assert.equal(nativeModes.at(-1),'amoled');systemDark=false;listener();assert.equal(dataset.theme,'amoled');
+setMode('system');assert.equal(dataset.theme,'light');
+const styles=fs.readFileSync('app/src/main/assets/reader/style.css','utf8');assert.match(styles,/data-theme="amoled"[^\n]*--paper:#000;--panel:#000/);
+console.log('All four themes, native system changes, and AMOLED surfaces passed');

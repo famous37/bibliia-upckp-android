@@ -36,8 +36,8 @@ jobs:
           python3 tools/test_audit_clean_corpus.py
           python3 tools/test_import_theophylact.py
           python3 tools/import_theophylact.py --data app/src/main/assets/reader/data --report theophylact-audit.json
-          sed -i "s/versionCode 8/versionCode 10/; s/3.0.0-rc.5/3.0.0-rc.7/" app/build.gradle
-          grep -F "versionName '3.0.0-rc.7'" app/build.gradle
+          sed -i "s/versionCode 8/versionCode 11/; s/3.0.0-rc.5/3.0.0-rc.8/" app/build.gradle
+          grep -F "versionName '3.0.0-rc.8'" app/build.gradle
       - name: Install Android 17 SDK
         run: |
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'platforms;android-37.0' 'build-tools;36.0.0' 'platform-tools' 'emulator' 'system-images;android-37.0;google_apis;x86_64'
@@ -47,11 +47,11 @@ jobs:
         if: ${{ (github.head_ref || github.ref_name) == 'feature/chrysostom-commentaries' }}
         run: |
           mkdir -p dist
-          cp app/build/outputs/apk/debug/app-debug.apk dist/Bibliia-UPCKP-3.0.0-rc.7.apk
+          cp app/build/outputs/apk/debug/app-debug.apk dist/Bibliia-UPCKP-3.0.0-rc.8.apk
           python3 - <<'PY'
           import zipfile,json
           from pathlib import Path
-          with zipfile.ZipFile('dist/Bibliia-UPCKP-3.0.0-rc.7.apk') as z, zipfile.ZipFile('previous/dist/Bibliia-UPCKP-3.0.0-rc.5.apk') as old:
+          with zipfile.ZipFile('dist/Bibliia-UPCKP-3.0.0-rc.8.apk') as z, zipfile.ZipFile('previous/dist/Bibliia-UPCKP-3.0.0-rc.5.apk') as old:
               assert z.testzip() is None
               name='assets/reader/data/offline-commentaries.json'
               assert z.read(name)==Path('app/src/main/assets/reader/data/offline-commentaries.json').read_bytes()
@@ -108,11 +108,11 @@ jobs:
           if [ "${GITHUB_HEAD_REF:-$GITHUB_REF_NAME}" = "feature/chrysostom-commentaries" ]; then
             python3 tools/smoke_commentary_android.py
           fi
-      - name: Upload RC7 Ukrainian exegesis APK
+      - name: Upload RC8 Ukrainian exegesis APK
         if: ${{ (github.head_ref || github.ref_name) == 'feature/chrysostom-commentaries' }}
         uses: actions/upload-artifact@v4
         with:
-          name: bibliia-rc7-theophylact-offline
+          name: bibliia-rc8-interface-integrity
           path: |
             dist/
             corpus-audit.json

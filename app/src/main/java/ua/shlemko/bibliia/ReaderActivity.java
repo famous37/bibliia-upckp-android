@@ -36,6 +36,7 @@ public final class ReaderActivity extends Activity {
     private WebView reader;
     private boolean handlingBack;
     private boolean darkBars;
+    private String barMode = "light";
     private long lastRendererLoss = -1;
 
     @Override
@@ -62,7 +63,7 @@ public final class ReaderActivity extends Activity {
         if (reader != null || isFinishing() || isDestroyed()) return;
         reader = new WebView(this);
         root.addView(reader, new FrameLayout.LayoutParams(-1, -1));
-        applyBars(darkBars);
+        applyBars(barMode);
         WebSettings settings = reader.getSettings();
         settings.setJavaScriptEnabled(true);
         settings.setDomStorageEnabled(true);
@@ -76,9 +77,13 @@ public final class ReaderActivity extends Activity {
         reader.loadUrl("https://" + HOST + "/reader/index.html");
     }
     @SuppressWarnings("deprecation")
-    private void applyBars(boolean dark) {
+    private void applyBars(boolean dark) { applyBars(dark ? "dark" : "light"); }
+    @SuppressWarnings("deprecation")
+    private void applyBars(String mode) {
+        barMode = "amoled".equals(mode) ? "amoled" : "dark".equals(mode) ? "dark" : "light";
+        boolean dark = !"light".equals(barMode);
         darkBars = dark;
-        int color = Color.parseColor(dark ? "#17201C" : "#FAF8F2");
+        int color = Color.parseColor("amoled".equals(barMode) ? "#000000" : dark ? "#17201C" : "#FAF8F2");
         root.setBackgroundColor(color);
         if (reader != null) reader.setBackgroundColor(color);
         getWindow().setStatusBarColor(color);
@@ -249,6 +254,10 @@ public final class ReaderActivity extends Activity {
                 }
             });
         }
+        @JavascriptInterface public boolean systemDark() {
+            return (getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK) == Configuration.UI_MODE_NIGHT_YES;
+        }
+        @JavascriptInterface public void themeMode(String mode) { runOnUiThread(() -> applyBars(mode)); }
         @JavascriptInterface public void theme(boolean dark) { runOnUiThread(() -> applyBars(dark)); }
         @JavascriptInterface public void copy(String text) {
             runOnUiThread(() -> ((ClipboardManager)getSystemService(Context.CLIPBOARD_SERVICE)).setPrimaryClip(ClipData.newPlainText("Біблія",text)));
@@ -273,6 +282,13 @@ public final class ReaderActivity extends Activity {
             handlingBack = false;
             if (!"true".equals(result) && !isFinishing()) finish();
         });
+    }
+    @Override public void onConfigurationChanged(Configuration configuration) {
+        super.onConfigurationChanged(configuration);
+        if (reader != null) {
+            reader.getSettings().setTextZoom(Math.round(100 * configuration.fontScale));
+            reader.evaluateJavascript("window.refreshSystemTheme && window.refreshSystemTheme()", null);
+        }
     }
     @Override protected void onPause() {
         if (reader != null) reader.evaluateJavascript("window.savePlace && window.savePlace()",null);
