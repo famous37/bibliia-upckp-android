@@ -34,6 +34,7 @@ jobs:
         run: |
           python3 tools/prepare_ukrainian_exegesis.py --previous previous/dist/Bibliia-UPCKP-3.0.0-rc.5.apk --out app/src/main/assets/reader/data/offline-commentaries.json --report corpus-audit.json
           python3 tools/test_audit_clean_corpus.py
+          python3 tools/import_theophylact.py --data app/src/main/assets/reader/data --report theophylact-audit.json
           sed -i "s/versionCode 8/versionCode 10/; s/3.0.0-rc.5/3.0.0-rc.7/" app/build.gradle
           grep -F "versionName '3.0.0-rc.7'" app/build.gradle
       - name: Install Android 17 SDK
@@ -56,6 +57,13 @@ jobs:
               p=json.loads(z.read(name))
               assert p['policy']=='published-ukrainian-exegesis-only'
               assert len(p['entries'])==299
+              name='assets/reader/data/theophylact-commentaries.json'
+              assert z.read(name)==Path('app/src/main/assets/reader/data/theophylact-commentaries.json').read_bytes()
+              t=json.loads(z.read(name))
+              assert t['authorId']=='theophylact'
+              assert len({e['seriesBook'] for e in t['entries']})==26
+              assert sum(bool(e.get('chapterReference')) for e in t['entries'])==238
+              assert all(e['language']=='Українська' and e['authorId']=='theophylact' and e.get('translation')!='machine' for e in t['entries'])
               assert all(e.get('translation')!='machine' and not e.get('translationModel') and e['language']=='Українська' for e in p['entries'])
               assert 'assets/reader/data/imported-commentaries.json' not in z.namelist()
               bible=[n for n in old.namelist() if n.startswith('assets/reader/data/') and (n.rsplit('/',1)[-1].split('.')[0].isdigit() or n.endswith('/catalog.json'))]
@@ -103,9 +111,10 @@ jobs:
         if: ${{ (github.head_ref || github.ref_name) == 'feature/chrysostom-commentaries' }}
         uses: actions/upload-artifact@v4
         with:
-          name: bibliia-rc7-theophylact
+          name: bibliia-rc7-theophylact-offline
           path: |
             dist/
             corpus-audit.json
+            theophylact-audit.json
             screenshots/
           if-no-files-found: error
