@@ -5,21 +5,21 @@ const page = $('page'), main = $('main'), nav = $('nav'), overlay = $('overlay')
 const sections = {old:'Старий Завіт',new:'Новий Завіт',app:'Додатки'};
 const tabs = {reader:'Читання',books:'Книги',search:'Пошук',saved:'Закладки',fathers:'Отці'};
 const icons = {
-  "fathers": "<path d=\"M5 21v-2.5a7 7 0 0 1 4-6.3m10 8.8v-2.5a7 7 0 0 0-4-6.3M7 8a5 5 0 0 1 10 0v1.5a5 5 0 0 1-10 0ZM9 13l3 3 3-3M12 16v5M9 19h6\"/>",
-  "reader": "<path d=\"M12 6.5C9.5 4.6 6.4 4 3 4.8v14c3.4-.8 6.5-.2 9 1.7 2.5-1.9 5.6-2.5 9-1.7v-14c-3.4-.8-6.5-.2-9 1.7Zm0 0v14M6 9l3 .5m-3 3.5 3 .5m6-4 3-.5m-3 4.5 3-.5\"/>",
-  "books": "<rect x=\"3\" y=\"4\" width=\"5\" height=\"16\" rx=\"1\"/><rect x=\"9\" y=\"4\" width=\"5\" height=\"16\" rx=\"1\"/><path d=\"m16 5 3.5-.8 3 15.5-3.5.8ZM3 8h5m1 8h5\"/>",
-  "search": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m15.2 15.2 5 5\"/>",
-  "saved": "<path d=\"M7 3.5h10a1.5 1.5 0 0 1 1.5 1.5v15l-6.5-4-6.5 4V5A1.5 1.5 0 0 1 7 3.5Z\"/>",
-  "info": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v5\"/><circle cx=\"12\" cy=\"7.8\" r=\".6\" fill=\"currentColor\" stroke=\"none\"/>",
+  "fathers": "<circle cx=\"12\" cy=\"7.8\" r=\"5.6\"/><path d=\"M9 7.7V9a3 3 0 0 0 6 0V7.7M8.2 12.4C5.4 13.8 4 16 4 20.5h16c0-4.5-1.4-6.7-4.2-8.1M9 14l3 2.5 3-2.5M12 16.5v4M9.5 18.5h5\"/>",
+  "reader": "<path d=\"M12 5.8C9.4 3.8 5.8 3.5 2.8 4.5v15.1c3-1 6.6-.7 9.2 1.3 2.6-2 6.2-2.3 9.2-1.3V4.5c-3-1-6.6-.7-9.2 1.3Zm0 0v15.1M5.7 8.1c1.3-.2 2.6 0 3.6.5M5.7 11.5c1.3-.2 2.6 0 3.6.5m-3.6 2.9c1.3-.2 2.6 0 3.6.5m5.4-6.8c1-.5 2.3-.7 3.6-.5m-3.6 3.9c1-.5 2.3-.7 3.6-.5m-3.6 3.9c1-.5 2.3-.7 3.6-.5\"/>",
+  "books": "<path d=\"M3 4h5v16H3zM9.5 3.5h5V20h-5zM16 5.5l4.2-1 3 14.6-4.2 1zM3 7.5h5m-5 9h5m1.5-9h5m-5 9h5m2.2-7.5 4.2-1m-2.6 8.8 4.2-1\"/>",
+  "search": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.8\"/><path d=\"m15.5 15.5 5.7 5.7\"/>",
+  "saved": "<path d=\"M6 3.5h12v17l-6-4.2-6 4.2zM8.8 7h6.4\"/>",
+  "info": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v5.5m-1.5 0h3\"/><circle cx=\"12\" cy=\"7.5\" r=\".7\" fill=\"currentColor\" stroke=\"none\"/>",
   "next": "<path d=\"m9 5.5 6.5 6.5L9 18.5\"/>",
-  "prev": "<path d=\"m15 5.5-6.5 6.5 6.5 6.5\"/>",
+  "prev": "<path d=\"m15 5.5-6.5 6.5L15 18.5\"/>",
   "down": "<path d=\"m5.5 9 6.5 6.5L18.5 9\"/>",
   "close": "<path d=\"m6 6 12 12M18 6 6 18\"/>",
-  "copy": "<rect x=\"8\" y=\"8\" width=\"12\" height=\"13\" rx=\"2\"/><path d=\"M16 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2\"/>",
-  "share": "<circle cx=\"6\" cy=\"12\" r=\"2.5\"/><circle cx=\"18\" cy=\"5\" r=\"2.5\"/><circle cx=\"18\" cy=\"19\" r=\"2.5\"/><path d=\"m8.2 10.8 7.6-4.5m-7.6 6.9 7.6 4.5\"/>",
+  "copy": "<rect x=\"8\" y=\"8\" width=\"12\" height=\"13\" rx=\"1.5\"/><path d=\"M16 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2m3-4h6m-6 4h6\"/>",
+  "share": "<path d=\"M7.9 10.8 16 6.2m-8.1 7L16 17.8\"/><circle cx=\"5.5\" cy=\"12\" r=\"2.5\"/><circle cx=\"18.5\" cy=\"5\" r=\"2.5\"/><circle cx=\"18.5\" cy=\"19\" r=\"2.5\"/>",
   "scan": "<path d=\"M6 3h8l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2ZM14 3v6h5M8 13h7m-7 4h7\"/>",
-  "logo": "<path d=\"M12 6.5C9.5 4.6 6.4 4 3 4.8v14c3.4-.8 6.5-.2 9 1.7 2.5-1.9 5.6-2.5 9-1.7v-14c-3.4-.8-6.5-.2-9 1.7Zm0 0v14M7.5 8.5v7m-2.5-4.5h5m5-1.5 3-.5m-3 4.5 3-.5\"/>",
-  "appearance": "<path d=\"m3 19 5.5-14L14 19M5 14h7m4-2h2a3 3 0 0 1 3 3v4h-3.5a2 2 0 0 1 0-4H21\"/>"
+  "logo": "<path d=\"M12 5.8C9.4 3.8 5.8 3.5 2.8 4.5v15.1c3-1 6.6-.7 9.2 1.3 2.6-2 6.2-2.3 9.2-1.3V4.5c-3-1-6.6-.7-9.2 1.3Zm0 0v15.1M7.4 8v8m-2.6-5h5.2m4.7-2.3 3.6-.5m-3.6 4 3.6-.5m-3.6 4 3.6-.5\"/>",
+  "appearance": "<path d=\"m2.8 19 5.6-14 5.6 14M4.7 14h7.4m4.4-2h2a3 3 0 0 1 3 3v4h-3.7a2 2 0 0 1 0-4h3.7\"/>"
 };
 const APPENDICES=[["paremii","Покажчик старозавітних читань","Паремії · повний церковний покажчик"],["apostol","Покажчик євангельських і апостольських читань","Богослужбові читання"],["harmony","Послідовність євангельських подій за чотирма євангелістами","Зіставлення Євангелій"],["psalms","Про нумерацію псалмів і назви книг","Порівняльна нумерація"],["calendar","Біблійний календар","Місяці та свята"]];
 const artwork='<svg class="hero-art" viewBox="0 0 145 140" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><g transform="rotate(-8 83 84)"><path d="M17 45q28-8 53 9 27-15 56-6v61q-30-7-55 7-25-16-54-10zM20 110q25-5 51 10 27-15 56-8M70 54l1 62M25 41q21-5 42 9m9 1q22-13 46-7M92 61v28m-10-18h20M29 58q13-1 27 5m-27 5q13-1 27 5m-27 5q13-1 27 5m-27 5q13-1 27 5"/></g></svg>';
@@ -38,13 +38,13 @@ function empty(ico,title,sub){return '<div class="empty"><span class="badge">'+i
 function heading(t){return '<header class="view-head"><h1>'+esc(t)+'</h1></header>';}
 function showToast(s){$('toast').textContent=s;$('toast').classList.add('on');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('on'),1900);}
 const darkMedia=matchMedia('(prefers-color-scheme: dark)');
-const pref=Object.assign({theme:'system',face:'serif',size:24,spacing:'normal'},get('settings',{}));
-if(!pref.readingScale10){if(pref.size===21)pref.size=24;pref.readingScale10=true;put('settings',pref);}
+const pref=Object.assign({theme:'system',face:'serif',size:22,spacing:'normal'},get('settings',{}));
+if(!pref.readingScale12){if(pref.size===24||pref.size===21)pref.size=22;pref.readingScale12=true;put('settings',pref);}
 if(!['system','light','dark','amoled'].includes(pref.theme))pref.theme='system';
 if(!['serif','sans'].includes(pref.face))pref.face='serif';
 if(!['compact','normal','wide'].includes(pref.spacing))pref.spacing='normal';
 function apply(){
-  pref.size=Math.min(34,Math.max(16,Number(pref.size)||24));
+  pref.size=Math.min(34,Math.max(16,Number(pref.size)||22));
   const bridge=window.BibleAndroid;
   const systemDark=bridge&&typeof bridge.systemDark==='function'?bridge.systemDark():darkMedia.matches;
   const mode=pref.theme==='system'?(systemDark?'dark':'light'):pref.theme,root=document.documentElement;
@@ -263,11 +263,11 @@ function getBook(id){
   return books.get(id);
 }
 function markNav(){
-  nav.innerHTML=Object.keys(tabs).map(k=>'<button class="nav-item" data-tab="'+k+'" '+(view===k||view==='scans'&&k==='books'?'aria-current="page"':'')+'><span class="nav-symbol">'+icon(k)+'</span>'+tabs[k]+'</button>').join('');
+  nav.innerHTML=Object.keys(tabs).map(k=>'<button class="nav-item" data-tab="'+k+'" aria-label="'+esc(tabs[k])+'" title="'+esc(tabs[k])+'" '+(view===k||view==='scans'&&k==='books'?'aria-current="page"':'')+'><span class="nav-symbol">'+icon(k)+'</span></button>').join('');
 }
 function savePlace(){
   if(!current||view!=='reader'||freezing)return;
-  const top=main.getBoundingClientRect().top;
+  const top=document.querySelector('.top').getBoundingClientRect().bottom;
   const row=main.scrollTop<=2?null:Array.from(page.querySelectorAll('[data-row]')).find(e=>e.offsetHeight&&e.getBoundingClientRect().bottom>top+1);
   place={b:current.b.id,c:current.ch.n,r:row?Number(row.dataset.row):null,y:row?Math.round(row.getBoundingClientRect().top-top):0};
   put('position',place);
@@ -276,11 +276,11 @@ window.savePlace=savePlace;
 let navScrollTimer;
 function resetNavSurface(){
   clearTimeout(navScrollTimer);
-  nav.classList.remove('is-scrolling');
+  document.body.classList.remove('is-scrolling');
 }
 main.addEventListener('scroll',()=>{
   clearTimeout(placeTimer);placeTimer=setTimeout(savePlace,120);
-  if(!nav.classList.contains('is-scrolling'))nav.classList.add('is-scrolling');
+  if(!document.body.classList.contains('is-scrolling'))document.body.classList.add('is-scrolling');
   clearTimeout(navScrollTimer);
   navScrollTimer=setTimeout(resetNavSurface,220);
 },{passive:true});
@@ -355,7 +355,7 @@ async function openChapter(id,n,r=null,opts={}){
     requestAnimationFrame(()=>{
       if(token!==version)return;
       if(row){
-        main.scrollTop+=row.getBoundingClientRect().top-main.getBoundingClientRect().top-(Number(opts.y)||0);
+        main.scrollTop+=row.getBoundingClientRect().top-document.querySelector('.top').getBoundingClientRect().bottom-(Number(opts.y)||0);
         if(opts.flash){row.classList.add('flash');setTimeout(()=>row.classList.remove('flash'),1700);}
       }else main.scrollTop=0;
       freezing=false;savePlace();
@@ -407,7 +407,7 @@ function settings(){
     '<p class="sample">На початку створив Бог небо і землю.</p>');
 }
 function about(){
-  sheetOpen('Про застосунок','<p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="label">Версія</p><p>3.0.0-rc.11</p><p class="sub">Тестове видання. Українські опубліковані тлумачення; точні посилання наведено лише за наявності підтверджених діапазонів.</p>'+actButton('sources','Джерела','action','books'));
+  sheetOpen('Про застосунок','<p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="label">Версія</p><p>3.0.0-rc.12</p><p class="sub">Тестове видання. Українські опубліковані тлумачення; точні посилання наведено лише за наявності підтверджених діапазонів.</p>'+actButton('sources','Джерела','action','books'));
 }
 function showSources(){
   const names=['Святе Письмо — Біблія, переклад Патріарха Філарета, видання УПЦ Київського Патріархату','Бібліотека Української Православної Церкви Київського Патріархату','Наша Парафія — творіння святителя Іоана Золотоустого','Благовіст — творіння святителя Іоана Золотоустого та блаженного Феофілакта Болгарського'];
@@ -419,11 +419,13 @@ function openSourceUrl(url){
 }
 function showBooks(){page.innerHTML=heading('Книги')+segments(sections,section,'section')+field('filter','Знайти книгу',filter)+'<div id="list"></div>';listBooks();}
 function appendixRow(attr,id,title){
-  return '<button class="row appendix-row" data-'+attr+'="'+esc(id)+'"><span class="badge appendix-icon">'+icon('scan')+'</span><span class="row-main"><span class="row-title">'+esc(title)+'</span></span>'+icon('next','end')+'</button>';
+  return '<button class="row appendix-row" data-'+attr+'="'+esc(id)+'"><span class="row-main"><span class="row-title">'+esc(title)+'</span></span>'+icon('next','end')+'</button>';
 }
 function listBooks(){
   const f=fold(filter);
   const list=catalog.filter(b=>(!f?b.section===section:[b.title,b.original].concat(b.aliases).some(x=>fold(x).includes(f))));
+  const priority=b=>b.section==='app'?(b.id===92?0:b.id===93?1:2):0;
+  list.sort((a,b)=>a.section===b.section?priority(a)-priority(b):0);
   let last='',str='';
   list.forEach(b=>{
     const group=b.group||sections[b.section],name=f&&sections[b.section]!==group?sections[b.section]+' · '+group:group;
@@ -466,8 +468,16 @@ async function showScans(){
     const options=doc.sections.map((s,i)=>'<option value="'+i+'" '+(i===scan?'selected':'')+'>'+esc(s.title)+'</option>').join('');
     page.innerHTML=actButton('contents','До додатків','btn father-back','prev')+heading(title)+
       (doc.sections.length>1?'<div class="lectionary-switch"><button class="icon-button" data-lectionary="-1" aria-label="Попередній розділ" '+(scan===0?'disabled':'')+'>'+icon('prev')+'</button><select id="scan-page" aria-label="Розділ">'+options+'</select><button class="icon-button" data-lectionary="1" aria-label="Наступний розділ" '+(scan===doc.sections.length-1?'disabled':'')+'>'+icon('next')+'</button></div>':'')+
-      '<article class="lectionary appendix-document">'+part.blocks.map(appendixBlock).join('')+'</article>';
+      '<article class="lectionary appendix-document">'+doc.sections.map((s,i)=>'<section class="appendix-part" id="appendix-part-'+i+'">'+s.blocks.map(appendixBlock).join('')+'</section>').join('')+'</article>';
+    if(scan>0)jumpAppendix(scan);
   }catch(_){if(view==='scans'&&version===token)page.innerHTML=empty('scan','Не вдалося відкрити додаток','Поверніться до додатків і повторіть спробу.')+actButton('contents','До додатків','btn','prev');}
+}
+function jumpAppendix(i){
+  const target=$('appendix-part-'+i),select=$('scan-page');
+  if(!target)return;
+  scan=i;if(select)select.value=String(i);
+  page.querySelectorAll('[data-lectionary]').forEach(b=>b.disabled=Number(b.dataset.lectionary)<0?i===0:!$('appendix-part-'+(i+1)));
+  main.scrollTop+=target.getBoundingClientRect().top-document.querySelector('.top').getBoundingClientRect().bottom-12;
 }
 function parseRef(s){
   const m=s.trim().match(/^(.+?)\.?\s*(\d{1,3})(?:\s*[:,]\s*(\d{1,3}))?$/);
@@ -566,7 +576,7 @@ document.addEventListener('click',e=>{
   if(el.id==='brand'){goTab('reader');return;}if(el.id==='appearance'){settings();return;}if(el.id==='about'){about();return;}
   const d=el.dataset;
   if(d.appendix!==undefined){pushHistory();appendixId=d.appendix;scan=0;enter('scans');showScans();return;}
-  if(d.lectionary!==undefined){scan+=Number(d.lectionary);main.scrollTop=0;showScans();return;}
+  if(d.lectionary!==undefined){jumpAppendix(scan+Number(d.lectionary));return;}
   if(d.commentarySource!==undefined){openCommentarySource(Number(d.commentarySource));return;}
   if(d.action){act(d.action);return;}if(d.tab){goTab(d.tab);return;}
   if(d.open!==undefined){openChapter(+d.open,+d.c,+d.r<0?null:+d.r,{push:true,flash:+d.r>=0});return;}
@@ -589,7 +599,7 @@ document.addEventListener('input',e=>{
   else return;
   e.target.parentElement.querySelector('[data-clear]').hidden=!e.target.value;
 });
-document.addEventListener('change',e=>{if(e.target.id==='scan-page'){scan=Number(e.target.value);main.scrollTop=0;showScans();}});
+document.addEventListener('change',e=>{if(e.target.id==='scan-page'){jumpAppendix(Number(e.target.value));}});
 $('shade').addEventListener('click',()=>closeSheet());
 window.readerBack=()=>{
   if(!overlay.hidden){if(sheet.classList.contains('reading-sheet')&&current){showCommentaries(commentaryFromVerse,commentaryAuthorSelected);return true;}if(current&&commentaryAuthorSelected&&sheet.querySelector('[data-action="commentary-authors"]')){showCommentaries(commentaryFromVerse);return true;}if(current&&sheet.querySelector('[data-action="commentary-back"]')){selectVerse(selectedRow);return true;}closeSheet();return true;}

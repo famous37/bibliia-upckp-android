@@ -115,7 +115,16 @@ def parse(raw,id,markers,minimum):
 def main():
     p=argparse.ArgumentParser();p.add_argument("--data",type=Path,required=True);p.add_argument("--report",type=Path,required=True);a=p.parse_args()
     docs=[];audit={}
+    supplied=json.loads(Path(__file__).with_name("church_appendices_pdf_text.json").read_text(encoding="utf-8"))
+    pdf_docs={d["id"]:d for d in supplied["documents"]}
     for id,slug,markers,minimum in DOCS:
+        if id in pdf_docs:
+            doc=pdf_docs[id];parts=doc["sections"];blocks=[b for s in parts for b in s["blocks"]];text=flatten(blocks)
+            assert len(blocks)>=minimum and all(key(m) in key(text) for m in markers),id
+            assert "ПОШУК …" not in text
+            docs.append(doc);audit[id]={"source":"supplied PDF text","source_pages":doc["sourcePages"],"blocks":len(blocks),"characters":len(text),"sections":len(parts),"sha256":hashlib.sha256(text.encode()).hexdigest()}
+            print("Imported supplied PDF",id,audit[id],flush=True)
+            continue
         print("Fetching appendix",id,slug,flush=True)
         parts,stats=parse(fetch(slug),id,markers,minimum)
         docs.append({"id":id,"sections":parts});audit[id]=stats
