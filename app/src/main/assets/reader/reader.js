@@ -529,10 +529,10 @@ function settings(){
     '<p class="sample">На початку створив Бог небо і землю.</p>');
 }
 function about(){
-  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.0.1-beta.2';
+  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.0.1-beta.3';
   const automatic=bridge?.automaticUpdates?.()??false;
   const updateInfo='<p class="label">Оновлення</p><p class="sub" id="update-status" aria-live="polite">'+esc(bridge?.updateStatus?.()||'Перевірка доступна в Android-застосунку')+'</p>'+(bridge?actButton('check-updates','Перевірити оновлення','action','refresh')+'<div class="step update-step"><span>Автоматична перевірка<small class="sub">Раз на добу</small></span><button class="update-toggle" data-action="toggle-updates" role="switch" aria-label="Автоматична перевірка оновлень" aria-checked="'+automatic+'"><span class="switch-track"></span><span class="switch-label">'+(automatic?'Увімкнено':'Вимкнено')+'</span></button></div>'+actButton('update-notifications','Сповіщення про оновлення','action','bell'):'');
-  sheetOpen('Про застосунок','<p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="label">Версія</p><p>'+esc(version)+'</p><p class="sub">Публічна бета-версія. Тлумачення доступні за наявності перевірених посилань.</p>'+actButton('sources','Джерела','action','books')+updateInfo);
+  sheetOpen('Про застосунок','<div class="about-brand"><img src="bibliia-brand.webp" alt="" width="68" height="68"><span><strong>Біблія</strong><span class="sub">'+esc(version)+'</span></span></div><p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="label">Версія</p><p>'+esc(version)+'</p><p class="sub">Публічна бета-версія. Тлумачення доступні за наявності перевірених посилань.</p>'+actButton('sources','Джерела','action','books')+updateInfo);
 }
 window.refreshUpdateStatus=()=>{const node=$('update-status');if(node&&window.BibleAndroid)node.textContent=BibleAndroid.updateStatus();};
 function showSources(){

@@ -418,3 +418,10 @@ button:not(:disabled):active{background:transparent;transform:scale(.985)}
 .focus-reading .chapter-turns{margin-top:20px}
 @media(max-width:420px){.hero-art{width:74px;opacity:.22}.hero h1{max-width:100%}}
 @media(max-height:500px) and (orientation:landscape){.focus-reading .wrap{padding-top:calc(var(--safe-top) + 8px)}}
+
+/* Beta 3: approved full-color brand in About; matching vector marks at small sizes. */
+.about-brand{display:flex;align-items:center;gap:14px;margin:0 0 18px;padding:4px 0 14px;border-bottom:1px solid var(--line)}
+.about-brand img{display:block;width:68px;height:68px;flex:none;border-radius:16px;object-fit:cover}
+.about-brand>span{display:flex;flex-direction:column;gap:4px;min-width:0}
+.about-brand strong{font-size:1.25rem;line-height:1.25}
+.about-brand .sub{margin:0;font-size:.82rem}
