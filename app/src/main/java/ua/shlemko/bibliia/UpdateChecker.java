@@ -22,7 +22,6 @@ import java.net.HttpURLConnection;
 import java.net.URL;
 import java.nio.charset.StandardCharsets;
 import java.util.concurrent.TimeUnit;
-import java.util.regex.Pattern;
 
 /** Network access is limited to public release metadata. No reader data is transmitted. */
 final class UpdateChecker {
@@ -31,7 +30,6 @@ final class UpdateChecker {
     private static final String API = "https://api.github.com/repos/famous37/bibliia-upckp-android/releases?per_page=30";
     private static final String RELEASES = "https://github.com/famous37/bibliia-upckp-android/releases";
     private static final String CHANNEL = "bibliia_updates";
-    private static final Pattern TAG = Pattern.compile("v?\\d{1,5}\\.\\d{1,5}\\.\\d{1,5}(?:-rc\\.\\d{1,5})?");
     private static boolean running;
     static final class Result {
         final String current, latest, url;
@@ -88,12 +86,12 @@ final class UpdateChecker {
             }
             JSONArray releases=new JSONArray(new String(out.toByteArray(),StandardCharsets.UTF_8));
             String best=current,tag=null;
-            boolean allowPrerelease=current.contains("-rc.");
+            boolean allowPrerelease=ReleaseVersion.prerelease(current);
             for(int i=0;i<releases.length();i++){
                 JSONObject release=releases.getJSONObject(i);
                 String candidate=release.optString("tag_name");
-                if(release.optBoolean("draft")||!TAG.matcher(candidate).matches()||
-                        (!allowPrerelease&&(release.optBoolean("prerelease")||candidate.contains("-rc.")))||
+                if(release.optBoolean("draft")||!ReleaseVersion.valid(candidate)||
+                        (!allowPrerelease&&(release.optBoolean("prerelease")||ReleaseVersion.prerelease(candidate)))||
                         ReleaseVersion.compare(candidate,best)<=0)continue;
                 JSONArray assets=release.optJSONArray("assets");
                 if(assets==null)continue;

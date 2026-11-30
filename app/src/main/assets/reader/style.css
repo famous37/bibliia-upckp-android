@@ -388,3 +388,17 @@ button:not(:disabled):active{background:transparent;transform:scale(.985)}
 .turn-button:disabled{opacity:.38}
 .appendix-footer{justify-content:flex-start;margin-top:24px}
 @media(prefers-reduced-motion:reduce){button:active,#nav .nav-item:active .nav-symbol{transform:none!important}#nav .nav-symbol{transition:none!important}}
+
+
+/* Public beta: update settings and accessible compact switches. */
+.update-step{gap:12px;align-items:center;padding-block:10px}
+.update-step>span{flex:1;min-width:0}
+.update-step small{display:block;font-weight:400;margin-top:3px}
+.update-toggle{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:4px;color:var(--muted);font-size:.78rem;white-space:nowrap}
+.switch-track{display:block;position:relative;width:42px;height:24px;border-radius:14px;background:var(--line);flex-shrink:0;transition:background-color 150ms ease}
+.switch-track::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:var(--panel);transition:transform 150ms ease}
+.update-toggle[aria-checked="true"] .switch-track{background:var(--green)}
+.update-toggle[aria-checked="true"] .switch-track::after{transform:translateX(18px);background:var(--paper)}
+.update-toggle[aria-checked="true"]{color:var(--green)}
+@media(max-width:360px){.switch-label{display:none}}
+@media(prefers-reduced-motion:reduce){.switch-track,.switch-track::after{transition:none}}

@@ -367,6 +367,7 @@ public final class ReaderActivity extends Activity {
             UpdateChecker.Result result=UpdateChecker.check(getApplicationContext(),true);
             runOnUiThread(()->{
                 if(isFinishing()||isDestroyed())return;
+                if(reader!=null)reader.evaluateJavascript("window.refreshUpdateStatus && window.refreshUpdateStatus()",null);
                 int theme=darkBars?AlertDialog.THEME_DEVICE_DEFAULT_DARK:AlertDialog.THEME_DEVICE_DEFAULT_LIGHT;
                 AlertDialog.Builder dialog=new AlertDialog.Builder(this,theme).setTitle("Оновлення Біблії");
                 if(result.busy)dialog.setMessage("Перевірка вже виконується. Спробуйте ще раз.");

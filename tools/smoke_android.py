@@ -67,6 +67,8 @@ def main():
     tap("Про видання")
     tap("Джерела")
     find("Святе Письмо")
+    adb("shell","input","keyevent","4")
+    find("Про застосунок")
     tap("Закрити")
     print("Source attribution sheet passed", flush=True)
     tap("Отці")

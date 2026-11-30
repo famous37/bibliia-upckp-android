@@ -11,6 +11,11 @@ public final class ReleaseVersionTest {
         check("v3.0.0","3.0.0",0);
         check("garbage","3.0.0",-1);
         check("3.0.1-rc.1","3.0.0",1);
+        check("3.0.1-beta.1","3.0.0-rc.17",1);
+        check("3.0.1-beta.9","3.0.1-beta.10",-1);
+        check("3.0.1-beta.99","3.0.1-rc.1",-1);
+        check("3.0.1-rc.99","3.0.1", -1);
+        if(!ReleaseVersion.prerelease("v3.0.1-beta.1")||ReleaseVersion.prerelease("3.0.1")||ReleaseVersion.valid("3.0.1-evil.1"))throw new AssertionError("release classification");
         System.out.println("Release version ordering passed");
     }
 }
