@@ -54,7 +54,7 @@ console.log('Theophylact online index: 26 books, correct canonical IDs, separate
 const appearanceStart=source.indexOf('const darkMedia='),appearanceEnd=source.indexOf('let marks=',appearanceStart);
 const dataset={},nativeModes=[];let systemDark=false,listener;
 const bridge={systemDark:()=>systemDark,themeMode:m=>nativeModes.push(m)};
-const themes=vm.createContext({matchMedia:()=>({matches:false,addEventListener:(_,f)=>listener=f}),get:()=>({}),document:{documentElement:{dataset}},window:{BibleAndroid:bridge}});
+const themes=vm.createContext({matchMedia:()=>({matches:false,addEventListener:(_,f)=>listener=f}),get:()=>({}),put:()=>{},document:{documentElement:{dataset}},window:{BibleAndroid:bridge}});
 vm.runInContext(source.slice(appearanceStart,appearanceEnd),themes);
 const setMode=m=>vm.runInContext('pref.theme='+JSON.stringify(m)+';apply()',themes);
 setMode('system');assert.equal(dataset.theme,'light');systemDark=true;listener();assert.equal(dataset.theme,'dark');
