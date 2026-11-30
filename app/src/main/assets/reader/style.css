@@ -333,3 +333,26 @@ button:not(:disabled):active{transform:scale(.97)}
 @media(max-width:350px){.top-inner{padding-inline:8px}.tools{gap:0}.brand{font-size:21px;gap:5px}.tools .icon-button,.tools .type{width:44px;min-width:44px}#logo .ico{width:27px;height:27px}.hero{padding:16px}.num{width:20px;min-width:20px}.verse,.para{gap:8px}}
 @media(max-height:500px) and (orientation:landscape){:root{--top-height:48px;--nav-height:48px}}
 @media(prefers-reduced-motion:reduce){button,.nav-symbol{transition:none!important}button:active,.nav-item:active .nav-symbol{transform:none!important}}
+
+
+/* Reader refinement: stable touch targets, accessible focus, and calm motion. */
+:root{--motion-ease:cubic-bezier(.2,.75,.25,1)}
+.tools .icon-button,.tools .type{width:48px;min-width:48px;height:48px;min-height:48px;border-radius:14px}
+#logo .ico{stroke-width:1.7}
+.ico,#nav .nav-symbol .ico{stroke-width:1.75}
+#nav .nav-item{min-height:48px;touch-action:manipulation}
+#nav .nav-symbol{width:48px;height:38px;border-radius:13px}
+#nav .nav-item[aria-current="page"] .nav-symbol{box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--green) 16%,transparent)}
+button{touch-action:manipulation;transition:background-color 150ms var(--motion-ease),color 150ms var(--motion-ease),transform 145ms var(--motion-ease)}
+button:not(:disabled):active{transform:scale(.97)}
+.verse:not(:disabled):active,.para:not(:disabled):active,.row:not(:disabled):active{transform:none;background:var(--tint)}
+#nav .nav-item:active{transform:none}
+#nav .nav-item:active .nav-symbol{transform:scale(.94)}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--green);outline-offset:-3px}
+#exit-fullscreen{min-width:48px;min-height:48px;transition:background-color 145ms ease,color 145ms ease}
+#exit-fullscreen:not(:disabled):active{transform:none;background:var(--tint)}
+.focus-reading #exit-fullscreen:not([hidden]){display:grid}
+.sheet-body{min-height:0}
+.tools,.brand{flex-shrink:0}
+@media(max-width:355px){.top-inner{padding-inline:6px}.tools{gap:0}.brand{font-size:20px;gap:4px}.tools .icon-button,.tools .type{width:44px;min-width:44px}}
+@media(prefers-reduced-motion:reduce){button,.nav-symbol,.top,#nav,#exit-fullscreen{transition:none!important}button:active,.nav-item:active .nav-symbol{transform:none!important}}
