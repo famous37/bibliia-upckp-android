@@ -367,3 +367,24 @@ button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visi
 .reading-sheet .commentary-text{padding-top:6px}
 .reading-sheet .commentary-text p{overflow-wrap:anywhere}
 .reading-sheet .sheet-head h2{font-size:clamp(18px,4.8vw,22px);line-height:1.28}
+
+
+/* RC16: a single, localized navigation state; no large press overlay. */
+.ico,#nav .nav-symbol .ico{stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+#nav .nav-item,#nav .nav-item:not(:disabled):active,#nav .nav-item[aria-current="page"]{background:transparent;box-shadow:none;outline:none;transform:none}
+#nav .nav-symbol{width:44px;height:34px;border-radius:11px;box-shadow:none;outline:none;transition:transform 145ms var(--motion-ease),background-color 150ms ease}
+#nav .nav-symbol .ico{width:25px;height:25px}
+#nav .nav-item[aria-current="page"] .nav-symbol{background:color-mix(in srgb,var(--green) 13%,transparent);box-shadow:none;outline:none}
+#nav .nav-item:active .nav-symbol{transform:scale(.94)}
+#nav .nav-item:focus-visible .nav-symbol{outline:2px solid var(--green);outline-offset:1px}
+button:not(:disabled):active{background:transparent;transform:scale(.985)}
+.verse:not(:disabled):active,.para:not(:disabled):active,.row:not(:disabled):active,.action:not(:disabled):active{transform:none;background:color-mix(in srgb,var(--tint) 40%,transparent)}
+#exit-fullscreen:not(:disabled):active{transform:scale(.97);background:var(--chrome)}
+.chapter-turns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.turn-button{min-width:0;min-height:60px;justify-content:flex-start;text-align:start;padding:10px;gap:8px}
+.turn-button:last-child{justify-content:flex-end;text-align:end}
+.turn-copy{display:flex;flex-direction:column;gap:4px;min-width:0;line-height:1.2}
+.turn-copy small{font-size:.72rem;font-weight:500;color:var(--muted);overflow-wrap:anywhere}
+.turn-button:disabled{opacity:.38}
+.appendix-footer{justify-content:flex-start;margin-top:24px}
+@media(prefers-reduced-motion:reduce){button:active,#nav .nav-item:active .nav-symbol{transform:none!important}#nav .nav-symbol{transition:none!important}}

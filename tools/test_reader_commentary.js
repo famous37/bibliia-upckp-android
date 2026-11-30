@@ -103,3 +103,34 @@ assert.deepEqual(ids('commentaryMatches(73,1,3)'),[]);
 assert(!vm.runInContext('JSON.stringify(compactRanges(romans.verseRanges))',ctx).includes('"first":2'));
 assert(source.includes("openSingle&&selected?.entries.length===1"));
 console.log('Compact Romans references, no unrelated verse sections, no invalid paragraph ranges, direct single-work opening passed');
+
+
+// RC16: canonical reading order must never depend on appendix order or object identity.
+const navStart=source.indexOf('function chapterNeighbor('),navEnd=source.indexOf('function pageNeighbor(',navStart);
+assert(navStart>=0&&navEnd>navStart);
+const navCtx=vm.createContext({catalog});
+vm.runInContext(source.slice(navStart,navEnd),navCtx);
+const neighbor=(b,c,d)=>JSON.parse(vm.runInContext('JSON.stringify(chapterNeighbor(catalog,'+b+','+c+','+d+'))',navCtx));
+const bible=catalog.filter(b=>b.section!=='app');
+let visited=0;
+for(const [i,b] of bible.entries()){
+  for(let c=1;c<=b.count;c++){
+    visited++;
+    const prev=c>1?[b.id,c-1]:i>0?[bible[i-1].id,bible[i-1].count]:null;
+    const next=c<b.count?[b.id,c+1]:i+1<bible.length?[bible[i+1].id,1]:null;
+    assert.deepEqual(neighbor(b.id,c,-1),prev);
+    assert.deepEqual(neighbor(b.id,c,1),next);
+    if(next)assert.deepEqual(neighbor(next[0],next[1],-1),[b.id,c]);
+  }
+}
+assert.equal(visited,1361);
+for(const b of catalog.filter(b=>b.section==='app')){
+  assert.equal(neighbor(b.id,1,-1),null);
+  assert.equal(neighbor(b.id,b.count,1),null);
+}
+assert.equal(neighbor(0,1,0),null);
+assert.equal(neighbor(0,0,1),null);
+assert(source.includes("enter(b.section==='app'?'article':'reader')"));
+assert(source.includes("if(view!=='reader'||current?.b.section==='app')return"));
+assert(source.includes("function syncAppendixScroll()"));
+console.log('All 1361 canonical chapter pairs, testament boundary, appendix isolation and reading position guards passed');

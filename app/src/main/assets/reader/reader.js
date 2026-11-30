@@ -6,23 +6,23 @@ const sections = {old:'Старий Завіт',new:'Новий Завіт',app:
 const tabs = {reader:'Читання',books:'Книги',search:'Пошук',saved:'Закладки',fathers:'Отці'};
 const icons = {
   "cross": "<path d=\"M12 2.5v19M8.5 6h7M5.5 10h13M8.5 15.5l7 3\"/>",
-  "exit": "<path d=\"M4 9h5V4M20 9h-5V4M20 15h-5v5M4 15h5v5\"/>",
-  "fullscreen": "<path d=\"M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5M8 10h8M8 14h8\"/>",
-  "fathers": "<path d=\"M2 12C7.7 5.6 14.3 5.7 21.5 17.1M2 12C7.7 18.4 14.3 18.3 21.5 6.9\"/>",
-  "reader": "<path d=\"M12 5.5C9.2 3.6 5.9 3.3 2.8 4.1V19c3.2-.8 6.5-.4 9.2 1.5 2.7-1.9 6-2.3 9.2-1.5V4.1c-3.1-.8-6.4-.5-9.2 1.4Zm0 0v15M5.7 8.5c1.3-.1 2.4.1 3.6.6M5.7 12c1.3-.1 2.4.1 3.6.6M5.7 15.5c1.3-.1 2.4.1 3.6.6M14.7 9.1c1.2-.5 2.3-.7 3.6-.6M14.7 12.6c1.2-.5 2.3-.7 3.6-.6M14.7 16.1c1.2-.5 2.3-.7 3.6-.6\"/>",
-  "books": "<rect x=\"3.1\" y=\"4.4\" width=\"4.5\" height=\"15.2\" rx=\".8\"/><rect x=\"9.2\" y=\"3.3\" width=\"4.5\" height=\"16.3\" rx=\".8\"/><path d=\"m15.3 5.5 4.2-1 3.1 14.1-4.2 1zM3.1 7.9h4.5m-4.5 8.4h4.5m1.6-9h4.5m-4.5 9h4.5m2.4-7.5 4.2-1m-2.4 8.5 4.2-1\"/>",
-  "search": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.7\"/><path d=\"m15.3 15.3 5.3 5.3\"/>",
-  "saved": "<path d=\"M7 3.5h10a1.5 1.5 0 0 1 1.5 1.5v15l-6.5-4.5L5.5 20V5A1.5 1.5 0 0 1 7 3.5ZM9 7.5h6\"/>",
-  "info": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M10.9 11h1.1v5.3m-1.6 0h3.2\"/><circle cx=\"12\" cy=\"7.6\" r=\".8\" fill=\"currentColor\" stroke=\"none\"/>",
-  "next": "<path d=\"m9 6 6 6-6 6\"/>",
-  "prev": "<path d=\"m15 6-6 6 6 6\"/>",
-  "down": "<path d=\"m6 9 6 6 6-6\"/>",
-  "close": "<path d=\"m6.5 6.5 11 11m0-11-11 11\"/>",
+  "exit": "<path d=\"M3.5 9H9V3.5M20.5 9H15V3.5M20.5 15H15v5.5M3.5 15H9v5.5\"/>",
+  "fullscreen": "<path d=\"M3.5 9V3.5H9M15 3.5h5.5V9M20.5 15v5.5H15M9 20.5H3.5V15M8 10h8M8 14h8\"/>",
+  "fathers": "<path d=\"M2 12C7.5 5.8 13.7 5.5 21.5 17.2M2 12C7.5 18.2 13.7 18.5 21.5 6.8\"/>",
+  "reader": "<path d=\"M12 5.4C9.1 3.6 5.6 3.1 2.6 4.2v15c3.2-1 6.6-.6 9.4 1.4 2.8-2 6.2-2.4 9.4-1.4v-15c-3-1.1-6.5-.6-9.4 1.2Zm0 0v15.2M5.5 8.3c1.4-.1 2.6.1 3.8.7M5.5 12c1.4-.1 2.6.1 3.8.7M5.5 15.7c1.4-.1 2.6.1 3.8.7M14.7 9c1.2-.6 2.4-.8 3.8-.7M14.7 12.7c1.2-.6 2.4-.8 3.8-.7M14.7 16.4c1.2-.6 2.4-.8 3.8-.7\"/>",
+  "books": "<rect x=\"3\" y=\"4.5\" width=\"4.4\" height=\"15\" rx=\"1\"/><rect x=\"9.1\" y=\"3.3\" width=\"4.4\" height=\"16.2\" rx=\"1\"/><path d=\"m15.4 5.5 3.9-.9 3 13.8-3.9.9zM3 8h4.4m-4.4 8h4.4M9.1 7h4.4m-4.4 9h4.4m2.7-7.4 3.9-.9m-2.2 8.4 3.9-.9\"/>",
+  "search": "<circle cx=\"10.6\" cy=\"10.6\" r=\"6.8\"/><path d=\"m15.5 15.5 5.2 5.2\"/>",
+  "saved": "<path d=\"M7 3.5h10A1.5 1.5 0 0 1 18.5 5v15l-6.5-4.5L5.5 20V5A1.5 1.5 0 0 1 7 3.5ZM9 7.7h6\"/>",
+  "info": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M11 11h1v5.5m-1.5 0h3\"/><circle cx=\"12\" cy=\"7.5\" r=\".8\" fill=\"currentColor\" stroke=\"none\"/>",
+  "next": "<path d=\"m9 5.5 6.5 6.5L9 18.5\"/>",
+  "prev": "<path d=\"M15 5.5 8.5 12l6.5 6.5\"/>",
+  "down": "<path d=\"m5.5 9 6.5 6.5L18.5 9\"/>",
+  "close": "<path d=\"m6 6 12 12M18 6 6 18\"/>",
   "copy": "<rect x=\"8.5\" y=\"7.5\" width=\"11.5\" height=\"13\" rx=\"2\"/><path d=\"M15.5 7.5V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9.5a2 2 0 0 0 2 2h2.5\"/>",
   "share": "<path d=\"m7.6 10.9 8.4-4.6m-8.4 6.8 8.4 4.6\"/><circle cx=\"5.3\" cy=\"12\" r=\"2.6\"/><circle cx=\"18.3\" cy=\"5\" r=\"2.6\"/><circle cx=\"18.3\" cy=\"19\" r=\"2.6\"/>",
-  "scan": "<path d=\"M6 3.5h7.7L19 8.8v10a1.7 1.7 0 0 1-1.7 1.7H6.7A1.7 1.7 0 0 1 5 18.8V5.2A1.7 1.7 0 0 1 6.7 3.5M13.7 3.5v5.3H19M8.5 13h7M8.5 16.5h7\"/>",
-  "logo": "<path d=\"M12 5.5C9.2 3.6 5.9 3.3 2.8 4.1V19c3.2-.8 6.5-.4 9.2 1.5 2.7-1.9 6-2.3 9.2-1.5V4.1c-3.1-.8-6.4-.5-9.2 1.4Zm0 0v15\"/><path d=\"M7.4 6.5v10.1M5.9 8.4h3M4.9 11h5M5.8 13.8l3.2 1.5\" stroke-width=\"1.3\"/><path d=\"M14.7 9.1c1.2-.5 2.3-.7 3.6-.6M14.7 12.6c1.2-.5 2.3-.7 3.6-.6M14.7 16.1c1.2-.5 2.3-.7 3.6-.6\"/>",
-  "appearance": "<path d=\"M2.8 19 8.3 5l5.5 14M4.7 14h7.2M16 12h2.2a3 3 0 0 1 3 3v4h-3.5a2 2 0 1 1 0-4h3.5\"/>"
+  "scan": "<path d=\"M6.5 3.5h7l5.5 5.5v9.5a2 2 0 0 1-2 2h-10a2 2 0 0 1-2-2V5.5a2 2 0 0 1 2-2ZM13.5 3.5V9H19M8.5 13h7M8.5 16.5h7\"/>",
+  "logo": "<path d=\"M12 5.4C9.1 3.6 5.6 3.1 2.6 4.2v15c3.2-1 6.6-.6 9.4 1.4 2.8-2 6.2-2.4 9.4-1.4v-15c-3-1.1-6.5-.6-9.4 1.2Zm0 0v15.2\"/><path d=\"M7.4 6.5v10.1M5.9 8.4h3M4.9 11h5M5.8 13.8l3.2 1.5\" stroke-width=\"1.35\"/><path d=\"M14.7 9c1.2-.6 2.4-.8 3.8-.7M14.7 12.7c1.2-.6 2.4-.8 3.8-.7M14.7 16.4c1.2-.6 2.4-.8 3.8-.7\"/>",
+  "appearance": "<path d=\"M2.7 18.5 8.2 5l5.5 13.5M4.6 14h7.2M16 12h2.2a3 3 0 0 1 3 3v3.5h-3.5a2 2 0 1 1 0-4h3.5\"/>"
 };
 const APPENDICES=[["paremii","Покажчик старозавітних читань","Паремії · повний церковний покажчик"],["apostol","Покажчик євангельських і апостольських читань","Богослужбові читання"],["harmony","Послідовність євангельських подій за чотирма євангелістами","Зіставлення Євангелій"],["psalms","Про нумерацію псалмів і назви книг","Порівняльна нумерація"],["calendar","Біблійний календар","Місяці та свята"]];
 const artwork='<svg class="hero-art" viewBox="0 0 145 140" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-5 73 77)"><path d="M14 42Q43 32 72 49Q101 32 131 42V108Q101 99 72 115Q43 99 14 108ZM72 49v66M18 112Q43 105 72 120Q101 105 127 112M23 47Q43 42 62 53M23 58Q43 53 62 64M23 69Q43 64 62 75M23 80Q43 75 62 86M23 91Q43 86 62 97"/><path d="M102 49v48M94 58h16M87 68h30M93 81l18 8" stroke-width="1.7"/></g></svg>';
@@ -60,7 +60,7 @@ window.refreshSystemTheme=apply;
 if(darkMedia.addEventListener)darkMedia.addEventListener('change',apply);else darkMedia.addListener(apply);
 let marks=get('marks',[]);if(!Array.isArray(marks))marks=[];
 let place=get('position',{b:0,c:1,r:null,y:0});
-let catalog=[],byId=new Map(),current=null,view='reader',version=0,freezing=false;
+let catalog=[],byId=new Map(),current=null,view='reader',version=0,freezing=false,pendingChapter=null;
 let section='old',filter='',query='',limit=45;
 let searchRun=0,searchTimer,placeTimer,toastTimer,lastSearch=null;
 let sheetFocus,selectedRow,pickerBook,scan=0,appendixId='paremii',appendixCache=null,commentaryFromVerse=false,commentaryAuthorSelected=null;
@@ -340,16 +340,21 @@ function animateReading(element,kind='page'){
   const distance=sheetMotion?12:chrome?0:4;
   element.animate([{opacity:sheetMotion?.88:.96,transform:'translateY('+distance+'px)'},{opacity:1,transform:'translateY(0)'}],{duration:sheetMotion?220:chrome?140:160,easing:'cubic-bezier(.2,.75,.25,1)',fill:'none'});
 }
+function activeTab(){return view==='scans'||view==='article'?'books':view;}
 function markNav(){
-  if(!nav.children.length)nav.innerHTML=Object.keys(tabs).map(k=>'<button class="nav-item" data-tab="'+k+'" aria-label="'+esc(tabs[k])+'" title="'+esc(tabs[k])+'" '+(view===k||view==='scans'&&k==='books'?'aria-current="page"':'')+'><span class="nav-symbol">'+icon(k)+'</span></button>').join('');
-  for(const el of nav.querySelectorAll('[data-tab]')){if(el.dataset.tab===view||view==='scans'&&el.dataset.tab==='books')el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');}
+  if(!nav.children.length)nav.innerHTML=Object.keys(tabs).map(k=>'<button class="nav-item" data-tab="'+k+'" aria-label="'+esc(tabs[k])+'" title="'+esc(tabs[k])+'" '+(activeTab()===k?'aria-current="page"':'')+'><span class="nav-symbol">'+icon(k)+'</span></button>').join('');
+  for(const el of nav.querySelectorAll('[data-tab]')){if(el.dataset.tab===activeTab())el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');}
 }
-function savePlace(){
-  if(!current||view!=='reader'||freezing)return;
+function currentPosition(){
+  if(!current||freezing)return null;
   const top=readingTop();
   const row=main.scrollTop<=2?null:Array.from(page.querySelectorAll('[data-row]')).find(e=>e.offsetHeight&&e.getBoundingClientRect().bottom>top+1);
-  place={b:current.b.id,c:current.ch.n,r:row?Number(row.dataset.row):null,y:row?Math.round(row.getBoundingClientRect().top-top):0};
-  put('position',place);
+  return {b:current.b.id,c:current.ch.n,r:row?Number(row.dataset.row):null,y:row?Math.round(row.getBoundingClientRect().top-top):0};
+}
+function savePlace(){
+  if(view!=='reader'||current?.b.section==='app')return;
+  const position=currentPosition();if(!position)return;
+  place=position;put('position',place);
 }
 window.savePlace=savePlace;
 let navScrollTimer;
@@ -361,11 +366,11 @@ main.addEventListener('scroll',()=>{
   clearTimeout(placeTimer);placeTimer=setTimeout(savePlace,120);
   if(!document.body.classList.contains('is-scrolling'))document.body.classList.add('is-scrolling');
   clearTimeout(navScrollTimer);
-  navScrollTimer=setTimeout(resetNavSurface,220);
+  navScrollTimer=setTimeout(()=>{resetNavSurface();syncAppendixScroll();},220);
 },{passive:true});
 document.addEventListener('visibilitychange',()=>{if(document.hidden)savePlace();});
 function pushHistory(){
-  savePlace();historyStack.push({view,place:Object.assign({},place),section,filter,query,scan,appendixId,scroll:main.scrollTop});
+  savePlace();historyStack.push({view,place:Object.assign({},place),article:current?.b.section==='app'?currentPosition():null,section,filter,query,scan,appendixId,scroll:main.scrollTop,fatherPath:fatherPath.slice(),fatherScroll:fatherScroll.slice(),fatherQuery,fatherLimit});
   if(historyStack.length>25)historyStack.shift();
 }
 function enter(v){
@@ -374,6 +379,7 @@ function enter(v){
 function goTab(v){
   if(!catalog.length||v===view)return;
   if(focusReading)setFocusReading(false);
+  if(v==='books'&&(view==='article'||view==='scans')){returnToAppendices();return;}
   savePlace();closeSheet(false);historyStack.length=0;
   if(v==='reader'){openChapter(place.b,place.c,place.r,{y:place.y});return;}
   enter(v);
@@ -399,23 +405,47 @@ function closeSheet(restore=true){
   [document.querySelector('.top'),main,nav,$('exit-fullscreen')].forEach(e=>{e.inert=false;e.removeAttribute('aria-hidden');});
   if(restore&&sheetFocus&&sheetFocus.isConnected)sheetFocus.focus({preventScroll:true});
 }
+function chapterNeighbor(list,bookId,chapter,direction){
+  if(direction!==-1&&direction!==1)return null;
+  const book=list.find(b=>b.id===bookId);
+  if(!book||!Number.isInteger(chapter)||chapter<1||chapter>book.count)return null;
+  const nextChapter=chapter+direction;
+  if(nextChapter>=1&&nextChapter<=book.count)return [bookId,nextChapter];
+  // A document is independent; never jump to a different appendix.
+  if(book.section==='app')return null;
+  const bible=list.filter(b=>b.section!=='app');
+  const next=bible[bible.findIndex(b=>b.id===bookId)+direction];
+  return next?[next.id,direction>0?1:next.count]:null;
+}
 function pageNeighbor(direction){
-  const b=current.b,c=current.ch.n+direction;
-  if(c>=1&&c<=b.count)return [b.id,c];
-  const list=catalog.filter(o=>(o.section==='app')===(b.section==='app'));
-  const next=list[list.indexOf(b)+direction];return next?[next.id,direction>0?1:next.count]:null;
+  return current?chapterNeighbor(catalog,current.b.id,current.ch.n,direction):null;
+}
+function returnToAppendices(){
+  closeSheet(false);
+  const previous=historyStack.at(-1);
+  if(previous?.view==='books'&&previous.section==='app')historyStack.pop();
+  else historyStack.length=0;
+  enter('books');section='app';filter='';showBooks();
+  if(previous?.view==='books'&&previous.section==='app')main.scrollTop=previous.scroll||0;
+  animateReading(page);
 }
 function turns(){
+  const app=current.b.section==='app';
+  if(app&&current.b.count===1)return '<div class="buttons appendix-footer">'+actButton('contents','До додатків','btn','prev')+'</div>';
   function button(d,name,ico){
-    const p=pageNeighbor(d);return '<button class="btn" data-turn="'+d+'" '+(p?'aria-label="'+esc(ref(byId.get(p[0]),p[1],0))+'"':'disabled')+'>'+(d<0?icon(ico):'')+name+(d>0?icon(ico):'')+'</button>';
+    const p=pageNeighbor(d);
+    const label=p?ref(byId.get(p[0]),p[1],0):'';
+    return '<button class="btn turn-button" data-turn="'+d+'" '+(p?'aria-label="'+esc(name+': '+label)+'"':'disabled')+'>'+(d<0?icon(ico):'')+'<span class="turn-copy"><span>'+name+'</span>'+(p?'<small>'+esc(label)+'</small>':'')+'</span>'+(d>0?icon(ico):'')+'</button>';
   }
-  return '<div class="buttons">'+button(-1,'Назад','prev')+button(1,'Далі','next')+'</div>';
+  return '<div class="buttons chapter-turns">'+button(-1,'Назад','prev')+button(1,'Далі','next')+'</div>';
 }
 async function openChapter(id,n,r=null,opts={}){
   if(opts.push)pushHistory();else savePlace();
-  closeSheet(false);enter('reader');freezing=true;
-  const token=version,b=byId.get(Number(id))||byId.get(0);
+  const b=byId.get(Number(id))||byId.get(0);
+  closeSheet(false);enter(b.section==='app'?'article':'reader');freezing=true;
+  const token=version;
   n=Math.max(1,Math.min(b.count,Number(n)||1));
+  pendingChapter={id:b.id,n,r,opts:{y:opts.y,flash:opts.flash}};
   page.innerHTML='<p class="msg">Відкриваємо текст…</p>';
   try{
     const data=await getBook(b.id);if(version!==token)return;
@@ -476,7 +506,7 @@ function markOrSend(a){
     if(!exists)marks.unshift({b:b.id,c:ch.n,r,v,text:t});
     put('marks',marks);page.querySelector('[data-select="'+r+'"]').classList.toggle('marked',!exists);showToast(exists?'Закладку прибрано':'Додано до закладок');
   }else{
-    const clip=t+'\n'+title+' · Переклад Патріарха Філарета';
+    const clip=t+'\n'+title+(b.section==='app'?'':' · Переклад Патріарха Філарета');
     if(window.BibleAndroid){if(a==='copy')BibleAndroid.copy(clip);else BibleAndroid.share(clip);if(a==='copy')showToast('Уривок скопійовано');}
     else if(a==='copy'&&navigator.clipboard)navigator.clipboard.writeText(clip).then(()=>showToast('Уривок скопійовано')).catch(()=>{});
     else if(a==='share'&&navigator.share)navigator.share({text:clip}).catch(()=>{});
@@ -491,7 +521,7 @@ function settings(){
     '<p class="sample">На початку створив Бог небо і землю.</p>');
 }
 function about(){
-  sheetOpen('Про застосунок','<p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="label">Версія</p><p>3.0.0-rc.12</p><p class="sub">Тестове видання. Українські опубліковані тлумачення; точні посилання наведено лише за наявності підтверджених діапазонів.</p>'+actButton('sources','Джерела','action','books'));
+  sheetOpen('Про застосунок','<p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="label">Версія</p><p>3.0.0-rc.16</p><p class="sub">Тестове видання. Українські опубліковані тлумачення; точні посилання наведено лише за наявності підтверджених діапазонів.</p>'+actButton('sources','Джерела','action','books'));
 }
 function showSources(){
   const names=['Святе Письмо — Біблія, переклад Патріарха Філарета, видання УПЦ Київського Патріархату','Бібліотека Української Православної Церкви Київського Патріархату','Наша Парафія — творіння святителя Іоана Золотоустого','Благовіст — творіння святителя Іоана Золотоустого та блаженного Феофілакта Болгарського'];
@@ -552,16 +582,28 @@ async function showScans(){
     const options=doc.sections.map((s,i)=>'<option value="'+i+'" '+(i===scan?'selected':'')+'>'+esc(s.title)+'</option>').join('');
     page.innerHTML=actButton('contents','До додатків','btn father-back','prev')+heading(title)+
       (doc.sections.length>1?'<div class="lectionary-switch"><button class="icon-button" data-lectionary="-1" aria-label="Попередній розділ" '+(scan===0?'disabled':'')+'>'+icon('prev')+'</button><select id="scan-page" aria-label="Розділ">'+options+'</select><button class="icon-button" data-lectionary="1" aria-label="Наступний розділ" '+(scan===doc.sections.length-1?'disabled':'')+'>'+icon('next')+'</button></div>':'')+
-      '<article class="lectionary appendix-document">'+doc.sections.map((s,i)=>'<section class="appendix-part" id="appendix-part-'+i+'">'+s.blocks.map(appendixBlock).join('')+'</section>').join('')+'</article>';
+      '<article class="lectionary appendix-document">'+doc.sections.map((s,i)=>'<section class="appendix-part" id="appendix-part-'+i+'">'+s.blocks.map(appendixBlock).join('')+'</section>').join('')+'</article><div class="buttons appendix-footer">'+actButton('contents','До додатків','btn','prev')+'</div>';
     if(scan>0)jumpAppendix(scan);
   }catch(_){if(view==='scans'&&version===token)page.innerHTML=empty('scan','Не вдалося відкрити додаток','Поверніться до додатків і повторіть спробу.')+actButton('contents','До додатків','btn','prev');}
 }
-function jumpAppendix(i){
-  const target=$('appendix-part-'+i),select=$('scan-page');
-  if(!target)return;
-  scan=i;if(select)select.value=String(i);
+function updateAppendixControls(i){
+  scan=i;const select=$('scan-page');if(select)select.value=String(i);
   page.querySelectorAll('[data-lectionary]').forEach(b=>b.disabled=Number(b.dataset.lectionary)<0?i===0:!$('appendix-part-'+(i+1)));
+}
+function jumpAppendix(i){
+  if(view!=='scans')return;
+  const target=$('appendix-part-'+i);if(!target)return;
+  updateAppendixControls(i);
   main.scrollTop+=target.getBoundingClientRect().top-readingTop()-12;
+}
+function syncAppendixScroll(){
+  if(view!=='scans')return;
+  const parts=Array.from(page.querySelectorAll('.appendix-part'));
+  if(!parts.length)return;
+  const edge=readingTop()+16;
+  let i=0;
+  for(let n=1;n<parts.length;n++){if(parts[n].getBoundingClientRect().top<=edge)i=n;else break;}
+  if(i!==scan)updateAppendixControls(i);
 }
 function parseRef(s){
   const m=s.trim().match(/^(.+?)\.?\s*(\d{1,3})(?:\s*[:,]\s*(\d{1,3}))?$/);
@@ -647,16 +689,16 @@ function act(a){
     case 'commentary-back':selectVerse(selectedRow);break;
     case 'close':closeSheet();break;
     case 'picker':picker(current.b);break;
-    case 'contents':closeSheet(false);pushHistory();section=view==='scans'?'app':current?current.b.section:section;filter='';enter('books');showBooks();break;
+    case 'contents':if(view==='scans'||view==='article'){returnToAppendices();break;}closeSheet(false);pushHistory();section=current?current.b.section:section;filter='';enter('books');showBooks();break;
     case 'scans':pushHistory();appendixId='paremii';scan=0;enter('scans');showScans();break;
     case 'more':limit+=60;queueSearch();break;
     case 'again':lastSearch=null;queueSearch();break;
-    case 'retry':openChapter(place.b,place.c,place.r,{y:place.y});break;
+    case 'retry':openChapter(pendingChapter?.id??place.b,pendingChapter?.n??place.c,pendingChapter?.r??null,pendingChapter?.opts??{y:place.y});break;
     case 'mark':case 'copy':case 'share':markOrSend(a);break;
   }
 }
 document.addEventListener('click',e=>{
-  const el=e.target.closest('button');if(!el)return;
+  const el=e.target.closest('button');if(!el||el.disabled||!el.isConnected)return;
   if(el.id==='fullscreen'||el.id==='exit-fullscreen'){setFocusReading(!focusReading);return;}
   if(el.id==='brand'){goTab('reader');return;}if(el.id==='appearance'){settings();return;}if(el.id==='about'){about();return;}
   const d=el.dataset;
@@ -668,7 +710,7 @@ document.addEventListener('click',e=>{
   if(d.select!==undefined){selectVerse(+d.select);return;}
   if(d.section){section=d.section;filter='';showBooks();animateReading(page);return;}
   if(d.book!==undefined){const b=byId.get(+d.book);if(b.count===1)openChapter(b.id,1,null,{push:true});else picker(b);return;}
-  if(d.turn){const p=pageNeighbor(+d.turn);if(p)openChapter(p[0],p[1]);return;}
+  if(d.turn){if(freezing)return;const p=pageNeighbor(+d.turn);if(p)openChapter(p[0],p[1]);return;}
   if(d.pick){picker(byId.get(pickerBook),d.pick);return;}
   if(d.chapter){openChapter(pickerBook,+d.chapter,null,{push:view!=='reader'});return;}
   if(d.jump!==undefined){openChapter(current.b.id,current.ch.n,+d.jump,{flash:true});return;}
@@ -694,9 +736,11 @@ window.readerBack=()=>{
   if(prev){
     savePlace();section=prev.section;filter=prev.filter;query=prev.query;scan=prev.scan;appendixId=prev.appendixId||'paremii';
     if(prev.view==='reader')openChapter(prev.place.b,prev.place.c,prev.place.r,{y:prev.place.y});
-    else{enter(prev.view);if(view==='books')showBooks();if(view==='search')showSearch();if(view==='saved')showMarks();if(view==='scans')showScans();if(view==='fathers')showFathers();main.scrollTop=prev.scroll;}
+    else if(prev.view==='article'&&prev.article)openChapter(prev.article.b,prev.article.c,prev.article.r,{y:prev.article.y});
+    else{enter(prev.view);if(view==='books')showBooks();if(view==='search')showSearch();if(view==='saved')showMarks();if(view==='scans')showScans();if(view==='fathers'){fatherPath=prev.fatherPath||[];fatherScroll=prev.fatherScroll||[];fatherQuery=prev.fatherQuery||'';fatherLimit=prev.fatherLimit||60;showFathers();}main.scrollTop=prev.scroll;}
     return true;
   }
+  if(view==='article'||view==='scans'){returnToAppendices();return true;}
   if(view!=='reader'){goTab('reader');return true;}savePlace();return false;
 };
 document.addEventListener('keydown',e=>{
@@ -712,7 +756,7 @@ async function start(){
   $('logo').innerHTML=icon('logo');$('about').innerHTML=icon('info');$('appearance').innerHTML=icon('appearance');$('fullscreen').innerHTML=icon('fullscreen');$('exit-fullscreen').innerHTML=icon('exit');
   const bridge=window.BibleAndroid;if(bridge&&typeof bridge.safeInsets==='function'){try{window.readerInsets(...JSON.parse(bridge.safeInsets()));}catch(_){}}
   apply();markNav();
-  try{catalog=await jsonFile('data/catalog.json');byId=new Map(catalog.map(b=>[b.id,b]));try{const data=await jsonFile('data/commentaries.json');if(data.schema===1&&Array.isArray(data.entries)){commentaryIndex=data.entries;commentaryEntries=data.entries;commentaryAuthor=data.author;}}catch(_){}await loadOffline();await openChapter(place.b,place.c,place.r,{y:place.y});}
+  try{catalog=await jsonFile('data/catalog.json');byId=new Map(catalog.map(b=>[b.id,b]));if(!byId.has(place.b)||byId.get(place.b).section==='app'){place={b:0,c:1,r:null,y:0};put('position',place);}try{const data=await jsonFile('data/commentaries.json');if(data.schema===1&&Array.isArray(data.entries)){commentaryIndex=data.entries;commentaryEntries=data.entries;commentaryAuthor=data.author;}}catch(_){}await loadOffline();await openChapter(place.b,place.c,place.r,{y:place.y});}
   catch(_){page.innerHTML=empty('reader','Не вдалося відкрити видання','Закрийте застосунок і відкрийте його ще раз.');}
 }
 start();
