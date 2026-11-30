@@ -89,3 +89,17 @@ assert.match(iconCtx.iconSet.cross,/M8.5 6h7M5.5 10h13M8.5 15.5l7 3/);
 assert(source.includes('const top=readingTop()'));
 assert(source.includes("case 'retry':openChapter("));
 console.log('Icon set, chapter bounds, exact excerpt fallback and reader recovery checks passed');
+
+ // Regression: Romans 1 must never display 32 repeated chapter references.
+ctx.romans=entry('romans',{authorId:'theophylact',seriesBook:73,paragraphs:['First passage','Second passage'],verseRanges:Array.from({length:32},(_,i)=>range(73,1,i+1,i+1)),verseSections:[{start:0,end:1,ranges:[range(73,1,1,1)]},{start:1,end:2,ranges:[range(73,1,2,2)]}]});
+vm.runInContext("byId.set(73,{id:73,count:16,title:'До римлян'});commentaryEntries.push(romans)",ctx);
+assert.equal(vm.runInContext('workCitation(romans)',ctx),'До римлян 1:1–32');
+assert.equal(vm.runInContext('workCitation(romans,{book:73,chapter:1,verse:1})',ctx),'');
+assert.deepEqual(ids('commentaryMatches(73,1,1)'),['romans']);
+assert.deepEqual(ids('commentaryMatches(73,1,3)'),[]);
+assert.equal(vm.runInContext('workBody(romans,1,73,1)',ctx),'<article class="commentary-text"><p>First passage</p></article>');
+ctx.romans.verseSections.push({start:0,end:99,ranges:[range(73,1,3,3)]});
+assert.deepEqual(ids('commentaryMatches(73,1,3)'),[]);
+assert(!vm.runInContext('JSON.stringify(compactRanges(romans.verseRanges))',ctx).includes('"first":2'));
+assert(source.includes("openSingle&&selected?.entries.length===1"));
+console.log('Compact Romans references, no unrelated verse sections, no invalid paragraph ranges, direct single-work opening passed');
