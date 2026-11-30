@@ -257,7 +257,11 @@ jobs:
           adb shell settings put global window_animation_scale 0
           adb shell settings put global transition_animation_scale 0
           adb shell settings put global animator_duration_scale 0
-          adb install app/build/outputs/apk/debug/app-debug.apk
+          if [ -n "${BIBLIIA_KEYSTORE_PATH:-}" ]; then
+            adb install dist/signed/Bibliia-UPCKP-3.0.0-rc.17.apk
+          else
+            adb install app/build/outputs/apk/debug/app-debug.apk
+          fi
           python3 tools/smoke_android.py
           if [ "${GITHUB_HEAD_REF:-$GITHUB_REF_NAME}" = "feature/chrysostom-commentaries" ]; then
             python3 tools/smoke_commentary_android.py
@@ -292,8 +296,12 @@ jobs:
           if-no-files-found: ignore
 
   publish:
-    if: ${{ github.event_name == 'workflow_dispatch' && inputs.publish_signed_release && github.ref_name == 'feature/chrysostom-commentaries' }}
+    # RC17 is the one-time migration to the permanent signing key.
+    if: ${{ github.ref_name == 'feature/chrysostom-commentaries' && (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.publish_signed_release)) }}
     needs: verify
+    concurrency:
+      group: bibliia-rc17-publish
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -309,6 +317,10 @@ jobs:
         run: |
           set -euo pipefail
           signed=release-artifacts/dist/signed
+          if gh release view v3.0.0-rc.17 >/dev/null 2>&1; then
+            echo "RC17 already published; existing release left unchanged."
+            exit 0
+          fi
           test -s "$signed/Bibliia-UPCKP-3.0.0-rc.17.apk"
           test -s "$signed/SHA256SUMS.txt"
           grep -qi 'b5bd654f490b6ce748453ebe5f68c74c2d37a9117774905f2b8c12882d6bbb60' release-artifacts/dist/release-signature.txt
