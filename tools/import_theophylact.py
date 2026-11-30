@@ -1,7 +1,7 @@
 """Import the Ukrainian edition only, with permission reported by the project owner.
 Never translate, infer verse intervals, or accept incomplete chapter sequences.
 """
-import argparse, concurrent.futures, hashlib, json, re, unicodedata
+import argparse, concurrent.futures, hashlib, json, re, unicodedata, time
 from pathlib import Path
 from urllib.request import Request,urlopen
 from urllib.parse import urlsplit
@@ -25,12 +25,18 @@ def chapter(t):
     return int(k) if k.isdecimal() else NUM.get(k)
 def russian_boundary(t):
     return bool(re.match(r"^(?:Предисловие|Введение|Содержание послания|Описание послания|Глава\s+первая|Русский текст|Русская версия)(?:\s|$)",t,re.I))
-def fetch(url):
+def fetch_once(url):
     with urlopen(Request(url,headers={"User-Agent":"Bibliia-UPCKP/3.0 (authorized Ukrainian edition import)"}),timeout=60) as f:
         if urlsplit(f.geturl()).hostname not in ("blagovist.info","www.blagovist.info"):raise ValueError("Unexpected redirect")
         raw=f.read(16*1024*1024+1)
     if len(raw)>16*1024*1024:raise ValueError("Oversize")
     return raw
+def fetch(url):
+    for i in range(3):
+        try:return fetch_once(url)
+        except Exception:
+            if i==2:raise
+            time.sleep(2**i)
 def blocks(raw,count,book,last_verse):
     soup=BeautifulSoup(raw,"html.parser")
     for n in soup.select("script,style,nav,footer,aside,form,button,.comments-area,.comment-respond,.entry-meta,.breadcrumb,.breadcrumbs,.sharedaddy,.social-share"):
@@ -83,7 +89,8 @@ def blocks(raw,count,book,last_verse):
                     if a:last_seen=max(last_seen,a[1])
             if valid and seq==list(range(1,count+1)) and last_seen>=last_verse-1 and sum(len(t) for _,t in out)>300:
                 return out
-    raise ValueError("Complete Ukrainian chapter sequence not found")
+    observed=[norm(n.get_text(" ",strip=True)) for n in soup.find_all(["h1","h2","h3","h4","h5","h6"]) if re.match(r"^(?:Глава|Розділ|Передмова|Вступ|Предисловие|Введение)",norm(n.get_text(" ",strip=True)),re.I)]
+    raise ValueError(f"Book {book}: complete Ukrainian chapter sequence not found; headings={observed[:65]}")
 def lemma(t,book,c,valid):
     # A bare initial citation, not a quotation embedded in prose.
     p=r"^(?:"+ALIASES[book]+r")\.?\s*(\d{1,3})\s*:\s*(\d{1,3})(?:\s*[-–—]\s*(\d{1,3}))?\s*\.\s*"
@@ -136,11 +143,19 @@ def main():
     p=argparse.ArgumentParser();p.add_argument("--data",type=Path,required=True);p.add_argument("--report",type=Path,required=True);a=p.parse_args()
     cat={b["id"]:b for b in json.loads((a.data/"catalog.json").read_text(encoding="utf-8"))}
     assert set(URLS)=={b for b,i in cat.items() if i["section"]=="new" and b!=88}
-    entries=[];reports=[]
+    entries=[];reports=[];errors=[]
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
         jobs={pool.submit(import_book,b,cat[b],a.data):b for b in URLS}
         for f in concurrent.futures.as_completed(jobs):
-            b=jobs[f];es,r=f.result();entries+=es;reports.append(r);print("Imported",b,r["chapters"],flush=True)
+            b=jobs[f]
+            try:
+                es,r=f.result();entries+=es;reports.append(r);print("Imported",b,r["chapters"],flush=True)
+            except Exception as ex:
+                errors.append({"book":b,"error":str(ex)});print("IMPORT ERROR",b,str(ex),flush=True)
+    if errors:
+        a.report.write_text(json.dumps({"completed_books":len(reports),"errors":errors,"details":reports},ensure_ascii=False,indent=2),encoding="utf-8")
+        (a.report.parent/"theophylact-partial.json").write_text(json.dumps({"schema":1,"authorId":"theophylact","entries":entries},ensure_ascii=False),encoding="utf-8")
+        raise SystemExit("Incomplete corpus: refusing to build APK")
     entries.sort(key=lambda e:(list(URLS).index(e["seriesBook"]),e["number"]))
     assert len({e["id"] for e in entries})==len(entries)
     assert sum(bool(e.get("chapterReference")) for e in entries)==sum(cat[b]["count"] for b in URLS)
