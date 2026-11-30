@@ -63,5 +63,6 @@ setMode('system');assert.equal(dataset.theme,'light');
 const styles=fs.readFileSync('app/src/main/assets/reader/style.css','utf8');assert.match(styles,/data-theme="amoled"[^\n]*--paper:#000;--panel:#000/);
 console.log('All four themes, native system changes, and AMOLED surfaces passed');
 
+vm.runInContext(source.slice(source.indexOf('function esc('),source.indexOf('function fold(')),ctx);
 assert.equal(vm.runInContext('quoteParagraph("А «слова» Б",[[2,9]])',ctx),'<p>А <span class="scripture-quote">«слова»</span> Б</p>');
 assert.equal(vm.runInContext('quoteParagraph("<x>",[])',ctx),'<p>&lt;x&gt;</p>');
