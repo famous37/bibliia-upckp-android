@@ -55,6 +55,11 @@ def launch():
 def main():
     launch()
     find("Буття")
+    tap("Повноекранне читання")
+    find("Вийти з повноекранного режиму")
+    tap("Вийти з повноекранного режиму")
+    find("Повноекранне читання")
+    print("Immersive reading toggle and exit passed", flush=True)
     tap("Про видання")
     tap("Джерела")
     find("Святе Письмо")

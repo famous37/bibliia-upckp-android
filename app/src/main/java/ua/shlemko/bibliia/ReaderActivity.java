@@ -38,6 +38,8 @@ public final class ReaderActivity extends Activity {
     private boolean darkBars;
     private String barMode = "light";
     private long lastRendererLoss = -1;
+    private volatile int safeTop, safeBottom;
+    private boolean immersive;
 
     @Override
     public void onCreate(Bundle state) {
@@ -46,15 +48,26 @@ public final class ReaderActivity extends Activity {
         setContentView(root);
         boolean dark = (getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK) == Configuration.UI_MODE_NIGHT_YES;
         applyBars(dark);
-        if (Build.VERSION.SDK_INT >= 30) {
-            getWindow().setDecorFitsSystemWindows(false);
-            root.setOnApplyWindowInsetsListener((view, wi) -> {
-                Insets safe = wi.getInsets(WindowInsets.Type.systemBars() | WindowInsets.Type.displayCutout() | WindowInsets.Type.ime());
-                view.setPadding(safe.left,safe.top,safe.right,safe.bottom);
-                return WindowInsets.CONSUMED;
-            });
-            root.requestApplyInsets();
-        }
+        if (Build.VERSION.SDK_INT >= 30) getWindow().setDecorFitsSystemWindows(false);
+        root.setOnApplyWindowInsetsListener((view, wi) -> {
+            int top, bottom, left, right, keyboard;
+            if (Build.VERSION.SDK_INT >= 30) {
+                Insets safe = wi.getInsets(WindowInsets.Type.systemBars() | WindowInsets.Type.displayCutout());
+                top=safe.top; bottom=safe.bottom; left=safe.left; right=safe.right;
+                keyboard=wi.getInsets(WindowInsets.Type.ime()).bottom;
+            } else {
+                top=wi.getSystemWindowInsetTop(); bottom=wi.getStableInsetBottom();
+                left=wi.getSystemWindowInsetLeft(); right=wi.getSystemWindowInsetRight();
+                keyboard=wi.getSystemWindowInsetBottom()>bottom ? wi.getSystemWindowInsetBottom() : 0;
+                if (immersive) { top=0; bottom=0; }
+            }
+            float density=getResources().getDisplayMetrics().density;
+            safeTop=Math.round(top/density); safeBottom=Math.round((keyboard>bottom?0:bottom)/density);
+            view.setPadding(left,0,right,keyboard>bottom?keyboard:0);
+            publishInsets();
+            return wi;
+        });
+        root.requestApplyInsets();
         if (Build.VERSION.SDK_INT >= 33) getOnBackInvokedDispatcher().registerOnBackInvokedCallback(OnBackInvokedDispatcher.PRIORITY_DEFAULT, this::back);
         openReader();
     }
@@ -86,8 +99,8 @@ public final class ReaderActivity extends Activity {
         int color = Color.parseColor("amoled".equals(barMode) ? "#000000" : dark ? "#17201C" : "#FAF8F2");
         root.setBackgroundColor(color);
         if (reader != null) reader.setBackgroundColor(color);
-        getWindow().setStatusBarColor(color);
-        getWindow().setNavigationBarColor(color);
+        getWindow().setStatusBarColor(Color.TRANSPARENT);
+        getWindow().setNavigationBarColor(Color.TRANSPARENT);
         if (Build.VERSION.SDK_INT >= 29) {
             getWindow().setNavigationBarContrastEnforced(false);
             getWindow().setStatusBarContrastEnforced(false);
@@ -95,7 +108,37 @@ public final class ReaderActivity extends Activity {
         View decor = getWindow().getDecorView();
         int flags = decor.getSystemUiVisibility();
         int mask = View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR | View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
-        decor.setSystemUiVisibility(dark ? flags & ~mask : flags | mask);
+        if (Build.VERSION.SDK_INT >= 30) {
+            android.view.WindowInsetsController controller=getWindow().getInsetsController();
+            if(controller!=null) {
+                int appearance=android.view.WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS | android.view.WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS;
+                controller.setSystemBarsAppearance(dark?0:appearance,appearance);
+            }
+        } else {
+            flags |= View.SYSTEM_UI_FLAG_LAYOUT_STABLE | View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN | View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION;
+            decor.setSystemUiVisibility(dark ? flags & ~mask : flags | mask);
+        }
+    }
+    private void publishInsets() {
+        if (reader != null) reader.evaluateJavascript("window.readerInsets && window.readerInsets("+safeTop+","+safeBottom+")",null);
+    }
+    @SuppressWarnings("deprecation")
+    private void setImmersive(boolean enabled) {
+        immersive=enabled;
+        if (Build.VERSION.SDK_INT >= 30) {
+            android.view.WindowInsetsController controller=getWindow().getInsetsController();
+            if(controller!=null) {
+                controller.setSystemBarsBehavior(android.view.WindowInsetsController.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE);
+                if(enabled) controller.hide(WindowInsets.Type.systemBars());
+                else controller.show(WindowInsets.Type.systemBars());
+            }
+        } else {
+            View decor=getWindow().getDecorView();
+            int mask=View.SYSTEM_UI_FLAG_FULLSCREEN | View.SYSTEM_UI_FLAG_HIDE_NAVIGATION | View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY;
+            int flags=decor.getSystemUiVisibility();
+            decor.setSystemUiVisibility(enabled?flags|mask:flags&~mask);
+        }
+        root.requestApplyInsets();
     }
     private AtomicFile commentaryFile() {
         return new AtomicFile(new File(getFilesDir(), "chrysostom-pack.json"));
@@ -189,6 +232,7 @@ public final class ReaderActivity extends Activity {
         @Override public boolean onRenderProcessGone(WebView view, RenderProcessGoneDetail detail) {
             if (reader != view) return true;
             reader = null;
+            setImmersive(false);
             handlingBack = false;
             root.removeView(view);
             view.destroy();
@@ -254,6 +298,8 @@ public final class ReaderActivity extends Activity {
                 }
             });
         }
+        @JavascriptInterface public String safeInsets() { return "["+safeTop+","+safeBottom+"]"; }
+        @JavascriptInterface public void immersive(boolean enabled) { runOnUiThread(() -> setImmersive(enabled)); }
         @JavascriptInterface public boolean systemDark() {
             return (getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK) == Configuration.UI_MODE_NIGHT_YES;
         }

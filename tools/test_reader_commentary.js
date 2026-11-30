@@ -68,3 +68,10 @@ assert.equal(vm.runInContext('workBody({paragraphs:["<слово>"],quoteSpans:{
 assert(!source.includes('scripture-quote'));
 assert(!source.includes('quoteParagraph'));
 console.log('Commentary text preserved without automatic quote styling');
+
+ctx.commentaryEntries.push(entry('disjoint',{verseRanges:[range(0,1,2,3),range(0,1,8,9),range(61,2,1,2)]}));
+assert.equal(vm.runInContext('workCitation(commentaryEntries.at(-1))',ctx),'Буття 1:2–3; Буття 1:8–9; Від Матфея 2:1–2');
+assert(!ids('commentaryMatches(0,1,5)').includes('disjoint'));
+ctx.sample=entry('section-test',{authorId:'theophylact',paragraphs:['wrong chapter','correct chapter'],verseSections:[{start:0,end:1,ranges:[range(61,1,2,3)]},{start:1,end:2,ranges:[range(61,2,2,3)]}]});
+assert.equal(vm.runInContext('workBody(sample,2,61,2)',ctx),'<article class="commentary-text"><p>correct chapter</p></article>');
+console.log('Disjoint references and book/chapter-aware commentary section checks passed');
