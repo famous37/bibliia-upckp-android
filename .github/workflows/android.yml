@@ -118,3 +118,13 @@ jobs:
             theophylact-audit.json
             screenshots/
           if-no-files-found: error
+      - name: Upload source import diagnostics
+        if: ${{ failure() && (github.head_ref || github.ref_name) == 'feature/chrysostom-commentaries' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: theophylact-import-diagnostics
+          path: |
+            theophylact-audit.json
+            theophylact-partial.json
+            corpus-audit.json
+          if-no-files-found: ignore
