@@ -34,6 +34,7 @@ jobs:
         run: |
           python3 tools/prepare_ukrainian_exegesis.py --previous previous/dist/Bibliia-UPCKP-3.0.0-rc.5.apk --out app/src/main/assets/reader/data/offline-commentaries.json --report corpus-audit.json
           python3 tools/test_audit_clean_corpus.py
+          python3 tools/test_import_theophylact.py
           python3 tools/import_theophylact.py --data app/src/main/assets/reader/data --report theophylact-audit.json
           sed -i "s/versionCode 8/versionCode 10/; s/3.0.0-rc.5/3.0.0-rc.7/" app/build.gradle
           grep -F "versionName '3.0.0-rc.7'" app/build.gradle
