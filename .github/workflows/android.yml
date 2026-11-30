@@ -23,14 +23,14 @@ jobs:
           node tools/test_reader_commentary.js
           node --check app/src/main/assets/reader/reader.js
       - uses: actions/download-artifact@v4
-        if: ${{ github.ref_name == 'feature/chrysostom-commentaries' }}
+        if: ${{ (github.head_ref || github.ref_name) == 'feature/chrysostom-commentaries' }}
         with:
           name: bibliia-chrysostom-rc5-test
           run-id: 46323613113
           github-token: ${{ github.token }}
           path: previous
       - name: Prepare Ukrainian exegesis only
-        if: ${{ github.ref_name == 'feature/chrysostom-commentaries' }}
+        if: ${{ (github.head_ref || github.ref_name) == 'feature/chrysostom-commentaries' }}
         run: |
           python3 tools/prepare_ukrainian_exegesis.py --previous previous/dist/Bibliia-UPCKP-3.0.0-rc.5.apk --out app/src/main/assets/reader/data/offline-commentaries.json --report corpus-audit.json
           python3 tools/test_audit_clean_corpus.py
@@ -42,7 +42,7 @@ jobs:
       - name: Build and lint
         run: ./gradlew --console=plain :app:lintRelease :app:assembleRelease :app:assembleDebug
       - name: Verify curated APK and unchanged Bible
-        if: ${{ github.ref_name == 'feature/chrysostom-commentaries' }}
+        if: ${{ (github.head_ref || github.ref_name) == 'feature/chrysostom-commentaries' }}
         run: |
           mkdir -p dist
           cp app/build/outputs/apk/debug/app-debug.apk dist/Bibliia-UPCKP-3.0.0-rc.6.apk
@@ -96,11 +96,11 @@ jobs:
           adb shell settings put global animator_duration_scale 0
           adb install app/build/outputs/apk/debug/app-debug.apk
           python3 tools/smoke_android.py
-          if [ "$GITHUB_REF_NAME" = "feature/chrysostom-commentaries" ]; then
+          if [ "${GITHUB_HEAD_REF:-$GITHUB_REF_NAME}" = "feature/chrysostom-commentaries" ]; then
             python3 tools/smoke_commentary_android.py
           fi
       - name: Upload RC6 Ukrainian exegesis APK
-        if: ${{ github.ref_name == 'feature/chrysostom-commentaries' }}
+        if: ${{ (github.head_ref || github.ref_name) == 'feature/chrysostom-commentaries' }}
         uses: actions/upload-artifact@v4
         with:
           name: bibliia-rc6-ukrainian-exegesis
