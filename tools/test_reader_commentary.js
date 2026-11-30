@@ -134,3 +134,8 @@ assert(source.includes("enter(b.section==='app'?'article':'reader')"));
 assert(source.includes("if(view!=='reader'||current?.b.section==='app')return"));
 assert(source.includes("function syncAppendixScroll()"));
 console.log('All 1361 canonical chapter pairs, testament boundary, appendix isolation and reading position guards passed');
+
+assert.match(styles,/\.focus-reading \.hero,\.focus-reading \.chapter-commentary,\.focus-reading #exit-fullscreen\{display:none!important\}/);
+assert.match(iconCtx.iconSet.logo,/M13\.8 5\.8v9\.5/);
+assert(source.includes("icons.logo+'</svg>'"));
+console.log('Unified closed-book logo and immersive chrome suppression passed');

@@ -21,11 +21,11 @@ const icons = {
   "copy": "<rect x=\"8.5\" y=\"7.5\" width=\"11.5\" height=\"13\" rx=\"2\"/><path d=\"M15.5 7.5V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9.5a2 2 0 0 0 2 2h2.5\"/>",
   "share": "<path d=\"m7.6 10.9 8.4-4.6m-8.4 6.8 8.4 4.6\"/><circle cx=\"5.3\" cy=\"12\" r=\"2.6\"/><circle cx=\"18.3\" cy=\"5\" r=\"2.6\"/><circle cx=\"18.3\" cy=\"19\" r=\"2.6\"/>",
   "scan": "<path d=\"M6.5 3.5h7l5.5 5.5v9.5a2 2 0 0 1-2 2h-10a2 2 0 0 1-2-2V5.5a2 2 0 0 1 2-2ZM13.5 3.5V9H19M8.5 13h7M8.5 16.5h7\"/>",
-  "logo": "<path d=\"M12 5.4C9.1 3.6 5.6 3.1 2.6 4.2v15c3.2-1 6.6-.6 9.4 1.4 2.8-2 6.2-2.4 9.4-1.4v-15c-3-1.1-6.5-.6-9.4 1.2Zm0 0v15.2\"/><path d=\"M7.4 6.5v10.1M5.9 8.4h3M4.9 11h5M5.8 13.8l3.2 1.5\" stroke-width=\"1.35\"/><path d=\"M14.7 9c1.2-.6 2.4-.8 3.8-.7M14.7 12.7c1.2-.6 2.4-.8 3.8-.7M14.7 16.4c1.2-.6 2.4-.8 3.8-.7\"/>",
+  "logo": "<path d=\"M7 3H19a1.5 1.5 0 0 1 1.5 1.5V18H7a2 2 0 0 0 0 4h13.5M7 3a3.5 3.5 0 0 0-3.5 3.5V20M7 3v15M8 20h11\"/><path d=\"M13.8 5.8v9.5M12 7.5h3.6M10.8 10h6M12 12.9l3.6 1.7\"/>",
   "appearance": "<path d=\"M2.7 18.5 8.2 5l5.5 13.5M4.6 14h7.2M16 12h2.2a3 3 0 0 1 3 3v3.5h-3.5a2 2 0 1 1 0-4h3.5\"/>"
 };
 const APPENDICES=[["paremii","Покажчик старозавітних читань","Паремії · повний церковний покажчик"],["apostol","Покажчик євангельських і апостольських читань","Богослужбові читання"],["harmony","Послідовність євангельських подій за чотирма євангелістами","Зіставлення Євангелій"],["psalms","Про нумерацію псалмів і назви книг","Порівняльна нумерація"],["calendar","Біблійний календар","Місяці та свята"]];
-const artwork='<svg class="hero-art" viewBox="0 0 145 140" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-5 73 77)"><path d="M14 42Q43 32 72 49Q101 32 131 42V108Q101 99 72 115Q43 99 14 108ZM72 49v66M18 112Q43 105 72 120Q101 105 127 112M23 47Q43 42 62 53M23 58Q43 53 62 64M23 69Q43 64 62 75M23 80Q43 75 62 86M23 91Q43 86 62 97"/><path d="M102 49v48M94 58h16M87 68h30M93 81l18 8" stroke-width="1.7"/></g></svg>';
+const artwork='<svg class="hero-art" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width=".85" stroke-linecap="round" stroke-linejoin="round">'+icons.logo+'</svg>';
 const additionalIcons={
   refresh:'<path d="M20 8a8 8 0 1 0 .1 7M20 3v5h-5"/>',
   bell:'<path d="M18 8a6 6 0 0 0-12 0c0 6-2 7-2 9h16c0-2-2-3-2-9M9.5 20a2.5 2.5 0 0 0 5 0"/>'
@@ -316,7 +316,7 @@ window.readerInsets=(top,bottom)=>{
   if(row&&row.isConnected)main.scrollTop+=row.getBoundingClientRect().top-readingTop()-offset;
 };
 function readingTop(){
-  if(focusReading)return $('exit-fullscreen').getBoundingClientRect().bottom;
+  if(focusReading)return main.getBoundingClientRect().top+(parseFloat(document.documentElement.style.getPropertyValue('--safe-top'))||0);
   return document.querySelector('.top').getBoundingClientRect().bottom;
 }
 function setFocusReading(enabled){
@@ -326,14 +326,17 @@ function setFocusReading(enabled){
   focusReading=!!enabled;
   const enter=$('fullscreen'),exit=$('exit-fullscreen');
   // Move keyboard/accessibility focus before removing the currently focused control.
-  if(focusReading){exit.hidden=false;exit.focus({preventScroll:true});}
+  if(focusReading)main.focus({preventScroll:true});
   document.body.classList.toggle('focus-reading',focusReading);
   enter.setAttribute('aria-pressed',String(focusReading));
-  if(!focusReading){enter.focus({preventScroll:true});exit.hidden=true;}
+  exit.hidden=true;
+  if(!focusReading)enter.focus({preventScroll:true});
+  else showToast('Для виходу — системна кнопка або жест «Назад».');
   const bridge=window.BibleAndroid;
   if(bridge&&typeof bridge.immersive==='function')bridge.immersive(focusReading);
   if(row)main.scrollTop+=row.getBoundingClientRect().top-readingTop()-offset;
-  // Keep the exit control stationary and immediately operable during native inset changes.
+  else if(main.scrollTop<=2)main.scrollTop=0;
+  // Preserve the visible reading anchor while chrome and insets change.
   savePlace();
 }
 function animateReading(element,kind='page'){
@@ -467,7 +470,7 @@ async function openChapter(id,n,r=null,opts={}){
       content+='<button class="'+(v?'verse':'para')+(saved.has(i)?' marked':'')+'" data-row="'+i+'" data-select="'+i+'">'+(v?'<span class="num">'+v+'</span>':'')+'<span class="words">'+esc(t)+'</span></button>';
     });
     if(inNotes)content+='</details>';
-    page.innerHTML='<section class="hero">'+artwork+'<p class="eyebrow">'+icon('reader')+sections[b.section]+'</p><h1>'+esc(title)+'</h1><button class="hero-button" data-action="'+(app?'contents':'picker')+'">'+(app?'Усі додатки':b.id===27?'Псалом '+n+' · Обрати':chap(b,n)+esc(ch.mark))+' '+icon('down')+'</button></section>'+(commentaryMatches(b.id,n).length?actButton('chapter-commentary','Тлумачення глави','action','fathers'):'')+'<article class="passage'+(app?' appendix':'')+'">'+content+'</article>'+turns();
+    page.innerHTML='<section class="hero">'+artwork+'<p class="eyebrow">'+icon('reader')+sections[b.section]+'</p><h1>'+esc(title)+'</h1><button class="hero-button" data-action="'+(app?'contents':'picker')+'">'+(app?'Усі додатки':b.id===27?'Псалом '+n+' · Обрати':chap(b,n)+esc(ch.mark))+' '+icon('down')+'</button></section>'+(commentaryMatches(b.id,n).length?actButton('chapter-commentary','Тлумачення глави','action chapter-commentary','fathers'):'')+'<article class="passage'+(app?' appendix':'')+'">'+content+'</article>'+turns();
     const row=r!==null&&Number(r)>=0?page.querySelector('[data-row="'+Number(r)+'"]'):null;
     if(row&&row.closest('details'))row.closest('details').open=true;
     requestAnimationFrame(()=>{
@@ -526,7 +529,7 @@ function settings(){
     '<p class="sample">На початку створив Бог небо і землю.</p>');
 }
 function about(){
-  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.0.1-beta.1';
+  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.0.1-beta.2';
   const automatic=bridge?.automaticUpdates?.()??false;
   const updateInfo='<p class="label">Оновлення</p><p class="sub" id="update-status" aria-live="polite">'+esc(bridge?.updateStatus?.()||'Перевірка доступна в Android-застосунку')+'</p>'+(bridge?actButton('check-updates','Перевірити оновлення','action','refresh')+'<div class="step update-step"><span>Автоматична перевірка<small class="sub">Раз на добу</small></span><button class="update-toggle" data-action="toggle-updates" role="switch" aria-label="Автоматична перевірка оновлень" aria-checked="'+automatic+'"><span class="switch-track"></span><span class="switch-label">'+(automatic?'Увімкнено':'Вимкнено')+'</span></button></div>'+actButton('update-notifications','Сповіщення про оновлення','action','bell'):'');
   sheetOpen('Про застосунок','<p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="label">Версія</p><p>'+esc(version)+'</p><p class="sub">Публічна бета-версія. Тлумачення доступні за наявності перевірених посилань.</p>'+actButton('sources','Джерела','action','books')+updateInfo);

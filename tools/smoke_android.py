@@ -56,11 +56,14 @@ def main():
     launch()
     find("Буття")
     tap("Повноекранне читання")
-    find("Вийти з повноекранного режиму")
-    tap("Вийти з повноекранного режиму")
+    find("На початку створив Бог")
+    raw=adb("exec-out","uiautomator","dump","/dev/tty")
+    for label in ("Вийти з повноекранного режиму","Старий Завіт","Тлумачення глави","Повноекранне читання"):
+        assert label not in raw, "Unexpected immersive chrome: "+label
+    adb("shell", "input", "keyevent", "4")
     find("Повноекранне читання")
     tap("Повноекранне читання")
-    find("Вийти з повноекранного режиму")
+    find("На початку створив Бог")
     adb("shell", "input", "keyevent", "4")
     find("Повноекранне читання")
     print("Immersive reading toggle, exit and system back passed", flush=True)

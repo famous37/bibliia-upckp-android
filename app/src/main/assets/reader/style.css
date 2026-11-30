@@ -402,3 +402,19 @@ button:not(:disabled):active{background:transparent;transform:scale(.985)}
 .update-toggle[aria-checked="true"]{color:var(--green)}
 @media(max-width:360px){.switch-label{display:none}}
 @media(prefers-reduced-motion:reduce){.switch-track,.switch-track::after{transition:none}}
+
+
+/* Beta 2: one closed-book identity, unobstructed immersive reading. */
+#logo .ico{width:31px;height:31px;stroke-width:1.65}
+.hero-art{width:clamp(68px,20%,124px);height:auto;aspect-ratio:1;top:auto;bottom:14px;right:12px;opacity:.32}
+.hero h1{max-width:100%;position:relative;z-index:1;overflow-wrap:break-word}
+.hero .eyebrow,.hero-button{position:relative;z-index:1}
+.hero{isolation:isolate}
+.focus-reading .hero,.focus-reading .chapter-commentary,.focus-reading #exit-fullscreen{display:none!important}
+.focus-reading .wrap{padding-top:calc(var(--safe-top) + 12px);padding-bottom:calc(var(--safe-bottom) + 20px)}
+.focus-reading main{scroll-padding-top:calc(var(--safe-top) + 8px)}
+.focus-reading .passage{margin-top:0}
+.focus-reading .wrap:focus,.focus-reading main:focus{outline:none}
+.focus-reading .chapter-turns{margin-top:20px}
+@media(max-width:420px){.hero-art{width:74px;opacity:.22}.hero h1{max-width:100%}}
+@media(max-height:500px) and (orientation:landscape){.focus-reading .wrap{padding-top:calc(var(--safe-top) + 8px)}}

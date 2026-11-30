@@ -59,7 +59,13 @@ public final class ReaderActivity extends Activity {
                 top=wi.getSystemWindowInsetTop(); bottom=wi.getStableInsetBottom();
                 left=wi.getSystemWindowInsetLeft(); right=wi.getSystemWindowInsetRight();
                 keyboard=wi.getSystemWindowInsetBottom()>bottom ? wi.getSystemWindowInsetBottom() : 0;
-                if (immersive) { top=0; bottom=0; }
+                if (immersive) {
+                    top=0; bottom=0;
+                    if(Build.VERSION.SDK_INT>=28&&wi.getDisplayCutout()!=null){
+                        top=wi.getDisplayCutout().getSafeInsetTop();
+                        bottom=wi.getDisplayCutout().getSafeInsetBottom();
+                    }
+                }
             }
             float density=getResources().getDisplayMetrics().density;
             safeTop=Math.round(top/density); safeBottom=Math.round((keyboard>bottom?0:bottom)/density);
