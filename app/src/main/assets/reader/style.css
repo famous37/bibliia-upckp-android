@@ -203,3 +203,33 @@ h1{font-size:clamp(30px,6.2vw,40px)}.sheet-head h2{font-size:1.2rem}
 .appendix-table th{background:var(--tint);font-weight:650}
 @media(max-width:355px){.nav-item{font-size:11px}.nav-symbol .ico{width:23px;height:23px}.row{gap:8px}.row-title{font-size:.95rem}.brand{font-size:23px}}
 @media(max-height:500px) and (orientation:landscape){.top-inner{min-height:46px}.nav-item{min-height:48px}}
+
+
+/* RC11: compact translucent navigation over the scrollable reading surface. */
+:root{--nav-height:56px;--nav-surface:#fffdf8;--nav-moving:rgba(255,253,248,.78)}
+:root[data-dark="1"]{--nav-surface:#202b25;--nav-moving:rgba(32,43,37,.78)}
+:root[data-theme="amoled"]{--nav-surface:#000;--nav-moving:rgba(0,0,0,.8)}
+body{position:relative}
+main{scroll-padding-bottom:calc(var(--nav-height) + 16px)}
+.wrap{padding-bottom:calc(var(--nav-height) + 24px)}
+#nav{position:absolute;z-index:4;inset:auto 0 0;height:var(--nav-height);padding:2px 6px;background:var(--nav-surface);border-top:1px solid var(--line);transition:background-color 180ms ease,border-color 180ms ease;isolation:isolate}
+#nav.is-scrolling{background:var(--nav-moving);border-top-color:transparent}
+@supports ((backdrop-filter:blur(8px)) or (-webkit-backdrop-filter:blur(8px))){
+  #nav{-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+}
+.ico{stroke-width:1.85;width:24px;height:24px;flex-shrink:0}
+#nav .nav-item{min-height:48px;min-width:0;height:100%;padding:2px 1px;gap:2px;font-size:clamp(10px,2.8vw,12px);line-height:1.15;font-weight:550;color:var(--ink);border-radius:10px}
+#nav .nav-symbol{width:40px;height:27px;max-width:100%;border-radius:9px}
+#nav .nav-symbol .ico{width:23px;height:23px;stroke-width:1.9}
+#nav .nav-item[aria-current="page"]{font-weight:700;color:var(--green)}
+#nav .nav-item[aria-current="page"] .nav-symbol{background:var(--tint);outline:none}
+#toast{bottom:calc(var(--nav-height) + 12px)}
+/* All nine appendices share one accessible row, including search results. */
+.appendix-row{min-height:66px;padding:12px 3px;gap:12px;align-items:center}
+.appendix-row .appendix-icon{width:40px;height:40px;flex:0 0 40px;border-radius:10px}
+.appendix-row .appendix-icon .ico{width:22px;height:22px}
+.appendix-row .row-title{font-size:1rem;line-height:1.4;font-weight:600}
+.appendix-row .end{width:19px;height:19px}
+@media(max-width:355px){#nav .nav-item{font-size:10px}#nav .nav-symbol .ico{width:21px;height:21px}.appendix-row{gap:9px}}
+@media(max-height:500px) and (orientation:landscape){:root{--nav-height:48px}#nav .nav-item{min-height:44px;flex-direction:row;gap:4px}#nav .nav-symbol{width:30px}}
+@media(prefers-reduced-transparency:reduce){#nav.is-scrolling{background:var(--nav-surface);border-top-color:var(--line)}#nav{backdrop-filter:none;-webkit-backdrop-filter:none}}

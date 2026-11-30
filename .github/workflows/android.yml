@@ -39,8 +39,8 @@ jobs:
           python3 tools/import_theophylact.py --data app/src/main/assets/reader/data --report theophylact-audit.json
           python3 tools/test_import_church_appendices.py
           python3 tools/import_church_appendices.py --data app/src/main/assets/reader/data --report appendices-audit.json
-          sed -i "s/versionCode 8/versionCode 13/; s/3.0.0-rc.5/3.0.0-rc.10/" app/build.gradle
-          grep -F "versionName '3.0.0-rc.10'" app/build.gradle
+          sed -i "s/versionCode 8/versionCode 14/; s/3.0.0-rc.5/3.0.0-rc.11/" app/build.gradle
+          grep -F "versionName '3.0.0-rc.11'" app/build.gradle
       - name: Install Android 17 SDK
         run: |
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'platforms;android-37.0' 'build-tools;36.0.0' 'platform-tools' 'emulator' 'system-images;android-37.0;google_apis;x86_64'
@@ -50,11 +50,11 @@ jobs:
         if: ${{ (github.head_ref || github.ref_name) == 'feature/chrysostom-commentaries' }}
         run: |
           mkdir -p dist
-          cp app/build/outputs/apk/debug/app-debug.apk dist/Bibliia-UPCKP-3.0.0-rc.10.apk
+          cp app/build/outputs/apk/debug/app-debug.apk dist/Bibliia-UPCKP-3.0.0-rc.11.apk
           python3 - <<'PY'
           import zipfile,json
           from pathlib import Path
-          with zipfile.ZipFile('dist/Bibliia-UPCKP-3.0.0-rc.10.apk') as z, zipfile.ZipFile('previous/dist/Bibliia-UPCKP-3.0.0-rc.5.apk') as old:
+          with zipfile.ZipFile('dist/Bibliia-UPCKP-3.0.0-rc.11.apk') as z, zipfile.ZipFile('previous/dist/Bibliia-UPCKP-3.0.0-rc.5.apk') as old:
               assert z.testzip() is None
               name='assets/reader/data/church-appendices.json'
               assert z.read(name)==Path('app/src/main/assets/reader/data/church-appendices.json').read_bytes()
@@ -80,11 +80,11 @@ jobs:
               assert all(z.read(n)==old.read(n) for n in bible)
           PY
           (cd dist && sha256sum *.apk > SHA256SUMS.txt)
-      - name: Preserve compiled RC10 candidate before emulator tests
+      - name: Preserve compiled RC11 candidate before emulator tests
         if: ${{ (github.head_ref || github.ref_name) == 'feature/chrysostom-commentaries' }}
         uses: actions/upload-artifact@v4
         with:
-          name: bibliia-rc10-compiled-candidate
+          name: bibliia-rc11-compiled-candidate
           path: |
             dist/
             corpus-audit.json
@@ -135,11 +135,11 @@ jobs:
           if [ "${GITHUB_HEAD_REF:-$GITHUB_REF_NAME}" = "feature/chrysostom-commentaries" ]; then
             python3 tools/smoke_commentary_android.py
           fi
-      - name: Upload RC10 Ukrainian exegesis APK
+      - name: Upload RC11 Ukrainian exegesis APK
         if: ${{ (github.head_ref || github.ref_name) == 'feature/chrysostom-commentaries' }}
         uses: actions/upload-artifact@v4
         with:
-          name: bibliia-rc10-complete-appendices
+          name: bibliia-rc11-complete-appendices
           path: |
             dist/
             corpus-audit.json
