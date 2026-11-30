@@ -13,6 +13,9 @@ INDEX = "https://blagovist.info/dukhovna-literatura/feofilakt-bolharskyy"
 ORD = "перша друга третя четверта п’ята шоста сьома восьма дев’ята десята одинадцята дванадцята тринадцята чотирнадцята п’ятнадцята шістнадцята сімнадцята вісімнадцята дев’ятнадцята двадцята".split()
 NUM = {x:i for i,x in enumerate(ORD,1)}
 NUM.update({"двадцять "+x:20+i for i,x in enumerate(ORD[:8],1)})
+# Source headings contain inline markup splitting words and a few Russian ordinals.
+NUM.update({"первая":1,"вторая":2,"третья":3,"одиннадцатая":11,"двадцатьтретя":23,"двадцая ть третя":23})
+NUM={re.sub(r"[\s’\u0027]","",k):v for k,v in NUM.items()}
 ALIASES={61:"Мф|Мт",62:"Мк",59:"Лк",60:"Ін|Ів|Ин|Іоан",87:"Діян|Дії|Деян",65:"Як|Іак|Иак",66:"1\\s*Пет",67:"2\\s*Пет",68:"1\\s*(?:Ін|Ів|Ин|Іоан)",69:"2\\s*(?:Ін|Ів|Ин|Іоан)",70:"3\\s*(?:Ін|Ів|Ин|Іоан)",71:"Іуд|Юд|Иуд",73:"Рим|Римл",74:"1\\s*Кор",75:"2\\s*Кор",76:"Гал",77:"Еф|Єф",78:"Флп|Фил|Філ",79:"Кол",80:"1\\s*(?:Сол|Фес)",81:"2\\s*(?:Сол|Фес)",82:"1\\s*Тим",83:"2\\s*Тим",84:"Тит",85:"Флм|Филим",86:"Євр|Евр|Єв"}
 def norm(s):
     return " ".join(s.replace("\u00ad","").split())
@@ -22,9 +25,9 @@ def chapter(t):
     m=re.fullmatch(r"(?:Глава|Розділ)\s+(.+?)[.:]?",t,re.I)
     if not m:return None
     k=m[1].lower().replace("'","’").replace("ʼ","’")
-    return int(k) if k.isdecimal() else NUM.get(k)
+    return int(k) if k.isdecimal() else NUM.get(re.sub(r"[\s’\u0027]","",k))
 def russian_boundary(t):
-    return bool(re.match(r"^(?:Предисловие|Введение|Содержание послания|Описание послания|Глава\s+первая|Русский текст|Русская версия)(?:\s|$)",t,re.I))
+    return bool(re.match(r"^(?:Предисловие|Введение|Содержание послания|Описание послания|Русский текст|Русская версия)(?:\s|$)",t,re.I))
 def fetch_once(url):
     with urlopen(Request(url,headers={"User-Agent":"Bibliia-UPCKP/3.0 (authorized Ukrainian edition import)"}),timeout=60) as f:
         if urlsplit(f.geturl()).hostname not in ("blagovist.info","www.blagovist.info"):raise ValueError("Unexpected redirect")
@@ -93,7 +96,7 @@ def blocks(raw,count,book,last_verse):
     raise ValueError(f"Book {book}: complete Ukrainian chapter sequence not found; headings={observed[:65]}")
 def lemma(t,book,c,valid):
     # A bare initial citation, not a quotation embedded in prose.
-    p=r"^(?:"+ALIASES[book]+r")\.?\s*(\d{1,3})\s*:\s*(\d{1,3})(?:\s*[-–—]\s*(\d{1,3}))?\s*\.\s*"
+    p=r"^(?:"+ALIASES[book]+r")\.?\s*(\d{1,3})\s*:\s*(\d{1,3})(?:\s*[-–—]\s*(\d{1,3}))?(?:\s*\.\s*|\s+(?=[А-ЯІЇЄҐа-яіїєґ«“]))"
     m=re.match(p,t,re.I)
     if not m:return None
     ch,f,l=int(m[1]),int(m[2]),int(m[3] or m[2])
@@ -125,11 +128,16 @@ def import_book(b,info,data):
         chunks[c].append(t)
     assert sorted(k for k in chunks if k)==list(range(1,info["count"]+1))
     translator=next((p for ps in chunks.values() for p in ps if re.match(r"^Переклад\s*:",p,re.I)),None)
-    entries=[];missing={}
+    entries=[];missing={};language_notes=[]
     for c,ps in chunks.items():
         if not ps:continue
         if c and (len(ps)<3 or len(" ".join(ps))<300):raise ValueError(f"Short chapter {c}")
-        if sum(len(re.findall(r"[ыэъёЫЭЪЁ]",p)) for p in ps)>max(12,len(" ".join(ps))//200):raise ValueError(f"Possible Russian text in chapter {c}")
+        # The Ukrainian source preserves Church Slavonic citations, Greek, and
+        # occasional untranslated phrases. Keep them verbatim, identify them
+        # for editorial review; never auto-translate or discard source notes.
+        flagged=[i+1 for i,p in enumerate(ps) if len(re.findall(r"[ыэъёЫЭЪЁ]",p))>=4]
+        if flagged:language_notes.append({"chapter":c,"paragraphs":flagged})
+        if c and len(flagged)>len(ps)*0.65:raise ValueError(f"Probable wrong language panel in chapter {c}")
         valid={v for v,_ in rows[c-1]["rows"] if isinstance(v,int) and v>0} if c else set()
         ss=sections(ps,b,c,valid) if c else []
         ranges=[r for sec in ss for r in sec["ranges"]]
@@ -138,7 +146,7 @@ def import_book(b,info,data):
         if translator:e["translator"]=translator
         if c:e["chapterReference"]={"book":b,"chapter":c,"evidence":"explicit-heading"}
         entries.append(e)
-    return entries,{"book":b,"source":url,"sourceHtmlSha256":hashlib.sha256(raw).hexdigest(),"chapters":info["count"],"unindexed_verses":missing,"translator":translator}
+    return entries,{"book":b,"source":url,"sourceHtmlSha256":hashlib.sha256(raw).hexdigest(),"chapters":info["count"],"unindexed_verses":missing,"translator":translator,"source_language_review":language_notes}
 def main():
     p=argparse.ArgumentParser();p.add_argument("--data",type=Path,required=True);p.add_argument("--report",type=Path,required=True);a=p.parse_args()
     cat={b["id"]:b for b in json.loads((a.data/"catalog.json").read_text(encoding="utf-8"))}
