@@ -521,7 +521,10 @@ function settings(){
     '<p class="sample">На початку створив Бог небо і землю.</p>');
 }
 function about(){
-  sheetOpen('Про застосунок','<p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="label">Версія</p><p>3.0.0-rc.16</p><p class="sub">Тестове видання. Українські опубліковані тлумачення; точні посилання наведено лише за наявності підтверджених діапазонів.</p>'+actButton('sources','Джерела','action','books'));
+  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.0.0-rc.17';
+  const automatic=bridge?.automaticUpdates?.()??false;
+  const updateInfo='<p class="label">Оновлення</p><p class="sub">'+esc(bridge?.updateStatus?.()||'Перевірка доступна в Android-застосунку')+'</p>'+actButton('check-updates','Перевірити оновлення','action','scan')+'<div class="step"><span>Автоматична перевірка раз на добу</span><button class="btn" data-action="toggle-updates" aria-pressed="'+automatic+'">'+(automatic?'Увімкнено':'Вимкнено')+'</button></div>'+actButton('update-notifications','Сповіщення про оновлення','action','info');
+  sheetOpen('Про застосунок','<p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="label">Версія</p><p>'+esc(version)+'</p><p class="sub">Тестове видання. Українські опубліковані тлумачення; точні посилання наведено лише за наявності підтверджених діапазонів.</p>'+updateInfo+actButton('sources','Джерела','action','books'));
 }
 function showSources(){
   const names=['Святе Письмо — Біблія, переклад Патріарха Філарета, видання УПЦ Київського Патріархату','Бібліотека Української Православної Церкви Київського Патріархату','Наша Парафія — творіння святителя Іоана Золотоустого','Благовіст — творіння святителя Іоана Золотоустого та блаженного Феофілакта Болгарського'];
@@ -676,6 +679,9 @@ function act(a){
     case 'father-back':fatherBack();break;
     case 'commentary-list-back':showCommentaries(commentaryFromVerse,commentaryAuthorSelected);break;
     case 'commentary-authors':showCommentaries(commentaryFromVerse);break;
+    case 'check-updates':window.BibleAndroid?.checkUpdates?.();break;
+    case 'toggle-updates':if(window.BibleAndroid){const enabled=!BibleAndroid.automaticUpdates();BibleAndroid.setAutomaticUpdates(enabled);const button=sheet.querySelector('[data-action="toggle-updates"]');if(button){button.setAttribute('aria-pressed',String(enabled));button.textContent=enabled?'Увімкнено':'Вимкнено';}}break;
+    case 'update-notifications':window.BibleAndroid?.updateNotifications?.();break;
     case 'sources':showSources();break;
     case 'about-back':about();break;
     case 'source-parafia':openSourceUrl('https://parafia.org.ua/biblioteka/svyatoottsivski-tvory/ioan-zolotoustyj-povne-zibrannya-tvorin-u-12-tomah/');break;

@@ -283,6 +283,23 @@ public final class ReaderActivity extends Activity {
         }
     }
     public final class Actions {
+        @JavascriptInterface public String appVersion(){return UpdateChecker.version(ReaderActivity.this);}
+        @JavascriptInterface public String updateStatus(){return UpdateChecker.status(ReaderActivity.this);}
+        @JavascriptInterface public boolean automaticUpdates(){return UpdateChecker.enabled(ReaderActivity.this);}
+        @JavascriptInterface public void checkUpdates(){runOnUiThread(ReaderActivity.this::checkUpdatesManually);}
+        @JavascriptInterface public void setAutomaticUpdates(boolean enabled){runOnUiThread(()->{
+            UpdateChecker.setEnabled(ReaderActivity.this,enabled);
+            if(enabled&&Build.VERSION.SDK_INT>=33&&checkSelfPermission(android.Manifest.permission.POST_NOTIFICATIONS)!=android.content.pm.PackageManager.PERMISSION_GRANTED)
+                requestPermissions(new String[]{android.Manifest.permission.POST_NOTIFICATIONS},412);
+        });}
+        @JavascriptInterface public void updateNotifications(){runOnUiThread(()->{
+            if(Build.VERSION.SDK_INT>=33&&checkSelfPermission(android.Manifest.permission.POST_NOTIFICATIONS)!=android.content.pm.PackageManager.PERMISSION_GRANTED)
+                requestPermissions(new String[]{android.Manifest.permission.POST_NOTIFICATIONS},412);
+            else {
+                Intent intent=new Intent(android.provider.Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(android.provider.Settings.EXTRA_APP_PACKAGE,getPackageName());
+                try{startActivity(intent);}catch(android.content.ActivityNotFoundException ignored){}
+            }
+        });}
         @JavascriptInterface public void importCommentaries() { runOnUiThread(ReaderActivity.this::pickCommentaryFile); }
         @JavascriptInterface public void openCommentarySource(String value) {
             if (value == null) return;
@@ -335,6 +352,35 @@ public final class ReaderActivity extends Activity {
             reader.getSettings().setTextZoom(Math.round(100 * configuration.fontScale));
             reader.evaluateJavascript("window.refreshSystemTheme && window.refreshSystemTheme()", null);
         }
+    }
+    @Override protected void onResume() {
+        super.onResume();
+        UpdateChecker.schedule(this);
+        if(UpdateChecker.enabled(this))new Thread(()->{
+            UpdateChecker.Result result=UpdateChecker.check(getApplicationContext(),false);
+            UpdateChecker.notifyUpdate(getApplicationContext(),result);
+        },"bibliia-update-on-resume").start();
+    }
+    private void checkUpdatesManually(){
+        android.widget.Toast.makeText(this,"Перевіряємо оновлення…",android.widget.Toast.LENGTH_SHORT).show();
+        new Thread(()->{
+            UpdateChecker.Result result=UpdateChecker.check(getApplicationContext(),true);
+            runOnUiThread(()->{
+                if(isFinishing()||isDestroyed())return;
+                int theme=darkBars?AlertDialog.THEME_DEVICE_DEFAULT_DARK:AlertDialog.THEME_DEVICE_DEFAULT_LIGHT;
+                AlertDialog.Builder dialog=new AlertDialog.Builder(this,theme).setTitle("Оновлення Біблії");
+                if(result.busy)dialog.setMessage("Перевірка вже виконується. Спробуйте ще раз.");
+                else if(result.error)dialog.setMessage("Не вдалося перевірити оновлення. Перевірте підключення до інтернету.");
+                else if(result.available()){
+                    dialog.setMessage("Встановлено: "+result.current+"\\nДоступно: "+result.latest.replaceFirst("^v","")+"\\nЗавантажте APK з офіційного GitHub. Android перевірить підпис під час встановлення.")
+                        .setPositiveButton("Відкрити оновлення",(d,w)->{
+                            try{startActivity(UpdateChecker.releaseIntent(result.url));}
+                            catch(android.content.ActivityNotFoundException e){android.widget.Toast.makeText(this,"Не знайдено браузера.",android.widget.Toast.LENGTH_LONG).show();}
+                        }).setNegativeButton("Пізніше",null).show();return;
+                }else dialog.setMessage("У вас актуальна версія: "+result.current);
+                dialog.setPositiveButton("Гаразд",null).show();
+            });
+        },"bibliia-manual-update").start();
     }
     @Override protected void onPause() {
         if (reader != null) reader.evaluateJavascript("window.savePlace && window.savePlace()",null);

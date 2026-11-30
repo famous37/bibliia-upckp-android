@@ -23,6 +23,9 @@ jobs:
           python3 tools/test_strict_commentary_refs.py
           node tools/test_reader_commentary.js
           node --check app/src/main/assets/reader/reader.js
+          mkdir -p /tmp/bibliia-version-tests
+          javac -d /tmp/bibliia-version-tests app/src/main/java/ua/shlemko/bibliia/ReleaseVersion.java tools/ReleaseVersionTest.java
+          java -cp /tmp/bibliia-version-tests ua.shlemko.bibliia.ReleaseVersionTest
       - uses: actions/download-artifact@v4
         if: ${{ (github.head_ref || github.ref_name) == 'feature/chrysostom-commentaries' }}
         with:
@@ -39,8 +42,8 @@ jobs:
           python3 tools/import_theophylact.py --data app/src/main/assets/reader/data --report theophylact-audit.json
           python3 tools/test_import_church_appendices.py
           python3 tools/import_church_appendices.py --data app/src/main/assets/reader/data --report appendices-audit.json
-          sed -i "s/versionCode 8/versionCode 19/; s/3.0.0-rc.5/3.0.0-rc.16/" app/build.gradle
-          grep -F "versionName '3.0.0-rc.16'" app/build.gradle
+          sed -i "s/versionCode 8/versionCode 20/; s/3.0.0-rc.5/3.0.0-rc.17/" app/build.gradle
+          grep -F "versionName '3.0.0-rc.17'" app/build.gradle
       - name: Audit canonical commentary coverage
         if: ${{ (github.head_ref || github.ref_name) == 'feature/chrysostom-commentaries' }}
         run: python3 tools/audit_commentary_coverage.py
@@ -117,17 +120,33 @@ jobs:
       - name: Install Android 17 SDK
         run: |
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'platforms;android-37.0' 'build-tools;36.0.0' 'platform-tools' 'emulator' 'system-images;android-37.0;google_apis;x86_64'
+      - name: Prepare permanent APK signing (when configured)
+        if: ${{ github.event_name != 'pull_request' }}
+        env:
+          KEYSTORE_BASE64: ${{ secrets.BIBLIIA_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.BIBLIIA_KEYSTORE_PASSWORD }}
+        run: |
+          if [ -z "$KEYSTORE_BASE64" ] && [ -z "$KEYSTORE_PASSWORD" ]; then
+            echo "Permanent signing not configured; building debug test APK only."
+            exit 0
+          fi
+          test -n "$KEYSTORE_BASE64" && test -n "$KEYSTORE_PASSWORD"
+          umask 077
+          printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/bibliia-release.p12"
+          echo "BIBLIIA_KEYSTORE_PATH=$RUNNER_TEMP/bibliia-release.p12" >> "$GITHUB_ENV"
       - name: Build and lint
+        env:
+          BIBLIIA_KEYSTORE_PASSWORD: ${{ secrets.BIBLIIA_KEYSTORE_PASSWORD }}
         run: ./gradlew --console=plain :app:lintRelease :app:assembleRelease :app:assembleDebug
       - name: Verify curated APK and unchanged Bible
         if: ${{ (github.head_ref || github.ref_name) == 'feature/chrysostom-commentaries' }}
         run: |
           mkdir -p dist
-          cp app/build/outputs/apk/debug/app-debug.apk dist/Bibliia-UPCKP-3.0.0-rc.16.apk
+          cp app/build/outputs/apk/debug/app-debug.apk dist/Bibliia-UPCKP-3.0.0-rc.17.apk
           python3 - <<'PY'
           import zipfile,json
           from pathlib import Path
-          with zipfile.ZipFile('dist/Bibliia-UPCKP-3.0.0-rc.16.apk') as z, zipfile.ZipFile('previous/dist/Bibliia-UPCKP-3.0.0-rc.5.apk') as old:
+          with zipfile.ZipFile('dist/Bibliia-UPCKP-3.0.0-rc.17.apk') as z, zipfile.ZipFile('previous/dist/Bibliia-UPCKP-3.0.0-rc.5.apk') as old:
               assert z.testzip() is None
               name='assets/reader/data/church-appendices.json'
               assert z.read(name)==Path('app/src/main/assets/reader/data/church-appendices.json').read_bytes()
@@ -152,12 +171,21 @@ jobs:
               assert len(bible)>=78
               assert all(z.read(n)==old.read(n) for n in bible)
           PY
+          if [ -n "${BIBLIIA_KEYSTORE_PATH:-}" ]; then
+            signed=app/build/outputs/apk/release/app-release.apk
+            test -s "$signed"
+            "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --verbose --print-certs "$signed" > dist/release-signature.txt
+            grep -qi 'b5bd654f490b6ce748453ebe5f68c74c2d37a9117774905f2b8c12882d6bbb60' dist/release-signature.txt
+            mkdir -p dist/signed
+            cp "$signed" dist/signed/Bibliia-UPCKP-3.0.0-rc.17.apk
+            (cd dist/signed && sha256sum *.apk > SHA256SUMS.txt)
+          fi
           (cd dist && sha256sum *.apk > SHA256SUMS.txt)
-      - name: Preserve compiled RC16 candidate before emulator tests
+      - name: Preserve compiled RC17 candidate before emulator tests
         if: ${{ (github.head_ref || github.ref_name) == 'feature/chrysostom-commentaries' }}
         uses: actions/upload-artifact@v4
         with:
-          name: bibliia-rc16-compiled-candidate
+          name: bibliia-rc17-compiled-candidate
           path: |
             dist/
             corpus-audit.json
@@ -226,11 +254,11 @@ jobs:
           if [ "${GITHUB_HEAD_REF:-$GITHUB_REF_NAME}" = "feature/chrysostom-commentaries" ]; then
             python3 tools/smoke_commentary_android.py
           fi
-      - name: Upload RC16 Ukrainian exegesis APK
+      - name: Upload RC17 Ukrainian exegesis APK
         if: ${{ (github.head_ref || github.ref_name) == 'feature/chrysostom-commentaries' }}
         uses: actions/upload-artifact@v4
         with:
-          name: bibliia-rc16-polished-reader
+          name: bibliia-rc17-polished-reader
           path: |
             dist/
             corpus-audit.json
