@@ -123,7 +123,7 @@ public final class ReaderActivity extends Activity {
         if (reader != null) reader.evaluateJavascript("window.readerInsets && window.readerInsets("+safeTop+","+safeBottom+")",null);
     }
     @SuppressWarnings("deprecation")
-    private void setImmersive(boolean enabled) {
+    private void setReaderImmersive(boolean enabled) {
         immersive=enabled;
         if (Build.VERSION.SDK_INT >= 30) {
             android.view.WindowInsetsController controller=getWindow().getInsetsController();
@@ -232,7 +232,7 @@ public final class ReaderActivity extends Activity {
         @Override public boolean onRenderProcessGone(WebView view, RenderProcessGoneDetail detail) {
             if (reader != view) return true;
             reader = null;
-            setImmersive(false);
+            setReaderImmersive(false);
             handlingBack = false;
             root.removeView(view);
             view.destroy();
@@ -299,7 +299,7 @@ public final class ReaderActivity extends Activity {
             });
         }
         @JavascriptInterface public String safeInsets() { return "["+safeTop+","+safeBottom+"]"; }
-        @JavascriptInterface public void immersive(boolean enabled) { runOnUiThread(() -> setImmersive(enabled)); }
+        @JavascriptInterface public void immersive(boolean enabled) { runOnUiThread(() -> setReaderImmersive(enabled)); }
         @JavascriptInterface public boolean systemDark() {
             return (getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK) == Configuration.UI_MODE_NIGHT_YES;
         }
