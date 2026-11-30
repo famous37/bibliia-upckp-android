@@ -5,27 +5,27 @@ const page = $('page'), main = $('main'), nav = $('nav'), overlay = $('overlay')
 const sections = {old:'Старий Завіт',new:'Новий Завіт',app:'Додатки'};
 const tabs = {reader:'Читання',books:'Книги',search:'Пошук',saved:'Закладки',fathers:'Отці'};
 const icons = {
-  "cross": "<path d=\"M12 2.5v19M8.5 6h7M5.5 10h13M8 15l8 4\"/>",
-  "exit": "<path d=\"M9 3.5V9H3.5m17 0H15V3.5m0 17V15h5.5M3.5 15H9v5.5\"/>",
-  "fullscreen": "<path d=\"M3.5 9V3.5H9m6 0h5.5V9m0 6v5.5H15m-6 0H3.5V15\"/><path d=\"M8 10h8m-8 4h8\" stroke-width=\"1.2\"/>",
-  "fathers": "<path d=\"M6 11V7a6 6 0 0 1 12 0v4M8.3 8.5v2.3c0 2.2 1.6 4 3.7 4s3.7-1.8 3.7-4V8.5M8 8.5c2.4 0 3.4-1 4-2.5.6 1.5 1.6 2.5 4 2.5M7.7 14.2C4.5 15.5 3 18 3 21h18c0-3-1.5-5.5-4.7-6.8M9 14.5l3 3 3-3M12 17.5V21M10.5 19h3\"/><path d=\"M10 11h.15m3.7 0H14\"/>",
-  "reader": "<path d=\"M12 5.6C9.5 3.7 6 3.3 2.5 4.2v15c3.5-.9 7-.5 9.5 1.5 2.5-2 6-2.4 9.5-1.5v-15C18 3.3 14.5 3.7 12 5.6ZM12 5.6v15.1M5.4 8.4c1.4-.2 2.5 0 3.8.6m-3.8 3.4c1.4-.2 2.5 0 3.8.6m-3.8 3.4c1.4-.2 2.5 0 3.8.6m5.6-8c1.3-.6 2.4-.8 3.8-.6m-3.8 4.6c1.3-.6 2.4-.8 3.8-.6m-3.8 4.6c1.3-.6 2.4-.8 3.8-.6\"/>",
-  "books": "<rect x=\"3\" y=\"4\" width=\"5\" height=\"16\" rx=\".6\"/><rect x=\"9.5\" y=\"3\" width=\"5\" height=\"17\" rx=\".6\"/><path d=\"m16 5 4.4-.9 3 15-4.4.9zM3 7h5m-5 10h5m1.5-10h5m-5 10h5m2.1-8.8 4.4-.9m-2.5 9.5 4.4-.9\"/>",
-  "search": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.8\"/><path d=\"m15.5 15.5 5.2 5.2\"/>",
-  "saved": "<path d=\"M6 4h12v16l-6-4.2L6 20zM9 7h6\"/>",
-  "info": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v5.4m-1.3 0h2.6\"/><circle cx=\"12\" cy=\"7.6\" r=\".75\" fill=\"currentColor\" stroke=\"none\"/>",
-  "next": "<path d=\"m9 5.5 6.5 6.5L9 18.5\"/>",
-  "prev": "<path d=\"m15 5.5-6.5 6.5L15 18.5\"/>",
-  "down": "<path d=\"m5.5 9 6.5 6.5L18.5 9\"/>",
-  "close": "<path d=\"m6 6 12 12M18 6 6 18\"/>",
-  "copy": "<rect x=\"8\" y=\"8\" width=\"12\" height=\"13\" rx=\"1.5\"/><path d=\"M16 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2m3-4h6m-6 4h6\"/>",
-  "share": "<path d=\"M7.9 10.8 16 6.2m-8.1 7L16 17.8\"/><circle cx=\"5.5\" cy=\"12\" r=\"2.5\"/><circle cx=\"18.5\" cy=\"5\" r=\"2.5\"/><circle cx=\"18.5\" cy=\"19\" r=\"2.5\"/>",
-  "scan": "<path d=\"M6 3h8l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2ZM14 3v6h5M8 13h7m-7 4h7\"/>",
-  "logo": "<path d=\"M12 5.6C9.5 3.7 6 3.3 2.5 4.2v15c3.5-.9 7-.5 9.5 1.5 2.5-2 6-2.4 9.5-1.5v-15C18 3.3 14.5 3.7 12 5.6ZM12 5.6v15.1M7.4 6.6v10.3M5.9 8.4h3M4.8 11h5.2m-4.5 3.3 3.8 1.8m5.3-7.1c1.3-.6 2.4-.8 3.8-.6m-3.8 4.6c1.3-.6 2.4-.8 3.8-.6m-3.8 4.6c1.3-.6 2.4-.8 3.8-.6\"/>",
-  "appearance": "<path d=\"m2.8 19 5.6-14 5.6 14M4.7 14h7.4m4.4-2h2a3 3 0 0 1 3 3v4h-3.7a2 2 0 0 1 0-4h3.7\"/>"
+  "cross": "<path d=\"M12 2.5v19M8.5 6h7M5.5 10h13M8.5 15.5l7 3\"/>",
+  "exit": "<path d=\"M9 3.5v5.5H3.5M15 3.5v5.5h5.5M20.5 15H15v5.5M3.5 15H9v5.5\"/>",
+  "fullscreen": "<path d=\"M3.5 9V3.5H9M15 3.5h5.5V9M20.5 15v5.5H15M9 20.5H3.5V15M8 10h8M8 14h8\"/>",
+  "fathers": "<path d=\"M2 12C7.3 5 14.2 5.1 21.8 17.2M2 12c5.3 7 12.2 6.9 19.8-5.2\"/>",
+  "reader": "<path d=\"M12 5.5C9.2 3.6 5.9 3.3 2.8 4.1V19c3.2-.8 6.5-.4 9.2 1.5 2.7-1.9 6-2.3 9.2-1.5V4.1c-3.1-.8-6.4-.5-9.2 1.4Zm0 0v15M5.7 8.5c1.3-.1 2.4.1 3.6.6M5.7 12c1.3-.1 2.4.1 3.6.6M5.7 15.5c1.3-.1 2.4.1 3.6.6M14.7 9.1c1.2-.5 2.3-.7 3.6-.6M14.7 12.6c1.2-.5 2.3-.7 3.6-.6M14.7 16.1c1.2-.5 2.3-.7 3.6-.6\"/>",
+  "books": "<rect x=\"3.1\" y=\"4.4\" width=\"4.5\" height=\"15.2\" rx=\".8\"/><rect x=\"9.2\" y=\"3.3\" width=\"4.5\" height=\"16.3\" rx=\".8\"/><path d=\"m15.3 5.5 4.2-1 3.1 14.1-4.2 1zM3.1 7.9h4.5m-4.5 8.4h4.5m1.6-9h4.5m-4.5 9h4.5m2.4-7.5 4.2-1m-2.4 8.5 4.2-1\"/>",
+  "search": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.7\"/><path d=\"m15.3 15.3 5.3 5.3\"/>",
+  "saved": "<path d=\"M7 3.5h10a1 1 0 0 1 1 1V20l-6-4.1L6 20V4.5a1 1 0 0 1 1-1ZM9 7h6\"/>",
+  "info": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M10.9 11h1.1v5.3m-1.6 0h3.2\"/><circle cx=\"12\" cy=\"7.6\" r=\".8\" fill=\"currentColor\" stroke=\"none\"/>",
+  "next": "<path d=\"m9 6 6 6-6 6\"/>",
+  "prev": "<path d=\"m15 6-6 6 6 6\"/>",
+  "down": "<path d=\"m6 9 6 6 6-6\"/>",
+  "close": "<path d=\"m6.5 6.5 11 11m0-11-11 11\"/>",
+  "copy": "<rect x=\"8.5\" y=\"7.5\" width=\"11.5\" height=\"13\" rx=\"2\"/><path d=\"M15.5 7.5V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9.5a2 2 0 0 0 2 2h2.5\"/>",
+  "share": "<path d=\"m7.6 10.9 8.4-4.6m-8.4 6.8 8.4 4.6\"/><circle cx=\"5.3\" cy=\"12\" r=\"2.6\"/><circle cx=\"18.3\" cy=\"5\" r=\"2.6\"/><circle cx=\"18.3\" cy=\"19\" r=\"2.6\"/>",
+  "scan": "<path d=\"M6 3.5h7.7L19 8.8v10a1.7 1.7 0 0 1-1.7 1.7H6.7A1.7 1.7 0 0 1 5 18.8V5.2A1.7 1.7 0 0 1 6.7 3.5M13.7 3.5v5.3H19M8.5 13h7M8.5 16.5h7\"/>",
+  "logo": "<path d=\"M12 5.5C9.2 3.6 5.9 3.3 2.8 4.1V19c3.2-.8 6.5-.4 9.2 1.5 2.7-1.9 6-2.3 9.2-1.5V4.1c-3.1-.8-6.4-.5-9.2 1.4Zm0 0v15\"/><path d=\"M7.4 6.5v10.1M5.9 8.4h3M4.9 11h5M5.8 13.8l3.2 1.5\" stroke-width=\"1.3\"/><path d=\"M14.7 9.1c1.2-.5 2.3-.7 3.6-.6M14.7 12.6c1.2-.5 2.3-.7 3.6-.6M14.7 16.1c1.2-.5 2.3-.7 3.6-.6\"/>",
+  "appearance": "<path d=\"M2.8 19 8.3 5l5.5 14M4.7 14h7.2M16 12h2.2a3 3 0 0 1 3 3v4h-3.5a2 2 0 1 1 0-4h3.5\"/>"
 };
 const APPENDICES=[["paremii","Покажчик старозавітних читань","Паремії · повний церковний покажчик"],["apostol","Покажчик євангельських і апостольських читань","Богослужбові читання"],["harmony","Послідовність євангельських подій за чотирма євангелістами","Зіставлення Євангелій"],["psalms","Про нумерацію псалмів і назви книг","Порівняльна нумерація"],["calendar","Біблійний календар","Місяці та свята"]];
-const artwork='<svg class="hero-art" viewBox="0 0 145 140" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><g transform="rotate(-8 83 84)"><path d="M17 45q28-8 53 9 27-15 56-6v61q-30-7-55 7-25-16-54-10zM20 110q25-5 51 10 27-15 56-8M70 54l1 62M25 41q21-5 42 9m9 1q22-13 46-7M92 58v34m-7-27h14m-11 9h22m-19 8 16 7M29 58q13-1 27 5m-27 5q13-1 27 5m-27 5q13-1 27 5m-27 5q13-1 27 5"/></g></svg>';
+const artwork='<svg class="hero-art" viewBox="0 0 145 140" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-5 73 77)"><path d="M14 42Q43 32 72 49Q101 32 131 42V108Q101 99 72 115Q43 99 14 108ZM72 49v66M18 112Q43 105 72 120Q101 105 127 112M23 47Q43 42 62 53M23 58Q43 53 62 64M23 69Q43 64 62 75M23 80Q43 75 62 86M23 91Q43 86 62 97"/><path d="M102 49v48M94 58h16M87 68h30M93 81l18 8" stroke-width="1.7"/></g></svg>';
 function icon(id,extra=''){return '<svg class="ico '+extra+'" aria-hidden="true" viewBox="0 0 24 24">'+icons[id]+'</svg>';}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function fold(s){return String(s).toLowerCase().normalize('NFC').replace(/i/g,'і').replace(/h/g,'н').replace(/['’ʼ‘]/g,'').replace(/\u00ad/g,'').replace(/\s+/g,' ').trim();}
@@ -124,14 +124,18 @@ function checkedRanges(e){
   if(e.referenceSchema!==1||!Array.isArray(e.verseRanges))return [];
   return e.verseRanges.filter(r=>r&&r.evidence==='editorial-lemma'&&byId.has(r.book)&&Number.isInteger(r.chapter)&&r.chapter>=1&&r.chapter<=byId.get(r.book).count&&Number.isInteger(r.first)&&Number.isInteger(r.last)&&r.first>=1&&r.last>=r.first&&typeof r.anchor==='string'&&r.anchor.trim());
 }
+function checkedChapter(e){
+  const r=e.chapterReference;
+  return e.referenceSchema===1&&r?.evidence==='explicit-heading'&&byId.has(r.book)&&Number.isInteger(r.chapter)&&r.chapter>=1&&r.chapter<=byId.get(r.book).count?r:null;
+}
 function rangeCitation(r){const b=byId.get(r.book);return ref(b,r.chapter,r.first)+(r.first===r.last?'':'–'+r.last);}
 function workCitation(e){
   const parts=[workVolume(e)];
   const ranges=checkedRanges(e);
   if(ranges.length){
     parts.push([...new Set(ranges.map(rangeCitation))].join('; '));
-  }else if(e.referenceSchema===1&&e.chapterReference?.evidence==='explicit-heading'&&byId.has(e.chapterReference.book)){
-    const r=e.chapterReference;parts.push(ref(byId.get(r.book),r.chapter,0));
+  }else if(checkedChapter(e)){
+    const r=checkedChapter(e);parts.push(ref(byId.get(r.book),r.chapter,0));
   }
   return parts.filter(Boolean).join(' · ');
 }
@@ -157,14 +161,14 @@ function scopedFathers(){
 function fatherGo(value,targetPath=null){
   fatherScroll.push({path:fatherPath.slice(),query:fatherQuery,limit:fatherLimit,scroll:main.scrollTop});
   fatherPath=targetPath||fatherPath.concat(value);
-  fatherQuery='';fatherLimit=60;showFathers();main.scrollTop=0;
+  fatherQuery='';fatherLimit=60;showFathers();main.scrollTop=0;animateReading(page);
 }
 function fatherBack(){
   if(!fatherPath.length)return false;
   const prev=fatherScroll.pop();
   if(prev){fatherPath=prev.path;fatherQuery=prev.query;fatherLimit=prev.limit;}
   else{fatherPath=fatherPath.slice(0,-1);fatherQuery='';fatherLimit=60;}
-  showFathers();main.scrollTop=prev?.scroll||0;return true;
+  showFathers();main.scrollTop=prev?.scroll||0;animateReading(page);return true;
 }
 function showFathers(){
   const depth=fatherPath.length,all=scopedFathers();
@@ -204,7 +208,7 @@ function commentaryMatches(b,c,v=0){
     if(!isOffline(e))return false;
     const exact=checkedRanges(e).some(r=>r.book===b&&r.chapter===c&&(v===0||(v>=r.first&&v<=r.last)));
     if(v>0)return exact;
-    return exact||(e.referenceSchema===1&&e.chapterReference?.evidence==='explicit-heading'&&e.chapterReference.book===b&&e.chapterReference.chapter===c);
+    const chapter=checkedChapter(e);return exact||!!(chapter&&chapter.book===b&&chapter.chapter===c);
   }).sort(naturalWorks);
 }
 function commentaryAuthors(entries){
@@ -236,9 +240,11 @@ function showCommentaries(verse=false,author=null){
 }
 function workBody(e,verse=0,book=null,chapter=null){
   let indices=e.paragraphs.map((_,i)=>i);
-  if(verse>0&&e.authorId==='theophylact'&&Array.isArray(e.verseSections)){
+  if(verse>0&&e.authorId==='theophylact'){
+    if(!Array.isArray(e.verseSections))return '<p class="sub">Точний уривок не індексовано. Повний текст доступний у розділі «Отці».</p>';
     const matches=e.verseSections.filter(s=>s.ranges.some(r=>(book===null||r.book===book)&&(chapter===null||r.chapter===chapter)&&verse>=r.first&&verse<=r.last));
-    if(matches.length)indices=[...new Set(matches.flatMap(s=>Array.from({length:s.end-s.start},(_,i)=>i+s.start)))];
+    if(!matches.length)return '<p class="sub">Точний уривок не індексовано. Повний текст доступний у розділі «Отці».</p>';
+    indices=[...new Set(matches.flatMap(s=>Array.from({length:s.end-s.start},(_,i)=>i+s.start)))];
   }
   return '<article class="commentary-text">'+indices.map(i=>'<p>'+esc(e.paragraphs[i])+'</p>').join('')+'</article>'+(e.translator?'<p class="sub">'+esc(e.translator)+'</p>':'');
 }
@@ -268,7 +274,14 @@ window.readerInsets=(top,bottom)=>{
   root.style.setProperty('--safe-top',Math.max(0,Number(top)||0)+'px');
   root.style.setProperty('--safe-bottom',Math.max(0,Number(bottom)||0)+'px');
 };
+function readingTop(){
+  if(focusReading)return $('exit-fullscreen').getBoundingClientRect().bottom;
+  return document.querySelector('.top').getBoundingClientRect().bottom;
+}
 function setFocusReading(enabled){
+  if(focusReading===!!enabled)return;
+  const previousTop=readingTop(), row=main.scrollTop>2?Array.from(page.querySelectorAll('[data-row]')).find(e=>e.offsetHeight&&e.getBoundingClientRect().bottom>previousTop+1):null;
+  const offset=row?row.getBoundingClientRect().top-previousTop:0;
   focusReading=!!enabled;
   document.body.classList.toggle('focus-reading',focusReading);
   $('fullscreen').setAttribute('aria-pressed',String(focusReading));
@@ -276,18 +289,25 @@ function setFocusReading(enabled){
   $('exit-fullscreen').hidden=!focusReading;
   const bridge=window.BibleAndroid;
   if(bridge&&typeof bridge.immersive==='function')bridge.immersive(focusReading);
+  if(row)main.scrollTop+=row.getBoundingClientRect().top-readingTop()-offset;
+  (focusReading?$('exit-fullscreen'):$('fullscreen')).focus({preventScroll:true});
+  animateReading(focusReading?$('exit-fullscreen'):document.querySelector('.top'),'chrome');
+  savePlace();
 }
-function animateReading(element){
-  if(!element.animate||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+function animateReading(element,kind='page'){
+  if(!element?.animate||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   for(const a of element.getAnimations())a.cancel();
-  element.animate([{opacity:.65,transform:'translateY(5px)'},{opacity:1,transform:'translateY(0)'}],{duration:170,easing:'cubic-bezier(.2,.75,.25,1)'});
+  const sheetMotion=kind==='sheet',chrome=kind==='chrome';
+  const distance=sheetMotion?16:chrome?3:5;
+  element.animate([{opacity:sheetMotion?.72:.90,transform:'translateY('+distance+'px)'},{opacity:1,transform:'translateY(0)'}],{duration:sheetMotion?250:chrome?170:200,easing:'cubic-bezier(.22,1,.36,1)'});
 }
 function markNav(){
-  nav.innerHTML=Object.keys(tabs).map(k=>'<button class="nav-item" data-tab="'+k+'" aria-label="'+esc(tabs[k])+'" title="'+esc(tabs[k])+'" '+(view===k||view==='scans'&&k==='books'?'aria-current="page"':'')+'><span class="nav-symbol">'+icon(k)+'</span></button>').join('');
+  if(!nav.children.length)nav.innerHTML=Object.keys(tabs).map(k=>'<button class="nav-item" data-tab="'+k+'" aria-label="'+esc(tabs[k])+'" title="'+esc(tabs[k])+'" '+(view===k||view==='scans'&&k==='books'?'aria-current="page"':'')+'><span class="nav-symbol">'+icon(k)+'</span></button>').join('');
+  for(const el of nav.querySelectorAll('[data-tab]')){if(el.dataset.tab===view||view==='scans'&&el.dataset.tab==='books')el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');}
 }
 function savePlace(){
   if(!current||view!=='reader'||freezing)return;
-  const top=document.querySelector('.top').getBoundingClientRect().bottom;
+  const top=readingTop();
   const row=main.scrollTop<=2?null:Array.from(page.querySelectorAll('[data-row]')).find(e=>e.offsetHeight&&e.getBoundingClientRect().bottom>top+1);
   place={b:current.b.id,c:current.ch.n,r:row?Number(row.dataset.row):null,y:row?Math.round(row.getBoundingClientRect().top-top):0};
   put('position',place);
@@ -325,11 +345,13 @@ function goTab(v){
   animateReading(page);
 }
 function sheetOpen(title,body){
-  if(overlay.hidden)sheetFocus=document.activeElement;
+  const fresh=overlay.hidden;
+  if(fresh)sheetFocus=document.activeElement;
   sheet.classList.remove('reading-sheet');
   sheet.innerHTML='<header class="sheet-head"><h2 id="sheet-title">'+esc(title)+'</h2><button class="icon-button" data-action="close" aria-label="Закрити">'+icon('close')+'</button></header><div class="sheet-body">'+body+'</div>';
   overlay.hidden=false;sheet.querySelector('button').focus({preventScroll:true});
-  animateReading(sheet);
+  animateReading(sheet,fresh?'sheet':'page');
+  if(fresh&&$('shade').animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)$('shade').animate([{opacity:0},{opacity:1}],{duration:210,easing:'ease-out'});
   [document.querySelector('.top'),main,nav,$('exit-fullscreen')].forEach(e=>{e.inert=true;e.setAttribute('aria-hidden','true');});
 }
 function closeSheet(restore=true){
@@ -378,7 +400,7 @@ async function openChapter(id,n,r=null,opts={}){
     requestAnimationFrame(()=>{
       if(token!==version)return;
       if(row){
-        main.scrollTop+=row.getBoundingClientRect().top-document.querySelector('.top').getBoundingClientRect().bottom-(Number(opts.y)||0);
+        main.scrollTop+=row.getBoundingClientRect().top-readingTop()-(Number(opts.y)||0);
         if(opts.flash){row.classList.add('flash');setTimeout(()=>row.classList.remove('flash'),1700);}
       }else main.scrollTop=0;
       freezing=false;savePlace();animateReading(page);
@@ -500,7 +522,7 @@ function jumpAppendix(i){
   if(!target)return;
   scan=i;if(select)select.value=String(i);
   page.querySelectorAll('[data-lectionary]').forEach(b=>b.disabled=Number(b.dataset.lectionary)<0?i===0:!$('appendix-part-'+(i+1)));
-  main.scrollTop+=target.getBoundingClientRect().top-document.querySelector('.top').getBoundingClientRect().bottom-12;
+  main.scrollTop+=target.getBoundingClientRect().top-readingTop()-12;
 }
 function parseRef(s){
   const m=s.trim().match(/^(.+?)\.?\s*(\d{1,3})(?:\s*[:,]\s*(\d{1,3}))?$/);
@@ -590,7 +612,7 @@ function act(a){
     case 'scans':pushHistory();appendixId='paremii';scan=0;enter('scans');showScans();break;
     case 'more':limit+=60;queueSearch();break;
     case 'again':lastSearch=null;queueSearch();break;
-    case 'retry':goTab('reader');break;
+    case 'retry':openChapter(place.b,place.c,place.r,{y:place.y});break;
     case 'mark':case 'copy':case 'share':markOrSend(a);break;
   }
 }
@@ -599,13 +621,13 @@ document.addEventListener('click',e=>{
   if(el.id==='fullscreen'||el.id==='exit-fullscreen'){setFocusReading(!focusReading);return;}
   if(el.id==='brand'){goTab('reader');return;}if(el.id==='appearance'){settings();return;}if(el.id==='about'){about();return;}
   const d=el.dataset;
-  if(d.appendix!==undefined){pushHistory();appendixId=d.appendix;scan=0;enter('scans');showScans();return;}
+  if(d.appendix!==undefined){pushHistory();appendixId=d.appendix;scan=0;enter('scans');showScans();animateReading(page);return;}
   if(d.lectionary!==undefined){jumpAppendix(scan+Number(d.lectionary));return;}
   if(d.commentarySource!==undefined){openCommentarySource(Number(d.commentarySource));return;}
   if(d.action){act(d.action);return;}if(d.tab){goTab(d.tab);return;}
   if(d.open!==undefined){openChapter(+d.open,+d.c,+d.r<0?null:+d.r,{push:true,flash:+d.r>=0});return;}
   if(d.select!==undefined){selectVerse(+d.select);return;}
-  if(d.section){section=d.section;filter='';showBooks();return;}
+  if(d.section){section=d.section;filter='';showBooks();animateReading(page);return;}
   if(d.book!==undefined){const b=byId.get(+d.book);if(b.count===1)openChapter(b.id,1,null,{push:true});else picker(b);return;}
   if(d.turn){const p=pageNeighbor(+d.turn);if(p)openChapter(p[0],p[1]);return;}
   if(d.pick){picker(byId.get(pickerBook),d.pick);return;}

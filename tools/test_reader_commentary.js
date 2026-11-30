@@ -75,3 +75,17 @@ assert(!ids('commentaryMatches(0,1,5)').includes('disjoint'));
 ctx.sample=entry('section-test',{authorId:'theophylact',paragraphs:['wrong chapter','correct chapter'],verseSections:[{start:0,end:1,ranges:[range(61,1,2,3)]},{start:1,end:2,ranges:[range(61,2,2,3)]}]});
 assert.equal(vm.runInContext('workBody(sample,2,61,2)',ctx),'<article class="commentary-text"><p>correct chapter</p></article>');
 console.log('Disjoint references and book/chapter-aware commentary section checks passed');
+
+ctx.badChapter=entry('bad',{chapterReference:{book:0,chapter:51,evidence:'explicit-heading'}});
+assert.equal(vm.runInContext('workCitation(badChapter)',ctx),'');
+ctx.noSection=entry('no-section',{authorId:'theophylact',paragraphs:['Do not show unrelated text'],verseSections:[]});
+assert(!vm.runInContext('workBody(noSection,2,61,2)',ctx).includes('Do not show unrelated text'));
+const iconStart=source.indexOf('const icons = '),iconEnd=source.indexOf('const APPENDICES=',iconStart);
+const iconCtx=vm.createContext({});
+vm.runInContext(source.slice(iconStart,iconEnd)+';globalThis.iconSet=icons',iconCtx);
+assert.equal(Object.keys(iconCtx.iconSet).length,18);
+assert.match(iconCtx.iconSet.fathers,/M2 12C/);
+assert.match(iconCtx.iconSet.cross,/M8.5 6h7M5.5 10h13M8.5 15.5l7 3/);
+assert(source.includes('const top=readingTop()'));
+assert(source.includes("case 'retry':openChapter("));
+console.log('Icon set, chapter bounds, exact excerpt fallback and reader recovery checks passed');
