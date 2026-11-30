@@ -128,12 +128,32 @@ function checkedChapter(e){
   const r=e.chapterReference;
   return e.referenceSchema===1&&r?.evidence==='explicit-heading'&&byId.has(r.book)&&Number.isInteger(r.chapter)&&r.chapter>=1&&r.chapter<=byId.get(r.book).count?r:null;
 }
+function compactRanges(ranges){
+  const sorted=ranges.slice().sort((a,b)=>a.book-b.book||a.chapter-b.chapter||a.first-b.first||a.last-b.last);
+  const merged=[];
+  for(const r of sorted){
+    const p=merged.at(-1);
+    if(p&&p.book===r.book&&p.chapter===r.chapter&&r.first<=p.last+1)p.last=Math.max(p.last,r.last);
+    else merged.push({...r});
+  }
+  return merged;
+}
 function rangeCitation(r){const b=byId.get(r.book);return ref(b,r.chapter,r.first)+(r.first===r.last?'':'–'+r.last);}
-function workCitation(e){
+function workCitation(e,context=null){
   const parts=[workVolume(e)];
-  const ranges=checkedRanges(e);
+  if(context){
+    if(context.verse>0)return parts.filter(Boolean).join(' · ');
+    const ranges=compactRanges(checkedRanges(e).filter(r=>r.book===context.book&&r.chapter===context.chapter));
+    if(ranges.length&&e.authorId!=='theophylact'){
+      const short=ranges.slice(0,3).map(r=>r.first+(r.first===r.last?'':'–'+r.last)).join(', ');
+      parts.push('Вірші '+short+(ranges.length>3?'…':''));
+    }
+    return parts.filter(Boolean).join(' · ');
+  }
+  const ranges=compactRanges(checkedRanges(e));
   if(ranges.length){
-    parts.push([...new Set(ranges.map(rangeCitation))].join('; '));
+    // Full references remain in the index; the presentation never enumerates every verse.
+    parts.push(ranges.slice(0,3).map(rangeCitation).join('; ')+(ranges.length>3?'…':''));
   }else if(checkedChapter(e)){
     const r=checkedChapter(e);parts.push(ref(byId.get(r.book),r.chapter,0));
   }
@@ -144,9 +164,10 @@ function naturalWorks(a,b){
   if(Number.isInteger(a.number)&&Number.isInteger(b.number))return a.number-b.number||workTitle(a).localeCompare(workTitle(b),'uk');
   return workTitle(a).localeCompare(workTitle(b),'uk',{numeric:true,sensitivity:'base'});
 }
-function workRow(e,withCycle=false){
-  const citation=[withCycle?workCycle(e):'',workCitation(e)].filter(Boolean).join(' · ');
-  return '<button class="row work-row" data-action="commentary-text:'+commentaryEntries.indexOf(e)+'"><span class="row-main"><span class="row-title">'+esc(workTitle(e))+'</span>'+(citation?'<span class="sub">'+esc(citation)+'</span>':'')+'</span>'+icon('next','end')+'</button>';
+function workRow(e,withCycle=false,context=null){
+  const citation=[withCycle&&!context?workCycle(e):'',workCitation(e,context)].filter(Boolean).join(' · ');
+  const title=context&&context.verse>0&&e.authorId==='theophylact'?'Тлумачення вірша':workTitle(e);
+  return '<button class="row work-row" data-action="commentary-text:'+commentaryEntries.indexOf(e)+'"><span class="row-main"><span class="row-title">'+esc(title)+'</span>'+(citation?'<span class="sub work-citation">'+esc(citation)+'</span>':'')+'</span>'+icon('next','end')+'</button>';
 }
 function fatherGroupRow(action,title,subtitle,count){
   return '<button class="row father-group" data-action="'+esc(action)+'"><span class="row-main"><span class="row-title">'+esc(title)+'</span>'+(subtitle?'<span class="sub">'+esc(subtitle)+'</span>':'')+'</span>'+(count===undefined?'':'<span class="count">'+count+'</span>')+icon('next','end')+'</button>';
@@ -203,11 +224,15 @@ function listFathers(){
     return fatherGroupRow((volume?'father-volume:':'father-cycle:')+encodeURIComponent(key),volume?(key==='other'?'Інші видання':'Том '+key):key,names,works.length);
   }).join('')||'<p class="sub">Немає творів.</p>';
 }
+function matchingSections(e,b,c,v){
+  if(!Array.isArray(e.verseSections))return [];
+  return e.verseSections.filter(s=>s&&Number.isInteger(s.start)&&Number.isInteger(s.end)&&s.start>=0&&s.end>s.start&&s.end<=e.paragraphs.length&&checkedRanges({referenceSchema:1,verseRanges:s.ranges}).some(r=>r.book===b&&r.chapter===c&&v>=r.first&&v<=r.last));
+}
 function commentaryMatches(b,c,v=0){
   return commentaryEntries.filter(e=>{
     if(!isOffline(e))return false;
     const exact=checkedRanges(e).some(r=>r.book===b&&r.chapter===c&&(v===0||(v>=r.first&&v<=r.last)));
-    if(v>0)return exact;
+    if(v>0)return exact&&(e.authorId!=='theophylact'||matchingSections(e,b,c,v).length>0);
     const chapter=checkedChapter(e);return exact||!!(chapter&&chapter.book===b&&chapter.chapter===c);
   }).sort(naturalWorks);
 }
@@ -220,7 +245,7 @@ function commentaryAuthors(entries){
   }
   return [...groups.values()].sort((a,b)=>a.name.localeCompare(b.name,'uk'));
 }
-function showCommentaries(verse=false,author=null){
+function showCommentaries(verse=false,author=null,openSingle=false){
   if(!current)return;
   const {b,ch}=current;
   commentaryFromVerse=verse;
@@ -228,9 +253,11 @@ function showCommentaries(verse=false,author=null){
   const entries=commentaryMatches(b.id,ch.n,v);
   const groups=commentaryAuthors(entries),selected=groups.find(g=>g.key===author);
   commentaryAuthorSelected=selected?selected.key:null;
-  let html='<p class="ref">'+esc(ref(b,ch.n,v))+'</p>';
+  const context={book:b.id,chapter:ch.n,verse:v};
+  if(openSingle&&selected?.entries.length===1){showCommentaryText(commentaryEntries.indexOf(selected.entries[0]));return;}
+  let html='<p class="ref commentary-reference">'+esc(ref(b,ch.n,v))+'</p>';
   if(selected){
-    html+=actButton('commentary-authors','До отців','action','prev')+selected.entries.map(e=>workRow(e,true)).join('');
+    html+=actButton('commentary-authors','До отців','action','prev')+selected.entries.map(e=>workRow(e,false,context)).join('');
   }else{
     html+=groups.map(g=>fatherGroupRow('commentary-author:'+encodeURIComponent(g.key),g.name,'',g.entries.length)).join('')||'<p class="sub">Немає точних офлайн-тлумачень.</p>';
 
@@ -242,7 +269,7 @@ function workBody(e,verse=0,book=null,chapter=null){
   let indices=e.paragraphs.map((_,i)=>i);
   if(verse>0&&e.authorId==='theophylact'){
     if(!Array.isArray(e.verseSections))return '<p class="sub">Точний уривок не індексовано. Повний текст доступний у розділі «Отці».</p>';
-    const matches=e.verseSections.filter(s=>s.ranges.some(r=>(book===null||r.book===book)&&(chapter===null||r.chapter===chapter)&&verse>=r.first&&verse<=r.last));
+    const matches=matchingSections(e,book,chapter,verse);
     if(!matches.length)return '<p class="sub">Точний уривок не індексовано. Повний текст доступний у розділі «Отці».</p>';
     indices=[...new Set(matches.flatMap(s=>Array.from({length:s.end-s.start},(_,i)=>i+s.start)))];
   }
@@ -258,7 +285,12 @@ function showCommentaryText(i){
   if(view==='fathers'&&overlay.hidden){
     fatherGo(e.id,e.authorId==='theophylact'?['theophylact',workCycle(e),e.id]:['chrysostom',volumeGroup(e),workCycle(e),e.id]);return;
   }
-  sheetOpen(workTitle(e),'<p class="sub work-cycle">'+esc(workCycle(e))+'</p>'+(workCitation(e)?'<p class="ref">'+esc(workCitation(e))+'</p>':'')+workBody(e,commentaryFromVerse&&current?current.ch.rows[selectedRow][0]:0,current?.b.id??null,current?.ch.n??null)+actButton('commentary-list-back','До тлумачень','action','prev'));
+  const v=commentaryFromVerse&&current?current.ch.rows[selectedRow][0]:0;
+  const context=current?{book:current.b.id,chapter:current.ch.n,verse:v}:null;
+  const title=v>0&&e.authorId==='theophylact'?'Тлумачення вірша':workTitle(e);
+  const citation=context?ref(current.b,current.ch.n,v):workCitation(e);
+  const metadata=[e.author||fatherName(e.authorId||'chrysostom'),workVolume(e)].filter(Boolean).join(' · ');
+  sheetOpen(title,'<p class="ref commentary-reference">'+esc(citation)+'</p><p class="sub commentary-author">'+esc(metadata)+'</p>'+(v>0&&e.authorId!=='theophylact'?'<p class="sub commentary-note">Повний текст бесіди, що містить тлумачення цього вірша.</p>':'')+workBody(e,v,current?.b.id??null,current?.ch.n??null)+actButton('commentary-list-back','До тлумачень','action','prev'));
   sheet.classList.add('reading-sheet');
 }
 function getBook(id){
@@ -589,7 +621,7 @@ function queueSearch(){
   searchTimer=setTimeout(()=>findText(id,q).catch(failed),160);
 }
 function act(a){
-  if(a.startsWith('commentary-author:')){showCommentaries(commentaryFromVerse,decodeURIComponent(a.slice('commentary-author:'.length)));return;}
+  if(a.startsWith('commentary-author:')){showCommentaries(commentaryFromVerse,decodeURIComponent(a.slice('commentary-author:'.length)),true);return;}
   if(a.startsWith('commentary-text:')){showCommentaryText(Number(a.split(':')[1]));return;}
   if(a.startsWith('father-select:')){fatherGo(decodeURIComponent(a.slice('father-select:'.length)));return;}
   if(a.startsWith('father-volume:')||a.startsWith('father-cycle:')){fatherGo(decodeURIComponent(a.slice(a.indexOf(':')+1)));return;}
