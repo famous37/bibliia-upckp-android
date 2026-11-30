@@ -29,6 +29,7 @@ def fetch(slug):
             if n==2:raise
             time.sleep(n+1)
 def norm(s):return " ".join(s.split())
+def key(s):return re.sub(r"[\s\u200b\ufeff\u00ad]+","",s).casefold()
 def runs(node):
     result=[]
     def visit(n,b=False,i=False,v=""):
@@ -45,10 +46,17 @@ def content(raw,markers):
     soup=BeautifulSoup(raw,"html.parser")
     for n in soup.select(SKIP):
         if n.parent:n.decompose()
-    candidates=soup.select(".entry-content,.post-content,.page-content,.wp-block-post-content,article,main,#content")
-    good=[n for n in candidates if all(m.casefold() in norm(n.get_text(" ",strip=True)).casefold() for m in markers)]
-    if not good:raise ValueError("Cannot locate complete source article")
-    return min(good,key=lambda n:len(n.get_text(" ",strip=True)))
+    # Some articles use generic div wrappers rather than WordPress content classes.
+    candidates=soup.find_all(["article","main","section","div","td","body"])
+    markers=[key(m) for m in markers]
+    good=[]
+    for n in candidates:
+        t=key(n.get_text(" ",strip=True))
+        if all(m in t for m in markers):good.append((len(t),n))
+    if not good:
+        whole=key(soup.get_text(" ",strip=True))
+        raise ValueError("Cannot locate complete source article: "+str({"title":soup.title.get_text(" ",strip=True) if soup.title else "", "missing":[m for m in markers if m not in whole],"length":len(whole)}))
+    return min(good,key=lambda item:item[0])[1]
 def positive(n,k):
     try:return max(1,int(n.get(k,1)))
     except (ValueError,TypeError):return 1
@@ -90,11 +98,11 @@ def sections(blocks,id):
 def parse(raw,id,markers,minimum):
     root=content(raw,markers);bs=extract(root)
     text=norm(flatten(bs))
-    assert all(m.casefold() in text.casefold() for m in markers),id
+    assert all(key(m) in key(text) for m in markers),(id,[m for m in markers if key(m) not in key(text)])
     tables=[b for b in bs if b["kind"]=="table"]
     rows=sum(len(b["rows"]) for b in tables)
     assert len(bs)+rows>=minimum,(id,len(bs),rows)
-    if id=="paremii":assert all(m in text.upper() for m in MONTHS)
+    if id=="paremii":assert all(key(m) in key(text) for m in MONTHS)
     if id=="calendar":assert rows>=12
     if id=="harmony":
         numbers={norm(plain(row[0]["runs"])) for b in tables for row in b["rows"] if row}
@@ -106,6 +114,7 @@ def main():
     p=argparse.ArgumentParser();p.add_argument("--data",type=Path,required=True);p.add_argument("--report",type=Path,required=True);a=p.parse_args()
     docs=[];audit={}
     for id,slug,markers,minimum in DOCS:
+        print("Fetching appendix",id,slug,flush=True)
         parts,stats=parse(fetch(slug),id,markers,minimum)
         docs.append({"id":id,"sections":parts});audit[id]=stats
         print("Imported appendix",id,stats,flush=True)
