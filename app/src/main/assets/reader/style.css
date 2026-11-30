@@ -356,3 +356,14 @@ button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visi
 .tools,.brand{flex-shrink:0}
 @media(max-width:355px){.top-inner{padding-inline:6px}.tools{gap:0}.brand{font-size:20px;gap:4px}.tools .icon-button,.tools .type{width:44px;min-width:44px}}
 @media(prefers-reduced-motion:reduce){button,.nav-symbol,.top,#nav,#exit-fullscreen{transition:none!important}button:active,.nav-item:active .nav-symbol{transform:none!important}}
+
+
+/* RC15: concise commentary metadata, readable text, no reference walls. */
+.commentary-reference{font-weight:650;line-height:1.4;margin:4px 0 8px}
+.commentary-author{font-size:.86rem;line-height:1.45;margin-bottom:12px;color:var(--muted)}
+.commentary-note{font-size:.82rem;line-height:1.45;margin:8px 0 10px}
+.work-row{min-height:58px;gap:10px;align-items:center}
+.work-row .work-citation{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.reading-sheet .commentary-text{padding-top:6px}
+.reading-sheet .commentary-text p{overflow-wrap:anywhere}
+.reading-sheet .sheet-head h2{font-size:clamp(18px,4.8vw,22px);line-height:1.28}
