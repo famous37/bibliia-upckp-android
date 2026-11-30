@@ -31,7 +31,7 @@ def fetch(url):
         raw=f.read(16*1024*1024+1)
     if len(raw)>16*1024*1024:raise ValueError("Oversize")
     return raw
-def blocks(raw,count,book):
+def blocks(raw,count,book,last_verse):
     soup=BeautifulSoup(raw,"html.parser")
     for n in soup.select("script,style,nav,footer,aside,form,button,.comments-area,.comment-respond,.entry-meta,.breadcrumb,.breadcrumbs,.sharedaddy,.social-share"):
         if n.parent:n.decompose()
@@ -73,7 +73,15 @@ def blocks(raw,count,book):
                         out.append((0,t));continue
                     if not out:continue
                 out.append((c,t))
-            if valid and seq==list(range(1,count+1)) and sum(len(t) for _,t in out)>300:
+            # Require the final chapter's final printed lemma (or the immediately
+            # preceding verse for editions with a one-verse versification variant).
+            current=0;last_seen=0
+            for n,t in out:
+                if n and n>0:current=n
+                if current==count:
+                    a=lemma(t,book,count,set(range(1,last_verse+2)))
+                    if a:last_seen=max(last_seen,a[1])
+            if valid and seq==list(range(1,count+1)) and last_seen>=last_verse-1 and sum(len(t) for _,t in out)>300:
                 return out
     raise ValueError("Complete Ukrainian chapter sequence not found")
 def lemma(t,book,c,valid):
@@ -102,12 +110,13 @@ def sections(ps,book,c,valid):
     return result
 def import_book(b,info,data):
     url=URLS[b]; raw=fetch(url)
+    rows=json.loads((data/f"{b}.json").read_text(encoding="utf-8"))
+    last_verse=max(v for v,_ in rows[-1]["rows"] if isinstance(v,int) and v>0)
     chunks={0:[]};c=0
-    for n,t in blocks(raw,info["count"],b):
+    for n,t in blocks(raw,info["count"],b,last_verse):
         if n is not None and n>0:c=n;chunks[c]=[]
         chunks[c].append(t)
     assert sorted(k for k in chunks if k)==list(range(1,info["count"]+1))
-    rows=json.loads((data/f"{b}.json").read_text(encoding="utf-8"))
     translator=next((p for ps in chunks.values() for p in ps if re.match(r"^Переклад\s*:",p,re.I)),None)
     entries=[];missing={}
     for c,ps in chunks.items():
