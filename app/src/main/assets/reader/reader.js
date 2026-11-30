@@ -65,6 +65,11 @@ function normalizePack(pack){
 }
 async function loadOffline(){
   const packs=await Promise.all(['data/offline-commentaries.json','data/imported-commentaries.json'].map(p=>jsonFile(p).catch(()=>null)));
+  // In the curated edition an older imported pack must not restore removed texts.
+  if(packs[0]?.policy==='published-ukrainian-exegesis-only'){
+    commentaryEntries=normalizePack(packs[0]).filter(e=>e.language==='Українська'&&['Наша Парафія','Благовіст'].includes(e.source)&&e.translation!=='machine'&&!e.translationModel&&!e.id.startsWith('historical-'));
+    return;
+  }
   const merged=new Map(commentaryIndex.map(e=>[e.id,e]));
   for(const pack of packs)for(const e of normalizePack(pack))merged.set(e.id,e);
   commentaryEntries=[...merged.values()];
