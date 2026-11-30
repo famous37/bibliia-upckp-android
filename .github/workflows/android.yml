@@ -1,5 +1,13 @@
 name: Android
-on: [push, pull_request, workflow_dispatch]
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      publish_signed_release:
+        description: 'Publish tested, permanently signed RC17 on GitHub Releases'
+        type: boolean
+        default: false
 permissions:
   contents: read
   actions: read
@@ -282,3 +290,27 @@ jobs:
             commentary-coverage.json
             screenshots/
           if-no-files-found: ignore
+
+  publish:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.publish_signed_release && github.ref_name == 'feature/chrysostom-commentaries' }}
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: bibliia-rc17-polished-reader
+          path: release-artifacts
+      - name: Publish permanently signed APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          signed=release-artifacts/dist/signed
+          test -s "$signed/Bibliia-UPCKP-3.0.0-rc.17.apk"
+          test -s "$signed/SHA256SUMS.txt"
+          grep -qi 'b5bd654f490b6ce748453ebe5f68c74c2d37a9117774905f2b8c12882d6bbb60' release-artifacts/dist/release-signature.txt
+          (cd "$signed" && sha256sum -c SHA256SUMS.txt)
+          gh release create v3.0.0-rc.17 "$signed/Bibliia-UPCKP-3.0.0-rc.17.apk" "$signed/SHA256SUMS.txt" --target "${GITHUB_SHA}" --prerelease --title 'Біблія 3.0.0 RC17' --notes 'Постійний підпис APK. Ручна та щоденна перевірка оновлень. Тестова версія.'
