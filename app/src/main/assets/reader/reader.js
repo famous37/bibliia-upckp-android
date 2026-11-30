@@ -57,17 +57,19 @@ let commentaryEntries=[], commentaryIndex=[], fatherQuery='', fatherLimit=60, fa
 async function jsonFile(path){const res=await fetch(path);if(!res.ok)throw Error('Missing edition asset');return res.json();}
 function isOffline(e){return Array.isArray(e.paragraphs)&&e.paragraphs.length>0&&!!e.license;}
 function normalizePack(pack){
-  if(!pack||pack.schema!==1||pack.authorId!=='chrysostom'||!Array.isArray(pack.entries))return [];
+  if(!pack||pack.schema!==1||!['chrysostom','theophylact'].includes(pack.authorId)||!Array.isArray(pack.entries))return [];
   return pack.entries.filter(e=>e&&typeof e.id==='string'&&typeof e.title==='string'&&typeof e.edition==='string'&&isOffline(e)&&e.paragraphs.every(p=>typeof p==='string'&&p.trim())&&
     (e.book==null||(byId.has(e.book)&&Number.isInteger(e.from)&&Number.isInteger(e.to)&&e.from>=1&&e.to>=e.from&&e.to<=byId.get(e.book).count))&&
     (!e.verses||(e.from===e.to&&Array.isArray(e.verses)&&e.verses.length===2&&e.verses.every(Number.isInteger)&&e.verses[0]>=1&&e.verses[0]<=e.verses[1]))&&
     (!e.chapters||(Array.isArray(e.chapters)&&e.chapters.every(c=>Number.isInteger(c)&&c>=e.from&&c<=e.to))));
 }
 async function loadOffline(){
-  const packs=await Promise.all(['data/offline-commentaries.json','data/imported-commentaries.json'].map(p=>jsonFile(p).catch(()=>null)));
+  const packs=await Promise.all(['data/offline-commentaries.json','data/imported-commentaries.json','data/theophylact-commentaries.json'].map(p=>jsonFile(p).catch(()=>null)));
   // In the curated edition an older imported pack must not restore removed texts.
   if(packs[0]?.policy==='published-ukrainian-exegesis-only'){
     commentaryEntries=normalizePack(packs[0]).filter(e=>e.language==='Українська'&&['Наша Парафія','Благовіст'].includes(e.source)&&e.translation!=='machine'&&!e.translationModel&&!e.id.startsWith('historical-'));
+    const theo=normalizePack(packs[2]).filter(e=>e.authorId==='theophylact'&&e.language==='Українська'&&e.source==='Благовіст'&&e.translation!=='machine'&&!e.translationModel);
+    commentaryEntries.push(...theo);
     return;
   }
   const merged=new Map(commentaryIndex.map(e=>[e.id,e]));
@@ -85,6 +87,7 @@ const THEOPHYLACT_AUTHOR='Блаженний Феофілакт Болгарсь
 const THEOPHYLACT_INDEX='https://blagovist.info/dukhovna-literatura/feofilakt-bolharskyy';
 const THEOPHYLACT_LINKS=new Map([[61,"https://blagovist.info/arkhiiepyskop-okhrydskyy/tlumachennia-na-yevanheliie-vid-matfeia"],[62,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-yevanheliie-vid-marka"],[59,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-yevanheliie-vid-luky"],[60,"https://blagovist.info/arkhiiepyskop-okhrydskyy/tlumachennia-na-yevanheliie-vid-ioanna"],[87,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-diiannia-sviatykh-apostoliv"],[65,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-pershe-soborne-poslannia-apostola-yakova"],[66,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-1-e-poslannia-apostola-petra"],[67,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-2-he-poslannia-sviatoho-apostola-petra"],[68,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-1-e-poslannia-sviatoho-apostola-ioanna"],[69,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-2-he-poslannia-sviatoho-apostola-ioanna"],[70,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-3-tie-poslannia-sviatoho-apostola-ioanna"],[71,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-sviatoho-apostola-iudy"],[73,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-rymlian-sviatoho-apostola-pavla"],[74,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-1-e-poslannia-do-korynfian-sviatoho-apostola-pavla"],[75,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-2-he-poslannia-do-korynfian-sviatoho-apostola-pavla"],[76,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-halativ-sviatoho-apostola-pavla"],[77,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-efesian-sviatoho-apostola-pavla"],[78,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-filippiytsiv-sviatoho-apostola-pavla"],[79,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-kolosian-sviatoho-apostola-pavla"],[80,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-1-e-poslannia-do-fessalonikiytsiv-sviatoho-apostola-pavla"],[81,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-2-he-poslannia-do-fessalonikiytsiv-sviatoho-apostola-pavla"],[82,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-1-e-poslannia-do-tymofiia-sviatoho-apostola-pavla"],[83,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-2-he-poslannia-do-tymofiia-sviatoho-apostola-pavla"],[84,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-tyta"],[85,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-sviatoho-apostola-pavla-do-fylymona"],[86,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-yevreiv"]]);
 function theophylactAvailable(b){return THEOPHYLACT_LINKS.has(b);}
+function fatherName(id){return id==='theophylact'?THEOPHYLACT_AUTHOR:commentaryAuthor;}
 function theophylactBookRow(b){
   const book=byId.get(b);
   return book&&theophylactAvailable(b)?fatherGroupRow('theophylact-book:'+b,book.title,'Благовіст · онлайн'):'';
@@ -136,8 +139,9 @@ function fatherGroupRow(action,title,subtitle,count){
 }
 function scopedFathers(){
   let items=commentaryEntries.filter(isOffline);
-  if(fatherPath.length>=2)items=items.filter(e=>volumeGroup(e)===fatherPath[1]);
-  if(fatherPath.length>=3)items=items.filter(e=>workCycle(e)===fatherPath[2]);
+  if(fatherPath.length>=1)items=items.filter(e=>(e.authorId||'chrysostom')===fatherPath[0]);
+  if(fatherPath.length>=2)items=items.filter(e=>fatherPath[0]==='theophylact'?workCycle(e)===fatherPath[1]:volumeGroup(e)===fatherPath[1]);
+  if(fatherPath.length>=3&&fatherPath[0]!=='theophylact')items=items.filter(e=>workCycle(e)===fatherPath[2]);
   return items;
 }
 function fatherGo(value,targetPath=null){
@@ -153,35 +157,34 @@ function fatherBack(){
   showFathers();main.scrollTop=prev?.scroll||0;return true;
 }
 function showFathers(){
-  if(fatherPath[0]==='theophylact'){showTheophylactLibrary();return;}
   const depth=fatherPath.length,all=scopedFathers();
-  const back=depth?actButton('father-back',depth===1?'Отці':depth===2?commentaryAuthor:depth===4?fatherPath[2]:(fatherPath[1]==='other'?'Інші видання':'Том '+fatherPath[1]),'btn father-back','prev'):'';
-  if(depth===4){
-    const e=commentaryEntries.find(x=>x.id===fatherPath[3]&&isOffline(x));
+  const back=depth?actButton('father-back',depth===1?'Отці':depth===2?fatherName(fatherPath[0]):depth===4?fatherPath[2]:(fatherPath[1]==='other'?'Інші видання':'Том '+fatherPath[1]),'btn father-back','prev'):'';
+  if(depth===4||(fatherPath[0]==='theophylact'&&depth===3)){
+    const e=commentaryEntries.find(x=>x.id===fatherPath[depth-1]&&isOffline(x));
     if(!e){fatherBack();return;}
     page.innerHTML=back+'<header class="work-head"><h1>'+esc(workTitle(e))+'</h1><p class="sub">'+esc(workCycle(e))+'</p>'+(workCitation(e)?'<p class="ref">'+esc(workCitation(e))+'</p>':'')+'</header>'+workBody(e);
     return;
   }
-  const title=depth===0?'Святі отці':depth===1?commentaryAuthor:depth===2?(fatherPath[1]==='other'?'Інші видання':'Том '+fatherPath[1]):fatherPath[2];
-  page.innerHTML=back+heading(title)+(depth===0?fatherGroupRow('father-author',commentaryAuthor,'',all.length)+fatherGroupRow('theophylact-author',THEOPHYLACT_AUTHOR,'Благовіст · онлайн',THEOPHYLACT_LINKS.size):field('father-query','Знайти твір',fatherQuery)+'<div id="father-list"></div>');
+  const title=depth===0?'Святі отці':depth===1?fatherName(fatherPath[0]):depth===2?(fatherPath[0]==='theophylact'?fatherPath[1]:fatherPath[1]==='other'?'Інші видання':'Том '+fatherPath[1]):fatherPath[2];
+  page.innerHTML=back+heading(title)+(depth===0?commentaryAuthors(all).map(g=>fatherGroupRow('father-select:'+encodeURIComponent(g.key),g.name,'',g.entries.length)).join(''):field('father-query','Знайти твір',fatherQuery)+'<div id="father-list"></div>');
   if(depth)listFathers();
 }
 function listFathers(){
   const out=$('father-list');if(!out)return;
   const term=fold(fatherQuery),all=scopedFathers();
-  if(term||fatherPath.length>=3){
+  if(term||fatherPath.length>=3||(fatherPath[0]==='theophylact'&&fatherPath.length===2)){
     const matched=(term?all.filter(e=>fold(workTitle(e)+' '+workCycle(e)+' '+workCitation(e)).includes(term)||e.paragraphs.some(p=>fold(p).includes(term))):all).sort(naturalWorks);
     out.innerHTML=matched.slice(0,fatherLimit).map(e=>workRow(e,fatherPath.length<3)).join('')+(matched.length>fatherLimit?actButton('father-more','Показати ще','btn more'):'')+(!matched.length?'<p class="sub">Немає збігів.</p>':'');
     return;
   }
   const groups=new Map();
   for(const e of all){
-    const key=fatherPath.length===1?volumeGroup(e):workCycle(e);
+    const key=fatherPath[0]==='theophylact'?workCycle(e):fatherPath.length===1?volumeGroup(e):workCycle(e);
     if(!groups.has(key))groups.set(key,[]);groups.get(key).push(e);
   }
   const order=[...groups.keys()].sort((a,b)=>fatherPath.length===1?(a==='other'?99:VOLUME_ORDER.indexOf(a))-(b==='other'?99:VOLUME_ORDER.indexOf(b)):(a==='Інші твори'?1:b==='Інші твори'?-1:a.localeCompare(b,'uk')));
   out.innerHTML=order.map(key=>{
-    const works=groups.get(key),volume=fatherPath.length===1;
+    const works=groups.get(key),volume=fatherPath.length===1&&fatherPath[0]!=='theophylact';
     const names=volume?[...new Set(works.map(workCycle))].filter(n=>n!=='Інші твори').join(' · '):'';
     return fatherGroupRow((volume?'father-volume:':'father-cycle:')+encodeURIComponent(key),volume?(key==='other'?'Інші видання':'Том '+key):key,names,works.length);
   }).join('')||'<p class="sub">Немає творів.</p>';
@@ -216,12 +219,19 @@ function showCommentaries(verse=false,author=null){
     html+=actButton('commentary-authors','До отців','action','prev')+selected.entries.map(e=>workRow(e,true)).join('');
   }else{
     html+=groups.map(g=>fatherGroupRow('commentary-author:'+encodeURIComponent(g.key),g.name,'',g.entries.length)).join('')||'<p class="sub">Немає точних офлайн-тлумачень.</p>';
-    if(theophylactAvailable(b.id))html+=fatherGroupRow('theophylact-reference',THEOPHYLACT_AUTHOR,'Тлумачення книги · онлайн');
+
     if(verse)html+=actButton('commentary-back','До вірша','action','prev');
   }
   sheetOpen(selected?selected.name:verse?'Тлумачення вірша':'Тлумачення глави',html);
 }
-function workBody(e){return '<article class="commentary-text">'+e.paragraphs.map(p=>'<p>'+esc(p)+'</p>').join('')+'</article>';}
+function workBody(e,verse=0){
+  let pars=e.paragraphs;
+  if(verse>0&&e.authorId==='theophylact'&&Array.isArray(e.verseSections)){
+    const matches=e.verseSections.filter(s=>s.ranges.some(r=>verse>=r.first&&verse<=r.last));
+    if(matches.length)pars=matches.flatMap(s=>e.paragraphs.slice(s.start,s.end));
+  }
+  return '<article class="commentary-text">'+pars.map(p=>'<p>'+esc(p)+'</p>').join('')+'</article>'+(e.translator?'<p class="sub">'+esc(e.translator)+'</p>':'');
+}
 function openCommentarySource(i){
   const entry=commentaryEntries[i];if(!entry)return;
   if(window.BibleAndroid&&typeof BibleAndroid.openCommentarySource==='function')BibleAndroid.openCommentarySource(entry.url);
@@ -230,9 +240,9 @@ function openCommentarySource(i){
 function showCommentaryText(i){
   const e=commentaryEntries[i];if(!e||!isOffline(e))return;
   if(view==='fathers'&&overlay.hidden){
-    fatherGo(e.id,['chrysostom',volumeGroup(e),workCycle(e),e.id]);return;
+    fatherGo(e.id,e.authorId==='theophylact'?['theophylact',workCycle(e),e.id]:['chrysostom',volumeGroup(e),workCycle(e),e.id]);return;
   }
-  sheetOpen(workTitle(e),'<p class="sub work-cycle">'+esc(workCycle(e))+'</p>'+(workCitation(e)?'<p class="ref">'+esc(workCitation(e))+'</p>':'')+workBody(e)+actButton('commentary-list-back','До тлумачень','action','prev'));
+  sheetOpen(workTitle(e),'<p class="sub work-cycle">'+esc(workCycle(e))+'</p>'+(workCitation(e)?'<p class="ref">'+esc(workCitation(e))+'</p>':'')+workBody(e,commentaryFromVerse&&current?current.ch.rows[selectedRow][0]:0)+actButton('commentary-list-back','До тлумачень','action','prev'));
   sheet.classList.add('reading-sheet');
 }
 function getBook(id){
@@ -319,7 +329,7 @@ async function openChapter(id,n,r=null,opts={}){
       content+='<button class="'+(v?'verse':'para')+(saved.has(i)?' marked':'')+'" data-row="'+i+'" data-select="'+i+'">'+(v?'<span class="num">'+v+'</span>':'')+'<span class="words">'+esc(t)+'</span></button>';
     });
     if(inNotes)content+='</details>';
-    page.innerHTML='<section class="hero">'+artwork+'<p class="eyebrow">'+icon('reader')+sections[b.section]+'</p><h1>'+esc(title)+'</h1><button class="hero-button" data-action="'+(app?'contents':'picker')+'">'+(app?'Усі додатки':b.id===27?'Обрати псалом':chap(b,n)+esc(ch.mark))+' '+icon('down')+'</button></section>'+((commentaryMatches(b.id,n).length||theophylactAvailable(b.id))?actButton('chapter-commentary','Тлумачення глави','action','books'):'')+'<article class="passage'+(app?' appendix':'')+'">'+content+'</article>'+turns();
+    page.innerHTML='<section class="hero">'+artwork+'<p class="eyebrow">'+icon('reader')+sections[b.section]+'</p><h1>'+esc(title)+'</h1><button class="hero-button" data-action="'+(app?'contents':'picker')+'">'+(app?'Усі додатки':b.id===27?'Обрати псалом':chap(b,n)+esc(ch.mark))+' '+icon('down')+'</button></section>'+(commentaryMatches(b.id,n).length?actButton('chapter-commentary','Тлумачення глави','action','books'):'')+'<article class="passage'+(app?' appendix':'')+'">'+content+'</article>'+turns();
     const row=r!==null&&Number(r)>=0?page.querySelector('[data-row="'+Number(r)+'"]'):null;
     if(row&&row.closest('details'))row.closest('details').open=true;
     requestAnimationFrame(()=>{
@@ -352,7 +362,7 @@ function selectVerse(r){
   selectedRow=r;
   const c=current,[v,t]=c.ch.rows[r];
   const found=marks.some(x=>x.b===c.b.id&&x.c===c.ch.n&&x.r===r);
-  sheetOpen(ref(c.b,c.ch.n,v),'<blockquote>'+esc(t)+'</blockquote>'+actButton('mark',found?'Прибрати із закладок':'Додати до закладок','action','saved')+actButton('copy','Скопіювати уривок','action','copy')+actButton('share','Поділитися','action','share')+(v>0&&(commentaryMatches(c.b.id,c.ch.n,v).length||theophylactAvailable(c.b.id))?actButton('verse-commentary','Тлумачення вірша','action','books'):''));
+  sheetOpen(ref(c.b,c.ch.n,v),'<blockquote>'+esc(t)+'</blockquote>'+actButton('mark',found?'Прибрати із закладок':'Додати до закладок','action','saved')+actButton('copy','Скопіювати уривок','action','copy')+actButton('share','Поділитися','action','share')+(v>0&&commentaryMatches(c.b.id,c.ch.n,v).length?actButton('verse-commentary','Тлумачення вірша','action','books'):''));
 }
 function markOrSend(a){
   const {b,ch}=current,r=selectedRow,[v,t]=ch.rows[r], title=ref(b,ch.n,v);
@@ -383,7 +393,7 @@ function showSources(){
   const used=new Set(commentaryEntries.filter(isOffline).map(e=>e.source));
   const sources=[
     ['Наша Парафія','Іоан Золотоустий. Повне зібрання творінь у 12 томах. Пер. прот. Михайла Марусяка; ред. Патріарха Філарета. Видання УПЦ КП.','parafia.org.ua','source-parafia'],
-    ['Благовіст','Бесіди святителя Іоана Золотоустого; українські тлумачення блаженного Феофілакта Болгарського (онлайн).','blagovist.info','source-blagovist'],
+    ['Благовіст','Бесіди святителя Іоана Золотоустого; українські тлумачення блаженного Феофілакта Болгарського.','blagovist.info','source-blagovist'],
     ['Азбука віри','Творіння святителя Іоана Золотоустого. Санкт-Петербурзька духовна академія, 1895–1906. Український машинний переклад (цикли, відсутні в українських виданнях).','azbyka.ru','source-azbyka']
   ];
   let html='<p class="row-title">Святе Письмо</p><p>Біблія. Переклад Патріарха Філарета. Видання УПЦ КП.</p>';
@@ -487,6 +497,7 @@ function queueSearch(){
 function act(a){
   if(a.startsWith('commentary-author:')){showCommentaries(commentaryFromVerse,decodeURIComponent(a.slice('commentary-author:'.length)));return;}
   if(a.startsWith('commentary-text:')){showCommentaryText(Number(a.split(':')[1]));return;}
+  if(a.startsWith('father-select:')){fatherGo(decodeURIComponent(a.slice('father-select:'.length)));return;}
   if(a.startsWith('father-volume:')||a.startsWith('father-cycle:')){fatherGo(decodeURIComponent(a.slice(a.indexOf(':')+1)));return;}
   if(a.startsWith('theophylact-book:')){const url=THEOPHYLACT_LINKS.get(Number(a.slice('theophylact-book:'.length)));if(url)openSourceUrl(url);return;}
   switch(a){
