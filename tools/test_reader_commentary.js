@@ -30,3 +30,22 @@ assert.equal(vm.runInContext('workCycle(commentaryEntries[0])',ctx),'Бесід�
 assert.equal(vm.runInContext('workCycle(commentaryEntries[3])',ctx),'Інші твори');
 assert(source.includes("theme:'system'"));
 console.log('Strict verse filtering, volume/cycle labels, and system theme checks passed');
+
+const catalog=JSON.parse(fs.readFileSync('app/src/main/assets/reader/data/catalog.json','utf8'));
+const expected=catalog.filter(b=>b.section==='new'&&b.id!==88).map(b=>b.id).sort((a,b)=>a-b);
+const links=JSON.parse(vm.runInContext('JSON.stringify([...THEOPHYLACT_LINKS])',ctx));
+assert.deepEqual(links.map(([id])=>id).sort((a,b)=>a-b),expected);
+assert.equal(links.length,26);
+assert.equal(new Set(links.map(([,url])=>url)).size,26);
+for(const [id,url] of links){
+  const parsed=new URL(url);
+  assert.equal(parsed.protocol,'https:');
+  assert.equal(parsed.hostname,'blagovist.info');
+  assert(parsed.pathname.includes('tlumachennia'));
+  assert.equal(vm.runInContext('theophylactAvailable('+id+')',ctx),true);
+}
+assert.equal(vm.runInContext('theophylactAvailable(88)',ctx),false);
+assert.equal(vm.runInContext('theophylactAvailable(0)',ctx),false);
+// Book-level online links must not become verified offline verse matches.
+assert.deepEqual(ids('commentaryMatches(61,1,16)'),[]);
+console.log('Theophylact online index: 26 books, correct canonical IDs, separate from exact verse matches');
