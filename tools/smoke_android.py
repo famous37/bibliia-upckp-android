@@ -60,12 +60,29 @@ def main():
     raw=adb("exec-out","uiautomator","dump","/dev/tty")
     for label in ("Вийти з повноекранного режиму","Старий Завіт","Тлумачення глави","Повноекранне читання"):
         assert label not in raw, "Unexpected immersive chrome: "+label
-    adb("shell", "input", "keyevent", "4")
+    assert "Для виходу" not in raw
+    tap("На початку створив Бог")
     find("Повноекранне читання")
+    raw=adb("exec-out","uiautomator","dump","/dev/tty")
+    assert "Додати до закладок" not in raw, "Exit tap opened a verse action sheet"
     tap("Повноекранне читання")
     find("На початку створив Бог")
-    adb("shell", "input", "keyevent", "4")
+    size=adb("shell","wm","size")
+    w,h=map(int,re.findall(r"(\d+)x(\d+)",size)[-1])
+    adb("shell","input","swipe",str(w//2),str(int(h*.78)),str(w//2),str(int(h*.35)),"450")
+    time.sleep(.6)
+    raw=adb("exec-out","uiautomator","dump","/dev/tty")
+    assert "Повноекранне читання" not in raw, "Swipe exited immersive reading"
+    adb("shell","input","tap",str(w//2),str(h//2))
     find("Повноекранне читання")
+    tap("Повноекранне читання")
+    adb("shell","input","keyevent","4")
+    find("Повноекранне читання")
+    # Restore the first verse for the existing bookmark smoke test.
+    for _ in range(3):
+        adb("shell","input","swipe",str(w//2),str(int(h*.32)),str(w//2),str(int(h*.80)),"350")
+        time.sleep(.3)
+    find("На початку створив Бог")
     print("Immersive reading toggle, exit and system back passed", flush=True)
     tap("Про видання")
     tap("Джерела")

@@ -139,3 +139,16 @@ assert.match(styles,/\.focus-reading \.hero,\.focus-reading \.chapter-commentary
 assert.match(iconCtx.iconSet.logo,/M13\.8 5\.8v9\.5/);
 assert(source.includes("icons.logo+'</svg>'"));
 console.log('Unified closed-book logo and immersive chrome suppression passed');
+
+const tapStart=source.indexOf('function canExitByTap('),tapEnd=source.indexOf('function immersiveReadingAnchor(',tapStart);
+assert(tapStart>=0&&tapEnd>tapStart);
+const tapCtx=vm.createContext({});
+vm.runInContext(source.slice(tapStart,tapEnd),tapCtx);
+assert.equal(vm.runInContext('canExitByTap({blocked:false,released:true,elapsed:130},1)',tapCtx),true);
+assert.equal(vm.runInContext('canExitByTap({blocked:true,released:true,elapsed:130},1)',tapCtx),false);
+assert.equal(vm.runInContext('canExitByTap({blocked:false,released:true,elapsed:700},1)',tapCtx),false);
+assert.equal(vm.runInContext('canExitByTap({blocked:false,released:false,elapsed:0},1)',tapCtx),false);
+assert.equal(vm.runInContext('canExitByTap(null,0)',tapCtx),true);
+assert(!source.includes('Для виходу —'));
+assert(source.includes("e.preventDefault();e.stopImmediatePropagation();"));
+console.log('Single tap, drag cancellation, long press and accessibility exit checks passed');

@@ -425,3 +425,10 @@ button:not(:disabled):active{background:transparent;transform:scale(.985)}
 .about-brand>span{display:flex;flex-direction:column;gap:4px;min-width:0}
 .about-brand strong{font-size:1.25rem;line-height:1.25}
 .about-brand .sub{margin:0;font-size:.82rem}
+
+
+/* Beta 4: tap anywhere in the reading surface to restore chrome; no instructions. */
+.focus-reading .chapter-turns,.focus-reading .appendix-footer,.focus-reading .father-back,.focus-reading .work-head,.focus-reading .lectionary-switch,.focus-reading .view-head{display:none!important}
+.focus-reading .verse:not(:disabled):active,.focus-reading .para:not(:disabled):active{background:transparent;transform:none}
+.focus-reading #page{min-height:100%}
+#fullscreen[hidden]{display:none!important}

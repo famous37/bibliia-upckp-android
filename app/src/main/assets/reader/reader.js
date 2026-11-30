@@ -197,16 +197,17 @@ function fatherBack(){
 }
 function showFathers(){
   const depth=fatherPath.length,all=scopedFathers();
-  const back=depth?actButton('father-back',depth===1?'Отці':depth===2?fatherName(fatherPath[0]):depth===4?fatherPath[2]:(fatherPath[1]==='other'?'Інші видання':'Том '+fatherPath[1]),'btn father-back','prev'):'';
+  const back=depth?actButton('father-back',depth===1?'Отці':depth===2?fatherName(fatherPath[0]):fatherPath[0]==='theophylact'?fatherPath[1]:depth===4?fatherPath[2]:(fatherPath[1]==='other'?'Інші видання':'Том '+fatherPath[1]),'btn father-back','prev'):'';
   if(depth===4||(fatherPath[0]==='theophylact'&&depth===3)){
     const e=commentaryEntries.find(x=>x.id===fatherPath[depth-1]&&isOffline(x));
     if(!e){fatherBack();return;}
     page.innerHTML=back+'<header class="work-head"><h1>'+esc(workTitle(e))+'</h1><p class="sub">'+esc(workCycle(e))+'</p>'+(workCitation(e)?'<p class="ref">'+esc(workCitation(e))+'</p>':'')+'</header>'+workBody(e);
-    return;
+    syncFullscreenControl();return;
   }
   const title=depth===0?'Святі отці':depth===1?fatherName(fatherPath[0]):depth===2?(fatherPath[0]==='theophylact'?fatherPath[1]:fatherPath[1]==='other'?'Інші видання':'Том '+fatherPath[1]):fatherPath[2];
   page.innerHTML=back+heading(title)+(depth===0?commentaryAuthors(all).map(g=>fatherGroupRow('father-select:'+encodeURIComponent(g.key),g.name,'',g.entries.length)).join(''):field('father-query','Знайти твір',fatherQuery)+'<div id="father-list"></div>');
   if(depth)listFathers();
+  syncFullscreenControl();
 }
 function listFathers(){
   const out=$('father-list');if(!out)return;
@@ -305,11 +306,43 @@ function getBook(id){
   return books.get(id);
 }
 let focusReading=false;
+let immersiveGesture=null;
+function canExitByTap(gesture,detail){
+  // Keyboard / accessibility clicks also exit. Ignore drags, long presses and multi-touch.
+  return detail===0||!gesture||(!gesture.blocked&&gesture.released&&gesture.elapsed<=450);
+}
+function immersiveReadingAnchor(edge){
+  if(freezing||main.scrollTop<=2)return null;
+  const nodes=page.querySelectorAll('[data-row],.commentary-text p,.appendix-document p,.appendix-document h2,.appendix-document .appendix-table');
+  return Array.from(nodes).find(e=>e.offsetHeight&&e.getBoundingClientRect().bottom>edge+1)||null;
+}
+main.addEventListener('pointerdown',e=>{
+  if(!focusReading||!overlay.hidden)return;
+  if(immersiveGesture&&!immersiveGesture.released){immersiveGesture.blocked=true;return;}
+  immersiveGesture={id:e.pointerId,x:e.clientX,y:e.clientY,start:performance.now(),blocked:!e.isPrimary||e.button!==0,released:false,elapsed:0};
+},{passive:true,capture:true});
+main.addEventListener('pointermove',e=>{
+  if(immersiveGesture&&e.pointerId===immersiveGesture.id&&Math.hypot(e.clientX-immersiveGesture.x,e.clientY-immersiveGesture.y)>12)immersiveGesture.blocked=true;
+},{passive:true,capture:true});
+function finishImmersiveGesture(e,cancelled){
+  if(!immersiveGesture||e.pointerId!==immersiveGesture.id)return;
+  immersiveGesture.blocked=immersiveGesture.blocked||cancelled||Math.hypot(e.clientX-immersiveGesture.x,e.clientY-immersiveGesture.y)>12;
+  immersiveGesture.released=true;immersiveGesture.elapsed=performance.now()-immersiveGesture.start;
+}
+main.addEventListener('pointerup',e=>finishImmersiveGesture(e,false),{passive:true,capture:true});
+main.addEventListener('pointercancel',e=>finishImmersiveGesture(e,true),{passive:true,capture:true});
+main.addEventListener('click',e=>{
+  if(!focusReading||!overlay.hidden)return;
+  // Consume the first tap: never also open the underlying verse or navigation action.
+  e.preventDefault();e.stopImmediatePropagation();
+  const leave=canExitByTap(immersiveGesture,e.detail);immersiveGesture=null;
+  if(leave)setFocusReading(false);
+},true);
 window.readerInsets=(top,bottom)=>{
   const root=document.documentElement;
   const t=Math.max(0,Number(top)||0)+'px',b=Math.max(0,Number(bottom)||0)+'px';
   if(root.style.getPropertyValue('--safe-top')===t&&root.style.getPropertyValue('--safe-bottom')===b)return;
-  const edge=readingTop(),row=current&&view==='reader'&&!freezing&&main.scrollTop>2?Array.from(page.querySelectorAll('[data-row]')).find(e=>e.offsetHeight&&e.getBoundingClientRect().bottom>edge+1):null;
+  const edge=readingTop(),row=immersiveReadingAnchor(edge);
   const offset=row?row.getBoundingClientRect().top-edge:0;
   root.style.setProperty('--safe-top',t);
   root.style.setProperty('--safe-bottom',b);
@@ -321,9 +354,9 @@ function readingTop(){
 }
 function setFocusReading(enabled){
   if(focusReading===!!enabled)return;
-  const previousTop=readingTop(), row=main.scrollTop>2?Array.from(page.querySelectorAll('[data-row]')).find(e=>e.offsetHeight&&e.getBoundingClientRect().bottom>previousTop+1):null;
+  const previousTop=readingTop(),row=immersiveReadingAnchor(previousTop);
   const offset=row?row.getBoundingClientRect().top-previousTop:0;
-  focusReading=!!enabled;
+  focusReading=!!enabled;immersiveGesture=null;
   const enter=$('fullscreen'),exit=$('exit-fullscreen');
   // Move keyboard/accessibility focus before removing the currently focused control.
   if(focusReading)main.focus({preventScroll:true});
@@ -331,7 +364,7 @@ function setFocusReading(enabled){
   enter.setAttribute('aria-pressed',String(focusReading));
   exit.hidden=true;
   if(!focusReading)enter.focus({preventScroll:true});
-  else showToast('Для виходу — системна кнопка або жест «Назад».');
+  else{clearTimeout(toastTimer);$('toast').classList.remove('on');$('toast').textContent='';}
   const bridge=window.BibleAndroid;
   if(bridge&&typeof bridge.immersive==='function')bridge.immersive(focusReading);
   if(row)main.scrollTop+=row.getBoundingClientRect().top-readingTop()-offset;
@@ -348,7 +381,12 @@ function animateReading(element,kind='page'){
   element.animate([{opacity:sheetMotion?.88:.96,transform:'translateY('+distance+'px)'},{opacity:1,transform:'translateY(0)'}],{duration:sheetMotion?220:chrome?140:160,easing:'cubic-bezier(.2,.75,.25,1)',fill:'none'});
 }
 function activeTab(){return view==='scans'||view==='article'?'books':view;}
+function syncFullscreenControl(){
+  const readable=view==='reader'||view==='article'||view==='scans'||(view==='fathers'&&!!page.querySelector('.commentary-text'));
+  $('fullscreen').hidden=!readable;
+}
 function markNav(){
+  syncFullscreenControl();
   if(!nav.children.length)nav.innerHTML=Object.keys(tabs).map(k=>'<button class="nav-item" data-tab="'+k+'" aria-label="'+esc(tabs[k])+'" title="'+esc(tabs[k])+'" '+(activeTab()===k?'aria-current="page"':'')+'><span class="nav-symbol">'+icon(k)+'</span></button>').join('');
   for(const el of nav.querySelectorAll('[data-tab]')){if(el.dataset.tab===activeTab())el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');}
 }
@@ -529,10 +567,10 @@ function settings(){
     '<p class="sample">На початку створив Бог небо і землю.</p>');
 }
 function about(){
-  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.0.1-beta.3';
+  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.0.1-beta.4';
   const automatic=bridge?.automaticUpdates?.()??false;
   const updateInfo='<p class="label">Оновлення</p><p class="sub" id="update-status" aria-live="polite">'+esc(bridge?.updateStatus?.()||'Перевірка доступна в Android-застосунку')+'</p>'+(bridge?actButton('check-updates','Перевірити оновлення','action','refresh')+'<div class="step update-step"><span>Автоматична перевірка<small class="sub">Раз на добу</small></span><button class="update-toggle" data-action="toggle-updates" role="switch" aria-label="Автоматична перевірка оновлень" aria-checked="'+automatic+'"><span class="switch-track"></span><span class="switch-label">'+(automatic?'Увімкнено':'Вимкнено')+'</span></button></div>'+actButton('update-notifications','Сповіщення про оновлення','action','bell'):'');
-  sheetOpen('Про застосунок','<div class="about-brand"><img src="bibliia-brand.webp" alt="" width="68" height="68"><span><strong>Біблія</strong><span class="sub">'+esc(version)+'</span></span></div><p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="label">Версія</p><p>'+esc(version)+'</p><p class="sub">Публічна бета-версія. Тлумачення доступні за наявності перевірених посилань.</p>'+actButton('sources','Джерела','action','books')+updateInfo);
+  sheetOpen('Про застосунок','<div class="about-brand"><img src="bibliia-brand.webp" alt="" width="68" height="68"><span><strong>Біблія</strong><span class="sub">'+esc(version)+'</span></span></div><p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="sub">Публічна бета-версія. Тлумачення доступні за наявності перевірених посилань.</p>'+actButton('sources','Джерела','action','books')+updateInfo);
 }
 window.refreshUpdateStatus=()=>{const node=$('update-status');if(node&&window.BibleAndroid)node.textContent=BibleAndroid.updateStatus();};
 function showSources(){
@@ -716,7 +754,7 @@ function act(a){
 }
 document.addEventListener('click',e=>{
   const el=e.target.closest('button');if(!el||el.disabled||!el.isConnected)return;
-  if(el.id==='fullscreen'||el.id==='exit-fullscreen'){setFocusReading(!focusReading);return;}
+  if(el.id==='fullscreen'||el.id==='exit-fullscreen'){if(focusReading||!$('fullscreen').hidden)setFocusReading(!focusReading);return;}
   if(el.id==='brand'){goTab('reader');return;}if(el.id==='appearance'){settings();return;}if(el.id==='about'){about();return;}
   const d=el.dataset;
   if(d.appendix!==undefined){pushHistory();appendixId=d.appendix;scan=0;enter('scans');showScans();animateReading(page);return;}
