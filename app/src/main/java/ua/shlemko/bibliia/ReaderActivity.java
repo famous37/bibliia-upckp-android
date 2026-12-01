@@ -289,6 +289,10 @@ public final class ReaderActivity extends Activity {
         }
     }
     public final class Actions {
+        @JavascriptInterface public void openPrivacyPolicy(){runOnUiThread(()->{
+            try{startActivity(new Intent(Intent.ACTION_VIEW,Uri.parse("https://famous37.github.io/kalendar-upckp-android/privacy-bibliia.html")));}
+            catch(android.content.ActivityNotFoundException ignored){}
+        });}
         @JavascriptInterface public boolean playDistribution(){return BuildConfig.PLAY_DISTRIBUTION;}
         @JavascriptInterface public String appVersion(){return UpdateChecker.version(ReaderActivity.this);}
         @JavascriptInterface public String updateStatus(){return UpdateChecker.status(ReaderActivity.this);}

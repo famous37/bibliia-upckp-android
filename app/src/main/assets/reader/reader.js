@@ -569,12 +569,15 @@ function settings(){
     '<p class="sample">На початку створив Бог небо і землю.</p>');
 }
 function about(){
-  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.0.1';
+  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.0.2';
   const automatic=bridge?.automaticUpdates?.()??false;
   const updateInfo=bridge?.playDistribution?.()?'<p class="label">Оновлення</p><p class="sub">Оновлення через Google Play.</p>':'<p class="label">Оновлення</p><p class="sub" id="update-status" aria-live="polite">'+esc(bridge?.updateStatus?.()||'Перевірка доступна в Android-застосунку')+'</p>'+(bridge?actButton('check-updates','Перевірити оновлення','action','refresh')+'<div class="step update-step"><span>Автоматична перевірка<small class="sub">Раз на добу</small></span><button class="update-toggle" data-action="toggle-updates" role="switch" aria-label="Автоматична перевірка оновлень" aria-checked="'+automatic+'"><span class="switch-track"></span><span class="switch-label">'+(automatic?'Увімкнено':'Вимкнено')+'</span></button></div>'+actButton('update-notifications','Сповіщення про оновлення','action','bell'):'');
-  sheetOpen('Про застосунок','<div class="about-brand"><span class="brand-tile" aria-hidden="true">'+icon('logo')+'</span><span><strong>Біблія</strong><span class="sub">'+esc(version)+'</span></span></div><p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="sub">Тлумачення доступні за наявності перевірених посилань.</p>'+actButton('sources','Джерела','action','books')+updateInfo);
+  sheetOpen('Про застосунок','<div class="about-brand"><span class="brand-tile" aria-hidden="true">'+icon('logo')+'</span><span><strong>Біблія</strong><span class="sub">'+esc(version)+'</span></span></div><p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="sub">Тлумачення доступні за наявності перевірених посилань.</p>'+actButton('sources','Джерела','action','books')+actButton('privacy','Політика конфіденційності','action','next')+updateInfo);
 }
 window.refreshUpdateStatus=()=>{const node=$('update-status');if(node&&window.BibleAndroid)node.textContent=BibleAndroid.updateStatus();};
+function showPrivacy(){
+  sheetOpen('Політика конфіденційності','<p>Біблія (ua.shlemko.bibliia). Розробник — Василь Шлемко. Діє з 1 грудня 2026 року.</p><p>Реєстрація, реклама та вбудована аналітика відсутні. Закладки, пошук, місце читання, налаштування та імпортовані файли обробляються локально. Розробник не отримує і не продає дані читання.</p><p>Версія Google Play не перевіряє оновлення через GitHub. Версія GitHub може звертатися до GitHub API; цей сервіс може обробляти IP-адресу та технічні дані запиту. При відкритті зовнішніх джерел або поширенні тексту діють правила вибраного стороннього сервісу.</p><p>Локальні дані можна видалити через очищення сховища або видалення застосунку. Системні резервні копії керуються налаштуваннями Android.</p><p>Повна політика та канал звернень до розробника доступні на вебсторінці.</p>'+actButton('privacy-web','Повна політика та контакти','action','next')+actButton('about-back','Назад','action','prev'));
+}
 function showSources(){
   const names=['Святе Письмо — Біблія, переклад Патріарха Філарета, видання УПЦ Київського Патріархату','Бібліотека Української Православної Церкви Київського Патріархату','Наша Парафія — творіння святителя Іоана Золотоустого','Благовіст — творіння святителя Іоана Золотоустого та блаженного Феофілакта Болгарського'];
   sheetOpen('Джерела',names.map(n=>'<p class="source-name">'+esc(n)+'</p>').join('')+actButton('about-back','Назад','action','prev'));
@@ -733,6 +736,8 @@ function act(a){
     case 'toggle-updates':if(window.BibleAndroid){const button=sheet.querySelector('[data-action="toggle-updates"]');if(button){const enabled=button.getAttribute('aria-checked')!=='true';BibleAndroid.setAutomaticUpdates(enabled);button.setAttribute('aria-checked',String(enabled));button.querySelector('.switch-label').textContent=enabled?'Увімкнено':'Вимкнено';}}break;
     case 'update-notifications':window.BibleAndroid?.updateNotifications?.();break;
     case 'sources':showSources();break;
+    case 'privacy':showPrivacy();break;
+    case 'privacy-web':if(window.BibleAndroid?.openPrivacyPolicy)BibleAndroid.openPrivacyPolicy();else window.open('https://famous37.github.io/kalendar-upckp-android/privacy-bibliia.html','_blank','noopener,noreferrer');break;
     case 'about-back':about();break;
     case 'source-parafia':openSourceUrl('https://parafia.org.ua/biblioteka/svyatoottsivski-tvory/ioan-zolotoustyj-povne-zibrannya-tvorin-u-12-tomah/');break;
     case 'source-toc':openSourceUrl('https://azbyka.org/otechnik/Ioann_Zlatoust/sobranie-sochinenij/');break;
