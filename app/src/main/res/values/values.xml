@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Біблія УПЦ КП</string>
+    <string name="app_name">Біблія</string>
     <string name="recovery_title">Читання перервано</string>
     <string name="recovery_message">Системний компонент читання зупинився. Відкрити Біблію з останнього збереженого місця?</string>
     <string name="recovery_retry">Відкрити знову</string>

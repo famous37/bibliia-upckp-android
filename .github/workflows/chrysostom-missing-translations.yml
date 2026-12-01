@@ -1,0 +1,73 @@
+name: Missing Chrysostom translations from historical mirrors
+on:
+  push:
+    branches: [feature/chrysostom-commentaries]
+    paths:
+      - '.github/workflows/chrysostom-missing-translations.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        cycle: [thess1, thess2]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: bibliia-chrysostom-rc3-verified
+          run-id: 46318164763
+          github-token: ${{ github.token }}
+          path: previous
+      - name: Recover the existing offline corpus
+        run: |
+          python - <<'PY'
+          import hashlib,json,zipfile
+          from pathlib import Path
+          with zipfile.ZipFile('previous/dist/Bibliia-UPCKP-3.0.0-rc.3.apk') as z:
+              data=z.read('assets/reader/data/offline-commentaries.json')
+          d=json.loads(data)
+          assert d['authorId']=='chrysostom' and len(d['entries'])==806
+          assert all(hashlib.sha256('\n'.join(e['paragraphs']).encode()).hexdigest()==e['sha256'] for e in d['entries'])
+          Path('baseline.json').write_bytes(data)
+          PY
+      - name: Validate alternative source and missing work list
+        env:
+          CYCLE: ${{ matrix.cycle }}
+        run: |
+          pip install beautifulsoup4==4.13.4
+          PYTHONPATH=tools python - <<'PY'
+          import json,os
+          from translate_chrysostom_cycles import CYCLES,BASE,source_work
+          cycle=os.environ['CYCLE']
+          book,slug,volume,total,*_=CYCLES[cycle]
+          existing={e['number'] for e in json.load(open('baseline.json'))['entries'] if e.get('seriesBook')==book and e.get('seriesVerified') and isinstance(e.get('number'),int)}
+          missing=sorted(set(range(1,total+1))-existing)
+          print('Missing numbers:',missing)
+          if missing:
+              n=missing[0]
+              url,source,heading,pars=source_work(cycle,n,f'{BASE}{slug}/{n}')
+              print('Validated first missing source:',url,heading,len(pars),'paragraphs')
+          PY
+      - name: Prepare local Russian to Ukrainian translation
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install 'transformers==4.48.3' 'ctranslate2==4.6.0' sentencepiece sacremoses
+          ct2-transformers-converter --model Helsinki-NLP/opus-mt-ru-uk --output_dir ct2-model --quantization int8 --force
+      - name: Translate only missing homilies
+        run: python tools/translate_chrysostom_cycles.py "${{ matrix.cycle }}" --baseline baseline.json --model ct2-model --output translated/${{ matrix.cycle }}.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: missing-translated-${{ matrix.cycle }}
+          path: translated/${{ matrix.cycle }}.json
+          if-no-files-found: warn
