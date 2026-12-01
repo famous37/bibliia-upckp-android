@@ -145,7 +145,7 @@ jobs:
       - name: Build and lint
         env:
           BIBLIIA_KEYSTORE_PASSWORD: ${{ secrets.BIBLIIA_KEYSTORE_PASSWORD }}
-        run: ./gradlew --console=plain :app:lintRelease :app:assembleRelease :app:assembleDebug
+        run: ./gradlew --console=plain :app:lintRelease :app:assembleRelease :app:assembleDebug :app:bundleRelease
       - name: Verify curated APK and unchanged Bible
         if: ${{ (github.head_ref || github.ref_name) == 'feature/chrysostom-commentaries' }}
         run: |
@@ -189,7 +189,14 @@ jobs:
             grep -qi 'b5bd654f490b6ce748453ebe5f68c74c2d37a9117774905f2b8c12882d6bbb60' dist/release-signature.txt
             mkdir -p dist/signed
             cp "$signed" dist/signed/Bibliia-UPCKP-3.0.1-beta.5.apk
-            (cd dist/signed && sha256sum *.apk > SHA256SUMS.txt)
+            aab=app/build/outputs/bundle/release/app-release.aab
+            test -s "$aab"
+            jarsigner -J-Duser.language=en -verify "$aab" > "$RUNNER_TEMP/bibliia-aab-verify.txt"
+            grep -Fq 'jar verified.' "$RUNNER_TEMP/bibliia-aab-verify.txt"
+            bundle_cert=$(keytool -printcert -rfc -jarfile "$aab" | openssl x509 -outform DER | sha256sum | awk '{print $1}')
+            test "$bundle_cert" = b5bd654f490b6ce748453ebe5f68c74c2d37a9117774905f2b8c12882d6bbb60
+            cp "$aab" dist/signed/Bibliia-UPCKP-3.0.1-beta.5.aab
+            (cd dist/signed && sha256sum *.apk *.aab > SHA256SUMS.txt)
           fi
           (cd dist && sha256sum *.apk > SHA256SUMS.txt)
       - name: Preserve compiled Beta 5 candidate before emulator tests
@@ -261,7 +268,10 @@ jobs:
           adb shell settings put global transition_animation_scale 0
           adb shell settings put global animator_duration_scale 0
           if [ -n "${BIBLIIA_KEYSTORE_PATH:-}" ]; then
-            curl --fail --location --retry 3 --max-time 120 'https://github.com/famous37/bibliia-upckp-android/releases/download/v3.0.1-beta.4/Bibliia-UPCKP-3.0.1-beta.4.apk' -o "$RUNNER_TEMP/previous-signed.apk"
+            # Older beta releases can be retired; the published Beta 5 is also a valid same-key reinstall baseline.
+            if ! curl --fail --location --retry 1 --max-time 120 'https://github.com/famous37/bibliia-upckp-android/releases/download/v3.0.1-beta.4/Bibliia-UPCKP-3.0.1-beta.4.apk' -o "$RUNNER_TEMP/previous-signed.apk"; then
+              curl --fail --location --retry 3 --max-time 120 'https://github.com/famous37/bibliia-upckp-android/releases/download/v3.0.1-beta.5/Bibliia-UPCKP-3.0.1-beta.5.apk' -o "$RUNNER_TEMP/previous-signed.apk"
+            fi
             "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs "$RUNNER_TEMP/previous-signed.apk" | grep -qi 'b5bd654f490b6ce748453ebe5f68c74c2d37a9117774905f2b8c12882d6bbb60'
             adb install "$RUNNER_TEMP/previous-signed.apk"
             python3 - <<'PY'
@@ -281,7 +291,7 @@ jobs:
           launch()
           tap("Закладки")
           find("Буття 1:1")
-          print("Signed in-place Beta 4 to Beta 5 update preserved bookmark")
+          print("Signed in-place install over published baseline preserved bookmark")
           adb("shell","pm","clear",PACKAGE)
           PY
           else
@@ -350,4 +360,4 @@ jobs:
           test -s "$signed/SHA256SUMS.txt"
           grep -qi 'b5bd654f490b6ce748453ebe5f68c74c2d37a9117774905f2b8c12882d6bbb60' release-artifacts/dist/release-signature.txt
           (cd "$signed" && sha256sum -c SHA256SUMS.txt)
-          gh release create v3.0.1-beta.5 "$signed/Bibliia-UPCKP-3.0.1-beta.5.apk" "$signed/SHA256SUMS.txt" --target "${GITHUB_SHA}" --prerelease --title 'Біблія 3.0.1 Beta 5' --notes 'Нова мінімалістична іконка: білий православний хрест на смарагдовому фоні. Уніфіковані внутрішні символи та навігаційні іконки, адаптивна і тематична іконки Android. Чистий повноекранний режим, постійний підпис, оновлення поверх Beta 4.'
+          gh release create v3.0.1-beta.5 "$signed/Bibliia-UPCKP-3.0.1-beta.5.apk" "$signed/Bibliia-UPCKP-3.0.1-beta.5.aab" "$signed/SHA256SUMS.txt" --target "${GITHUB_SHA}" --prerelease --title 'Біблія 3.0.1 Beta 5' --notes 'Нова мінімалістична іконка: білий православний хрест на смарагдовому фоні. Уніфіковані внутрішні символи та навігаційні іконки, адаптивна і тематична іконки Android. Чистий повноекранний режим, постійний підпис, оновлення поверх Beta 4.'
