@@ -44,7 +44,7 @@ final class UpdateChecker {
         catch(PackageManager.NameNotFoundException e){return "";}
     }
     private static SharedPreferences prefs(Context c){return c.getSharedPreferences("release_updates",Context.MODE_PRIVATE);}
-    static boolean enabled(Context c){return prefs(c).getBoolean("enabled",true);}
+    static boolean enabled(Context c){return !BuildConfig.PLAY_DISTRIBUTION&&prefs(c).getBoolean("enabled",true);}
     static void setEnabled(Context c,boolean enabled){
         prefs(c).edit().putBoolean("enabled",enabled).apply();
         JobScheduler jobs=c.getSystemService(JobScheduler.class);
@@ -66,6 +66,7 @@ final class UpdateChecker {
     }
     static Result check(Context c,boolean manual){
         String current=version(c);
+        if(BuildConfig.PLAY_DISTRIBUTION)return new Result(current,null,null,false,false);
         synchronized(UpdateChecker.class){
             long now=System.currentTimeMillis(),previous=prefs(c).getLong("attempt",0);
             if(running||(!manual&&(!enabled(c)||(previous<=now&&now-previous<DAY))))return new Result(current,null,null,false,true);

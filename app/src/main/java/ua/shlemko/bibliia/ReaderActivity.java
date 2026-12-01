@@ -289,16 +289,17 @@ public final class ReaderActivity extends Activity {
         }
     }
     public final class Actions {
+        @JavascriptInterface public boolean playDistribution(){return BuildConfig.PLAY_DISTRIBUTION;}
         @JavascriptInterface public String appVersion(){return UpdateChecker.version(ReaderActivity.this);}
         @JavascriptInterface public String updateStatus(){return UpdateChecker.status(ReaderActivity.this);}
         @JavascriptInterface public boolean automaticUpdates(){return UpdateChecker.enabled(ReaderActivity.this);}
         @JavascriptInterface public void checkUpdates(){runOnUiThread(ReaderActivity.this::checkUpdatesManually);}
-        @JavascriptInterface public void setAutomaticUpdates(boolean enabled){runOnUiThread(()->{
+        @JavascriptInterface public void setAutomaticUpdates(boolean enabled){if(BuildConfig.PLAY_DISTRIBUTION)return;runOnUiThread(()->{
             UpdateChecker.setEnabled(ReaderActivity.this,enabled);
             if(enabled&&Build.VERSION.SDK_INT>=33&&checkSelfPermission(android.Manifest.permission.POST_NOTIFICATIONS)!=android.content.pm.PackageManager.PERMISSION_GRANTED)
                 requestPermissions(new String[]{android.Manifest.permission.POST_NOTIFICATIONS},412);
         });}
-        @JavascriptInterface public void updateNotifications(){runOnUiThread(()->{
+        @JavascriptInterface public void updateNotifications(){if(BuildConfig.PLAY_DISTRIBUTION)return;runOnUiThread(()->{
             if(Build.VERSION.SDK_INT>=33&&checkSelfPermission(android.Manifest.permission.POST_NOTIFICATIONS)!=android.content.pm.PackageManager.PERMISSION_GRANTED)
                 requestPermissions(new String[]{android.Manifest.permission.POST_NOTIFICATIONS},412);
             else {
@@ -361,6 +362,7 @@ public final class ReaderActivity extends Activity {
     }
     @Override protected void onResume() {
         super.onResume();
+        if(BuildConfig.PLAY_DISTRIBUTION){UpdateChecker.setEnabled(this,false);return;}
         UpdateChecker.schedule(this);
         if(UpdateChecker.enabled(this))new Thread(()->{
             UpdateChecker.Result result=UpdateChecker.check(getApplicationContext(),false);
@@ -368,6 +370,7 @@ public final class ReaderActivity extends Activity {
         },"bibliia-update-on-resume").start();
     }
     private void checkUpdatesManually(){
+        if(BuildConfig.PLAY_DISTRIBUTION)return;
         android.widget.Toast.makeText(this,"Перевіряємо оновлення…",android.widget.Toast.LENGTH_SHORT).show();
         new Thread(()->{
             UpdateChecker.Result result=UpdateChecker.check(getApplicationContext(),true);

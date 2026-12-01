@@ -222,7 +222,7 @@ function listFathers(){
     const key=fatherPath[0]==='theophylact'?workCycle(e):fatherPath.length===1?volumeGroup(e):workCycle(e);
     if(!groups.has(key))groups.set(key,[]);groups.get(key).push(e);
   }
-  const order=[...groups.keys()].sort((a,b)=>fatherPath.length===1?(a==='other'?99:VOLUME_ORDER.indexOf(a))-(b==='other'?99:VOLUME_ORDER.indexOf(b)):(a==='Інші твори'?1:b==='Інші твори'?-1:a.localeCompare(b,'uk')));
+  const order=[...groups.keys()].sort((a,b)=>fatherPath.length===1&&fatherPath[0]!=='theophylact'?(a==='other'?99:VOLUME_ORDER.indexOf(a))-(b==='other'?99:VOLUME_ORDER.indexOf(b)):(a==='Інші твори'?1:b==='Інші твори'?-1:a.localeCompare(b,'uk')));
   out.innerHTML=order.map(key=>{
     const works=groups.get(key),volume=fatherPath.length===1&&fatherPath[0]!=='theophylact';
     const names=volume?[...new Set(works.map(workCycle))].filter(n=>n!=='Інші твори').join(' · '):'';
@@ -254,7 +254,8 @@ function showCommentaries(verse=false,author=null,openSingle=false){
   if(!current)return;
   const {b,ch}=current;
   commentaryFromVerse=verse;
-  const v=verse?current.ch.rows[selectedRow][0]:0;
+  const v=verse?current.ch.rows[selectedRow]?.[0]:0;
+  if(verse&&(!Number.isInteger(v)||v<=0)){closeSheet();return;}
   const entries=commentaryMatches(b.id,ch.n,v);
   const groups=commentaryAuthors(entries),selected=groups.find(g=>g.key===author);
   commentaryAuthorSelected=selected?selected.key:null;
@@ -290,7 +291,8 @@ function showCommentaryText(i){
   if(view==='fathers'&&overlay.hidden){
     fatherGo(e.id,e.authorId==='theophylact'?['theophylact',workCycle(e),e.id]:['chrysostom',volumeGroup(e),workCycle(e),e.id]);return;
   }
-  const v=commentaryFromVerse&&current?current.ch.rows[selectedRow][0]:0;
+  const v=commentaryFromVerse&&current?current.ch.rows[selectedRow]?.[0]:0;
+  if(commentaryFromVerse&&(!Number.isInteger(v)||v<=0)){closeSheet();return;}
   const context=current?{book:current.b.id,chapter:current.ch.n,verse:v}:null;
   const title=v>0&&e.authorId==='theophylact'?'Тлумачення вірша':workTitle(e);
   const citation=context?ref(current.b,current.ch.n,v):workCitation(e);
@@ -439,7 +441,7 @@ function sheetOpen(title,body){
   if(fresh)sheetFocus=document.activeElement;
   sheet.classList.remove('reading-sheet');
   sheet.innerHTML='<header class="sheet-head"><h2 id="sheet-title">'+esc(title)+'</h2><button class="icon-button" data-action="close" aria-label="Закрити">'+icon('close')+'</button></header><div class="sheet-body">'+body+'</div>';
-  overlay.hidden=false;sheet.querySelector('button').focus({preventScroll:true});
+  overlay.hidden=false;sheet.scrollTop=0;sheet.querySelector('.sheet-body').scrollTop=0;sheet.querySelector('button').focus({preventScroll:true});
   animateReading(sheet,fresh?'sheet':'page');
   if(fresh&&$('shade').animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)$('shade').animate([{opacity:0},{opacity:1}],{duration:210,easing:'ease-out'});
   [document.querySelector('.top'),main,nav,$('exit-fullscreen')].forEach(e=>{e.inert=true;e.setAttribute('aria-hidden','true');});
@@ -567,10 +569,10 @@ function settings(){
     '<p class="sample">На початку створив Бог небо і землю.</p>');
 }
 function about(){
-  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.0.1-beta.5';
+  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.0.1';
   const automatic=bridge?.automaticUpdates?.()??false;
-  const updateInfo='<p class="label">Оновлення</p><p class="sub" id="update-status" aria-live="polite">'+esc(bridge?.updateStatus?.()||'Перевірка доступна в Android-застосунку')+'</p>'+(bridge?actButton('check-updates','Перевірити оновлення','action','refresh')+'<div class="step update-step"><span>Автоматична перевірка<small class="sub">Раз на добу</small></span><button class="update-toggle" data-action="toggle-updates" role="switch" aria-label="Автоматична перевірка оновлень" aria-checked="'+automatic+'"><span class="switch-track"></span><span class="switch-label">'+(automatic?'Увімкнено':'Вимкнено')+'</span></button></div>'+actButton('update-notifications','Сповіщення про оновлення','action','bell'):'');
-  sheetOpen('Про застосунок','<div class="about-brand"><span class="brand-tile" aria-hidden="true">'+icon('logo')+'</span><span><strong>Біблія</strong><span class="sub">'+esc(version)+'</span></span></div><p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="sub">Публічна бета-версія. Тлумачення доступні за наявності перевірених посилань.</p>'+actButton('sources','Джерела','action','books')+updateInfo);
+  const updateInfo=bridge?.playDistribution?.()?'<p class="label">Оновлення</p><p class="sub">Оновлення через Google Play.</p>':'<p class="label">Оновлення</p><p class="sub" id="update-status" aria-live="polite">'+esc(bridge?.updateStatus?.()||'Перевірка доступна в Android-застосунку')+'</p>'+(bridge?actButton('check-updates','Перевірити оновлення','action','refresh')+'<div class="step update-step"><span>Автоматична перевірка<small class="sub">Раз на добу</small></span><button class="update-toggle" data-action="toggle-updates" role="switch" aria-label="Автоматична перевірка оновлень" aria-checked="'+automatic+'"><span class="switch-track"></span><span class="switch-label">'+(automatic?'Увімкнено':'Вимкнено')+'</span></button></div>'+actButton('update-notifications','Сповіщення про оновлення','action','bell'):'');
+  sheetOpen('Про застосунок','<div class="about-brand"><span class="brand-tile" aria-hidden="true">'+icon('logo')+'</span><span><strong>Біблія</strong><span class="sub">'+esc(version)+'</span></span></div><p class="label">Переклад</p><p>Святійший Патріарх Київський і всієї Руси-України Філарет</p><p class="label">Видання УПЦ Київського Патріархату</p><p class="sub">50 книг Старого Завіту, 27 книг Нового Завіту, додатки та покажчик старозавітних читань на церковних службах.</p><p class="label">Розробник</p><p>Василь Шлемко</p><p class="sub">Тлумачення доступні за наявності перевірених посилань.</p>'+actButton('sources','Джерела','action','books')+updateInfo);
 }
 window.refreshUpdateStatus=()=>{const node=$('update-status');if(node&&window.BibleAndroid)node.textContent=BibleAndroid.updateStatus();};
 function showSources(){
