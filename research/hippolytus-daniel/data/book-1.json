@@ -1694,7 +1694,7 @@
       "supplied": 3,
       "surplus": 0
     },
-    "uk": "Отже, сказане Мелгадом було обґрунтованим. Адже, не знаючи того, що здійснювалося через них, він боявся, щоб їхній вигляд не виявився похмурішим за вигляд юнаків, які їли з царського столу, і щоб, [виявившись винним] у цьому, він сам не був [відданий] на [смерть].",
+    "uk": "Отже, слова Мелгада мали підставу. Адже, не знаючи того, що здійснювалося через них за Божим промислом, він боявся, що вони матимуть похмуріший вигляд, ніж юнаки, які їли з царського столу, і що сам він, [визнаний винним] у цьому, буде [відданий] на [смерть].",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1707,7 +1707,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Μελγάδ збережено за грецьким свідком; німецький текст має Imelsad. Божий промисел передає контекстуальне значення οἰκονομούμενον."
   },
   {
     "id": "hippolytus_daniel.1.11.4",
@@ -1723,7 +1725,7 @@
       "supplied": 11,
       "surplus": 0
     },
-    "uk": "Вони ж, [бажаючи показати йому], що не земна їжа дає людям красу й силу, а благодать Божа, дарована через Слово, [сказали йому]: «Випробуй [слуг твоїх] десять днів; [нехай дають нам] [насіння], і ми будемо їсти, [і] воду [питимемо]. І [нехай буде оглянуто] наш вигляд та вигляд юнаків, які їдять із царського столу, і як побачиш, так і вчини з нами».",
+    "uk": "Вони ж, [бажаючи показати йому], що не земна їжа дає людям красу й силу, а благодать Божа, дарована через Слово, [сказали йому]: «Випробуй [слуг твоїх] десять днів; [нехай дають нам] [насіння], і ми будемо їсти, [і] воду [питимемо]. І [нехай оглянуть] нас та юнаків, які їдять із царського столу, а тоді вчини з нами згідно з тим, що побачиш».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1736,7 +1738,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "σπέρματα — насіння; у контексті випробування рослинна їжа. Реконструкції позначено на рівні українських зворотів."
   },
   {
     "id": "hippolytus_daniel.1.11.5",
@@ -1765,7 +1769,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.12.1",
@@ -1794,7 +1799,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Реконструкції фрагмента збережено; відмінність у назві урядовця не гармонізовано з Дан. 1."
   },
   {
     "id": "hippolytus_daniel.1.12.2",
@@ -1810,7 +1817,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, живлячись лише хлібом і водою, але прикрашаючись небесною мудрістю, вони здобули благодать більшу, ніж усі їхні однолітки.",
+    "uk": "Отже, живлячись лише хлібом і водою та прикрашаючись небесною мудрістю, вони здобули благодать більшу, ніж усі їхні однолітки.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1823,7 +1830,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Хліб і вода — формулювання Іполита, не заміна попередньої згадки про насіння."
   },
   {
     "id": "hippolytus_daniel.1.12.3",
@@ -1839,7 +1848,7 @@
       "supplied": 2,
       "surplus": 0
     },
-    "uk": "Бо Бог дав їм розуміння й розсудливість у [всякій] книжній науці [та] мудрості, а Даниїл розумів усі видіння і сни. Після закінчення днів начальник євнухів привів їх перед царя. Цар розмовляв із ними, і серед усіх не знайшлося подібних до Даниїла, Ананії, Мисаїла та Азарії.",
+    "uk": "Бо Бог дав їм розуміння й розсудливість у [всякій] книжній науці [та] мудрості, а Даниїл розумів усі видіння і сни. Коли визначені дні минули, начальник євнухів привів їх перед царя. Цар розмовляв із ними, і серед усіх не знайшлося подібних до Даниїла, Ананії, Мисаїла та Азарії.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1852,7 +1861,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.12.4",
@@ -1868,7 +1878,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, Слово явило їх у всякій мудрості як вірних свідків у Вавилоні, щоб через них були осоромлені святині вавилонян, щоб Навуходоносор був переможений трьома юнаками, щоб їхньою вірою було прогнано вогонь у печі, щоб блаженна Сусанна була визволена від смерті й викрита марна пожадливість беззаконних старців.",
+    "uk": "Отже, Слово, виховавши їх у всякій мудрості, явило їх у Вавилоні як вірних мучеників, щоб через них були осоромлені предмети поклоніння вавилонян, щоб Навуходоносор був переможений трьома юнаками, щоб їхньою вірою було прогнано вогонь у печі, щоб блаженна Сусанна була визволена від смерті й викрита марна пожадливість беззаконних старців.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1889,7 +1899,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "μάρτυρας πιστούς — вірні мученики (також свідки); σεβάσματα — предмети релігійного шанування, не святині в християнському значенні."
   },
   {
     "id": "hippolytus_daniel.1.12.5",
@@ -1905,7 +1917,7 @@
       "supplied": 9,
       "surplus": 0
     },
-    "uk": "Такі [перемоги] здобули [у Вавилоні] [ці] [четверо] юнаків, про яких піклувався Бог і які [страх Божий] у своєму серці [мали]. Прийди ж, блаженний Даниїле, наблизься, [ставши] захисником блаженної Сусанни, щоб показати нам і майбутнє.",
+    "uk": "Такі [перемоги] здобули в місті [Вавилоні] [ці] [четверо] юнаків, про яких піклувався Бог і які [страх Божий] у своєму серці [мали]. Прийди ж, блаженний Даниїле, наблизься, [ставши] захисником блаженної Сусанни, щоб показати нам і майбутнє.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1918,7 +1930,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "У грецькому тексті явно названо місто Вавилон; реконструйовані частини позначено."
   },
   {
     "id": "hippolytus_daniel.1.13.1",
@@ -1947,7 +1961,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.13.2",
@@ -1976,7 +1991,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Ототожнення Хелкії з особою, яка знайшла книгу закону, є авторським історико-генеалогічним тлумаченням."
   },
   {
     "id": "hippolytus_daniel.1.13.3",
@@ -1992,7 +2009,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Її братом був пророк Єремія, якого після вавилонського полону народу разом із тими, хто залишився, відвели до Єгипту. Він оселився в Тафнах і, пророкуючи там, був побитий ними камінням до смерті.",
+    "uk": "Її братом був пророк Єремія, якого після вавилонського полону народу разом із тими, хто залишився, відвели до Єгипту. Він оселився в Тафнах і, пророкуючи там, був умертвлений ними через побиття камінням.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2005,7 +2022,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Спорідненість Сусанни з Єремією та повідомлення про смерть пророка подано за Іполитом, не як прямі біблійні свідчення."
   },
   {
     "id": "hippolytus_daniel.1.13.4",
@@ -2021,7 +2040,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, вони, походячи зі священницького роду, з коліна Левія, поріднилися з коліном Юди, щоб через поєднання двох праведних колін виявилося праведне потомство Христа за плоттю, а Той, Хто народився від них у Вифлеємі, явився Царем і Священником Божим.",
+    "uk": "Отже, вони, походячи зі священницького роду, з коліна Левія, поріднилися з коліном Юди, щоб через поєднання двох праведних колін явилося праведне сім’я Христа за плоттю, а Той, Хто народився від них у Вифлеємі, явився Царем і Священником Божим.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2034,7 +2053,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "σπέρμα — сім’я, потомство; збережено христологічне тлумачення автора."
   },
   {
     "id": "hippolytus_daniel.1.13.5",
@@ -2050,7 +2071,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо й Матфей, бажаючи простежити чистий і непорочний рід Христа за плоттю аж до Іосифа, дійшовши до Іосії, пропустив п’ятьох його синів і назвав Ієхонію, народженого у Вавилоні від Сусанни, переходячи від праведного потомства до праведного. Бо говорить: «Іосія породив Ієхонію та братів його під час переселення до Вавилона».",
+    "uk": "Бо й Матфей, бажаючи простежити чистий і непорочний рід Христа за плоттю аж до Іосифа, дійшовши до Іосії, оминув п’ятьох його синів і назвав Ієхонію, народженого у Вавилоні від Сусанни, переходячи від праведного роду до праведного. Бо говорить: «Іосія породив Ієхонію та братів його під час переселення до Вавилона».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2063,7 +2084,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Генеалогія Сусанни та Ієхонії є реконструкцією самого Іполита."
   },
   {
     "id": "hippolytus_daniel.1.13.6",
@@ -2092,7 +2115,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.13.7",
@@ -2137,7 +2161,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Синтаксично складне ототожнення Ієхонії та Еліакима передано за грецьким текстом; не гармонізувати з канонічними родоводами. Остаточна перевірка критичного апарату бажана."
   },
   {
     "id": "hippolytus_daniel.1.13.8",
@@ -2153,7 +2179,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, від неї народився Ієхонія, Ієхонія породив Салафіїля, а Салафіїль породив Зоровавеля. Той разом із книжником Ездрою та Ісусом, сином Іоседека, піднявся до Єрусалима за наказом Кира Перського. Так рід батьків залишався чистим аж до народження Ісуса Христа.",
+    "uk": "Отже, від неї народився Ієхонія, Ієхонія породив Салафіїля, а Салафіїль породив Зоровавеля. Той разом із книжником Ездрою та Ісусом, сином Іоседека, вирушив до Єрусалима за наказом Кира Перського. Так рід батьків залишався чистим аж до народження Ісуса Христа.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2166,7 +2192,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Хронологію повернення Зоровавеля, Ездри та Ісуса збережено за автором."
   },
   {
     "id": "hippolytus_daniel.1.14.1",
@@ -2195,7 +2223,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.14.2",
@@ -2211,7 +2240,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо за плодом, який вони принесли, легко пізнати й дерево. Будучи благочестивими людьми й ревнителями закону, вони явили світові дітей, гідних Бога: одного, який став пророком і свідком Христовим, та іншу, яка виявилася цнотливою й вірною у Вавилоні, чиї доброчесність і цнотливість явили блаженного Даниїла пророком.",
+    "uk": "Бо за плодом, який від них походить, легко пізнати й дерево. Будучи благочестивими людьми й ревнителями закону, вони явили світові дітей, гідних Бога: одного, який став пророком і мучеником Христовим, та іншу, яка виявилася цнотливою й вірною у Вавилоні; її доброчесність і цнотливість явили блаженного Даниїла пророком.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2232,7 +2261,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "μάρτυς передано як «мученик», узгоджено з I.1.1; слово також означає свідка."
   },
   {
     "id": "hippolytus_daniel.1.14.3",
@@ -2261,7 +2292,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.14.4",
@@ -2290,7 +2322,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.14.5",
@@ -2319,7 +2352,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.14.6",
@@ -2335,7 +2369,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Одержавши таке право, вони поставили двох начальників народу, які, здавалося, управляли народом. Вони постійно перебували в домі Іоакима, бо він був найшанованішим і найбагатшим серед усіх, оскільки походив із царського роду.",
+    "uk": "Одержавши таке право, вони поставили двох начальників народу, які, здавалося, управляли ним. Вони постійно перебували в домі Іоакима, бо він був найшанованішим і найбагатшим серед усіх, оскільки походив із царського роду.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2348,7 +2382,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.15.1",
@@ -2377,7 +2412,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.15.2",
@@ -2406,7 +2442,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Полемічне твердження відтворено як позицію історичного автора."
   },
   {
     "id": "hippolytus_daniel.1.15.3",
@@ -2426,7 +2464,9 @@
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Лакуна […] та редакційні доповнення збережені; грецьке πατοῦντες ἐν δικαιοσύνῃ передано буквально як ходіння в праведності."
   },
   {
     "id": "hippolytus_daniel.1.15.4",
@@ -2442,7 +2482,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо те, що тоді вчинили старці щодо Сусанни, так само й нині чинять начальники теперішнього Вавилона.",
+    "uk": "Бо те, що там старці вчинили щодо Сусанни, так само й нині чинять начальники теперішнього Вавилона.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2455,7 +2495,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.15.5",
@@ -2484,7 +2525,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "κλῆσις — покликання; німецький свідок передає як зібрання. Збережено грецький зміст."
   },
   {
     "id": "hippolytus_daniel.1.15.6",
@@ -2513,7 +2556,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.16.1",
@@ -2529,7 +2573,7 @@
       "supplied": 6,
       "surplus": 0
     },
-    "uk": "[А те, що] вони ревно [спостерігали] за Сусанною, [щодня прогулюючись] у саду, означає, що й досі язичники та юдеї з обрізаних пильно спостерігають і вивідують те, що відбувається в Церкві, бажаючи висунути проти нас неправдиві свідчення, як говорить апостол: «А через таємно введених лжебратів, які проникли, щоб вивідати нашу свободу, яку ми маємо у Христі Ісусі».",
+    "uk": "[А те, що] вони ревно [спостерігали] за Сусанною, [щодня прогулюючись] у саду, означає, що й досі язичники та юдеї з обрізаних пильно стежать за тим, що відбувається в Церкві, і вивідують це, бажаючи висунути проти нас неправдиві свідчення, як говорить апостол: «А через таємно введених лжебратів, які проникли, щоб вивідати нашу свободу, яку ми маємо у Христі Ісусі».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2550,7 +2594,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Дієприкметник περιπατοῦντες узгоджений із підметом у множині; збережено редакційно реконструйований зворот. Цитата Гал. 2:4 відтворює форму Іполита."
   },
   {
     "id": "hippolytus_daniel.1.16.2",
@@ -2566,7 +2612,7 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Так і ті, говорить Писання, щодня ревно чатували, щоб побачити її, і спотворили свій розум та відвернули свої очі, щоб не дивитися на небо й не пам’ятати про [праведні суди].",
+    "uk": "Так і ті, говорить Писання, щодня ревно чатували, щоб побачити її, і спотворили свій розум та відвернули очі, щоб не дивитися на небо й не пам’ятати про [праведні суди].",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2579,7 +2625,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.16.3",
