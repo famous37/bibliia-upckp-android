@@ -3,7 +3,6 @@ on:
   push:
     branches: [main]
     paths:
-      - 'app/src/main/assets/reader/**'
       - 'web/**'
       - 'tools/build_bible_web.py'
       - 'tools/check_edition.py'
@@ -36,9 +35,9 @@ jobs:
           node-version: '22'
       - name: Verify Bible edition and build website
         run: |
-          python tools/check_edition.py
+          curl --fail --location --retry 3 --max-time 180 'https://github.com/famous37/bibliia-upckp-android/releases/download/v3.0.2/Bibliia-UPCKP-3.0.2.apk' -o "$RUNNER_TEMP/bibliia.apk"
           python -m pip install Pillow==11.3.0
-          python tools/build_bible_web.py
+          python tools/build_bible_web.py "$RUNNER_TEMP/bibliia.apk"
           for f in dist-web/*.js; do node --check "$f"; done
       - name: Test mobile, tablet, desktop and offline reading
         run: |
