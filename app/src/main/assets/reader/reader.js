@@ -2,6 +2,7 @@
 
 const $ = id => document.getElementById(id);
 const page = $('page'), main = $('main'), nav = $('nav'), overlay = $('overlay'), sheet = $('sheet');
+let language='uk';
 const sections = {old:'Старий Завіт',new:'Новий Завіт',app:'Додатки'};
 const tabs = {reader:'Читання',books:'Книги',search:'Пошук',saved:'Закладки',fathers:'Отці'};
 const icons = {
@@ -33,11 +34,11 @@ const additionalIcons={
 function icon(id,extra=''){return '<svg class="ico '+extra+'" aria-hidden="true" focusable="false" viewBox="0 0 24 24">'+(icons[id]||additionalIcons[id]||'')+'</svg>';}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function fold(s){return String(s).toLowerCase().normalize('NFC').replace(/i/g,'і').replace(/h/g,'н').replace(/['’ʼ‘]/g,'').replace(/\u00ad/g,'').replace(/\s+/g,' ').trim();}
-function get(key,fallback){try{const v=JSON.parse(localStorage.getItem('bibliia.'+key));return v===null?fallback:v;}catch(_){return fallback;}}
-function put(key,value){try{localStorage.setItem('bibliia.'+key,JSON.stringify(value));}catch(_){}}
-function plural(n,one,few,many){return n+' '+(n%10===1&&n%100!==11?one:n%10>=2&&n%10<=4&&(n%100<12||n%100>14)?few:many);}
-function ref(b,c,v){return b.section==='app'?b.title:(b.id===27?'Псалом':b.title)+' '+c+(v>0?':'+v:'');}
-function chap(b,n){return (b.id===27?'Псалом ':'Глава ')+n;}
+function get(key,fallback){try{const v=JSON.parse(localStorage.getItem('bibliia.'+((language==='en'&&['marks','position'].includes(key))?'en.':'')+key));return v===null?fallback:v;}catch(_){return fallback;}}
+function put(key,value){try{localStorage.setItem('bibliia.'+((language==='en'&&['marks','position'].includes(key))?'en.':'')+key,JSON.stringify(value));}catch(_){}}
+function plural(n,one,few,many){if(language==='en'){const word=one==='псалом'?'psalm':one==='глава'?'chapter':'match';return n+' '+word+(n===1?'':word==='match'?'es':'s');}return n+' '+(n%10===1&&n%100!==11?one:n%10>=2&&n%10<=4&&(n%100<12||n%100>14)?few:many);}
+function ref(b,c,v){return b.section==='app'?b.title:(b.id===27?(language==='en'?'Psalm':'Псалом'):b.title)+' '+c+(parseInt(v,10)>0?':'+v:'');}
+function chap(b,n){return (language==='en'?(b.id===27?'Psalm ':'Chapter '):(b.id===27?'Псалом ':'Глава '))+n;}
 function actButton(a,label,cls='btn',ico=''){return '<button class="'+cls+'" data-action="'+a+'">'+(ico?icon(ico):'')+esc(label)+'</button>';}
 function segments(entries,chosen,attr){return '<div class="seg">'+Object.keys(entries).map(k=>'<button data-'+attr+'="'+k+'" aria-pressed="'+(k===chosen)+'">'+esc(entries[k])+'</button>').join('')+'</div>';}
 function field(id,label,val){return '<div class="field">'+icon('search')+'<input id="'+id+'" aria-label="'+label+'" placeholder="'+label+'" type="text" inputmode="search" enterkeyhint="search" autocomplete="off" value="'+esc(val)+'"><button class="icon-button" data-clear="'+id+'" aria-label="Очистити поле" '+(val?'':'hidden')+'>'+icon('close')+'</button></div>';}
@@ -233,7 +234,7 @@ function matchingSections(e,b,c,v){
   if(!Array.isArray(e.verseSections))return [];
   return e.verseSections.filter(s=>s&&Number.isInteger(s.start)&&Number.isInteger(s.end)&&s.start>=0&&s.end>s.start&&s.end<=e.paragraphs.length&&checkedRanges({referenceSchema:1,verseRanges:s.ranges}).some(r=>r.book===b&&r.chapter===c&&v>=r.first&&v<=r.last));
 }
-function commentaryMatches(b,c,v=0){
+function commentaryMatches(b,c,v=0){if(language==='en')return [];
   return commentaryEntries.filter(e=>{
     if(!isOffline(e))return false;
     const exact=checkedRanges(e).some(r=>r.book===b&&r.chapter===c&&(v===0||(v>=r.first&&v<=r.last)));
@@ -279,7 +280,7 @@ function workBody(e,verse=0,book=null,chapter=null){
     if(!matches.length)return '<p class="sub">Точний уривок не індексовано. Повний текст доступний у розділі «Отці».</p>';
     indices=[...new Set(matches.flatMap(s=>Array.from({length:s.end-s.start},(_,i)=>i+s.start)))];
   }
-  return '<article class="commentary-text">'+indices.map(i=>'<p>'+esc(e.paragraphs[i])+'</p>').join('')+'</article>'+(e.translator?'<p class="sub">'+esc(e.translator)+'</p>':'');
+  return '<article class="commentary-text" data-citation="'+esc([e.author||fatherName(e.authorId||'chrysostom'),workTitle(e),workVolume(e)].filter(Boolean).join(' · '))+'">'+indices.map(i=>'<p>'+esc(e.paragraphs[i])+'</p>').join('')+'</article>'+(e.translator?'<p class="sub">'+esc(e.translator)+'</p>':'');
 }
 function openCommentarySource(i){
   const entry=commentaryEntries[i];if(!entry)return;
@@ -302,7 +303,7 @@ function showCommentaryText(i){
 }
 function getBook(id){
   if(!books.has(id)){
-    const job=jsonFile('data/'+id+'.json').catch(e=>{books.delete(id);throw e;});
+    const job=jsonFile((language==='en'?'data/en/':'data/')+id+'.json').catch(e=>{books.delete(id);throw e;});
     books.set(id,job);
   }
   return books.get(id);
@@ -497,7 +498,7 @@ async function openChapter(id,n,r=null,opts={}){
   try{
     const data=await getBook(b.id);if(version!==token)return;
     const ch=data[n-1];current={b,ch};
-    const app=b.section==='app',title=b.id===27?'Псалом '+n:b.title;
+    const app=b.section==='app',title=b.id===27?(language==='en'?'Psalm ':'Псалом ')+n:b.title;
     const saved=new Set(marks.filter(x=>x.b===b.id&&x.c===n).map(x=>x.r));
     let content='',inNotes=false;
     ch.rows.forEach(([v,t],i)=>{
@@ -510,7 +511,7 @@ async function openChapter(id,n,r=null,opts={}){
       content+='<button class="'+(v?'verse':'para')+(saved.has(i)?' marked':'')+'" data-row="'+i+'" data-select="'+i+'">'+(v?'<span class="num">'+v+'</span>':'')+'<span class="words">'+esc(t)+'</span></button>';
     });
     if(inNotes)content+='</details>';
-    page.innerHTML='<section class="hero">'+artwork+'<p class="eyebrow">'+icon('reader')+sections[b.section]+'</p><h1>'+esc(title)+'</h1><button class="hero-button" data-action="'+(app?'contents':'picker')+'">'+(app?'Усі додатки':b.id===27?'Псалом '+n+' · Обрати':chap(b,n)+esc(ch.mark))+' '+icon('down')+'</button></section>'+(commentaryMatches(b.id,n).length?actButton('chapter-commentary','Тлумачення глави','action chapter-commentary','fathers'):'')+'<article class="passage'+(app?' appendix':'')+'">'+content+'</article>'+turns();
+    page.innerHTML='<section class="hero">'+artwork+'<p class="eyebrow">'+icon('reader')+sections[b.section]+'</p><h1>'+esc(title)+'</h1><button class="hero-button" data-action="'+(app?'contents':'picker')+'">'+(app?'Усі додатки':b.id===27?(language==='en'?'Psalm '+n+' · Select':'Псалом '+n+' · Обрати'):chap(b,n)+esc(ch.mark))+' '+icon('down')+'</button></section>'+(commentaryMatches(b.id,n).length?actButton('chapter-commentary','Тлумачення глави','action chapter-commentary','fathers'):'')+'<article class="passage'+(app?' appendix':'')+'">'+content+'</article>'+turns();
     const row=r!==null&&Number(r)>=0?page.querySelector('[data-row="'+Number(r)+'"]'):null;
     if(row&&row.closest('details'))row.closest('details').open=true;
     requestAnimationFrame(()=>{
@@ -531,7 +532,7 @@ function picker(b,mode='chapter'){
   const segment=canVerse?segments({chapter:b.id===27?'Псалми':'Глави',verse:'Вірші'},mode,'pick'):'';
   let grid='';
   if(mode==='verse'&&same){
-    current.ch.rows.forEach(([v],r)=>{if(v>0)grid+='<button data-jump="'+r+'" aria-label="Вірш '+v+'">'+v+'</button>';});
+    current.ch.rows.forEach(([v],r)=>{if(parseInt(v,10)>0)grid+='<button data-jump="'+r+'" aria-label="Вірш '+v+'">'+v+'</button>';});
   }else{
     for(let i=1;i<=b.count;i++)grid+='<button data-chapter="'+i+'" aria-label="'+chap(b,i)+'" aria-pressed="'+Boolean(same&&current.ch.n===i)+'">'+i+'</button>';
   }
@@ -554,7 +555,7 @@ function markOrSend(a){
     if(!exists)marks.unshift({b:b.id,c:ch.n,r,v,text:t});
     put('marks',marks);page.querySelector('[data-select="'+r+'"]').classList.toggle('marked',!exists);showToast(exists?'Закладку прибрано':'Додано до закладок');
   }else{
-    const clip=t+'\n'+title+(b.section==='app'?'':' · Переклад Патріарха Філарета');
+    const clip=t+'\n'+title+(b.section==='app'?'':' · '+editionName(b));
     if(window.BibleAndroid){if(a==='copy')BibleAndroid.copy(clip);else BibleAndroid.share(clip);if(a==='copy')showToast('Уривок скопійовано');}
     else if(a==='copy'&&navigator.clipboard)navigator.clipboard.writeText(clip).then(()=>showToast('Уривок скопійовано')).catch(()=>{});
     else if(a==='share'&&navigator.share)navigator.share({text:clip}).catch(()=>{});
@@ -602,7 +603,7 @@ function listBooks(){
     const number=b.id===27?plural(b.count,'псалом','псалми','псалмів'):plural(b.count,'глава','глави','глав');
     str+=b.section==='app'?appendixRow('book',b.id,b.title):'<button class="row" data-book="'+b.id+'"><span class="row-main"><span class="row-title">'+esc(b.title)+'</span></span><span class="count">'+number+'</span>'+icon('next','end')+'</button>';
   });
-  for(const [id,title,desc] of APPENDICES){
+  for(const [id,title,desc] of (language==='en'?[]:APPENDICES)){
     if((section==='app'&&!f)||(f&&fold(title+' '+desc).includes(f))){
       if(last!=='Додатки'){str+='<p class="label">'+sections.app+'</p>';last=sections.app;}
       str+=appendixRow('appendix',id,title);
@@ -671,7 +672,7 @@ function parseRef(s){
 function showSearch(){
   page.innerHTML=heading('Пошук')+field('query','Слово, фраза або місце',query)+'<div id="search-list" aria-live="polite"></div>';queueSearch();
 }
-function quickRefs(){return '<p class="label">Перейти до місця</p><div class="chips">'+['Ін 3:16','Пс 50','Мф 5:9'].map(s=>'<button class="chip" data-example="'+s+'">'+s+'</button>').join('')+'</div>';}
+function quickRefs(){return '<p class="label">Перейти до місця</p><div class="chips">'+(language==='en'?['John 3:16','Psalm 50','Matthew 5:9']:['Ін 3:16','Пс 50','Мф 5:9']).map(s=>'<button class="chip" data-example="'+s+'">'+s+'</button>').join('')+'</div>';}
 function renderHits(data){
   const out=$('search-list');if(!out)return;
   if(!data.total){out.innerHTML=empty('search','Збігів немає','Спробуйте коротшу фразу або іншу форму слова.');return;}
@@ -769,7 +770,7 @@ document.addEventListener('click',e=>{
   if(d.commentarySource!==undefined){openCommentarySource(Number(d.commentarySource));return;}
   if(d.action){act(d.action);return;}if(d.tab){goTab(d.tab);return;}
   if(d.open!==undefined){openChapter(+d.open,+d.c,+d.r<0?null:+d.r,{push:true,flash:+d.r>=0});return;}
-  if(d.select!==undefined){selectVerse(+d.select);return;}
+  if(d.select!==undefined){if(!window.getSelection()?.toString().trim())selectVerse(+d.select);return;}
   if(d.section){section=d.section;filter='';showBooks();animateReading(page);return;}
   if(d.book!==undefined){const b=byId.get(+d.book);if(b.count===1)openChapter(b.id,1,null,{push:true});else picker(b);return;}
   if(d.turn){if(freezing)return;const p=pageNeighbor(+d.turn);if(p)openChapter(p[0],p[1]);return;}
@@ -818,7 +819,96 @@ async function start(){
   $('logo').innerHTML=icon('logo');$('about').innerHTML=icon('info');$('appearance').innerHTML=icon('appearance');$('fullscreen').innerHTML=icon('fullscreen');$('exit-fullscreen').innerHTML=icon('exit');
   const bridge=window.BibleAndroid;if(bridge&&typeof bridge.safeInsets==='function'){try{window.readerInsets(...JSON.parse(bridge.safeInsets()));}catch(_){}}
   apply();markNav();
-  try{catalog=await jsonFile('data/catalog.json');byId=new Map(catalog.map(b=>[b.id,b]));if(!byId.has(place.b)||byId.get(place.b).section==='app'){place={b:0,c:1,r:null,y:0};put('position',place);}try{const data=await jsonFile('data/commentaries.json');if(data.schema===1&&Array.isArray(data.entries)){commentaryIndex=data.entries;commentaryEntries=data.entries;commentaryAuthor=data.author;}}catch(_){}await loadOffline();await openChapter(place.b,place.c,place.r,{y:place.y});}
+  try{configureLanguage(get('language','uk'));catalog=await jsonFile(language==='en'?'data/en/catalog.json':'data/catalog.json');byId=new Map(catalog.map(b=>[b.id,b]));if(!byId.has(place.b)||byId.get(place.b).section==='app'){place={b:0,c:1,r:null,y:0};put('position',place);}try{const data=await jsonFile('data/commentaries.json');if(data.schema===1&&Array.isArray(data.entries)){commentaryIndex=data.entries;commentaryEntries=data.entries;commentaryAuthor=data.author;}}catch(_){}if(language==='uk')await loadOffline();await openChapter(place.b,place.c,place.r,{y:place.y});}
   catch(_){page.innerHTML=empty('reader','Не вдалося відкрити видання','Закрийте застосунок і відкрийте його ще раз.');}
 }
+
+// Internal bilingual edition: independent versification, bookmarks and search cache.
+const ukrainianTabs={...tabs},ukrainianSections={...sections};
+function editionName(b){return language==='en'?b.edition:'Переклад Патріарха Філарета';}
+function configureLanguage(value){
+  language=value==='en'?'en':'uk';
+  document.documentElement.lang=language;
+  document.title=language==='en'?'Bible':'Біблія';
+  Object.keys(tabs).forEach(k=>delete tabs[k]);Object.assign(tabs,language==='en'?{reader:'Reading',books:'Books',search:'Search',saved:'Bookmarks'}:ukrainianTabs);
+  Object.keys(sections).forEach(k=>delete sections[k]);Object.assign(sections,language==='en'?{old:'Old Testament',new:'New Testament'}:ukrainianSections);
+  $('language-switch').textContent=language==='en'?'EN':'UA';
+  $('language-switch').setAttribute('aria-label',language==='en'?'Switch to Ukrainian':'Switch to English');
+  const brand=$('brand');for(const n of brand.childNodes)if(n.nodeType===3)n.textContent=language==='en'?'Bible':'Біблія';
+  brand.setAttribute('aria-label',language==='en'?'Bible, reading':'Біблія, до читання');
+  nav.innerHTML='';markNav();
+  marks=get('marks',[]);if(!Array.isArray(marks))marks=[];
+  place=get('position',{b:0,c:1,r:null,y:0});
+}
+let switchingLanguage=false;
+async function switchLanguage(){
+  if(switchingLanguage)return;switchingLanguage=true;
+  const next=language==='en'?'uk':'en';
+  try{
+    const nextCatalog=await jsonFile(next==='en'?'data/en/catalog.json':'data/catalog.json');
+    if(!Array.isArray(nextCatalog)||!nextCatalog.length)throw Error('Invalid catalog');
+    savePlace();closeSheet(false);if(focusReading)setFocusReading(false);
+    enter('reader');historyStack.length=0;books.clear();indexed.clear();lastSearch=null;query='';filter='';section='old';
+    configureLanguage(next);put('language',language);catalog=nextCatalog;byId=new Map(catalog.map(b=>[b.id,b]));
+    if(language==='uk'&&!commentaryEntries.length){try{const data=await jsonFile('data/commentaries.json');if(data.schema===1){commentaryEntries=data.entries;commentaryIndex=data.entries;commentaryAuthor=data.author;}}catch(_){}await loadOffline();}
+    await openChapter(byId.has(place.b)?place.b:0,place.c,place.r,{y:place.y});
+  }catch(_){showToast(language==='en'?'Unable to load edition':'Не вдалося завантажити видання');}
+  finally{switchingLanguage=false;}
+}
+$('language-switch').addEventListener('click',switchLanguage);
+const englishLabels=new Map(Object.entries({
+ 'Відкриваємо текст…':'Opening text…','Книги':'Books','Пошук':'Search','Закладки':'Bookmarks','Назад':'Previous','Далі':'Next',
+ 'Знайти книгу':'Find a book','Слово, фраза або місце':'Word, phrase or reference','Очистити поле':'Clear','Закрити':'Close',
+ 'Додати до закладок':'Add bookmark','Прибрати із закладок':'Remove bookmark','Скопіювати уривок':'Copy passage','Поділитися':'Share',
+ 'Уривок скопійовано':'Passage copied','Додано до закладок':'Bookmark added','Закладку прибрано':'Bookmark removed',
+ 'До переліку книг':'All books','Глави':'Chapters','Псалми':'Psalms','Вірші':'Verses','Перейти до місця':'Go to passage',
+ 'Біблійне посилання':'Bible reference','Показати ще':'Show more','Шукаємо у виданні…':'Searching…','Повторити':'Retry',
+ 'Введіть щонайменше дві літери.':'Enter at least two letters.','Збігів немає':'No matches','Книги не знайдено':'No books found',
+ 'Спробуйте коротшу фразу або іншу форму слова.':'Try a shorter phrase or another word.','Спробуйте біблійне скорочення або частину назви.':'Try a book abbreviation or part of its title.',
+ 'Поки що немає закладок':'No bookmarks yet','Торкніться вірша під час читання й виберіть «Додати до закладок».':'Tap a verse and choose Add bookmark.',
+ 'Такого вірша немає':'Verse not found','Виберіть інший номер вірша.':'Choose another verse.','Не вдалося виконати пошук.':'Search failed.',
+ 'Вигляд читання':'Reading appearance','Тема':'Theme','Системна':'System','Світла':'Light','Темна':'Dark','Шрифт':'Typeface',
+ 'Із зарубками':'Serif','Без зарубок':'Sans serif','Розмір тексту':'Text size','Міжрядковий інтервал':'Line spacing','Щільний':'Compact','Звичайний':'Normal','Широкий':'Wide',
+ 'На початку створив Бог небо і землю.':'In the beginning God made the heaven and the earth.',
+ 'Зменшити шрифт':'Decrease font size','Збільшити шрифт':'Increase font size','Повноекранне читання':'Fullscreen reading','Вийти з повноекранного режиму':'Exit fullscreen',
+ 'Про застосунок':'About','Про видання':'About','Основна навігація':'Main navigation','Не вдалося відкрити книгу':'Unable to open book','Спробуйте відкрити її ще раз.':'Try opening it again.',
+ 'Не вдалося відкрити видання':'Unable to load edition','Закрийте застосунок і відкрийте його ще раз.':'Close and reopen the app.'
+}));
+const originalAbout=about;
+about=function(){if(language==='uk')return originalAbout();sheetOpen('About','<p class="label">Old Testament</p><p>Updated Brenton English Septuagint (1851; spelling update 2020)</p><p class="label">New Testament</p><p>American Standard Version Byzantine Text (2021)</p><p>2 Esdras uses ASV Byzantine Text. Source book divisions and verse numbering are retained. Both editions: public domain (eBible.org).</p><p class="label">Developer</p><p>Vasyl Shlemko</p><p class="sub">Internal test · 3.1.0-beta.1</p>');};
+function translateUI(){
+  if(language!=='en')return;
+  for(const el of document.querySelectorAll('button,h1,h2,.label,.sub,.msg,summary,#toast,input,nav')){
+    if(el.closest('.passage,.commentary-text,blockquote,.row-text')&&!el.matches('button:not([data-select])'))continue;
+    for(const node of el.childNodes)if(node.nodeType===3){const key=node.textContent.trim();if(englishLabels.has(key))node.textContent=node.textContent.replace(key,englishLabels.get(key));}
+    for(const a of ['aria-label','title','placeholder']){const k=el.getAttribute(a);if(englishLabels.has(k))el.setAttribute(a,englishLabels.get(k));}
+  }
+}
+new MutationObserver(translateUI).observe(document.body,{childList:true,subtree:true,characterData:true});
+function selectionQuote(){
+  const selection=window.getSelection();if(!selection||selection.isCollapsed||!selection.rangeCount)return null;
+  const range=selection.getRangeAt(0),text=selection.toString().trim();if(!text)return null;
+  const asElement=n=>n.nodeType===1?n:n.parentElement;
+  const a=asElement(range.startContainer),z=asElement(range.endContainer);
+  const comment=a.closest('.commentary-text[data-citation]');
+  if(comment&&comment===z.closest('.commentary-text[data-citation]'))return text+'\n'+comment.dataset.citation;
+  const article=a.closest('.passage');
+  if(current&&article&&article===z.closest('.passage')){
+    const rows=Array.from(article.querySelectorAll('[data-row]')).filter(el=>range.intersectsNode(el));
+    const verses=rows.map(el=>current.ch.rows[Number(el.dataset.row)]?.[0]).filter(v=>parseInt(v,10)>0);
+    const {b,ch}=current,first=verses[0],last=verses[verses.length-1];
+    const citation=ref(b,ch.n,first)+(first&&last!==first?'–'+last:'');
+    return text+'\n'+citation+(b.section==='app'?'':' · '+editionName(b));
+  }
+  if(current&&a.closest('blockquote')&&a.closest('blockquote')===z.closest('blockquote')&&current.ch.rows[selectedRow]){
+    return text+'\n'+ref(current.b,current.ch.n,current.ch.rows[selectedRow][0])+' · '+editionName(current.b);
+  }
+  return null;
+}
+document.addEventListener('copy',e=>{const q=selectionQuote();if(q&&e.clipboardData){e.preventDefault();e.clipboardData.setData('text/plain',q);}});
+let capturedQuote=null;
+const quoteButton=$('copy-selection');
+document.addEventListener('selectionchange',()=>{const q=selectionQuote();capturedQuote=q;quoteButton.hidden=!q;quoteButton.textContent=language==='en'?'Copy quote':'Копіювати цитату';});
+quoteButton.addEventListener('pointerdown',e=>e.preventDefault());
+quoteButton.addEventListener('click',async()=>{const q=capturedQuote;if(!q)return;try{if(window.BibleAndroid)BibleAndroid.copy(q);else await navigator.clipboard.writeText(q);window.getSelection()?.removeAllRanges();showToast(language==='en'?'Passage copied':'Уривок скопійовано');}catch(_){showToast(language==='en'?'Copy failed':'Не вдалося скопіювати');}});
 start();
