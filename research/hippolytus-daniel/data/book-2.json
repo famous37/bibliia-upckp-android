@@ -2158,7 +2158,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо тоді вони, побачивши, що всі люди поклоняються образові й слухаються наказу царя, зміцнилися духом, говорячи: «Не марно це написано, браття. Можливо, нині це здійсниться на нас».",
+    "uk": "Бо тоді вони, побачивши, що всі люди поклоняються образові й слухаються наказу царя, утвердилися в думці, говорячи: «Не марно це написано, браття. Можливо, нині це здійсниться на нас».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2179,7 +2179,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ὑπέστησαν τὸν νοῦν — утвердилися в думці; німецький свідок передає внутрішню мову. Подальші слова є авторським відтворенням думок отроків."
   },
   {
     "id": "hippolytus_daniel.2.19.3",
@@ -2195,7 +2197,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо ось настав цей час: увесь наш рід узято в полон і поневолено вавилонянами. Навуходоносор чинить над нами тиранію, немов великий диявол, і, зробивши золотий образ, примушує нас до ідолопоклонства.",
+    "uk": "Бо ось настав цей час: увесь наш рід узято в полон і він став підневільним вавилонянам. Навуходоносор чинить над нами тиранію, немов великий диявол, і, зробивши золотий образ, примушує нас до ідолопоклонства.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2208,7 +2210,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.19.4",
@@ -2254,7 +2257,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "«Вірними аж до смерті» — можливий відгомін Одкр. 2:10, позначено як алюзію, а не дослівну цитату.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Образ вірності до смерті та визволення батьків з Єгипту збережено; німецький свідок має однину «нашого батька»."
   },
   {
     "id": "hippolytus_daniel.2.19.5",
@@ -2270,7 +2275,7 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Згадаймо те, що колись сталося в землі Єгипетській: як море, вдарене жезлом, злякалося; як Йордан, побачивши ковчег, повернувся назад; як Раав-блудниця, виявившись вірною в місті Єрихоні, була врятована від загибелі під мечем.",
+    "uk": "Згадаймо те, що колись сталося в землі Єгипетській: як море, вдарене жезлом, злякалося; як Йордан, побачивши ковчег, повернувся назад; як Раав-блудниця, виявившись вірною в місті Єрихоні, була врятована від смерті під мечем.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2308,7 +2313,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Іполит поєднує Вихід, перехід Йордану, псалом і порятунок Раав; не зводити до одного вірша.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Персоніфікацію моря, яке злякалося, та згадку ковчега збережено за грецьким текстом; німецький свідок описує розділення моря."
   },
   {
     "id": "hippolytus_daniel.2.19.6",
@@ -2337,7 +2344,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.19.7",
@@ -2366,7 +2374,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.19.8",
@@ -2382,7 +2391,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Підбадьорюючи один одного, немов мужні подвижники, вони, проваджені Духом, ішли на арену змагання: троє юних отроків боролися проти незліченних тисяч невіруючих людей.",
+    "uk": "Підбадьорюючи один одного, немов мужні подвижники, вони, проваджені Духом, ішли на арену змагання: троє юних отроків боролися проти десятків тисяч невіруючих людей.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2395,7 +2404,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "σκάμμα — арена боротьби; ἀθληταί — подвижники в контексті мученицького змагання; μυριάδες — десятки тисяч."
   },
   {
     "id": "hippolytus_daniel.2.20.1",
@@ -2411,12 +2422,14 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Але хтось скаже: «Ти наводиш лише правдоподібні міркування».",
+    "uk": "Але хтось скаже: «Ти лише висловлюєш правдоподібні припущення».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed",
-    "reference_notes": "Загальне авторське міркування; окреме біблійне місце не встановлено в первинній звірці."
+    "reference_notes": "Загальне авторське міркування; окреме біблійне місце не встановлено в первинній звірці.",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "πιθανολογεῖς — висловлюєш імовірні, правдоподібні міркування; репліка уявного опонента."
   },
   {
     "id": "hippolytus_daniel.2.20.2",
@@ -2432,7 +2445,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Довідайся, о людино, про те, що сталося за Антіоха.",
+    "uk": "Довідайся ж, о людино, про те, що сталося за Антіоха.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2445,7 +2458,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.20.3",
@@ -2474,7 +2488,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Збережено форму цитати 2 Мак. 7:2 та реконструйовані слова."
   },
   {
     "id": "hippolytus_daniel.2.20.4",
@@ -2490,7 +2506,7 @@
       "supplied": 2,
       "surplus": 0
     },
-    "uk": "Розлютившись через це, цар наказав негайно розжарити сковороди й казани, а тому, хто говорив від імені братів, наказав відрізати язика, здерти шкіру з голови і відтяти кінцівки на очах інших братів. І коли від сковороди здіймалися густі випари, вони підбадьорювали один одного рідною мовою, говорячи: «Господь Бог споглядає й воістину змилосердиться над нами, як колись ясно засвідчив Мойсей у пісні, виголошеній перед народом: і над слугами Своїми Він змилосердиться».",
+    "uk": "Розлютившись через це, цар наказав негайно розжарити сковороди й казани, а тому, хто говорив від імені братів, наказав відрізати язика, здерти шкіру з голови і відтяти кінцівки на очах інших братів. І коли від сковороди довго здіймалися випари, вони підбадьорювали один одного рідною мовою, говорячи: «Господь Бог споглядає й воістину змилосердиться над нами, як колись ясно засвідчив Мойсей у пісні, виголошеній перед народом: і над слугами Своїми Він змилосердиться».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2512,7 +2528,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Втор. 32:36 наведено через 2 Мак. 7:6; деталі німецького свідка, відсутні у грецькому тексті, не додано.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Цитату 2 Мак. 7:3–6 та вкладене посилання на пісню Мойсея збережено за грецьким текстом. Додатковий епізод німецького свідка не перенесено до основного перекладу."
   },
   {
     "id": "hippolytus_daniel.2.21.1",
@@ -2528,7 +2546,7 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Бачиш, як Дух Отця навчає мучеників вправлятися в подвизі, підбадьорюючи й утішаючи їх, щоб вони не зважали на цю смерть і прагнули кращого?",
+    "uk": "Бачиш, як Дух Отця навчає мучеників вправлятися в подвизі, підбадьорюючи й утішаючи їх, щоб вони зневажали цю смерть і поспішали до кращого?",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2541,7 +2559,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "μελετᾶν — вправлятися, готуватися до подвигу; καταφρονεῖν — зневажати, не вважати визначальною загрозою."
   },
   {
     "id": "hippolytus_daniel.2.21.2",
@@ -2557,12 +2577,14 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо якщо хтось не має Святого Духа, він боячись, тривожиться, зі страху ховається, боїться скороминущої смерті, жахається меча й не витримує мук. Він має перед очима цей світ, піклується про житейське, віддає перевагу дружині, любить власних дітей і прагне багатства й маєтків. Такий, не маючи небесної сили, легко гине.",
+    "uk": "Бо якщо хтось не має Святого Духа, він, виявляючи малодушність, тривожиться, зі страху ховається, боїться скороминущої смерті, жахається меча й не витримує мук. Він має перед очима цей світ, піклується про житейське, віддає перевагу дружині, любить власних дітей і прагне багатства маєтків. Такий, не маючи небесної сили, легко гине.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed",
-    "reference_notes": "Загальне авторське міркування; окреме біблійне місце не встановлено в первинній звірці."
+    "reference_notes": "Загальне авторське міркування; окреме біблійне місце не встановлено в первинній звірці.",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "προτιμᾷ — віддає перевагу; автор описує ієрархію прихильностей у контексті мучеництва."
   },
   {
     "id": "hippolytus_daniel.2.21.3",
@@ -2599,7 +2621,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Дві окремі євангельські цитати (Мф. 10:38 та Лк. 14:33) збережено без гармонізації."
   },
   {
     "id": "hippolytus_daniel.2.22.1",
@@ -2628,7 +2652,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Грецький текст має «ученики віри», німецький — «ученики Слова». Збережено грецьку форму."
   },
   {
     "id": "hippolytus_daniel.2.22.2",
@@ -2658,7 +2684,8 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Присутність і реакції Даниїла — авторська реконструкція Іполита, а не твердження відповідного біблійного вірша.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.22.3",
@@ -2687,7 +2714,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.22.4",
@@ -2703,7 +2731,7 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Блаженний же Даниїл, будучи пророком і передбачаючи майбутнє, схвально кивнув, засвідчуючи, що сказане ними справді здійсниться. А [отроки], щоб показати цареві неперевершеність своєї віри, додали: «А якщо й ні, нехай буде тобі відомо, царю, що твоїм богам ми не служимо й золотому образові, який ти поставив, не поклоняємося».",
+    "uk": "Блаженний же Даниїл, будучи пророком і передбачаючи майбутнє, ствердно кивнув, що сказане ними справді здійсниться. А [отроки], щоб показати цареві неперевершеність своєї віри, додали: «А якщо й ні, нехай буде тобі відомо, царю, що твоїм богам ми не служимо й золотому образові, який ти поставив, не поклоняємося».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2717,7 +2745,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Присутність і реакції Даниїла — авторська реконструкція Іполита, а не твердження відповідного біблійного вірша.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ἐπένευσεν — кивнув на знак згоди; присутність Даниїла є авторським тлумаченням."
   },
   {
     "id": "hippolytus_daniel.2.22.5",
@@ -2733,7 +2763,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Знову почувши третю їхню відповідь, блаженний Даниїл, подивувався їм і увінчав їх вірою, як добрих подвижників.",
+    "uk": "Знову почувши їхню третю відповідь, блаженний Даниїл подивувався їм і увінчав їх вірою, як добрих подвижників.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2747,7 +2777,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Присутність і реакції Даниїла — авторська реконструкція Іполита, а не твердження відповідного біблійного вірша.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "τρίτην φωνήν — третя відповідь; німецький свідок має «мова трьох»."
   },
   {
     "id": "hippolytus_daniel.2.23.1",
@@ -2763,7 +2795,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Погляньте на непохитність слів, промовлених єдиними устами, щоб вони не схибили в жодному слові.",
+    "uk": "Погляньте на твердість слів, промовлених єдиними устами, щоб вони не схибили в жодному вислові.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2776,7 +2808,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "δι’ ἑνὸς στόματος — єдиними устами; ἀσφάλεια — твердість, надійність."
   },
   {
     "id": "hippolytus_daniel.2.23.2",
@@ -2805,7 +2839,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.23.3",
@@ -2821,7 +2856,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Потім, коли цар сказав: «Ви будете вкинуті в палаючу вогненну піч, і хто той Бог, який зможе визволити вас із моїх рук?», вони протиставили свою відповідь словам царя і промовили: «Є Бог, Якому ми служимо, здатний визволити нас із палаючої вогненної печі, і з твоїх рук, царю, Він визволить нас».",
+    "uk": "Потім, коли цар сказав: «Ви будете вкинуті в палаючу вогненну піч, і хто той бог, який зможе визволити вас із моїх рук?», вони заперечили сказане царем і промовили: «Є Бог, Якому ми служимо, здатний визволити нас із палаючої вогненної печі, і з твоїх рук, царю, Він визволить нас».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2834,7 +2869,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Неоднаковий регістр слова θεός у запитанні царя й відповіді отроків відбиває контекст."
   },
   {
     "id": "hippolytus_daniel.2.23.4",
@@ -2871,7 +2908,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.24.1",
@@ -2887,7 +2925,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо цар в одній промові висунув перед ними три вимоги, немов перед тими, хто змагається за три нагороди, щоб бодай одним словом зловити їх у пастку й підставити їм підніжку.",
+    "uk": "Бо цар в одній промові поставив перед ними три випробування, немов перед тими, хто змагається за три нагороди, щоб бодай одним словом зловити їх у пастку й підставити їм підніжку.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2900,7 +2938,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "βραβεῖα — нагороди переможця; πτερνίσῃ — підставити підніжку, перехитрити. Збережено образ змагання."
   },
   {
     "id": "hippolytus_daniel.2.24.2",
@@ -2916,7 +2956,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Вони ж мужньо відповіли на всі три, не бажаючи зазнати поразки в жодному з них.",
+    "uk": "Вони ж мужньо відповіли на всі три, не бажаючи зазнати поразки в жодному.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2929,7 +2969,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.24.3",
@@ -2958,7 +2999,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.24.4",
@@ -2987,7 +3029,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.24.5",
@@ -3016,7 +3059,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Умову καὶ ἐὰν μή («а якщо й ні») збережено за грецьким текстом попри її відсутність у німецькому свідку."
   },
   {
     "id": "hippolytus_daniel.2.24.6",
@@ -3046,7 +3091,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Уявна неправдива промова халдеїв у міркуванні автора; не біблійна цитата.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Уявна неправдива доповідь халдеїв є аргументом Іполита, а не історичним свідченням про здійснений епізод."
   },
   {
     "id": "hippolytus_daniel.2.24.7",
@@ -3062,7 +3109,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, щоб і після смерті називатися вірними мучениками, вони всіляко убезпечили себе, не бажаючи давати дияволові нагоду.",
+    "uk": "Отже, щоб і після смерті називатися вірними мучениками, вони всіляко убезпечили себе, не бажаючи давати дияволові жодного приводу.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3075,7 +3122,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "πιστοὶ μάρτυρες — вірні мученики; збережено термінологічну послідовність."
   },
   {
     "id": "hippolytus_daniel.2.24.8",
@@ -3091,7 +3140,7 @@
       "supplied": 2,
       "surplus": 0
     },
-    "uk": "Бо всю владу й славу вони віддали Богові, віруючи: «Він може визволити нас; [якщо ж не забажає, ми охочіше помремо, ніж виконаємо те, що ти наказав]».",
+    "uk": "Бо всю владу й славу вони вознесли Богові, віруючи: «Він може визволити нас; [якщо ж не забажає, ми охочіше помремо, ніж виконаємо те, що ти наказав]».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3104,7 +3153,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ἀνήνεγκαν — вознесли, віднесли до Бога; реконструйоване завершення збережено."
   },
   {
     "id": "hippolytus_daniel.2.25.1",
@@ -3120,7 +3171,7 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Тоді Навуходоносор сповнився гніву, і вираз його обличчя змінився стосовно Седраха, Мисаха й Авденаго. І він сказав: «Розпаліть піч усемеро сильніше, доки вона не розжариться до краю». І наказав мужам великої сили зв’язати їх та вкинути у вогненну піч, [що палала. Тоді ті мужі були зв’язані разом зі своїм одягом і головними уборами […] та вкинуті в палаючу вогненну піч] за словом царя.",
+    "uk": "Тоді Навуходоносор сповнився гніву, і змінився вираз його обличчя супроти Седраха, Мисаха й Авденаго. І він сказав: «Розпаліть піч усемеро сильніше, доки вона не розжариться до краю». І наказав мужам великої сили зв’язати їх та вкинути у вогненну піч, [що палала. Тоді ті мужі були зв’язані разом зі своїм одягом і головними уборами […] та вкинуті в палаючу вогненну піч] за словом царя.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3134,7 +3185,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Реконструйований фрагмент і лакуну збережено; σαβάροις — предмет перського одягу, переклад умовний.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "σαβάροι — назва предметів одягу, переклад «головні убори» залишено як робочий; лакуну та реконструкцію збережено."
   },
   {
     "id": "hippolytus_daniel.2.25.2",
@@ -3150,7 +3203,7 @@
       "supplied": 2,
       "surplus": 0
     },
-    "uk": "Отже, якщо належить сказати правду, перемагали [отроки. […] Бо чим більше переважало слово отроків, тим більше гнівався цар.] [І сказав він: піч] розпаліть усемеро сильніше, — безперечно, тому, що вже був ними переможений.",
+    "uk": "Отже, якщо належить сказати правду, переважали [отроки. […] Бо чим більше переважало слово отроків, тим більше гнівався цар.] [І сказав він: піч] розпаліть усемеро сильніше, — безперечно, тому, що вже був ними переможений.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3163,7 +3216,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Збережено лакуну […] та реконструйовані звороти; перевага отроків має духовне, а не військове значення."
   },
   {
     "id": "hippolytus_daniel.2.25.3",
