@@ -44,6 +44,8 @@ try{
  assert.match(await authorRows.filter({hasText:'Іполит'}).textContent(),/II–III ст\./);
  assert.equal(await p.evaluate(()=>commentaryEntries.filter(e=>e.authorId==='hippolytus').reduce((n,e)=>n+e.paragraphs.length,0)),861);
  assert.ok(await p.evaluate(()=>commentaryMatches(40,1,3).some(e=>e.authorId==='hippolytus')));
+ assert.ok(await p.evaluate(()=>commentaryMatches(0,1,22).some(e=>e.authorId==='chrysostom'&&directCommentary(e,0,1,22))));
+ assert.ok(await p.evaluate(()=>commentaryEntries.filter(e=>e.authorId==='chrysostom').some(e=>e.biblicalParallels?.length)));
  const indexed=await p.evaluate(()=>commentaryMatches(0,2).filter(e=>e.authorId==='hippolytus').flatMap(e=>hippolytusSections(e,0,2).map(x=>x.p.section)));
  assert.deepEqual(indexed,['1.18.1','1.18.4','1.18.7','1.18.8','1.18.9','1.18.10','1.18.11','2.27.8','4.23.4']);
  assert.deepEqual(await p.evaluate(()=>commentaryMatches(0,2,2).filter(e=>e.authorId==='hippolytus').flatMap(e=>hippolytusSections(e,0,2,2).map(x=>[x.p.section,hippolytusRelations(x.refs)]))),[['4.23.4','Алюзія']]);
@@ -84,6 +86,13 @@ try{
  await p.evaluate(()=>{fatherBack();fatherBack();});
  await p.click('[data-action="father-back"]');
  await p.waitForSelector('.father-author-list');
+ // Verify the original reported missing verse and clean menu.
+ await p.evaluate(()=>openChapter(0,1));
+ await p.waitForFunction(()=>current?.b.id===0&&current?.ch.n===1&&!freezing);
+ await p.evaluate(()=>selectVerse(current.ch.rows.findIndex(([v])=>v===22)));
+ assert.equal(await p.locator('[data-action="verse-commentary"]').textContent().then(t=>t.trim()),'Тлумачення вірша');
+ assert.doesNotMatch(await p.locator('#sheet').textContent(),/індексовано/i);
+ await p.click('[data-action="close"]');
  // Shared chapter and verse menus, without the old author-specific action.
  await p.evaluate(()=>openChapter(0,2));
  await p.waitForFunction(()=>current?.b.id===0&&current?.ch.n===2&&!freezing);

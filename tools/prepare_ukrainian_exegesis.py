@@ -4,6 +4,7 @@ from pathlib import Path
 from collections import Counter
 from audit_clean_corpus import audit,digest
 from strict_commentary_refs import chapter_tables
+from expand_patristic_index import expand
 
 SOURCES={"Наша Парафія","Благовіст"}
 CORE={"Бесіди на книгу Буття","Вісім слів на книгу Буття","Тлумачення псалмів","Бесіди на Євангеліє від Матфея","Бесіди на Послання до євреїв"}
@@ -70,7 +71,11 @@ def main():
     assert len({e["sha256"] for e in kept})==len(kept)
     lazarus=[e["number"] for e in kept if e["cycleTitle"]=="Сім слів про багача і Лазаря"]
     assert sorted(lazarus)==list(range(1,8)),lazarus
-    report=audit(kept,chapter_tables())
+    tables=chapter_tables()
+    expanded=expand(kept,tables)
+    report=audit(kept,tables)
+    report['expanded_index']=expanded
+    print('Expanded scripture index:',expanded)
     report.update(policy="published-ukrainian-exegesis-only",removed_counts=dict(Counter(e["reason"] for e in removed)),retained_cycles=dict(Counter(e["cycleTitle"] for e in kept)),removed=removed)
     pack["entries"]=kept
     pack["policy"]="published-ukrainian-exegesis-only"

@@ -116,7 +116,7 @@ function showTheophylactLibrary(){
 }
 function showTheophylactReference(){
   if(!current||!theophylactAvailable(current.b.id))return;
-  sheetOpen(THEOPHYLACT_AUTHOR,'<p class="ref">'+esc(ref(current.b,current.ch.n,0))+'</p><p class="sub">Відкривається повне тлумачення книги на сайті «Благовіст». Точні посилання на окремі вірші ще не індексовано.</p>'+theophylactBookRow(current.b.id)+actButton('commentary-authors','До отців','action','prev'));
+  sheetOpen(THEOPHYLACT_AUTHOR,'<p class="ref">'+esc(ref(current.b,current.ch.n,0))+'</p>'+theophylactBookRow(current.b.id)+actButton('commentary-authors','До отців','action','prev'));
 }
 const VOLUME_ORDER=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
 function workVolume(e){
@@ -218,7 +218,7 @@ function groupOrder(a,b,groups){
   return part(aa)-part(bb)||a.localeCompare(b,'uk',{numeric:true});
 }
 function workRow(e,withCycle=false,context=null){
-  const citation=e.authorId==='hippolytus'?(context?['Книга '+volumeGroup(e),hippolytusRelations(hippolytusSections(e,context.book,context.chapter,context.verse).flatMap(x=>x.refs))].filter(Boolean).join(' · '):(fatherPath[0]==='hippolytus'&&fatherPath.length===2?'':('Книга '+volumeGroup(e)))):[withCycle&&!context?workCycle(e):'',workCitation(e,context)].filter(Boolean).join(' · ');
+  const citation=e.authorId==='hippolytus'?(context?['Книга '+volumeGroup(e),hippolytusRelations(hippolytusSections(e,context.book,context.chapter,context.verse).flatMap(x=>x.refs))].filter(Boolean).join(' · '):(fatherPath[0]==='hippolytus'&&fatherPath.length===2?'':('Книга '+volumeGroup(e)))):[withCycle&&!context?workCycle(e):'',workCitation(e,context),context&&chrysostomParallels(e,context.book,context.chapter,context.verse).length&&!directCommentary(e,context.book,context.chapter,context.verse)?'Біблійні паралелі':''].filter(Boolean).join(' · ');
   const title=context&&context.verse>0&&e.authorId==='theophylact'?'Тлумачення вірша':workTitle(e);
   return '<button class="row work-row" data-action="commentary-text:'+commentaryEntries.indexOf(e)+'"><span class="row-main"><span class="row-title">'+esc(title)+'</span>'+(citation?'<span class="sub work-citation">'+esc(citation)+'</span>':'')+'</span>'+icon('next','end')+'</button>';
 }
@@ -282,20 +282,28 @@ function matchingSections(e,b,c,v){
   if(!Array.isArray(e.verseSections))return [];
   return e.verseSections.filter(s=>s&&Number.isInteger(s.start)&&Number.isInteger(s.end)&&s.start>=0&&s.end>s.start&&s.end<=e.paragraphs.length&&checkedRanges({referenceSchema:1,verseRanges:s.ranges}).some(r=>r.book===b&&r.chapter===c&&v>=r.first&&v<=r.last));
 }
+function chrysostomParallels(e,b,c,v=0){
+  if((e.authorId||'chrysostom')!=='chrysostom'||!Array.isArray(e.biblicalParallels))return [];
+  return e.biblicalParallels.filter(r=>r.evidence==='explicit-citation'&&r.book===b&&r.chapter===c&&Number.isInteger(r.first)&&Number.isInteger(r.last)&&r.first>0&&r.last>=r.first&&(!v||r.first<=v&&v<=r.last)&&Number.isInteger(r.paragraph)&&r.paragraph>=0&&r.paragraph<e.paragraphs.length);
+}
+function directCommentary(e,b,c,v=0){
+  if(e.authorId==='hippolytus')return hippolytusSections(e,b,c,v).some(x=>x.refs.some(r=>r.relation==='commentary'));
+  const exact=checkedRanges(e).some(r=>r.book===b&&r.chapter===c&&(!v||r.first<=v&&v<=r.last));
+  const chapter=checkedChapter(e);
+  return exact&&(!v||e.authorId!=='theophylact'||matchingSections(e,b,c,v).length>0)||!v&&!!chapter&&chapter.book===b&&chapter.chapter===c;
+}
 function commentaryMatches(b,c,v=0){if(language==='en')return [];
   return commentaryEntries.filter(e=>{
     if(!isOffline(e))return false;
     // Hippolytus has a section-level provisional index, not editorial-lemma ranges.
     if(e.authorId==='hippolytus')return hippolytusSections(e,b,c,v).length>0;
     if(e.editorialStatus==='draft')return false;
-    const exact=checkedRanges(e).some(r=>r.book===b&&r.chapter===c&&(v===0||(v>=r.first&&v<=r.last)));
-    if(v>0)return exact&&(e.authorId!=='theophylact'||matchingSections(e,b,c,v).length>0);
-    const chapter=checkedChapter(e);return exact||!!(chapter&&chapter.book===b&&chapter.chapter===c);
+    return directCommentary(e,b,c,v)||chrysostomParallels(e,b,c,v).length>0;
   }).sort(naturalWorks);
 }
 function commentaryHeading(entries,b,c,v=0){
   // A citation or allusion alone must not be presented as a direct commentary.
-  const direct=entries.some(e=>e.authorId!=='hippolytus'||hippolytusSections(e,b,c,v).some(x=>x.refs.some(r=>r.relation==='commentary')));
+  const direct=entries.some(e=>directCommentary(e,b,c,v));
   return direct?(v?'Тлумачення вірша':'Тлумачення глави'):'Біблійні паралелі';
 }
 function commentaryAuthors(entries){
@@ -314,6 +322,7 @@ function showCommentaries(verse=false,author=null,openSingle=false){
   const v=verse?current.ch.rows[selectedRow]?.[0]:0;
   if(verse&&(!Number.isInteger(v)||v<=0)){closeSheet();return;}
   const entries=commentaryMatches(b.id,ch.n,v);
+  if(!entries.length){if(verse)selectVerse(selectedRow);else closeSheet();return;}
   const groups=commentaryAuthors(entries),selected=groups.find(g=>g.key===author);
   commentaryAuthorSelected=selected?selected.key:null;
   const context={book:b.id,chapter:ch.n,verse:v};
@@ -322,7 +331,7 @@ function showCommentaries(verse=false,author=null,openSingle=false){
   if(selected){
     html+=actButton('commentary-authors','До отців','action','prev')+selected.entries.map(e=>workRow(e,false,context)).join('');
   }else{
-    html+=groups.map(g=>fatherGroupRow('commentary-author:'+encodeURIComponent(g.key),g.name,fatherCentury(g.key),g.entries.length)).join('')||'<p class="sub">Немає точних офлайн-тлумачень.</p>';
+    html+=groups.map(g=>fatherGroupRow('commentary-author:'+encodeURIComponent(g.key),g.name,fatherCentury(g.key),g.entries.length)).join('');
 
     if(verse)html+=actButton('commentary-back','До вірша','action','prev');
   }
@@ -349,10 +358,13 @@ function hippolytusRelations(refs){
 function workBody(e,verse=0,book=null,chapter=null){
   let indices=e.paragraphs.map((_,i)=>i);
   if(verse>0&&e.authorId==='theophylact'){
-    if(!Array.isArray(e.verseSections))return '<p class="sub">Точний уривок не індексовано. Повний текст доступний у розділі «Отці».</p>';
+    if(!Array.isArray(e.verseSections))return '';
     const matches=matchingSections(e,book,chapter,verse);
-    if(!matches.length)return '<p class="sub">Точний уривок не індексовано. Повний текст доступний у розділі «Отці».</p>';
+    if(!matches.length)return '';
     indices=[...new Set(matches.flatMap(s=>Array.from({length:s.end-s.start},(_,i)=>i+s.start)))];
+  }
+  if(book!==null&&chapter!==null&&chrysostomParallels(e,book,chapter,verse).length&&!directCommentary(e,book,chapter,verse)){
+    indices=[...new Set(chrysostomParallels(e,book,chapter,verse).map(r=>r.paragraph))].sort((a,b)=>a-b);
   }
   if(e.authorId==='hippolytus'){
     // Library reading remains complete; contextual reading shows matching paragraphs only.
@@ -377,7 +389,7 @@ function showCommentaryText(i){
   const title=v>0&&e.authorId==='theophylact'?'Тлумачення вірша':workTitle(e);
   const citation=context?ref(current.b,current.ch.n,v):workCitation(e);
   const metadata=[e.author||fatherName(e.authorId||'chrysostom'),e.authorId==='hippolytus'?'Книга '+volumeGroup(e):workVolume(e)].filter(Boolean).join(' · ');
-  sheetOpen(title,'<p class="ref commentary-reference">'+esc(citation)+'</p><p class="sub commentary-author">'+esc(metadata)+'</p>'+(v>0&&!['theophylact','hippolytus'].includes(e.authorId)?'<p class="sub commentary-note">Повний текст бесіди, що містить тлумачення цього вірша.</p>':'')+workBody(e,v,current?.b.id??null,current?.ch.n??null)+actButton('commentary-list-back','До тлумачень','action','prev'));
+  sheetOpen(title,'<p class="ref commentary-reference">'+esc(citation)+'</p><p class="sub commentary-author">'+esc(metadata)+'</p>'+workBody(e,v,current?.b.id??null,current?.ch.n??null)+actButton('commentary-list-back','До тлумачень','action','prev'));
   sheet.classList.add('reading-sheet');
 }
 const CANON_ARTICLE_ID=94;
@@ -637,7 +649,7 @@ function selectVerse(r){
   selectedRow=r;
   const c=current,[v,t]=c.ch.rows[r];
   const found=marks.some(x=>x.b===c.b.id&&x.c===c.ch.n&&x.r===r);
-  sheetOpen(ref(c.b,c.ch.n,v),'<blockquote>'+esc(t)+'</blockquote>'+actButton('mark',found?'Прибрати із закладок':'Додати до закладок','action','saved')+actButton('copy','Скопіювати уривок','action','copy')+actButton('share','Поділитися','action','share')+(v>0&&commentaryMatches(c.b.id,c.ch.n,v).length?actButton('verse-commentary',commentaryHeading(commentaryMatches(c.b.id,c.ch.n,v),c.b.id,c.ch.n,v),'action','fathers'):v>0&&commentaryMatches(c.b.id,c.ch.n).length?actButton('chapter-from-verse',commentaryHeading(commentaryMatches(c.b.id,c.ch.n),c.b.id,c.ch.n),'action','fathers')+'<p class="sub commentary-note">Точний уривок для цього вірша ще не індексовано.</p>':''));
+  sheetOpen(ref(c.b,c.ch.n,v),'<blockquote>'+esc(t)+'</blockquote>'+actButton('mark',found?'Прибрати із закладок':'Додати до закладок','action','saved')+actButton('copy','Скопіювати уривок','action','copy')+actButton('share','Поділитися','action','share')+(v>0&&commentaryMatches(c.b.id,c.ch.n,v).length?actButton('verse-commentary',commentaryHeading(commentaryMatches(c.b.id,c.ch.n,v),c.b.id,c.ch.n,v),'action','fathers'):v>0&&commentaryMatches(c.b.id,c.ch.n).length?actButton('chapter-from-verse',commentaryHeading(commentaryMatches(c.b.id,c.ch.n),c.b.id,c.ch.n),'action','fathers'):''));
 }
 function markOrSend(a){
   const {b,ch}=current,r=selectedRow,[v,t]=ch.rows[r], title=ref(b,ch.n,v);
@@ -663,7 +675,7 @@ function settings(){
 }
 function tr(uk,en){return language==='en'?en:uk;}
 function about(){
-  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.1.0-beta.10';
+  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.1.0-beta.11';
   const automatic=bridge?.automaticUpdates?.()??false;
   const label=(uk,en)=>'<p class="label">'+esc(tr(uk,en))+'</p>';
   const paragraph=(uk,en)=>'<p>'+esc(tr(uk,en))+'</p>';

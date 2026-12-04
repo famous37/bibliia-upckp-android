@@ -35,6 +35,7 @@ jobs:
         run: |
           python3 tools/check_edition.py
           python3 -m pip install beautifulsoup4==4.13.4
+          python3 tools/expand_patristic_index.py
           python3 tools/prepare_ukrainian_exegesis.py --previous previous/dist/Bibliia-UPCKP-3.0.0-rc.5.apk --out app/src/main/assets/reader/data/offline-commentaries.json --report corpus-audit.json
           python3 tools/import_theophylact.py --data app/src/main/assets/reader/data --report theophylact-audit.json
           python3 tools/audit_commentary_coverage.py
@@ -76,8 +77,8 @@ jobs:
           retry_gradle :app:lintRelease :app:assembleRelease
           retry_gradle -PplayDistribution=true :app:bundleRelease
           mkdir -p dist
-          cp app/build/outputs/apk/release/app-release.apk dist/Bibliia-3.1.0-beta.10-internal.apk
-          cp app/build/outputs/bundle/release/app-release.aab dist/Bibliia-3.1.0-beta.10-internal.aab
+          cp app/build/outputs/apk/release/app-release.apk dist/Bibliia-3.1.0-beta.11-internal.apk
+          cp app/build/outputs/bundle/release/app-release.aab dist/Bibliia-3.1.0-beta.11-internal.aab
           "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs dist/*.apk | tee dist/signature.txt
           grep -qi 'b5bd654f490b6ce748453ebe5f68c74c2d37a9117774905f2b8c12882d6bbb60' dist/signature.txt
           python3 - <<'PY'
