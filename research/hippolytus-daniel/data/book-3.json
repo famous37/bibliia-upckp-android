@@ -15,8 +15,25 @@
     },
     "uk": "Цар Навуходоносор — усім народам, племенам і мовам, що живуть по всій землі: «Нехай примножиться вам мир! Знамення й чудеса, які вчинив зі мною Бог, я вирішив звістити вам як великі й могутні. Царство Його — царство вічне, і влада Його — з роду в рід. Я, [Навуходоносор], благоденствував [у] своєму домі й процвітав. Я побачив сон, і він налякав мене; я стривожився на своєму ложі, і видіння голови моєї збентежили мене. І мною було видано постанову привести переді мною всіх мудреців Вавилона, щоб вони відкрили мені тлумачення сну. І входили волхви, віщуни й халдеї. Я розповів їм сон, але вони не відкрили мені його тлумачення, доки не прийшов Даниїл, ім’я якого Валтасар, за іменем мого бога, і який має в собі Святого Духа Божого. Йому я сказав: Валтасаре, начальнику заклиначів, про якого я знаю, що в тобі є Святий Дух Божий і жодна таємниця не є для тебе незбагненною, вислухай сон, який я бачив, і скажи мені його тлумачення».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 98,
+        "verse_end": 100,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 1,
+        "verse_end": 6,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -35,8 +52,17 @@
     },
     "uk": "Отже, Навуходоносор, побачивши дивовижні події, що сталися тоді з трьома отроками, і бувши враженим, відкрито сповістив про них через постанову всім підвладним йому народам, племенам і мовам, щоб і вони, почувши про те, що сталося, убоялися Бога й прославили Його, як і сам він, прославляючи, говорив: «Царство Його — царство вічне, і влада Його — з роду в рід».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 98,
+        "verse_end": 100,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -55,8 +81,17 @@
     },
     "uk": "Потім він розповів про те, що сталося під час його другого видіння: ніхто з волхвів, віщунів і халдеїв не міг відкрити цареві значення сказаного, доки не покликали Даниїла, який розповів йому і перше видіння. Це сталося, щоб Бог у всьому прославив Своїх слуг, пророків, понад іншими варварськими й чужоплемінними народами, які, вправляючись у земній науці, вважали, що можуть звеличуватися своєю людською мудрістю.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 3,
+        "verse_end": 6,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -115,8 +150,17 @@
     },
     "uk": "Так і у Вавилоні земна мудрість усіх мудреців стала безумством, бо вони не змогли витлумачити царського сну, доки не [прийшов] Даниїл, який мав у собі Святого Духа [Божого]. Це засвідчив і сам цар, випробувавши його в багатьох справах, і відкрито виклав це письмово, щоб Даниїл виявився шанованим не лише самим царем, а й усі підвладні цареві називали його людиною Божою та великим пророком.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 3,
+        "verse_end": 6,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -135,8 +179,17 @@
     },
     "uk": "Подібно до того, як єгиптяни колись, побачивши дивовижні діла, вчинені через Мойсея під час десяти кар, зі страху назвали його Меннутімом, що єгипетською означає «людина Божа» (бо «менну» називають людину, а «тім» — Бога), так і Навуходоносор засвідчив про Даниїла, що той має в собі Святого Духа Божого.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 5,
+        "verse_end": 6,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -155,8 +208,17 @@
     },
     "uk": "Коли ж його покликали й він став перед царем, цар сказав йому: «Я дивився на своєму ложі, й ось дерево посеред землі, і висота його велика. Дерево виросло й зміцніло, висота його сягнула неба, а його обшир — країв усієї землі. Листя його було прекрасне, плодів його багато, і пожива для всіх була в ньому. Під ним оселялися дикі звірі, а на його гілках жили птахи небесні, [і] від нього живилася всяка плоть. Я дивився в нічному видінні на своєму ложі, й ось Сторож (ір) і Святий зійшов із неба, виголосив могутнім голосом і сказав: зрубайте дерево, обрубайте його гілки, струсіть його листя й розсійте його плоди. Нехай розійдуться звірі з-під нього та птахи з його гілок. Лише парость його коріння залиште в землі, в мідних і залізних путах; серед польової трави й у росі небесній він перебуватиме, [і] зі звірами буде його частка в траві земній. Серце його зміниться, переставши бути людським, і [серце звіра буде дане] йому, і сім часів минуть над ним. За вироком Сторожа — це слово, [і] святим є рішення, щоб живі пізнали, що Всевишній панує над царством людським і дає його кому забажає, і навіть найзневаженішого з людей поставить над ним. Цей сон бачив я, цар Навуходоносор, а ти, Валтасаре, скажи його тлумачення, бо всі мудреці мого царства не можуть пояснити мені його значення, ти ж, Даниїле, можеш, бо в тобі є Святий Дух».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 7,
+        "verse_end": 15,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -175,8 +237,25 @@
     },
     "uk": "Сон, який бачив Навуходоносор, був явлений самому цареві для його напоумлення. Бо за те, що його серце звеличилося й він повстав проти Бога, поставивши золотий образ і примусивши всіх стати ідолопоклонниками, через видіння йому було показано, що й сам він перебуває під владою Божою, хоча й здавалося, що він тоді [царює] понад усіма [царями].",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 7,
+        "verse_end": 15,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 1,
+        "verse_end": 6,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -195,8 +274,17 @@
     },
     "uk": "[І щоб показати], що царство було дане йому від Бога, Даниїл сказав йому: «Ти, царю, — цар царів, якому Бог небесний дав царство сильне, могутнє [й славне] в кожному місці, де живуть сини людські».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 37,
+        "verse_end": 38,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -215,8 +303,17 @@
     },
     "uk": "І сам Навуходоносор, здивувавшись тому, як Даниїл витлумачив сон, так само сказав: «Воістину Бог ваш є Бог богів і Господь господарів, бо ти зміг відкрити цю таємницю».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 47,
+        "verse_end": 47,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -235,8 +332,17 @@
     },
     "uk": "Отже, оскільки він забув свої попередні слова й згодом гордовито звеличився, то одержав це напоумлення від Бога, ставши прикладом і пересторогою для всіх людей, тиранів і царів, щоб вони, мислячи про те, що перевищує людську міру, не впадали в пиху й не хвалилися, звеличуючись проти Бога, але, передбачаючи власну небезпеку, боялися Бога, знаючи, що й самі мають Господа на небесах.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 25,
+        "verse_end": 30,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -335,8 +441,25 @@
     },
     "uk": "Подібне сталося й із Навуходоносором. На початку вісімнадцятого року він поставив образ, як було сказано в попередній книзі, де також наведено його розміри. Коли ж минув рік, після дванадцяти місяців у нього було відібрано царство, щоб здійснився сон, який він бачив, і щоб той, хто інших забрав у полон, сам став утікачем у горах, а той, хто карав євреїв на чужій землі, сам зазнав заслуженої кари в пустельній землі.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 25,
+        "verse_end": 30,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 1,
+        "verse_end": 1,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -355,8 +478,17 @@
     },
     "uk": "Як навчає Писання, говорячи: «Тоді Даниїл, ім’я якого Валтасар, заціпенів приблизно на одну годину, і помисли його стривожили його. І відповів Валтасар: владико, нехай цей сон буде для тих, хто ненавидить тебе, а його тлумачення — для ворогів твоїх! Дерево, яке ти бачив великим і могутнім, висота якого сягнула неба, а його обшир — усієї землі, листя якого було пишним, плодів багато й пожива для всіх була в ньому, під яким жили дикі звірі, а на гілках його оселялися птахи небесні, — це ти, царю, бо ти звеличився й зміцнів, і велич твоя зросла й сягнула неба, а влада твоя — країв землі. А те, що цар бачив Сторожа (ір) і Святого, Який сходив із неба й сказав: обрубайте дерево та знищіть його, але парость його коріння залиште в землі, [у] мідних і залізних путах; серед польової трави й роси небесної він перебуватиме, і з дикими звірами буде його частка, доки сім часів не минуть над ним, — ось його тлумачення, царю, і це вирок Всевишнього, який спіткав мого владику, царя. Тебе виженуть з-поміж людей, і з дикими звірами буде твоє житло; травою, як вола, годуватимуть тебе, і під росою небесною ти перебуватимеш, [і сім часів] минуть [над тобою], доки не пізнаєш, що Всевишній панує над царством людським і дає його кому забажає. А те, що Він сказав: залиште парость коріння дерева, — означає, що царство твоє залишиться за тобою відтоді, як пізнаєш небесну владу. Тому, царю, нехай буде тобі до вподоби моя порада: викупи гріхи свої милостинями, а неправди свої — милосердям до вбогих. Можливо, буде виявлено довготерпіння до твоїх провин». Усе це спіткало царя Навуходоносора. Через дванадцять місяців, прогулюючись у царському палаці у Вавилоні, цар сказав: «Чи не це великий Вавилон, який я збудував як дім царства могутністю моєї сили, на честь моєї слави?» Ще слово було на устах царя, як пролунав голос із неба: «Тобі говорять, царю Навуходоносоре: царство твоє відійшло від тебе. Тебе виженуть з-поміж людей, і з дикими звірами буде твоє житло; травою, як вола, годуватимуть тебе, і сім часів минуть над тобою, доки не пізнаєш, що Всевишній панує над царством людським і дає його кому забажає». Тієї самої години здійснилося слово над Навуходоносором: його вигнали з-поміж людей, він їв траву, немов віл, і тіло його змочувалося росою небесною, доки волосся його не виросло, немов у левів, а нігті його не стали, немов у птахів. «І після завершення тих днів я, Навуходоносор, підвів очі свої до неба, і розум мій повернувся до мене. І Всевишнього [я благословив, і Того, Хто живе] навіки, прославив і звеличив, бо влада Його — влада вічна, і царство Його — з роду в рід. І всі, хто живе на землі, вважаються за ніщо. Він чинить за Своєю волею серед сил небесних і мешканців землі, і немає того, хто міг би противитися Його руці й сказати Йому: що Ти зробив?»",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 16,
+        "verse_end": 32,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -375,8 +507,17 @@
     },
     "uk": "Отже, сон видається таким, що сам себе пояснює, і зрозумілим для всіх, оскільки й Писання навчає, що все це саме так і сталося, і сам цар згодом, визнаючи це, розповів про те, що його спіткало.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 25,
+        "verse_end": 32,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -415,8 +556,17 @@
     },
     "uk": "Бо яку користь може принести людині цар чи володар, коли й сам він, будучи смертним, перебуває під владою Того, Хто створив його?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 22,
+        "verse_end": 22,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -535,8 +685,17 @@
     },
     "uk": "Бо якщо [слава] тих, хто посідає високі посади, подібна до сухого листя, яке ненадовго досягло розквіту, а потім одразу зів’яло, то яку користь принесло цареві Навуходоносорові його пихате слово: «Чи не це великий Вавилон, який я збудував як дім царства могутністю моєї сили, на честь моєї слави?», коли він, вигнаний, їв траву разом зі звірами в горах?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 27,
+        "verse_end": 30,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -555,8 +714,25 @@
     },
     "uk": "Де була та зухвалість, велика гордовитість його слів і велике та страшне полум’я печі, коли він не міг панувати навіть над власною душею?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 30,
+        "verse_end": 30,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 19,
+        "verse_end": 19,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -575,8 +751,17 @@
     },
     "uk": "Тому блаженний Даниїл став його порадником, бажаючи, немов добрий лікар, зцілити його рани, і говорив: «Нині нехай буде тобі до вподоби моя порада, царю: викупи гріхи свої милостинею, а неправди свої — милосердям до вбогих. Можливо, буде виявлено довготерпіння до твоїх провин».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -595,8 +780,17 @@
     },
     "uk": "Тому й, тлумачачи царський сон, він, зі сльозами на очах, засмутився, заціпенів приблизно на одну годину, і помисли його стривожили його. Він не бажав промовити навіть слова, виявляючи ту сердечну прихильність, яку мав до царя, щоб і сам цар через це розчулився серцем й, виконавши сказане пророком, міг спастися.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 16,
+        "verse_end": 16,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -615,8 +809,17 @@
     },
     "uk": "Отже, коли Даниїл стояв безмовно протягом однієї години й запанувала велика тиша, усі бачили, як він тривожився від помислів і як змінювалося його обличчя. То він бліднув через страх перед тлумаченням, щоб цар, почувши сказане про нього, не розгнівався й не наказав умертвити його; то, зміцнюваний Духом, він набував обличчя ангела, [і] вигляд його ставав вогненним, а очі сяяли, немов полум’я вогню, щоб і цим цар був вражений та убоявся.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 16,
+        "verse_end": 16,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -635,8 +838,17 @@
     },
     "uk": "Бо якщо сини Ізраїлеві не могли дивитися на обличчя блаженного Мойсея через славу його обличчя, то як же й тоді вавилоняни, побачивши, що обличчя Даниїла змінюється, не злякалися? То він являвся людиною, то поставав як ангел Божий. Усі ж стояли занімілі, очікуючи помислів, що мали вийти з його серця.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 16,
+        "verse_end": 16,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -655,8 +867,17 @@
     },
     "uk": "Тоді, вийшовши зі стану великої слави й тривоги та повернувшись до звичного стану людської природи, він відповів цареві й сказав: «Нехай же, царю, сон буде для тих, хто ненавидить тебе, а його тлумачення — для ворогів твоїх».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 16,
+        "verse_end": 16,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -675,8 +896,17 @@
     },
     "uk": "І так, почавши послідовно розповідати йому все, що мало його спіткати, він утішав царя підбадьорливими словами й знову вселяв у нього добру надію щодо майбутнього.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 17,
+        "verse_end": 24,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -695,8 +925,17 @@
     },
     "uk": "Бо говорить йому: «І оскільки цар бачив Сторожа (ір) і Святого, Який сходив із неба й сказав: зрубайте дерево, обірвіть його листя й струсіть його гілки, лише парость коріння дерева залиште в землі, — царство твоє, царю, залишиться за тобою, доки не пізнаєш небесної влади, що Всевишній панує над царством людським і дасть його кому забажає».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 20,
+        "verse_end": 23,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -715,8 +954,17 @@
     },
     "uk": "Отже, усе це спіткало царя Навуходоносора через дванадцять місяців.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 26,
+        "verse_end": 26,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -735,8 +983,17 @@
     },
     "uk": "Бо ані Писання не сказало неправди, ані Даниїл не ввів його в оману, але наперед навчив його того, що мало з ним статися.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 25,
+        "verse_end": 30,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -755,8 +1012,25 @@
     },
     "uk": "Бо дерево, яке виросло й зміцніло, висота якого сягнула неба, а обшир — краю всієї землі, означає, за Писанням, самого царя, як і Даниїл виразно пояснив це: адже цар звеличився, став славним, запанував над усією землею й підкорив віддалені народи.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 7,
+        "verse_end": 8,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 17,
+        "verse_end": 19,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -775,8 +1049,17 @@
     },
     "uk": "{А гілками його були консули, воєначальники, правителі областей та всі поставлені ним при владі, немов гілки, що виросли з дерева.}",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 9,
+        "verse_end": 9,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -795,8 +1078,17 @@
     },
     "uk": "Листя ж дерева означає постанови, висловлені його словами, які він розсилав по всій землі, наказуючи й розпоряджаючись, як бажав.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 9,
+        "verse_end": 9,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -815,8 +1107,17 @@
     },
     "uk": "{А численні плоди, які мало дерево, означають великі доходи й данину, що надходила йому від кожного народу.}",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 9,
+        "verse_end": 9,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -835,8 +1136,17 @@
     },
     "uk": "{А його обшир, утверджений на землі, означає саме царство, оскільки воно було земним, немов утвердженим на землі.}",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 8,
+        "verse_end": 8,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -855,8 +1165,17 @@
     },
     "uk": "А численні його плоди й пожива для всіх, що була в ньому, означають платню, почесті й дари, які цар роздавав усім і які були немов пожива, що її дерево дає людям.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 9,
+        "verse_end": 9,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -875,8 +1194,17 @@
     },
     "uk": "Дикі ж звірі, які оселялися під ним, означають війська та збройні сили, що завжди залишалися при цареві, невідступно служачи йому й виконуючи його накази, готові, немов дикі звірі, воювати, нищити й роздирати людей, як звірі.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 9,
+        "verse_end": 9,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -895,8 +1223,17 @@
     },
     "uk": "А птахи, що жили на його гілках, означають покору йому всіх народів, які, приходячи з далеких країв, підкорялися поставленим ним правителям, немов гілкам дерева.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 9,
+        "verse_end": 9,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -915,8 +1252,17 @@
     },
     "uk": "Отже, те, що ангел зійшов із неба й сказав: «Зрубайте дерево, струсіть його гілки, обірвіть його листя й розсійте його плоди; нехай зрушать зі своїх місць звірі з-під нього та птахи з його гілок», означає змову проти царя з боку сатрапів і підвладних йому військ.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 10,
+        "verse_end": 11,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -935,8 +1281,25 @@
     },
     "uk": "Вигнаний ними, він утік у пустелю, і в нього відібрали царство, владу й велич, які він мав раніше. І той, хто колись хвалився, говорячи: «Хто той Бог, Який визволить вас із моїх рук?», згодом, {жалюгідно схилившись до землі}, жив у горах, ревучи разом зі звірами й боячись власних сатрапів, щоб вони не вбили його.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 28,
+        "verse_end": 30,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 15,
+        "verse_end": 15,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -955,8 +1318,17 @@
     },
     "uk": "Тому Писання говорить: «На траві під відкритим небом і в росі небесній він лежатиме, і з дикими звірами буде його частка в траві земній. Серце його зміниться, переставши бути людським, і серце звіра буде дане йому».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 12,
+        "verse_end": 13,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -975,8 +1347,25 @@
     },
     "uk": "Бо великий цар і володар уже не жив, як людина, у царських палатах, але, усамітнившись у пустелях, їв траву й зелень, доки серце його, змінившись, не стало немов серце звіра, що пасеться в лісах і печерах; доки волосся його не виросло, немов у левів, а нігті його не стали великими, немов у птахів, і сім часів не минули над ним.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 13,
+        "verse_end": 13,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 30,
+        "verse_end": 30,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -995,8 +1384,17 @@
     },
     "uk": "Бо Бог Всевишній постановив, щоб усе це сталося саме так, як і Даниїл говорить: «Це вирок Всевишнього, який спіткав мого владику, царя».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 21,
+        "verse_end": 21,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1015,8 +1413,17 @@
     },
     "uk": "А Слово, почувши раду Отця й зійшовши з небес, сповістило ангелам волю Отця, як говорить Писання: «Святий зійшов із небес».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1035,8 +1442,17 @@
     },
     "uk": "Ангели ж запитали Слово: «Що Владика наказав нам зробити?» Бо «святих є запитання».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 14,
+        "verse_end": 14,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1055,8 +1471,17 @@
     },
     "uk": "Слово ж сказало їм: «Так говорить Бог Всевишній: зрубайте дерево, обірвіть його гілки й струсіть його листя».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 11,
+        "verse_end": 11,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1075,8 +1500,17 @@
     },
     "uk": "Почувши це, вони привели в сум’яття війська царя, щоб ті відібрали в нього царство.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 11,
+        "verse_end": 11,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1115,8 +1549,17 @@
     },
     "uk": "Далі говорить: «На траві під відкритим небом і в росі небесній він перебуватиме, і сім часів минуть над ним, доки не пізнає, що Бог Всевишній панує над царством людським».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 22,
+        "verse_end": 22,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1135,8 +1578,25 @@
     },
     "uk": "Отже, одні вважають сім часів сімома роками, а інші — сімома порами року, що змінюються кожні три місяці, — бо рік має чотири пори: зиму, весну, літо й осінь, — так що тоді сім таких пір минули над царем.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 13,
+        "verse_end": 13,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 22,
+        "verse_end": 22,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1155,8 +1615,25 @@
     },
     "uk": "А слова його: «Парость коріння дерева залиште в землі», [означають], що він мав знову, за волею Божою, бути відновлений у своїй владі.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 12,
+        "verse_end": 12,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 23,
+        "verse_end": 23,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1175,8 +1652,17 @@
     },
     "uk": "Бо це сталося для напоумлення царя, щоб він більше не мислив гордовито й надалі міг сказати: «І всіх, хто ходить у гордині, Він може смирити».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 34,
+        "verse_end": 34,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1215,8 +1701,17 @@
     },
     "uk": "Бо перші вісімнадцять років він царював до того часу, коли, загордившись, поставив образ. Потім, через дванадцять місяців, це сталося з ним: його вигнали з-поміж людей і відібрали в нього царство.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 26,
+        "verse_end": 30,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1235,8 +1730,17 @@
     },
     "uk": "А коли він смирився, благав Господа, сповідався й молився Богові Всевишньому, його розшукали вельможі, [і], повернувшись, він знову царював сім років.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 31,
+        "verse_end": 33,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1255,8 +1759,17 @@
     },
     "uk": "Як і сам він розповідає: «І після завершення тих днів я, Навуходоносор, підвів очі свої до неба, і розум мій повернувся до мене. І благословив я Всевишнього, возхвалив і прославив Того, Хто живе навіки, бо влада Його — влада вічна, і царство Його — з роду в рід. І всі, хто живе на землі, вважаються за ніщо. Він чинить за Своєю волею серед небесного воїнства й земних мешканців, і немає того, хто міг би противитися Його руці й сказати Йому: що Ти зробив? Того самого часу розум мій повернувся до мене, і я знову здобув честь свого царства; і вигляд мій повернувся до мене, і володарі мої та вельможі мої шукали мене. І я зміцнився у своєму царстві, і ще більша велич була додана мені. Нині ж я, Навуходоносор, хвалю, звеличую й прославляю Царя небесного, бо всі діла Його правдиві, а шляхи [Його] — суди, і всіх, хто ходить у гордині, Він може смирити».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 31,
+        "verse_end": 34,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1275,8 +1788,25 @@
     },
     "uk": "Коли він відкинув [велику] гординю, яку мав, і, зазнавши страждань у горах, сповідався Богові та пізнав небесну владу, він знову був відновлений у владі над своїм царством. Його розшукали вельможі, володарі та всі підвладні йому, які й оточили його ще більшою честю та славою, щоб здійснилося сказане у видінні: «Лише парость коріння дерева залиште в землі, доки він не пізнає, що Всевишній панує над царством людським і дає його кому забажає».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 12,
+        "verse_end": 14,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 33,
+        "verse_end": 33,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1295,8 +1825,17 @@
     },
     "uk": "Отже, такими були події, які в ті часи спіткали царя Навуходоносора, записані для [напучення] й нагадування [всім] людям. [Як] і Даниїл в образах [та] видіннях розповів про ці події як про такі, що справді сталися. Коли дійдемо до відповідного місця, зіставимо обидва свідчення й покажемо, що вони узгоджуються між собою і є правдивими.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 25,
+        "verse_end": 34,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1315,8 +1854,25 @@
     },
     "uk": "Бо два сни бачив Навуходоносор: про образ, складений із різних частин, а потім — про дерево. Даниїл витлумачив їх, і у свій час вони здійсняться.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 31,
+        "verse_end": 35,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 7,
+        "verse_end": 15,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1335,8 +1891,17 @@
     },
     "uk": "Подібно й Даниїл бачить чотирьох звірів, які виходять із моря, з яких одні вже з’явилися, а інші ще з’являться, щоб ми показали, що пророцтво Даниїла подібне до інших і рівне їм, ні в чому не відрізняючись, на засвідчення того, що вже сталося, що є нині й що ще станеться.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 2,
+        "verse_end": 7,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1375,8 +1940,17 @@
     },
     "uk": "Погляньмо ж, що говорить Писання: «Цар Валтасар улаштував великий бенкет для тисячі своїх вельмож, [і] перед ними було вино. [І] Валтасар, п’ючи й відчувши смак вина, наказав принести золоті й срібні посудини, які Навуходоносор, його батько, виніс із храму в Єрусалимі, щоб із них пили цар, його вельможі, його наложниці та дружини. [І принесли золоті й срібні посудини, які Навуходоносор, його батько, виніс із храму Божого в Єрусалимі, і пили з них цар, його вельможі, його наложниці та дружини.] Вони пили вино й прославляли богів золотих, срібних, мідних, залізних, дерев’яних і кам’яних. Тієї самої години з’явилися пальці людської руки й писали навпроти світильника на тиньку стіни царського дому, і цар бачив суглоби руки, що писала. Тоді вигляд царя змінився, помисли його збентежили, зв’язки його попереку ослабли, і коліна його билися одне об одне. І цар гучно закричав, щоб привели волхвів, халдеїв та віщунів, і сказав мудрецям Вавилона: хто прочитає цей напис і відкриє мені його тлумачення, той одягнеться в пурпур, золотий нашийник буде на його шиї, і він буде третім володарем у моєму царстві. І входили [всі] царські мудреці, але не могли ані прочитати напису, ані відкрити цареві його тлумачення. І Валтасар стривожився, вигляд його змінився, і вельможі його були збентежені».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 1,
+        "verse_end": 9,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1391,8 +1965,17 @@
     "editorial_greek": null,
     "uk": "Цар Валтасар улаштував великий бенкет для своїх вельмож і тисячоначальників та поставив перед ними багато вина. Валтасар, п’ючи вино, наказав принести золоті й срібні посудини, які цар Навуходоносор, його батько, виніс із храму в Єрусалимі, [і] щоб із них пили цар, його вельможі, його наложниці та співмешканки. І принесли золоті й срібні посудини, які його батько Навуходоносор виніс із храму в Єрусалимі, і пили з них цар, його вельможі, його наложниці та співмешканки, і прославляли вони своїх золотих, срібних, мідних, залізних і кам’яних богів. Тієї години з’явився палець руки й писав навпроти світильника на побіленій вапном стіні царського дому. І цар бачив палець руки, що писала. Тоді змінилося обличчя царя, і помисли його збентежили, зв’язки його попереку ослабли, і коліна його билися одне об одне. І цар гучно закричав, щоб привели чаклунів, заклиначів та звіздарів, і сказав мудрецям Вавилона: хто прочитає цей напис і відкриє мені його тлумачення, того я одягну в пурпур, і золотий нашийник буде на його шиї, і він буде третім після мене володарем. І ввійшли всі царські мудреці, але не могли ані прочитати напису, ані відкрити цареві його тлумачення. І цар був стривожений, і вельможі його були збентежені.",
     "translation_status": "draft_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 1,
+        "verse_end": 9,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_deu_reviewed"
   },
   {
@@ -1431,8 +2014,17 @@
     },
     "uk": "Він царює дванадцять років, а після нього — його брат Валтасар, про якого тепер оповідає Писання.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 1,
+        "verse_end": 1,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1451,8 +2043,17 @@
     },
     "uk": "На четвертому році свого царювання він улаштував великий бенкет для тисячі своїх вельмож.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 1,
+        "verse_end": 1,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1471,8 +2072,17 @@
     },
     "uk": "Коли ж вони пили, цар, загордившись, наказав принести золоті й срібні посудини, які Навуходоносор, його батько, приніс із храму в Єрусалимі, щоб із них пили його вельможі й наложниці. І те, що інші царі посвятили Богові на славу й честь, вони брали оскверненими руками, звершували з тих посудин узливання й прославляли бездушних і нерухомих ідолів.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 2,
+        "verse_end": 4,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1491,8 +2101,17 @@
     },
     "uk": "Коли ж це сталося, з’явилися пальці людської руки й писали навпроти світильника на тиньку стіни царського дому.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 5,
+        "verse_end": 5,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1511,8 +2130,25 @@
     },
     "uk": "Щодо Навуходоносора сказано: «Святий зійшов із небес», тут же говориться: «З’явилися пальці руки». Цим Писання вказує, що в останні часи саме Слово має прийняти тіло й людський образ, щоб Його вже не бачили немов у видінні, але щоб, ставши людиною у плоті й живучи серед людей, Воно виконало волю Отця.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 5,
+        "verse_end": 5,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1531,8 +2167,17 @@
     },
     "uk": "Отже, тим, що напис було зроблено на стіні, Писання показало, що це був Сам Той, Хто на горі викарбував на скрижалях закон Божий. Як говорить Писання: «І скрижалі були написані перстом Божим, і письмена були письменами Божими, викарбуваними на скрижалях».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 5,
+        "verse_end": 5,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1551,8 +2196,17 @@
     },
     "uk": "Так само й тут лише цареві явилися пальці руки, сяючи навпроти світильника, щоб написане там було визнане письменами Божими.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 5,
+        "verse_end": 5,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1571,8 +2225,17 @@
     },
     "uk": "Бо світло руки, засяявши навпроти світла світильника, затьмарило його світло, щоб було видно пальці, які писали на стіні.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 5,
+        "verse_end": 5,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1591,8 +2254,17 @@
     },
     "uk": "Побачивши їх, цар злякався й, охоплений великим трепетом, гучно закричав, щоб привели волхвів, халдеїв та віщунів. Він не розумів, що не їм дано читати письмена Божі, а тим, хто з дитинства вправлявся в законі Божому й від батьків пізнав Божественні Писання.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 6,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1611,8 +2283,17 @@
     },
     "uk": "Отже, коли всіх покликали, цар сказав їм: «Хто прочитає цей напис і відкриє мені його тлумачення, той одягнеться в пурпур, золотий нашийник буде на його шиї, і він буде третім володарем у моєму царстві». І приходили всі царські мудреці, але не могли ані прочитати напису, ані відкрити цареві його тлумачення.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 7,
+        "verse_end": 8,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1631,8 +2312,17 @@
     },
     "uk": "Бо скільки тоді вавилонян, удаючись до різноманітних хитрощів, бажали, вигадавши якесь незвичайне слово, догодити цареві, одягнутися в пурпур і здобути славу на третьому престолі! Але слово було приховане від них. Бо очі їхні притупилися, а помисли їхніх сердець закам’яніли. Адже Господь знає помисли мудрих, що вони марні.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 8,
+        "verse_end": 8,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1651,8 +2341,17 @@
     },
     "uk": "Отже, коли всі відмовлялися, серце царя стривожилося, вигляд його змінився, і вельможі його були збентежені.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 9,
+        "verse_end": 9,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1671,8 +2370,17 @@
     },
     "uk": "Тоді цариця, почувши про те, що сталося, увійшла до зали бенкету й сказала цареві: «Нехай не тривожать тебе твої помисли й нехай не змінюється твій вигляд. Є муж у твоєму царстві, в якому Дух Божий. І за днів твого батька в ньому було виявлено пильність і розуміння. І цар Навуходоносор, твій батько, поставив його начальником заклиначів, волхвів, халдеїв та віщунів. Бо в ньому — Дух Божий у великій мірі, розсудливість і розуміння; він тлумачить сни, відкриває приховане й розв’язує вузли. Це Даниїл, якому цар дав ім’я Валтасар. Отже, нехай нині покличуть його, і він звістить тобі тлумачення».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 10,
+        "verse_end": 12,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1691,8 +2399,17 @@
     },
     "uk": "Яка ж причина того, що цариця ввійшла й згадала про Даниїла? Хіба всі вельможі й друзі царя не знали його? Чи не знали вони того, що сталося за Навуходоносора: що він один витлумачив йому сни і що той поставив його начальником над мудрецями Вавилона?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 10,
+        "verse_end": 12,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1711,8 +2428,17 @@
     },
     "uk": "Знали й вони, але, заздрячи йому, оскільки він був прикрашений небесною мудрістю, не бажали сповіщати цареві про нього, щоб, коли він прийде й пояснить напис, самим згодом не бути осоромленими.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 10,
+        "verse_end": 12,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1771,8 +2497,17 @@
     },
     "uk": "Бо подібне сталося і з пророками, і з [Господом, і з апостолами]. [Так само й] щодо Даниїла зрозуміємо [те, що] сталося у [Вавилоні]: адже подальше оповідання Писання покаже, що саме так усе й відбулося.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1791,8 +2526,17 @@
     },
     "uk": "Тоді цар, почувши про нього, наказав привести Даниїла й сказав йому: «Чи ти Даниїл, один із полонених синів Юдеї, яких привів Навуходоносор, мій батько? Я чув про тебе, що ти можеш тлумачити вироки. Отже, якщо нині зможеш прочитати цей напис і відкрити мені його тлумачення, одягнешся в пурпур, золотий нашийник буде на твоїй шиї, і ти будеш третім володарем у моєму царстві».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 13,
+        "verse_end": 16,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1811,8 +2555,17 @@
     },
     "uk": "Блаженний же Даниїл, не радіючи земним дарам і не звеличуючись царською славою, відповів: «Дари твої, царю, нехай залишаться тобі, а дарунок твого дому [віддай іншому]. Я ж прочитаю напис і відкрию тобі його тлумачення».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 17,
+        "verse_end": 17,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1831,8 +2584,17 @@
     },
     "uk": "І так, розпочавши, він послідовно розповів цареві все, що сталося з його батьком, водночас навчаючи його того, що відбулося, і напоумлюючи не хвалитися й не гордитися понад належну міру, оскільки він перебуває під владою Божою.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 18,
+        "verse_end": 21,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1851,8 +2613,17 @@
     },
     "uk": "Отже, говорить йому: «Бог Всевишній дав Навуходоносорові, твоєму батькові, царство, велич, честь і славу. І через велич, яку Він дав йому, всі народи, племена й мови тремтіли та боялися перед його обличчям. Кого бажав, він умертвляв, кого бажав — бив, кого бажав — звеличував, [а кого бажав — принижував]. І коли звеличилося його серце й дух його зміцнився в гордині, він був скинутий із престолу царства, [і честь була відібрана] в нього. І його вигнали з-поміж людей, і серце його було віддане звірам, і з дикими ослами було його житло. Травою, немов вола, годували його, і тіло його змочувалося росою небесною, доки він не пізнав, що Всевишній панує над царством людським і дає його кому забажає».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 18,
+        "verse_end": 21,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1871,8 +2642,17 @@
     },
     "uk": "Сказавши це, він додав наступне, водночас докоряючи цареві й не зважаючи на його особу, щоб той, почувши, убоявся й негайно усвідомив гріх, який учинив.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 22,
+        "verse_end": 23,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1891,8 +2671,17 @@
     },
     "uk": "Отже, говорить: «І ти, його сину Валтасаре, не смирив свого серця перед Богом, хоча знав усе це, і звеличився проти Господа, Бога небесного. Ти приніс перед себе посудини Його дому, і ти, твої вельможі, [твої наложниці й] твої дружини пили з них вино. І богів золотих, срібних, [мідних], залізних, дерев’яних і кам’яних, які не бачать, не чують [і не знають], ти прославляв, [а] Бога, в руці Якого твоє дихання й усі твої шляхи, ти не прославив. Тому від Його лиця було послано суглоб руки, який накреслив цей напис: Мане, Текел, Фарес. Ось тлумачення слова: Мане — Бог виміряв твоє царство й довів його до кінця; Текел — воно було зважене на терезах і виявилося недостатнім; Фарес — твоє царство розділене й віддане мідянам та персам».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 22,
+        "verse_end": 28,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1911,8 +2700,17 @@
     },
     "uk": "Цар же, почувши напис і його тлумачення, засмутився через сказане, але наказав одягнути Даниїла в пурпур, щоб він був третім володарем у царстві.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 29,
+        "verse_end": 29,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1931,8 +2729,17 @@
     },
     "uk": "Тієї самої ночі був убитий Валтасар, цар халдейський, і Дарій Мідянин одержав царство, маючи шістдесят два роки.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 30,
+        "verse_end": 31,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1951,8 +2758,25 @@
     },
     "uk": "Коли ж Даниїл роз’яснив значення напису, як оповідає Писання, тієї самої ночі [і слово здійснилося, і царство вавилонян перейшло] до мідян, як сказано Даниїлом: «Він поставляє царів і усуває їх, знаючи те, що в темряві, і світло перебуває з Ним».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 30,
+        "verse_end": 31,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 21,
+        "verse_end": 22,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1971,8 +2795,17 @@
     },
     "uk": "Отже, Дарій, прозваний Ассуїром, одержавши [царство], поставив сто двадцять сатрапів, а над ними — трьох начальників, одним із яких був Даниїл, щоб сатрапи давали їм звіт і цар не був обтяжений. І Даниїл перевершував їх, бо дух у ньому був надзвичайний, і цар поставив його над усім своїм царством.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 1,
+        "verse_end": 3,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1991,8 +2824,17 @@
     },
     "uk": "Бо Дарій Мідянин, почувши про нього, про мудрість, яку він мав, і про його вірність та благочестя з дитинства, поставив його першим серед усіх своїх друзів і володарем над усім своїм царством, як учинив і фараон, дарувавши Іосифові почесті, другі після почестей власного царського престолу, й підпорядкувавши йому всіх правителів Єгипту.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 3,
+        "verse_end": 3,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2011,8 +2853,17 @@
     },
     "uk": "Коли ж це сталося, начальники й сатрапи, спонукані заздрістю, шукали приводу проти Даниїла, щоб, знайшовши якусь нагоду звинуватити його, умертвити його. Щоб здійснилося сказане нами трохи раніше: коли хтось є благочестивим і боїться Бога, маючи від Бога благодать і мудрість, його ненавидять інші люди, бо самі вони не удостоїлися тієї самої благодаті.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2031,8 +2882,17 @@
     },
     "uk": "Так само й сатрапи та начальники через заздрість ненавиділи Даниїла, оскільки він був мудрішим і надійнішим за всіх.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2051,8 +2911,17 @@
     },
     "uk": "Бо це засвідчило Писання, говорячи: «І жодного приводу, провини чи переступу не знайшли проти нього, бо він був вірним».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2071,8 +2940,17 @@
     },
     "uk": "Бо він не лише зберігав заповіді Божі відповідно до закону, але й царськими справами управляв із великою старанністю й точністю, не бажаючи осквернити своє чисте сумління жодною нечистою справою заради малої вигоди.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2091,8 +2969,17 @@
     },
     "uk": "Бо скільки тоді було таких, хто вдавав із себе друзів Даниїла, а в серці зловмисно ненавидів його! Вони потай посилали йому дари через інших людей і обіцяли дати значні кошти, бажаючи випробувати його простосердість, щоб, одержавши нарешті привід проти нього, звернутися до царя зі звинуваченням, ніби він роздає царське майно, і щоб таким чином його умертвили як змовника.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2111,8 +2998,17 @@
     },
     "uk": "Отже, вони повсякчас різноманітними хитрощами шукали приводу проти нього. А не знаходячи, згодом порадилися між собою, говорячи: «Не знайдемо ми приводу проти Даниїла, хіба що в постановах закону його Бога».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 5,
+        "verse_end": 5,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2131,8 +3027,17 @@
     },
     "uk": "Тоді, дійшовши одностайної згоди, вони прийшли до царя й сказали: «Царю Дарію, живи навіки! Воєначальники й сатрапи твого царства, найвищі сановники та правителі областей порадилися, щоб установити царську постанову й затвердити такий наказ: хто протягом тридцяти днів звернеться з будь-яким проханням до якогось бога чи людини, окрім тебе, царю, того буде вкинуто до лев’ячого рову. Отже, нині, царю, затвердь цей наказ і видай письмову постанову, щоб не було змінено закону персів і мідян».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 6,
+        "verse_end": 8,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2151,8 +3056,17 @@
     },
     "uk": "Тоді Дарій, не знаючи їхнього підступного задуму, наказав записати постанову й оприлюднити її.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 9,
+        "verse_end": 9,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2191,8 +3105,25 @@
     },
     "uk": "Отже, Даниїл, довідавшись про написане й зрозумівши змову, влаштовану проти нього, не злякався й не виявив боягузтва, будучи готовим радше бути відданим на поживу звірам, ніж підкоритися наказові царя. Підбадьорювало його й те, що сталося з трьома отроками: не побажавши поклонитися царському образові, вони були врятовані з вогненної печі.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 16,
+        "verse_end": 18,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2211,8 +3142,17 @@
     },
     "uk": "І ось, увійшовши до свого дому, він відчинив вікна у верхніх покоях у напрямку Єрусалима й тричі на день схиляв коліна, молився та воздавав хвалу перед своїм Богом, як робив і раніше.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2231,8 +3171,17 @@
     },
     "uk": "Отже, належить бачити благочестя блаженного Даниїла: хоча він, здавалося, і був зайнятий царськими справами, проте щодня невпинно перебував у молитві, віддаючи кесареве кесареві, а Боже — Богові.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2251,8 +3200,17 @@
     },
     "uk": "Але, можливо, хтось скаже: «Що ж? Хіба він не міг удень молитися Богові у своєму серці, а вночі, скільки бажав, потай віддаватися молитві у своєму домі, щоб не наразитися на небезпеку?» Міг, але не захотів.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2271,8 +3229,17 @@
     },
     "uk": "Бо якби він так учинив, начальники й сатрапи могли б сказати: «Як він боїться Бога, коли злякався царської постанови й підкорився тому, що наказав цар?» І вони стали б докоряти йому та звинувачувати його в невірстві. Адже це було б ділом лицемірства, а не страху перед Богом і віри в Нього.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2291,8 +3258,17 @@
     },
     "uk": "Тому він не дав супротивникам приводу для обмови. Бо кому людина підкоряється, тому й поневолена.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2311,8 +3287,17 @@
     },
     "uk": "Бо тим, хто вірує в Бога, не належить ані лицемірити, ані боятися поставлених при владі, якщо вони не чинять нічого злого. Якщо ж через віру в Бога [їх] примушують чинити інакше, їм належить радше охоче прийняти смерть, ніж виконати наказане тими.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2391,8 +3376,17 @@
     },
     "uk": "Так само й Даниїл, якому забороняли молитися, не підкорився постанові царя, щоб не поставити славу Божу нижче від слави людської.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2431,8 +3425,17 @@
     },
     "uk": "[Отже, належить] тим, хто ревно трудиться й живе в цьому світі чисто та зі страхом, не давати жодного приводу тим, хто шукає приводу, щоб вони через це ще більше осоромилися. Так і тоді начальники шукали приводу проти Даниїла й не знаходили, бо він був вірним.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2471,8 +3474,17 @@
     },
     "uk": "Тому блаженний Даниїл, більше боячись Бога й віддавши себе на смерть, був урятований ангелом від левів.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 22,
+        "verse_end": 22,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2491,8 +3503,25 @@
     },
     "uk": "Бо якби він, злякавшись постанови, утримувався від молитви протягом тридцяти днів, його віра в Бога вже [не була б чистою]. Адже ніхто не може служити двом господарям.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2571,8 +3600,17 @@
     },
     "uk": "Так само й тоді він діяв у начальниках і сатрапах, щоб через них виконати власну волю [і] вкинути блаженного Даниїла до лев’ячого рову.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 11,
+        "verse_end": 16,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2591,8 +3629,17 @@
     },
     "uk": "Підстерігши його й побачивши, що він тричі на день молиться, вони прийшли до царя, говорячи: «Царю Дарію! Хіба ти не видав наказу, щоб кожна людина, яка протягом тридцяти днів звернеться з проханням до якогось бога чи людини, окрім тебе, царю, була вкинута до лев’ячого рову?» Він же сказав: «Правдиве це слово, і постанова мідян та персів не втратить чинності».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 11,
+        "verse_end": 12,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2611,8 +3658,17 @@
     },
     "uk": "Вони ж сказали йому: «Ось Даниїл, один із полонених синів Юдеї, не підкорився твоїй постанові й тричі на день звертається зі своїми проханнями до свого Бога». Тоді цар, почувши ці слова, дуже засмутився й докладав зусиль, щоб визволити Даниїла.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 13,
+        "verse_end": 14,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2631,8 +3687,17 @@
     },
     "uk": "Бо він розпізнав їхні хитрощі: ворогуючи проти Даниїла, який був мудрішим і славнішим за всіх них, вони влаштували цю змову проти нього, бажаючи підступно віддати його звірам. І він сперечався із сатрапами, чи не зможе, випросивши його звільнення, врятувати його від небезпеки.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 14,
+        "verse_end": 14,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2651,8 +3716,17 @@
     },
     "uk": "Але щоб він не був визволений людиною й щоб це не вважалося царською милістю, а радше виявилося ділом Божим, що здійснювалося над ним, коли вже настав вечір і цар розмовляв із сатрапами, заступаючись за нього, вони сказали: «Знай, царю, що за законом мідян і персів жодного наказу й жодної постанови, яку встановить цар, не належить змінювати». Цими словами вони бажали присоромити царя, мовляв, якщо видана ним постанова не залишиться чинною й непорушною, то й решту його постанов вважатимуть недійсними.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 14,
+        "verse_end": 15,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2671,8 +3745,17 @@
     },
     "uk": "Чому ж сатрапи звинуватили одного лише Даниїла? Адже, безперечно, й троє отроків молилися разом із ним. Бо якщо вони не послухалися наказу Навуходоносора, то тим більше не підкорилися постанові Дарія.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 13,
+        "verse_end": 13,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2691,8 +3774,25 @@
     },
     "uk": "Причина ж така: тоді, за часів Навуходоносора, хоча Даниїл був присутній, халдеї не звинуватили нікого іншого, окрім трьох отроків, бо саме їм було призначене мученицьке свідчення. Так само й тепер, за часів Дарія, звинуватили лише Даниїла, бо це було його покликання.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 8,
+        "verse_end": 12,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 13,
+        "verse_end": 13,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2731,8 +3831,17 @@
     },
     "uk": "Тоді Дарій, не маючи змоги більше заперечувати сатрапам, наказав привести Даниїла, і його вкинули до лев’ячого рову.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 16,
+        "verse_end": 16,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2751,8 +3860,17 @@
     },
     "uk": "І цар відповів йому: «Бог твій, Якому ти невпинно служиш, Сам визволить тебе», — спонукаючи його не занепадати духом: «Адже я, хоча й бажав, не зміг визволити тебе, хоч і є царем; Бог же, Якому ти служиш, Сам визволить тебе», — щоб виявилося, що неможливе для людей можливе для Бога.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 16,
+        "verse_end": 16,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2771,8 +3889,17 @@
     },
     "uk": "І принесли камінь, поклали його на отвір рову, і цар запечатав його своїм перснем, щоб нічого не було змінено у справі Даниїла.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 17,
+        "verse_end": 17,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2791,8 +3918,17 @@
     },
     "uk": "І це було ділом злоби. Бо сатрапи, побоюючись, щоб цар таємно не наказав витягти його з рову, зажадали, щоб камінь було запечатано.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 17,
+        "verse_end": 17,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2831,8 +3967,17 @@
     },
     "uk": "Коли ж це сталося, цар відійшов до свого дому й ліг, не повечерявши. Страв йому не приносили, і сон відійшов від нього.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 18,
+        "verse_end": 18,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2851,8 +3996,17 @@
     },
     "uk": "Як багато може праведний муж, що боїться Бога: цар так засмутився через нього, що навіть не прийняв їжі!",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 18,
+        "verse_end": 18,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2871,8 +4025,17 @@
     },
     "uk": "І сатрапи всю ніч веселилися, немов здобувши нагороду за перемогу над Даниїлом, а цар, не спавши цілу ніч, сумував, що несправедливо погубив такого мужа, побоюючись, щоб через нього й самому не наразитися на небезпеку.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 18,
+        "verse_end": 18,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2891,8 +4054,25 @@
     },
     "uk": "Адже не було приховане від нього те, що сталося з Навуходоносором і Валтасаром: одного було вигнано з царства, а іншого за святі посудини було вбито тієї самої ночі.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 30,
+        "verse_end": 30,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 30,
+        "verse_end": 30,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2911,8 +4091,17 @@
     },
     "uk": "Тоді він устав удосвіта й поспішно прийшов до лев’ячого рову. І, вигукнувши гучним голосом, сказав: «Даниїле, слуго Бога живого! Чи зміг Бог твій, Якому ти невпинно служиш, визволити тебе з пащі левів?»",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 19,
+        "verse_end": 20,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2931,8 +4120,25 @@
     },
     "uk": "Що ж спонукало царя промовити ці слова, як не те, що він чув про події з отроками, які, не побажавши підкоритися наказові царя, були врятовані з вогненної печі? […] Подібне станеться і з ним, бо він боявся Бога, а постановою мідян і персів знехтував.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 20,
+        "verse_end": 20,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 93,
+        "verse_end": 95,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2951,8 +4157,17 @@
     },
     "uk": "І сказав Даниїл цареві: «Бог мій послав Свого ангела, і він замкнув пащі левів, і вони не заподіяли мені шкоди, бо перед Ним було виявлено мою правоту, та й перед тобою, царю, я не вчинив жодної провини».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 22,
+        "verse_end": 22,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2971,8 +4186,17 @@
     },
     "uk": "Як багато значить уповати на Бога більше, ніж на людей! Бо люди втрачають надію й віддають на смерть, а Бог не залишає Своїх слуг. Тому псалмоспівець навчає, говорячи: «Краще уповати на Господа, ніж покладатися на людину; краще надіятися на Господа, ніж надіятися на князів».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 22,
+        "verse_end": 22,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2991,8 +4215,17 @@
     },
     "uk": "Отже, коли ангел явився у рові, дикі звірі стали лагідними, і [леви], махаючи хвостами, раділи йому, підкоряючись йому, немов новому Адамові. Вони лизали святі ноги Даниїла й качалися біля слідів його ніг, бажаючи, щоб він ступав і на них.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 22,
+        "verse_end": 22,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3011,8 +4244,17 @@
     },
     "uk": "Бо якщо ми віруємо, що, коли Павла було засуджено на віддання звірам, лев, випущений на нього, припав до його ніг і облизував його, то як же не повіримо в те, що сталося з Даниїлом? Про це й сам Дарій розповів усім, розіславши письмове повідомлення. І справді, у книгах персів та мідян це записано донині, щоб не лише євреї й не лише вавилоняни, але й мідяни, перси та всі народи, що живуть під небом, почувши про те, що сталося, також убоялися Бога.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 25,
+        "verse_end": 27,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3031,8 +4273,17 @@
     },
     "uk": "Так і тоді Дарій, почувши голос Даниїла, був вражений і здивувався. Він наказав відвалити камінь і побачив Даниїла, який сидів серед левів та власними руками гладив їхні гриви. І, скликавши всіх, показав їм дивовижне видовище: диких звірів, приборканих мужем, які ніжилися під його руками.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 22,
+        "verse_end": 23,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3051,8 +4302,17 @@
     },
     "uk": "Отже, коли Даниїла підняли з рову, на ньому не було виявлено жодного ушкодження, бо він повірив своєму Богові.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 23,
+        "verse_end": 23,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3071,8 +4331,17 @@
     },
     "uk": "Тоді цар наказав, і привели мужів, які обмовили Даниїла, та вкинули їх до лев’ячого рову — їх самих, їхніх синів і дружин. І не встигли вони досягти дна рову, як леви заволоділи ними й розтрощили всі їхні кістки.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3091,8 +4360,17 @@
     },
     "uk": "Отже, ті, хто покладається на земного царя й викопує яму ближньому, самі впадуть у неї на погибель.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3111,8 +4389,25 @@
     },
     "uk": "Так сталося й тоді з трьома отроками: над тими, хто був у печі, вогонь не здобув влади, а халдеїв, які перебували зовні, охопив і спалив.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 22,
+        "verse_end": 22,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 94,
+        "verse_end": 94,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3131,8 +4426,17 @@
     },
     "uk": "Бо очі Божі справедливо віддають людям належний суд.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3171,8 +4475,17 @@
     },
     "uk": "[Нині ж ті, хто звинуватив] Даниїла й віддав його на поживу звірам, самі були знищені левами.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3191,8 +4504,17 @@
     },
     "uk": "Тоді Дарій написав [усім народам], племенам і мовам, що живуть по всій землі, звіщаючи всім мир і через видану ним тоді постанову зобов’язуючи їх шанувати Бога, як і говорить: «Від [мого] лиця видано постанову в усій області мого царства, щоб тремтіли й боялися перед лицем Бога Даниїла, бо Він — Бог живий, Який перебуває навіки; царство Його не буде зруйноване, і влада Його — до кінця. Він допомагає, визволяє і чинить чудеса та знамення на небі й на землі; Він визволив Даниїла з влади левів».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 25,
+        "verse_end": 27,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3211,8 +4533,17 @@
     },
     "uk": "Поглянь же: нині Вавилон — це світ, його сатрапи — власті цього світу, Дарій — їхній цар, рів — [ад, а леви — ангели]-карателі.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 16,
+        "verse_end": 17,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3231,8 +4562,17 @@
     },
     "uk": "[Отже, блаженного] Даниїла наслідуй, [не] боячись сатрапів і не підкоряючись людській постанові, щоб, бувши вкинутим до лев’ячого рову, ти був збережений ангелом, приборкав звірів і вони вклонилися тобі як слузі Божому, щоб не було знайдено в тобі тління, але щоб ти живим був піднятий із рову, виявився причасником воскресіння, здобув владу над своїми ворогами й подякував вічно живому Богові.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 22,
+        "verse_end": 23,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
