@@ -76,14 +76,14 @@
     "reference_mapping": "not_mapped",
     "revision": {
       "scope": "First-pass section-by-section comparison with preserved Greek and German witness; critical apparatus and final literary review pending.",
-      "reviewed_sections": 75,
+      "reviewed_sections": 95,
       "total_sections": 861,
       "books": [
         {
           "book": 1,
           "total": 180,
-          "reviewed": 75,
-          "next": "1.15.1"
+          "reviewed": 95,
+          "next": "1.18.3"
         },
         {
           "book": 2,
@@ -104,7 +104,7 @@
           "next": "4.1.1"
         }
       ],
-      "next_section": "1.15.1",
+      "next_section": "1.18.3",
       "notes": [
         "Retain authorial chronology and historical discrepancies rather than silently harmonizing with biblical text.",
         "Retain lacunae and mark reconstructed text; editorial surplus policy requires final consistency review."
