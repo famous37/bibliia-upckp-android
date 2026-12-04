@@ -33,6 +33,11 @@ try{
  await p.waitForSelector('#sheet-title');
  assert.equal(await p.locator('#sheet-title').textContent(),'About');
  assert.match(await p.locator('#sheet').textContent(),/Ukrainian edition.*English edition.*Developer/s);
+ assert.match(await p.locator('#sheet').textContent(),/Hippolytus of Rome.*Commentary on Daniel, four books.*John Chrysostom.*Theophylact of Ohrid.*Ukrainian Bible edition/s);
+ await p.click('[data-action="sources"]');
+ assert.equal(await p.locator('#sheet-title').textContent(),'Sources');
+ assert.match(await p.locator('#sheet').textContent(),/Hippolytus of Rome.*Patristic Text Archive.*CC BY 4.0/s);
+ await p.click('[data-action="about-back"]');
  await p.click('[data-action="close"]');
  await p.click('#language-switch');
  await p.waitForFunction(()=>language==='uk'&&current?.b.id===60&&current?.ch.n===3&&!freezing);
@@ -69,6 +74,8 @@ try{
  await p.click('[data-action="father-back"]');
  await p.waitForSelector('.father-author-list');
  await p.click('#about');
+ assert.equal(await p.locator('#sheet-title').textContent(),'Про застосунок');
+ assert.match(await p.locator('#sheet').textContent(),/Іполит Римський.*Даниїла, 4 книги.*Іоан Золотоустий.*Феофілакт Болгарський.*українській редакції Біблії/s);
  await p.click('[data-action="sources"]');
  assert.equal(await p.locator('#sheet-title').textContent(),'Джерела');
  assert.match(await p.locator('#sheet').textContent(),/Patristic Text Archive.*CC BY 4.0/s);

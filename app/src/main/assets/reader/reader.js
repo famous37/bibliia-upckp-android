@@ -675,7 +675,7 @@ function settings(){
 }
 function tr(uk,en){return language==='en'?en:uk;}
 function about(){
-  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.1.0-beta.11';
+  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.1.0-beta.12';
   const automatic=bridge?.automaticUpdates?.()??false;
   const label=(uk,en)=>'<p class="label">'+esc(tr(uk,en))+'</p>';
   const paragraph=(uk,en)=>'<p>'+esc(tr(uk,en))+'</p>';
@@ -687,7 +687,7 @@ function about(){
   sheetOpen(tr('Про застосунок','About'),'<div class="about-brand"><span class="brand-tile" aria-hidden="true">'+icon('logo')+'</span><span><strong>'+tr('Біблія','Bible')+'</strong><span class="sub">'+esc(version)+'</span></span></div>'+
     label('Українська редакція','Ukrainian edition')+paragraph('Переклад Патріарха Філарета. Видання УПЦ Київського Патріархату. 50 книг Старого Завіту, 27 книг Нового Завіту.','Translated by Patriarch Filaret. Published by the Ukrainian Orthodox Church of the Kyiv Patriarchate. 50 Old Testament and 27 New Testament books.')+
     label('Англійська редакція','English edition')+paragraph('Старий Завіт — оновлений англійський переклад Септуагінти Брентона; Новий Завіт — American Standard Version Byzantine Text. 3 Ездри (2 Esdras) — з архіву ASV. Збережено нумерацію першоджерел.','Old Testament — Updated Brenton English Septuagint; New Testament — American Standard Version Byzantine Text. 2 Esdras is from the ASV archive. Source versification is retained.')+
-    label('Тлумачення','Commentaries')+paragraph('Творіння святителя Іоана Золотоустого та блаженного Феофілакта Болгарського доступні українською. Іполит Римський — Тлумачення на книгу пророка Даниїла (4 книги).','Works of St John Chrysostom and Blessed Theophylact of Ohrid are available in Ukrainian.')+
+    label('Тлумачення','Commentaries')+paragraph('Українська офлайн-бібліотека тлумачень: священномученик Іполит Римський (тлумачення на книгу пророка Даниїла, 4 книги), святитель Іоан Золотоустий і блаженний Феофілакт Болгарський. Доступна у вкладці «Отці» та через відповідні глави й вірші в українській редакції Біблії.','Ukrainian-language offline commentary library: St Hippolytus of Rome (Commentary on Daniel, four books), St John Chrysostom and Blessed Theophylact of Ohrid. Available in the Fathers tab and through related chapters and verses in the Ukrainian Bible edition.')+
     label('Розробник','Developer')+paragraph('Василь Шлемко','Vasyl Shlemko')+
     actButton('sources',tr('Джерела','Sources'),'action','books')+actButton('privacy',tr('Політика конфіденційності','Privacy policy'),'action','next')+updateInfo);
 }

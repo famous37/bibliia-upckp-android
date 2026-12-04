@@ -1,51 +1,52 @@
-# Біблія УПЦ КП
+# Біблія | Bible
 
-Українська Біблія в перекладі Патріарха Київського і всієї Руси-України Філарета. Розробник застосунку — Василь Шлемко.
+Українська та англійська Біблія для Android з офлайн-бібліотекою святоотцівських тлумачень. Розробник — Василь Шлемко.
 
-## Видання
+Ukrainian and English Bible for Android with an offline Ukrainian-language patristic commentary library. Developer: Vasyl Shlemko.
 
-50 книг Старого Завіту та 27 книг Нового Завіту, включно з Псалмом 151. Збережено примітки, паралельні місця, чотири текстові додатки й шість сторінок покажчика старозавітних читань на церковних службах. Текст, пошук і додатки працюють офлайн.
+## Українська редакція
 
-## Читання
+Переклад Патріарха Філарета, видання Української Православної Церкви Київського Патріархату: 50 книг Старого Завіту, 27 книг Нового Завіту, включно з Псалмом 151 у Псалтирі. Збережено примітки, паралельні місця та церковні додатки.
 
-- У вкладці **Книги** оберіть Завіт, книгу та главу. Книгу також можна знайти за короткою назвою.
-- **Пошук** приймає слово, фразу або посилання, наприклад `Ін 3:16`, `Пс 50` чи `Мф 5:9`.
-- Торкніться номера глави над текстом для переходу до іншої глави чи вірша.
-- Торкніться вірша, щоб зберегти його, скопіювати або надіслати. Останнє місце читання відновлюється під час запуску.
-- Кнопка **Аа** змінює тему, шрифт, кегль і міжрядковий інтервал.
+## English edition
 
-## Android
+Old Testament: Updated Brenton English Septuagint. New Testament: American Standard Version Byzantine Text. 2 Esdras (3 Ezra in the Ukrainian edition) is supplied by the ASV archive. The source versification is retained.
 
-Версія 2.0.1. Мінімальна версія Android 8.0 (API 26). Цільова версія Android 17 (API 37). Пакет `ua.shlemko.bibliia` встановлюється поряд зі старим застосунком. Закладки попереднього видання зберігаються в ньому.
+## Святоотцівські тлумачення | Patristic commentaries
 
-## Збирання
+Українська офлайн-бібліотека / Ukrainian-language offline library:
 
-Відкрийте проєкт у Android Studio з JDK 17, платформою Android SDK 37.0 та Build Tools 36.0.0. Для локальної збірки:
+- Священномученик Іполит Римський (II–III ст.) — Тлумачення на книгу пророка Даниїла, чотири книги. / St Hippolytus of Rome (2nd–3rd century) — Commentary on Daniel, four books.
+- Святитель Іоан Золотоустий (IV–V ст.) — українські тлумачні твори. / St John Chrysostom (4th–5th century) — Ukrainian exegetical works.
+- Блаженний Феофілакт Болгарський (XI–XII ст.) — тлумачення на 26 книг Нового Завіту. / Blessed Theophylact of Ohrid (11th–12th century) — commentaries on 26 New Testament books.
 
-```sh
-python3 tools/check_edition.py
-./gradlew :app:assembleDebug
-```
+Тлумачення відкриваються у вкладці «Отці» та через відповідні глави і вірші української Біблії. Біблійні паралелі відокремлено від прямих тлумачень. Відсутні відповідники не створюються штучно.
 
-Пакет для тестування з’явиться в `app/build/outputs/apk/debug/`. Для релізу виконайте `./gradlew :app:lintRelease :app:assembleRelease` і підпишіть APK ключем проєкту через Android Studio або apksigner.
+Commentaries are accessible through the Fathers tab and related chapters and verses in the Ukrainian Bible edition. Biblical parallels are distinguished from direct commentaries. The English Bible does not include an English commentary library.
 
-Тексти й ілюстрації вже включені. Повторний імпорт з початкового APK:
+## Читання | Reading
 
-```sh
-python3 tools/import_edition.py 'Bible(UOC-KP).apk' app/src/main/assets/reader
-python3 tools/check_edition.py
-```
+- Офлайн-читання, пошук за текстом та біблійним посиланням, закладки, відновлення місця читання. / Offline reading, text and reference search, bookmarks, reading position.
+- Перемикання мови, налаштування шрифту та міжрядкового інтервалу, системна, світла, темна й AMOLED-теми. / Language switching, font and line spacing settings, system, light, dark and AMOLED themes.
+- Копіювання й поширення уривків із біблійними посиланнями. / Copy and share passages with references.
+- Без реєстрації, реклами та вбудованої аналітики. / No registration, advertising or built-in analytics.
 
-## Святоотцівські тлумачення (перший етап)
+## Джерела | Sources
 
-У меню глави або окремого вірша доступний локальний покажчик праць святителя Іоана Золотоустого. Точні біблійні прив'язки відокремлено від посилань на зміст збірок. Покажчик охоплює Буття, вибрані псалми, Євангелія від Матфея та Іоана, Послання до євреїв. Повні тексти відкриваються в зовнішньому браузері; для них потрібен інтернет. Сам текст Біблії та покажчик працюють офлайн.
+- Українська Біблія — переклад Патріарха Філарета, УПЦ КП.
+- [Updated Brenton English Septuagint](https://ebible.org/englxxup/) and [American Standard Version Byzantine Text](https://ebible.org/engasvbt/) — public domain.
+- [Наша Парафія](https://parafia.org.ua/biblioteka/svyatoottsivski-tvory/ioan-zolotoustyj-povne-zibrannya-tvorin-u-12-tomah/) — Іоан Золотоустий.
+- [Благовіст](https://blagovist.info/) — Іоан Золотоустий, Феофілакт Болгарський.
+- Hippolytus, Commentary on Daniel (CPG 1873). G. N. Bonwetsch / M. Richard (eds.), GCS N.F. 7, 2000; [Patristic Text Archive (BBAW)](https://github.com/PatristicTextArchive/pta_data/blob/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0037/pta001/pta0037.pta001.pta-grc1.xml), 2020, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Ukrainian translation and biblical index are adaptations; editorial verification remains incomplete.
 
-Джерела: [Наша Парафія](https://parafia.org.ua/biblioteka/svyatoottsivski-tvory/ioan-zolotoustyj-povne-zibrannya-tvorin-u-12-tomah/) (видання УПЦ КП, переклад прот. Михайла Марусяка під редакцією Патріарха Філарета), [Благовіст](https://blagovist.info/category/sviatytel-ioann-zlatoust). Дозвіл на поширення сучасних перекладів у складі APK не підтверджено, тому їхні тексти не включено. Формат `data/commentaries.json` підтримує майбутні локальні повні тексти через поля `paragraphs` і `license` після перевірки прав та джерела. Неперевірені або відсутні тлумачення не генеруються.
+## Android — internal test branch
 
-### Повнотекстова офлайн-бібліотека
+Version **3.1.0-beta.12** (versionCode 39). Android 8.0+ (API 26), target API 37. Package `ua.shlemko.bibliia`.
 
-Вкладка «Отці» читає локальні збірки, підтримує пошук за назвою та текстом. Повні бесіди також відкриваються з біблійної глави та вірша, якщо вказані відповідні прив'язки. Імпорт у застосунку приймає JSON до 48 МіБ і зберігає його в приватній пам'яті; повторний імпорт замінює попередню особисту збірку. Для підготовки файлу з дозволених до використання повних транскрипцій: `python3 tools/build_chrysostom_pack.py manifest.json --output chrysostom.json`. Формат описано в заголовку скрипта. Для вбудовування в APK вихідний шлях — `app/src/main/assets/reader/data/offline-commentaries.json`. Матеріали без біблійної прив'язки доступні в загальній бібліотеці. Дані видання і права зазначаються для кожного твору. Сучасні українські переклади не включено: повний комплект текстів і право на їх поширення не отримано. Не плутати зовнішні посилання з локальними творами.
+[Internal APK / AAB builds](https://github.com/famous37/bibliia-upckp-android/actions/workflows/bilingual-internal.yml) · [Published releases](https://github.com/famous37/bibliia-upckp-android/releases) · [Issues](https://github.com/famous37/bibliia-upckp-android/issues)
 
-### Джерела
+## Збірка | Build
 
-У «Про застосунок → Джерела» зазначено переклад Біблії, видавничі дані українських творів Іоана Золотоустого, посилання на «Нашу Парафію» та «Благовіст». Для фактично встановлених офлайн-збірок відображаються їхні власні джерела, видання, ліцензія, мова (за наявності) й кількість творів. Джерела покажчика не видаються за встановлені повні тексти.
+The bilingual internal workflow prepares the English corpus, restores the curated Ukrainian Chrysostom pack from the previous CI artifact, imports Theophylact, expands and audits the verse index, verifies Hippolytus, runs Chromium tests and builds signed APK/AAB files. The same project signing key is retained. A clean checkout alone does not contain all generated assets; use the internal workflow for the complete bilingual distribution.
+
+`./gradlew :app:lintRelease :app:assembleRelease` builds Android from a prepared checkout; `./gradlew -PplayDistribution=true :app:bundleRelease` builds the Google Play bundle. The Google Play variant disables GitHub update checks.
