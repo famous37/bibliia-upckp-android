@@ -3522,8 +3522,35 @@
     },
     "uk": "А шириною в шість ліктів він позначив шестиденне творіння, бо шостого дня була створена людина з пороху земного.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 1,
+        "verse_end": 1,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 0,
+        "chapter": 1,
+        "verse_start": 26,
+        "verse_end": 31,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 0,
+        "chapter": 2,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "Шість ліктів — авторська типологія шести днів творіння, не буквальний зміст Дан. 3:1.",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.27.9",
@@ -3539,10 +3566,21 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, Навуходоносор, надавши золоту певної форми й зробивши образ для наслідування, поставив його на рівнині Деїра в землі Вавилонській, означаючи рівниною світ, а Вавилоном — велике місто.",
+    "uk": "Отже, Навуходоносор, надавши золоту форми й зробивши образ-наслідування, поставив його на рівнині Деїра в землі Вавилонській, означаючи рівниною світ, а Вавилоном — велике місто.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 1,
+        "verse_end": 1,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "Німецький свідок у цьому параграфі обривається; повний український текст ґрунтується на грецькому.",
+    "revision_status": "first_pass_grc_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.27.10",
@@ -3558,10 +3596,29 @@
       "supplied": 0,
       "surplus": 1
     },
-    "uk": "І тоді Навуходоносор зробив один образ, а нині спокусник винайшов у світі ще більше образів, щоб через численні видовища звести всіх людей, спрямовуючи одного сюди, іншого туди. Одні поклоняються золотому образові, інші — срібному, ще інші — мідному, деякі — зробленому зі слонової кістки, а багато хто шанує глиняні й кам’яні образи. Усі ж вони, залишивши небесного Бога, підкорилися порожнім, бездушним і марним ідолам, не бажаючи поглянути вгору й споглянути красу неба, щоб, пізнавши його Бога, не змогли спастися.",
+    "uk": "І тоді Навуходоносор зробив один образ, а нині спокусник винайшов у світі багато інших образів, щоб через численні видовища звести всіх людей, спрямовуючи одного сюди, іншого туди. Одні поклоняються золотому образові, інші — срібному, ще інші — мідному, деякі — зробленому зі слонової кістки, а багато хто шанує глиняні й кам’яні образи. Усі ж вони, залишивши небесного Бога, підкорилися порожнім, бездушним і марним ідолам, не бажаючи поглянути вгору й споглянути красу неба, щоб вони не спромоглися спастися, пізнавши Бога, Якому належить небо.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 1,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 27,
+        "chapter": 113,
+        "verse_start": 12,
+        "verse_end": 16,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "Німецький текст фрагментарний; надлишкове μὴ у фігурних дужках не відтворено окремим запереченням.",
+    "revision_status": "first_pass_grc_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.27.11",
@@ -3577,10 +3634,28 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Такі хитрощі диявола. Не лише колись у Вавилоні він діяв, але й нині чинить подібне й намагається вчинити ще гірше проти слуг Божих. Він приготував собі вогненну піч, щоб нею залякати людину, не знаючи про вічне покарання вогнем, приготоване йому Богом.",
+    "uk": "Такі хитрощі диявола. Не лише колись у Вавилоні він діяв, але й нині чинить подібне й наважується чинити ще гірше проти слуг Божих. Він приготував собі вогненну піч, щоб нею залякати людину, не знаючи про вічне покарання вогнем, приготоване йому Богом.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 6,
+        "verse_end": 6,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 25,
+        "verse_start": 41,
+        "verse_end": 41,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.28.1",
@@ -3596,10 +3671,20 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Коли ж це сталося, говорить Писання: «І ці троє мужів, Седрах, Мисах та Авденаго, впали зв’язаними посеред печі й ходили посеред полум’я, оспівуючи Бога та благословляючи Господа».",
+    "uk": "Коли ж це сталося, говорить Писання: «І ці троє мужів, Седрах, Мисах та Авденаго, упали зв’язаними в середину печі й ходили посеред полум’я, оспівуючи Бога та благословляючи Господа».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 23,
+        "verse_end": 24,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.28.2",
@@ -3615,10 +3700,21 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, пута, які наклав на них цар, вогонь негайно знищив, але не торкнувся їхнього одягу й шароварів, щоб і в цьому явилося велике діло Боже.",
+    "uk": "Отже, пута, які наклав на них цар, вогонь одразу спалив, але не торкнувся їхнього одягу й шароварів, щоб і в цьому явилося велике діло Боже.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 92,
+        "verse_end": 94,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "σαράβαρα — перський одяг; «шаровари» попередній відповідник. Потребує уніфікації з 2.25.1 та 2.27.1.",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.28.3",
@@ -3636,8 +3732,18 @@
     },
     "uk": "Бо оскільки одяг був на тілах отроків, то й він освятився разом із ними й не був знищений вогнем, але завдяки їхньому мученицькому свідченню [був удостоєний честі разом із ними].",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 94,
+        "verse_end": 94,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.28.4",
@@ -3655,8 +3761,19 @@
     },
     "uk": "Нехай скажуть мені єресіархи, які заперечують власне воскресіння, як вони можуть стверджувати, що воскресіння плоті немає, коли тлінний одяг і взуття, виготовлені з мертвих тварин, не були знищені вогнем, бо покривали святе тіло? Як же й сама тлінна плоть, що оточує святу душу, не освятиться разом із нею й не перейде до нетління?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 94,
+        "verse_end": 94,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "Аргумент Іполита про воскресіння плоті, а не буквальна цитата з Даниїла.",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.28.5",
@@ -3672,10 +3789,20 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Бо якщо те, що є тлінним за природою, не зазнало тління, то як же те, що не було створене тлінним за природою, але стало мертвим через непослух, знову оживотворене силою Божою, [не] воскресне?",
+    "uk": "Бо якщо те, що є тлінним за природою, не зазнало тління, то як же те, що не було створене тлінним за природою, але було умертвлене через непослух, знову оживотворене силою Божою, [не] воскресне?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 94,
+        "verse_end": 94,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.28.6",
@@ -3691,10 +3818,21 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, Писання всіляко переконує нас вірувати Богові від усього серця, подібно до того, як і ті отроки, увірувавши, були врятовані з вогненної печі неушкодженими разом зі своїм одягом і шароварами.",
+    "uk": "Отже, Писання всіляко переконує нас вірувати Богові від усього серця, подібно до того, як і ті отроки, увірувавши, були врятовані з вогненної печі неушкодженими разом зі своїм вбранням і шароварами.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 94,
+        "verse_end": 95,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "σαράβαρα — попередній відповідник «шаровари», див. 2.28.2.",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.28.7",
@@ -3710,10 +3848,20 @@
       "supplied": 2,
       "surplus": 0
     },
-    "uk": "Бо якщо тоді вогонь не подолав їх, то як вічний вогонь може запанувати над святими, які так само вірують у Бога?",
+    "uk": "Бо якщо тоді вогонь [не] подолав їх, то як вічний вогонь може запанувати над святими, які так само вірують у Бога?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 94,
+        "verse_end": 94,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.29.1",
@@ -3729,10 +3877,20 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Тоді Азарія, ставши разом з іншими, і вони всі через піснеспів та молитву сповідували Бога посеред печі.",
+    "uk": "Тоді Азарія став разом з іншими, і вони піснеспівом та молитвою прославляли Бога посеред печі.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 24,
+        "verse_end": 25,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.29.2",
@@ -3748,10 +3906,20 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "І спочатку вони відкрито сповідували власні гріхи та гріхи своїх батьків, віддаючи славу Богові й визнаючи, що заслужено і справедливо терплять це на чужій землі, будучи полоненими й відданими беззаконному та найлукавішому [на всій землі] цареві за те, що їхні батьки не зберегли закону Господа, Бога свого.",
+    "uk": "І спочатку вони відкрито сповідували власні гріхи та гріхи своїх батьків, віддаючи славу Богові й визнаючи, що заслужено і справедливо терплять це на чужій землі, будучи полоненими й відданими беззаконному та найзлому [на всій землі] цареві за те, що їхні батьки не зберегли закону Господа, Бога свого.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 27,
+        "verse_end": 32,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.29.3",
@@ -3769,8 +3937,18 @@
     },
     "uk": "Потім, закликаючи все творіння, вони немов єдиними устами оспівували, прославляли й благословляли Бога, говорячи: «Благословенний Ти, Господи, Боже батьків наших, і достойний хвали та превознесений навіки».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 51,
+        "verse_end": 52,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.29.4",
@@ -3788,8 +3966,18 @@
     },
     "uk": "Отже, почавши зі святого, славного й величного імені, вони перейшли до самих діл Господніх, називаючи спочатку небесне, і прославляли, говорячи: «Благословляйте, усі діла Господні, Господа, оспівуйте й превозносьте Його навіки».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 52,
+        "verse_end": 57,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.29.5",
@@ -3805,10 +3993,21 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Далі, послідовно закликаючи все — сім небес, власті й сили, що в них, та воду над небом, — вони перейшли до небесної тверді. Назвавши світила, що на ній, — сонце, місяць і зорі, — вони говорили: «Благословляйте, усі світила, що рухаються на небі, оспівуйте й превозносьте Його навіки».",
+    "uk": "Далі, послідовно закликаючи все — сім небес, власті й сили, що в них, та воду над небом, — вони перейшли до небесної тверді. Назвавши світила, що на ній, — сонце, місяць і зорі, — вони говорили: «Благословляйте, усі стихії, що рухаються на небі, оспівуйте й превозносьте Його навіки».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 58,
+        "verse_end": 63,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "Сім небес і узагальнена формула про стихії — авторський виклад; не дослівна цитата окремого вірша.",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.29.6",
@@ -3824,10 +4023,20 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Потім вони перейшли до змін повітря й вітрів, які перебувають посеред творіння: до вітрів, дощів і снігопадів, холоду й спеки, світла й темряви, днів і ночей та всього подібного до них. Далі вони перейшли до основи землі.",
+    "uk": "Потім вони перейшли до змін повітря та повітряних течій, що існують посеред творіння: до вітрів, дощів і снігопадів, холоду й спеки, світла й темряви, днів і ночей та всього подібного до них. Далі вони перейшли до основи землі.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 64,
+        "verse_end": 74,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.29.7",
@@ -3843,10 +4052,20 @@
       "supplied": 9,
       "surplus": 0
     },
-    "uk": "Отже, спочатку вони почали із самої слави Божої [і прославляли]; потім — те, що понад небом, так зване надсвітове; далі назвали небесну твердь [разом] зі світилами, а потім — те, що перебуває посеред тверді.",
+    "uk": "Отже, спочатку вони почали із самої слави Божої [і прославляли]; [потім] — те, що [понад небом], так зване надсвітове; далі назвали небесну твердь [разом] зі світилами, а потім — те, що перебуває посеред тверді.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 52,
+        "verse_end": 63,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.29.8",
@@ -3864,8 +4083,18 @@
     },
     "uk": "Далі вони звернулися до землі, говорячи: «Нехай благословляє земля Господа, нехай оспівує й превозносить Його навіки». Потім — до гір і пагорбів, а далі — до всього, що росте на землі.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 74,
+        "verse_end": 76,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.29.9",
@@ -3881,10 +4110,20 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Потім вони перейшли до вод — річок, джерел і морів; далі — до тих, хто рухається у водах, морських велетнів і риб; потім — до птахів небесних, худоби й диких звірів.",
+    "uk": "Потім вони перейшли до вод — річок, джерел і морів; далі — до істот, що рухаються у водах, морських велетнів і риб; потім — до птахів небесних, худоби й диких звірів.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 77,
+        "verse_end": 81,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.29.10",
@@ -3902,8 +4141,18 @@
     },
     "uk": "Потім вони перейшли до синів людських, за порядком підносячи піснеспів.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 82,
+        "verse_end": 85,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.29.11",
@@ -3919,10 +4168,21 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Далі вони назвали підземне: духів ангелів, які стережуть Тартар, і душі праведників, щоб і вони разом із ними оспівували Бога.",
+    "uk": "Далі вони назвали підземне: духів ангелів, які утримують Тартар, і душі праведників, щоб і вони разом із ними оспівували Бога.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 86,
+        "verse_end": 87,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "Тартар і ангели, що його утримують, — авторська інтерпретація Дан. 3:86, не дослівний текст пісні.",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.29.12",
@@ -3938,10 +4198,20 @@
       "supplied": 3,
       "surplus": 0
     },
-    "uk": "А завершивши все, вони назвали самих себе останніми, як найменших і смиренних, говорячи: «Благословляйте, Ананіє, Азаріє й Мисаїле, [Господа, оспівуйте] та превозносьте Його навіки. Бо Він визволив нас з аду, спас нас від руки смерті, визволив нас із середини палаючого полум’я, і з-посеред вогню визволив нас. Прославляйте Господа, бо Він благий, бо навіки милість Його».",
+    "uk": "А завершивши все, вони назвали самих себе останніми, як найменших і смиренних, говорячи: «Благословляйте, Ананіє, Азаріє й Мисаїле, [Господа, оспівуйте] та превозносьте Його навіки. Бо Він визволив нас з аду, спас нас від руки смерті, визволив нас із середини палаючого полум’я, і з-посеред вогню визволив нас. Дякуйте Господу, бо Він благий, бо навіки милість Його».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 88,
+        "verse_end": 89,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.30.1",
@@ -3957,10 +4227,29 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Скажіть мені, троє отроків, — згадайте мене, благаю вас, щоб і я разом із вами одержав той самий жереб мученицького свідчення, — хто був четвертим із вами, хто ходив посеред печі та немов єдиними устами з вами оспівував Бога? Розкажіть нам про Його вигляд і красу, щоб і ми, побачивши Його у плоті, пізнали Його.",
+    "uk": "Скажіть мені, троє отроків, — згадайте мене, благаю вас, щоб і я разом із вами одержав той самий уділ мученицького свідчення, — хто був четвертим із вами, хто ходив посеред печі та немов єдиними устами з вами оспівував Бога? Розкажіть нам про Його вигляд і красу, щоб і ми, побачивши Його воплоченим, пізнали Його.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 49,
+        "verse_end": 51,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 92,
+        "verse_end": 92,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "Першеособове прохання Іполита про уділ мученицького свідчення та христологічна інтерпретація четвертого в печі; не слова біблійного оповідача.",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.30.2",
@@ -3976,10 +4265,20 @@
       "supplied": 0,
       "surplus": 1
     },
-    "uk": "Хто так упорядковано через ваші уста розповів про все творіння, щоб ви не оминули нічого з того, що існує і що було створене?",
+    "uk": "Хто так упорядковано через ваші уста розповів про все творіння, щоб ви не оминули нічого з того, що існує і що постало?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 57,
+        "verse_end": 88,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.30.3",
