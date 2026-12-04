@@ -4492,7 +4492,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.28.3",
@@ -4508,7 +4509,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "І сатрапи всю ніч веселилися, немов здобувши нагороду за перемогу над Даниїлом, а цар, не спавши цілу ніч, сумував, що несправедливо погубив такого мужа, побоюючись, щоб через нього й самому не наразитися на небезпеку.",
+    "uk": "І сатрапи всю ніч веселилися, немов здобувши нагороду за перемогу над Даниїлом, а цар, не склепивши очей усю ніч, сумував, бо несправедливо погубив такого мужа, й побоювався, щоб через нього й самому не наразитися на небезпеку.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4521,7 +4522,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.28.4",
@@ -4537,7 +4539,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Адже не було приховане від нього те, що сталося з Навуходоносором і Валтасаром: одного було вигнано з царства, а іншого за святі посудини було вбито тієї самої ночі.",
+    "uk": "Адже йому було відомо, що сталося з Навуходоносором і що трапилося за Валтасара: першого було вигнано з царства, а другого за святі посудини вбито тієї самої ночі.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4558,7 +4560,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.28.5",
@@ -4574,7 +4577,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Тоді він устав удосвіта й поспішно прийшов до лев’ячого рову. І, вигукнувши гучним голосом, сказав: «Даниїле, слуго Бога живого! Чи зміг Бог твій, Якому ти невпинно служиш, визволити тебе з пащі левів?»",
+    "uk": "Тоді він устав удосвіта, щойно розвиднілося, і поспішив до лев’ячого рову. І, вигукнувши гучним голосом, сказав: «Даниїле, слуго Бога живого! Чи зміг Бог твій, Якому ти невпинно служиш, визволити тебе з пащі левів?»",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4587,7 +4590,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.28.6",
@@ -4624,7 +4628,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.29.1",
@@ -4653,7 +4658,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.29.2",
@@ -4669,7 +4675,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Як багато значить уповати на Бога більше, ніж на людей! Бо люди втрачають надію й віддають на смерть, а Бог не залишає Своїх слуг. Тому псалмоспівець навчає, говорячи: «Краще уповати на Господа, ніж покладатися на людину; краще надіятися на Господа, ніж надіятися на князів».",
+    "uk": "Яку велику силу має уповання на Бога більше, ніж на людей! Бо люди втрачають надію й віддають на смерть, а Бог не залишає Своїх слуг. Тому псалмоспівець навчає, говорячи: «Краще уповати на Господа, ніж покладатися на людину; краще надіятися на Господа, ніж надіятися на князів».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4682,7 +4688,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.29.3",
@@ -4698,7 +4705,7 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Отже, коли ангел явився у рові, дикі звірі стали лагідними, і [леви], махаючи хвостами, раділи йому, підкоряючись йому, немов новому Адамові. Вони лизали святі ноги Даниїла й качалися біля слідів його ніг, бажаючи, щоб він ступав і на них.",
+    "uk": "Отже, коли ангел явився у рові, дикі звірі стали лагідними, і [леви], махаючи хвостами, радісно вітали Даниїла, підкоряючись йому, немов новому Адамові. Вони лизали його святі ноги й качалися на слідах його ніг, бажаючи, щоб він ступив і на них.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4711,7 +4718,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.29.4",
@@ -4740,7 +4748,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.29.5",
@@ -4756,7 +4765,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Так і тоді Дарій, почувши голос Даниїла, був вражений і здивувався. Він наказав відвалити камінь і побачив Даниїла, який сидів серед левів та власними руками гладив їхні гриви. І, скликавши всіх, показав їм дивовижне видовище: диких звірів, приборканих мужем, які ніжилися під його руками.",
+    "uk": "Так і тоді Дарій, почувши голос Даниїла, був вражений і здивований. Він наказав відвалити камінь і побачив Даниїла, який сидів серед левів та власними руками гладив їхні гриви. І, скликавши всіх, показав їм дивовижне видовище: дикі звірі, приборкані мужем, пестилися під його руками.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4769,7 +4778,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.29.6",
@@ -4785,7 +4795,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, коли Даниїла підняли з рову, на ньому не було виявлено жодного ушкодження, бо він повірив своєму Богові.",
+    "uk": "Отже, коли Даниїла підняли з рову, на ньому не було виявлено жодного ушкодження, бо він увірував у свого Бога.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4798,7 +4808,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.30.1",
@@ -4814,7 +4825,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Тоді цар наказав, і привели мужів, які обмовили Даниїла, та вкинули їх до лев’ячого рову — їх самих, їхніх синів і дружин. І не встигли вони досягти дна рову, як леви заволоділи ними й розтрощили всі їхні кістки.",
+    "uk": "Тоді цар наказав привести мужів, які обмовили Даниїла, і їх вкинули до лев’ячого рову — їх самих, їхніх синів та дружин. І не встигли вони досягти дна рову, як леви заволоділи ними й розтрощили всі їхні кістки.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4827,7 +4838,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.30.2",
@@ -4856,7 +4868,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.30.3",
@@ -4893,7 +4906,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.30.4",
@@ -4909,7 +4923,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо очі Божі справедливо віддають людям належний суд.",
+    "uk": "Бо очі Божі по справедливості відмірюють людям належний суд.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4922,7 +4936,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.30.5",
@@ -4968,7 +4983,8 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed",
-    "reference_note": "Есф. 7:9–10 і 9:13–14 розрізняють повішення Амана та його десятьох синів; Іполит стисло об’єднує ці події."
+    "reference_note": "Есф. 7:9–10 і 9:13–14 розрізняють повішення Амана та його десятьох синів; Іполит стисло об’єднує ці події.",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.30.6",
@@ -4997,7 +5013,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.31.1",
@@ -5026,7 +5043,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.31.2",
@@ -5055,7 +5073,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.31.3",
@@ -5071,7 +5090,7 @@
       "supplied": 6,
       "surplus": 0
     },
-    "uk": "[Отже, блаженного] Даниїла наслідуй, [не] боячись сатрапів і не підкоряючись людській постанові, щоб, бувши вкинутим до лев’ячого рову, ти був збережений ангелом, приборкав звірів і вони вклонилися тобі як слузі Божому, щоб не було знайдено в тобі тління, але щоб ти живим був піднятий із рову, виявився причасником воскресіння, здобув владу над своїми ворогами й подякував вічно живому Богові.",
+    "uk": "[Отже, блаженного] Даниїла наслідуй, [не] боячись сатрапів і не підкоряючись людській постанові, щоб, коли тебе вкинуть до лев’ячого рову, ти був збережений ангелом, приборкав звірів і вони вклонилися тобі як слузі Божому; щоб не знайшлося в тобі тління, але щоб ти живим був піднятий із рову, виявився причасником воскресіння, здобув владу над своїми ворогами й подякував вічно живому Богові.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5084,7 +5103,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.31.4",
@@ -5104,6 +5124,7 @@
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   }
 ]
