@@ -1070,7 +1070,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо, попросивши в Господа небесного, вони одержали від царя й земне.",
+    "uk": "Бо, випросивши в Господа небесні блага, вони одержали від царя й земні.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1091,7 +1091,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "τὰ ἐπουράνια / τὰ ἐπίγεια — небесні й земні блага; усунено двозначність попереднього перекладу."
   },
   {
     "id": "hippolytus_daniel.2.11.1",
@@ -1107,7 +1109,7 @@
       "supplied": 2,
       "surplus": 1
     },
-    "uk": "Отже, оскільки блаженний Даниїл розповів цареві видіння й не промовчав про його тлумачення, він залишив дослідження тим, хто має правильне розуміння, щоб сказане Даниїлом було, своєю чергою, витлумачене іншими.",
+    "uk": "Отже, оскільки блаженний Даниїл розповів цареві видіння й не промовчав про його тлумачення, він залишив це питання тим, хто має правильне розуміння, щоб сказане Даниїлом було, своєю чергою, витлумачене іншими.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1120,7 +1122,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Надлишковий артикль {τὰ} не відтворено; відновлений артикль [τὰ] не має окремого українського відповідника."
   },
   {
     "id": "hippolytus_daniel.2.11.2",
@@ -1141,7 +1145,9 @@
     "bible_refs": [],
     "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed",
-    "reference_notes": "Загальне авторське міркування; окреме біблійне місце не встановлено в первинній звірці."
+    "reference_notes": "Загальне авторське міркування; окреме біблійне місце не встановлено в первинній звірці.",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ἐπ’ ἄδηλον — неясно, без визначеного змісту; німецький свідок має «марно»."
   },
   {
     "id": "hippolytus_daniel.2.11.3",
@@ -1170,7 +1176,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.11.4",
@@ -1186,7 +1193,7 @@
       "supplied": 0,
       "surplus": 1
     },
-    "uk": "Сказавши це про образ, він далі розділяє його за зовнішнім виглядом і, відносячи його частини до царств, пояснює кожну з них окремо. Золотом він називає самого царя Навуходоносора, розповідаючи, що той є золотою головою образу.",
+    "uk": "Сказавши це про образ, він далі розділяє його за зовнішнім виглядом і, відносячи його частини до царств, пояснює кожну з них окремо. Золотом він називає самого царя Навуходоносора, пояснюючи, що той є золотою головою образу.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1199,7 +1206,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Надлишковий зворот {κατὰ μέλος} не відтворено окремо; κατὰ μέρος — по частинах."
   },
   {
     "id": "hippolytus_daniel.2.11.5",
@@ -1215,7 +1224,7 @@
       "supplied": 1,
       "surplus": 1
     },
-    "uk": "Потім називає друге царство, говорячи, що воно [менше] й що це — срібло.",
+    "uk": "Потім називає друге царство, говорячи, що воно [менше], і означає його сріблом.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1236,7 +1245,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Надлишкове {αἰνιττόμενος} не включено до основного перекладу."
   },
   {
     "id": "hippolytus_daniel.2.11.6",
@@ -1265,7 +1276,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.11.7",
@@ -1294,7 +1306,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.11.8",
@@ -1310,7 +1323,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Далі кінці ніг образу показано як глину й залізо, змішані докупи.",
+    "uk": "Далі крайні частини стоп образу показано як глину й залізо, змішані докупи.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1323,7 +1336,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ὄστρακον — випалена глина, кераміка; узгоджено з контекстом Дан. 2."
   },
   {
     "id": "hippolytus_daniel.2.11.9",
@@ -1360,7 +1375,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.12.1",
@@ -1389,7 +1405,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.12.2",
@@ -1405,7 +1422,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо образ, явлений у той час Навуходоносорові, містив у собі прообраз владарювання над усім світом.",
+    "uk": "Бо образ, явлений у той час Навуходоносорові, містив у собі прообраз царської влади над усім світом.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1418,7 +1435,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Грецьке βασιλεία в однині; німецький свідок передає множину царств."
   },
   {
     "id": "hippolytus_daniel.2.12.3",
@@ -1447,7 +1466,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.12.4",
@@ -1463,7 +1483,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Потім, після них, панували перси протягом двохсот сорока п’яти років, так що саме вони постають як срібло.",
+    "uk": "Після них панували перси протягом двохсот сорока п’яти років, тож саме вони постають як срібло.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1476,7 +1496,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "245 років — авторська хронологія перського панування, збережена без виправлення."
   },
   {
     "id": "hippolytus_daniel.2.12.5",
@@ -1492,7 +1514,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Після них панували елліни, починаючи від Олександра Македонського, протягом трьохсот років, так що вони являли собою мідь.",
+    "uk": "Після них панували елліни, починаючи від Олександра Македонського, протягом трьохсот років, тож саме вони являли собою мідь.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1505,7 +1527,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "300 років — авторська хронологія еллінського панування."
   },
   {
     "id": "hippolytus_daniel.2.12.6",
@@ -1534,7 +1558,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Ототожнення четвертого царства з Римом — авторське тлумачення."
   },
   {
     "id": "hippolytus_daniel.2.12.7",
@@ -1550,7 +1576,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Потім — пальці ніг, щоб показати народовладдя, які мають постати в різних місцевостях і розподілитися на десять пальців образу, в яких залізо буде змішане з глиною.",
+    "uk": "Потім — пальці ніг, щоб показати народовладні устрої, які мають постати в різних місцевостях, відповідно до поділу образу на десять пальців, у яких залізо буде змішане з глиною.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1564,7 +1590,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "δημοκρατίαι — народовладдя (локальні форми правління); не ототожнювати без застереження із сучасними ліберальними демократіями.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "δημοκρατίαι — народовладні устрої; німецький свідок говорить про багатьох правителів. Не ототожнювати термін із сучасними політичними системами."
   },
   {
     "id": "hippolytus_daniel.2.13.1",
@@ -1593,7 +1621,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.13.2",
@@ -1630,7 +1659,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Збережено есхатологічне тлумачення каменя як Христа та небесного царства святих."
   },
   {
     "id": "hippolytus_daniel.2.13.3",
@@ -1659,7 +1690,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "«Після завершення тих днів» — форма цитати Іполита, не гармонізована з Дан. 2:44."
   },
   {
     "id": "hippolytus_daniel.2.13.4",
@@ -1675,7 +1708,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, щоб ніхто не засумнівався у сказаному, чи справді це станеться, чи ні, пророк скріпив сказане печаттю, сказавши: «І правдивий цей сон, і достовірне його тлумачення».",
+    "uk": "Отже, щоб ніхто не засумнівався у сказаному, чи справді це станеться, чи ні, пророк скріпив сказане печаттю: «І правдивий цей сон, і достовірне його тлумачення».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1688,7 +1721,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.14.1",
@@ -1718,7 +1752,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Вісімнадцятий рік і перелік урядовців збережено за грецьким текстом Іполита; у виданні Філарета Дан. 3:1 рік не зазначено.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Вісімнадцятий рік і назви посад збережено за грецьким текстом; ὕπατοι — консули, грецька назва урядовців у цитаті."
   },
   {
     "id": "hippolytus_daniel.2.15.1",
@@ -1747,7 +1783,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.15.2",
@@ -1763,7 +1800,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо оскільки блаженний Даниїл, тлумачачи йому сон, відповів цареві: «Ти є золота голова образу», цар Навуходоносор, загордившись від цих слів і звеличившись у своєму серці, зробив подобу цього образу, щоб усі поклонялися йому як богові.",
+    "uk": "Бо коли блаженний Даниїл, тлумачачи сон, відповів цареві: «Ти є золота голова образу», цар Навуходоносор, загордившись від цих слів і звеличившись у своєму серці, зробив подобу цього образу, щоб усі поклонялися йому як богові.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1784,7 +1821,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ἀντίτυπον — відповідний образ, подоба; автор пов’язує статую з попереднім сновидінням."
   },
   {
     "id": "hippolytus_daniel.2.15.3",
@@ -1813,7 +1852,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.15.4",
@@ -1842,7 +1882,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.15.5",
@@ -1871,7 +1912,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Грецький текст окремо називає тих, хто поклонявся зі страху перед царем; у німецькому свідку цього немає."
   },
   {
     "id": "hippolytus_daniel.2.16.1",
@@ -1901,7 +1944,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "συμφωνία — назва музичного інструмента, точна ідентифікація дискусійна; не сучасний музичний жанр.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "συμφωνία — назва музичного інструмента в біблійній цитаті, а не сучасний музичний жанр; потребує термінологічного уточнення за апаратом."
   },
   {
     "id": "hippolytus_daniel.2.17.1",
@@ -1917,7 +1962,7 @@
       "supplied": 8,
       "surplus": 0
     },
-    "uk": "Бачиш погрозу царя, людини, яка чинить як тиран і не пізнала Того, Хто сказав: «Не бійтеся людей, [здатних] убити [тіло], але не [здатних] убити внутрішню людину; бійтеся ж більше Того, Хто може і душу, і тіло погубити в геєні».",
+    "uk": "Бачиш погрозу царя-тирана, який не пізнав Того, Хто сказав: «Не бійтеся людей, [здатних] убити [тіло], але не [здатних] убити внутрішню людину; бійтеся ж більше Того, Хто може і душу, і тіло погубити в геєні».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1939,7 +1984,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Цитата Мф. 10:28 має відмінне формулювання внутрішньої людини; не гармонізовано з канонічним текстом.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Збережено форму євангельської цитати з виразом τὸ ἐσώτερον — внутрішня людина; не гармонізувати з Мф. 10:28."
   },
   {
     "id": "hippolytus_daniel.2.17.2",
@@ -1968,7 +2015,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "καὶ ἐὰν μή — «а якщо й ні»; важлива умова, відсутня в наведеному німецькому свідку."
   },
   {
     "id": "hippolytus_daniel.2.18.1",
@@ -1984,7 +2033,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Поглянь на трьох отроків, які стали прикладом для всіх віруючих людей. Вони не злякалися натовпу сатрапів, не злякалися, почувши слова царя, і не жахнулися, знаючи, що в печі палає вогонь. Натомість вони знехтували всіма людьми й усім світом, маючи перед очима лише страх Божий.",
+    "uk": "Поглянь на трьох отроків, які стали прикладом для всіх віруючих людей. Вони не злякалися натовпу сатрапів, не виявили малодушності, почувши слова царя, і не жахнулися, знаючи, що в печі палає вогонь. Натомість вони знехтували всіма людьми й усім світом, маючи перед очима лише страх Божий.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1997,7 +2046,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.18.2",
@@ -2013,7 +2063,7 @@
       "supplied": 0,
       "surplus": 1
     },
-    "uk": "Даниїл, стоячи віддалік і мовчачи, навчав їх бути мужніми, усміхаючись до них і сам радіючи їхньому мученицькому свідченню. Він бачив трьох отроків, які мали одержати вінець перемоги над дияволом: вони не дали музичному мистецтву звести себе, не стали рабами насолоди від звуків інструментів, не були зведені оманою вавилонян, не скорилися царській постанові й не схилили колін перед викутим золотим образом.",
+    "uk": "Даниїл, стоячи віддалік і мовчачи, навчав їх бути мужніми, усміхаючись до них і сам радіючи їхньому мученицькому свідченню. Він бачив трьох отроків, які мали одержати вінець перемоги над дияволом: вони не дали музичному мистецтву звести себе, не стали рабами насолоди від звуків інструментів, не піддалися омані вавилонян, не скорилися царській постанові й не схилили колін перед викутим золотим образом.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2027,7 +2077,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Присутність і реакції Даниїла — авторська реконструкція Іполита, а не твердження відповідного біблійного вірша.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "μαρτυρία — мученицьке свідчення; надлишковий займенник {αὐτούς} не відтворено окремо. Присутність Даниїла — авторське пояснення."
   },
   {
     "id": "hippolytus_daniel.2.18.3",
@@ -2056,7 +2108,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "μάρτυρες — мученики, свідки; узгоджено з попередніми параграфами."
   },
   {
     "id": "hippolytus_daniel.2.19.1",
@@ -2072,7 +2126,7 @@
       "supplied": 10,
       "surplus": 0
     },
-    "uk": "Наважуся дещо сказати, і в цих словах не буде для мене небезпеки. Вони, прочитавши вислів, сказаний пророком, знали, що його написано про них. Бо як інакше він сказав щодо Вавилона: «Згадаю Раав і Вавилон перед тими, хто знає Мене», якщо не передбачав у Дусі таємниці, яка там звершувалася за Божим домобудівництвом?",
+    "uk": "Наважуся дещо сказати, і, кажучи це, не наражуся на небезпеку. Вони, прочитавши вислів, сказаний пророком, знали, що його написано про них. Бо [як] інакше [він сказав] щодо [Вавилона]: «Згадаю Раав і Вавилон перед тими, хто знає Мене», якщо не передбачав у Дусі таємниці, яка там звершувалася за Божим домобудівництвом?",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2086,7 +2140,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "У грецькій цитаті Пс. 86:4 — Раав (Ῥαάβ), у виданні Філарета — Єгипет. Авторське читання збережено; не плутати з Раав із Єрихона.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Збережено грецький виклад попри суттєві відмінності німецького свідка; цитата Пс. 86:4 за Септуагінтою. Часткові реконструкції потребують звірки апарату."
   },
   {
     "id": "hippolytus_daniel.2.19.2",
