@@ -148,6 +148,38 @@
       "assessed_without_specific_reference": 79,
       "unique_indexed_verses": 1219,
       "reference_ranges": 985
+    },
+    "literary_revision": {
+      "scope": "Second-pass Ukrainian literary and source comparison; not a substitute for full critical apparatus or semantic reference audit.",
+      "reviewed_sections": 28,
+      "total_sections": 861,
+      "books": [
+        {
+          "book": 1,
+          "total": 180,
+          "reviewed": 28,
+          "next": "1.7.1"
+        },
+        {
+          "book": 2,
+          "total": 195,
+          "reviewed": 0,
+          "next": "2.1.1"
+        },
+        {
+          "book": 3,
+          "total": 163,
+          "reviewed": 0,
+          "next": "3.1.1"
+        },
+        {
+          "book": 4,
+          "total": 323,
+          "reviewed": 0,
+          "next": "4.1.1"
+        }
+      ],
+      "next_section": "1.7.1"
     }
   }
 }
