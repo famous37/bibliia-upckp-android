@@ -122,6 +122,22 @@ def parse_verses(text, book, chapter):
         end=marks[i+1].start() if i+1<len(marks) else len(text)
         rows.append([int(m[1]),compact(text[m.end():end])])
     return rows
+
+def separate_manasseh(rows, book, chapter):
+    # The printed edition places this unnumbered prayer after 2 Chronicles 36:23.
+    if (book,chapter)==(14,36):
+        marker=' МОЛИТВА МАНАССІЇ, ЦАРЯ ЮДЕЙСЬКОГО, КОЛИ ВІН УТРИМУВАВСЯ В ПОЛОНІ У ВАВИЛОНІ'
+        for i,(n,t) in enumerate(rows):
+            if n==23 and marker in t:
+                verse,prayer=t.split(marker,1)
+                rows[i]=[n,verse]
+                rows.insert(i+1,[0,marker.strip()+prayer])
+                break
+    return rows
+
+def clean_original_title(s):
+    return re.sub(r'[А-Яа-яІіЇїЄєҐґA-Za-z]+',lambda m:m[0].replace('H','Н').replace('i','і') if re.search(r'[А-Яа-яІіЇїЄєҐґ]',m[0]) else m[0],s)
+
 def book_chapters(text,book,article):
     sections=[]
     preface=[]
@@ -151,7 +167,7 @@ def book_chapters(text,book,article):
                 refs = refs or bool(re.match(r'^(Глава|Псалом)\s+\d+\.',line))
             else: body.append(line)
         if body: rows.extend(parse_verses('\n'.join(body),book,n))
-        result.append({'n':n,'mark':suffix,'rows':rows})
+        result.append({'n':n,'mark':suffix,'rows':separate_manasseh(rows,book,n)})
     return result
 def convert(source,root):
     data=root/'data';scans=root/'scans'
@@ -168,7 +184,7 @@ def convert(source,root):
                 text=apk.read('assets/'+a['content']).decode('utf-8-sig')
                 ch=book_chapters(text,k,section=='app');dump(data/f'{k}.json',ch)
                 title,*aliases=NAMES.get(k,[name.replace('i','і')])
-                catalog.append(dict(id=k,title=title,aliases=aliases,original=name,group=group,section=section,count=len(ch)))
+                catalog.append(dict(id=k,title=title,aliases=aliases,original=clean_original_title(name),group=group,section=section,count=len(ch)))
         for k,section in [(42,'old'),(43,'new'),(91,'app')]:walk(k,section,'')
         assert {n.get('content') for n in tree if n.get('content')}=={n[7:] for n in apk.namelist() if n.startswith('assets/') and n.endswith('.txt') and apk.read(n).decode('utf-8-sig').strip()}
         images={n:apk.read(n) for n in apk.namelist() if n.startswith('assets/') and n.endswith('.png')}

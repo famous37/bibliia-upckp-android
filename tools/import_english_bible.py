@@ -19,8 +19,9 @@ def parse_usfm(source):
             t=' '.join(' '.join(parts).split())
             # Remove inline word attributes, preserving the displayed word.
             t=re.sub(r'\\\+?w\s+([^\\|]+)(?:\|[^\\]*?)?\\\+?w\*',r'\1',t)
-            t=re.sub(r'\\\+?(?:add|nd|wj|it|bd|bdit|em|sc|sup|qt|tl|no|ord|pn|k|sls|sig|bk|dc|rq|qs|qac|lik|liv|rb)\*? ?', '',t)
-            t=t.strip()
+            t=re.sub(r'\\\+?(?:add|nd|wj|it|bd|bdit|em|sc|sup|qt|tl|no|ord|pn|k|sls|sig|bk|dc|rq|qs|qac|lik|liv|rb)(?:\*| )', '',t)
+            # Closing markers have no whitespace delimiter: preserve the real following space.
+            t=' '.join(t.split())
             assert '\\' not in t,(code,c,v,t[:150])
             if t:chapters[c].append([int(v) if v.isdigit() else v,t])
         v=None;parts=[]

@@ -14,6 +14,14 @@ class TestImport(unittest.TestCase):
 """)
         self.assertEqual(code,'PSA')
         self.assertEqual(chapters[0]['rows'],[[1,'First verse.'],[2,'Second verse.'],['3-4','Joined verses.']])
+    def test_inline_marker_preserves_word_boundary(self):
+        code,chapters=parse_usfm(r"""\id MAN
+\c 1
+\v 1 O \nd Lord\nd* Almighty, the \add God\add* of our fathers.
+\v 2 \it Word\it*, and \+bd another\+bd* word.
+\v 3 \w Lord|lemma="Lord"\w* Almighty.
+""")
+        self.assertEqual(chapters[0]['rows'],[[1,'O Lord Almighty, the God of our fathers.'],[2,'Word, and another word.'],[3,'Lord Almighty.']])
     def test_required_books(self):
         self.assertEqual(len(NT),27)
         self.assertEqual(len({x[0] for x in OT+NT}),len(OT+NT))
