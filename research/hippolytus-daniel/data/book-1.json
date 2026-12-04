@@ -188,8 +188,17 @@
     },
     "uk": "У блаженного Іосії було п’ятеро синів: Іоахаз, Еліаким, він же Іоаким, Іоаннан, Седекія, він же Ієхонія, та Салум.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 13,
+        "chapter": 3,
+        "verse_start": 15,
+        "verse_end": 16,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -501,8 +510,17 @@
     },
     "uk": "Цар у гніві судив його за те, що він порушив клятву Господню та угоду, яку уклав із ним.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 39,
+        "chapter": 17,
+        "verse_start": 18,
+        "verse_end": 19,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1060,8 +1078,17 @@
     },
     "uk": "Бо коли Ісус Навин воював з аморреями, сонце вже схилялося до заходу, а битва була в самому розпалі. Побоюючись, щоб із настанням ночі чужоплемінники не втекли, блаженний Ісус вигукнув: «Нехай стане сонце над Гаваоном, а місяць — над долиною Аїалонською, доки я не здолаю цей народ». І стали сонце й місяць на своїх місцях; сонце не просувалося до заходу до завершення цілого дня, так що той день тривав двадцять чотири години. Тому й Писання засвідчило, говорячи: «Ніколи не було такого дня, щоб Бог вислухав людину».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 6,
+        "chapter": 10,
+        "verse_start": 12,
+        "verse_end": 14,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1123,6 +1150,14 @@
         "chapter": 27,
         "verse_start": 45,
         "verse_end": 51,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 6,
+        "chapter": 10,
+        "verse_start": 12,
+        "verse_end": 13,
         "relation": "allusion",
         "numbering": "filaret_app"
       }
@@ -2788,8 +2823,17 @@
     },
     "uk": "Бо в земному [належить] споглядати, немов у дзеркалі, небесне, з прообразів пізнавати духовне [і] від тимчасового очікувати вічного. Так і Мойсеєві Бог наказав спорудити скинію за прообразом, показаним йому на горі.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 1,
+        "chapter": 25,
+        "verse_start": 40,
+        "verse_end": 40,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2808,8 +2852,17 @@
     },
     "uk": "Що ж він бачив, як не образи небесної слави й небесних форм? Наслідуючи їх, він [спорудив] матеріальну скинію з нетлінного дерева, щоб [тим, хто] мислить по плоті, [явилося земне], а духовним — небесне, що [має настати]?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 1,
+        "chapter": 25,
+        "verse_start": 40,
+        "verse_end": 40,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3306,6 +3359,14 @@
         "verse_end": 21,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 1,
+        "chapter": 20,
+        "verse_start": 13,
+        "verse_end": 17,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -3385,8 +3446,17 @@
     },
     "uk": "Те саме сталося з Навуфеєм, ізраїльтянином, який не погодився віддати Ахавові свій виноградник, щоб із нього зробили город. І через це на праведника дали неправдиве свідчення, і він був несправедливо вбитий.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 11,
+        "chapter": 21,
+        "verse_start": 1,
+        "verse_end": 16,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4757,6 +4827,14 @@
         "verse_end": 55,
         "relation": "quotation",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 1,
+        "chapter": 23,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "quotation",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -4815,8 +4893,17 @@
     },
     "uk": "Так само сталося і з Товією та Саррою. Бо коли вони помолилися, тієї самої години й того самого дня було почуто благання обох і послано ангела Рафаїла зцілити їх обох.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 19,
+        "chapter": 3,
+        "verse_start": 16,
+        "verse_end": 17,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4900,6 +4987,14 @@
         "verse_start": 52,
         "verse_end": 53,
         "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 1,
+        "chapter": 23,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "quotation",
         "numbering": "filaret_app"
       }
     ],
