@@ -5126,8 +5126,17 @@
     },
     "uk": "Бо оскільки сам він не міг увійти до печі, то закликав їх вийти назовні.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 93,
+        "verse_end": 93,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5146,8 +5155,17 @@
     },
     "uk": "І трьох він покликав на ім’я, а імені четвертого не зміг назвати, бо Ісус іще не народився від Діви.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 93,
+        "verse_end": 93,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5166,8 +5184,17 @@
     },
     "uk": "І зібралися сатрапи, воєначальники, правителі областей і вельможі царя та побачили тих мужів: вогонь не здобув влади над їхніми тілами, волосина на їхній голові не обпалилася, шаровари їхні не змінилися, і запаху вогню на них не було.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 94,
+        "verse_end": 94,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5206,8 +5233,33 @@
     },
     "uk": "Бо знаходимо, що блаженного Даниїла двічі було вкинуто до лев’ячого рову, і він не був знищений звірами; а трьох отроків — у піч, і їм також вогонь не заподіяв шкоди.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 22,
+        "verse_end": 23,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 14,
+        "verse_start": 31,
+        "verse_end": 42,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 94,
+        "verse_end": 94,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5226,8 +5278,17 @@
     },
     "uk": "Зверни увагу, о [людино, що] й тоді Бог визволяв тих, кому бажав [іще жити], щоб явилося [велике діло Боже] і щоб про нього [проповідували] в усьому [світі] донині.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 94,
+        "verse_end": 94,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5266,8 +5327,25 @@
     },
     "uk": "Бо трьох отроків Він визволив, щоб виявилося, що похвальба Навуходоносора є ніщо, бажаючи показати, що неможливе для людей можливе для Бога. Адже коли Навуходоносор, загордившись, сказав: «І хто той Бог, який зможе визволити вас із вогненної печі?», Бог показав йому, що Він може визволити Своїх слуг, коли забажає.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 15,
+        "verse_end": 15,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 59,
+        "chapter": 18,
+        "verse_start": 27,
+        "verse_end": 27,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5286,8 +5364,17 @@
     },
     "uk": "Так само сталося і з Даниїлом. Бо коли Дарій сказав: «Бог, Якому ти невпинно служиш, чи зміг визволити тебе з пащі левів?», Даниїл відповів: «Бог послав Свого ангела й [загородив] пащі левів, і вони не заподіяли мені шкоди».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 20,
+        "verse_end": 22,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5306,8 +5393,25 @@
     },
     "uk": "Бо всі воєначальники й сатрапи вигадали привід, щоб умертвити Даниїла, віддавши його звірам. Бог же, знаючи їхні підступні задуми й щирість блаженного Даниїла, визволив його з пащі левів. Отже, кого бажає, Він визволяє, а кого бажає — приймає до Себе.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 4,
+        "verse_end": 9,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 22,
+        "verse_end": 22,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5326,8 +5430,17 @@
     },
     "uk": "Адже знаходимо й сімох мучеників за Антіоха, які витерпіли страшні муки й були взяті зі світу. Що ж? Хіба Бог не міг уразити царя Антіоха й визволити сімох братів? Міг, але [не забажав], щоб це стало для нас прикладом.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 23,
+        "chapter": 7,
+        "verse_start": 1,
+        "verse_end": 42,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5366,8 +5479,17 @@
     },
     "uk": "[Отже], людині належить [не противитися волі Божій]. Бо якщо живемо, то для Господа живемо; якщо помираємо, то для Господа помираємо. Отже, чи живемо, чи помираємо — ми Господні.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 73,
+        "chapter": 14,
+        "verse_start": 8,
+        "verse_end": 8,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5386,8 +5508,17 @@
     },
     "uk": "Він визволив Іону з черева морського чудовиська, бо так забажав.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 49,
+        "chapter": 2,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5406,8 +5537,17 @@
     },
     "uk": "Визволив Він і Петра з руки Ірода, вивівши його з в’язниці, бо бажав, щоб і той іще жив. А згодом, коли Сам забажав, прийняв його до Себе, розіп’ятого за Його ім’я.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 87,
+        "chapter": 12,
+        "verse_start": 6,
+        "verse_end": 11,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5446,8 +5586,17 @@
     },
     "uk": "Стефанові Він дозволив бути побитим камінням від юдеїв, але, коли той витерпів це, увінчав його.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 87,
+        "chapter": 7,
+        "verse_start": 54,
+        "verse_end": 60,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5506,8 +5655,17 @@
     },
     "uk": "Звернімося ж і до Самого Царя слави та скажімо про Сина Божого. Хіба Бог не міг визволити Свого Христа, щоб Він не був виданий юдеям? [Так, міг.] Але Він дозволив Йому постраждати, щоб ми жили через Його хресну смерть. Тому Господь, знаючи волю Божу, говорив: «Отче, нехай буде не Моя воля, а Твоя».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 59,
+        "chapter": 22,
+        "verse_start": 42,
+        "verse_end": 42,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5626,8 +5784,17 @@
     },
     "uk": "Наслідуй і ти трьох отроків та [зрозумій] їхню віру. Бо вони [сказали] цареві: «[Бог може визволити] нас; якщо ж не [забажає], ми перебуваємо під владою Божою. Ми радше охоче помремо, ніж виконаємо те, що ти наказав».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 16,
+        "verse_end": 18,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5646,8 +5813,17 @@
     },
     "uk": "Побачивши тоді, що вони вийшли з печі чистими й неушкодженими, Навуходоносор був вражений і здивувався. Бо ані волосина їхня не обпалилася, ані шаровари їхні не змінилися, і навіть запаху вогню на них не було.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 94,
+        "verse_end": 94,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5666,8 +5842,17 @@
     },
     "uk": "Отже, Навуходоносор відповів: «Благословенний Бог Седраха, Мисаха й Авденаго, Який послав Свого ангела та визволив Своїх слуг, бо вони уповали на Нього, відступили від наказу царя й віддали свої тіла, щоб не служити жодному богові, окрім свого Бога. І я видаю постанову: якщо хтось із будь-якого народу, племені чи мови промовить хулу проти [Бога Седраха], Мисаха й Авденаго, такі загинуть, а їхні доми будуть розграбовані, бо немає іншого Бога, Який міг би так визволяти». І сприяв він Седрахові, Мисахові й Авденаго в землі Вавилонській, звеличив їх та удостоїв начальствувати над усіма юдеями, що перебували в його царстві.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 95,
+        "verse_end": 97,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5706,8 +5891,17 @@
     },
     "uk": "Бо як вони прославили Самого Бога, віддавши себе на смерть, так і самі були прославлені не лише Богом, але й царем, та навчили чужоплемінні й варварські народи шанувати Бога.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 95,
+        "verse_end": 97,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
