@@ -33,7 +33,7 @@
     ]
   },
   "translation_status": "draft_complete",
-  "reference_status": "in_progress",
+  "reference_status": "first_pass_index_pending_semantic_audit",
   "notes": [
     "German is a historical translation of the Church Slavonic witness, not a direct modern translation from Greek.",
     "The PTA digital edition excludes the critical apparatus.",
@@ -71,12 +71,12 @@
       }
     ],
     "next_section": null,
-    "phase": "philological_revision",
-    "philological_revision": "in_progress",
-    "reference_mapping": "in_progress",
+    "phase": "final_editorial_and_semantic_audit",
+    "philological_revision": "first_pass_complete",
+    "reference_mapping": "first_pass_index_pending_semantic_audit",
     "revision": {
       "scope": "First-pass section-by-section comparison with preserved Greek and German witness; critical apparatus and final literary review pending.",
-      "reviewed_sections": 415,
+      "reviewed_sections": 861,
       "total_sections": 861,
       "books": [
         {
@@ -94,17 +94,17 @@
         {
           "book": 3,
           "total": 163,
-          "reviewed": 40,
-          "next": "3.8.6"
+          "reviewed": 163,
+          "next": null
         },
         {
           "book": 4,
           "total": 323,
-          "reviewed": 0,
-          "next": "4.1.1"
+          "reviewed": 323,
+          "next": null
         }
       ],
-      "next_section": "3.8.6",
+      "next_section": null,
       "notes": [
         "Retain authorial chronology and historical discrepancies rather than silently harmonizing with biblical text.",
         "Retain lacunae and mark reconstructed text; editorial surplus policy requires final consistency review."
@@ -112,37 +112,42 @@
     },
     "reference_index": {
       "numbering": "filaret_app",
-      "mapped_sections": 163,
+      "mapped_sections": 782,
       "total_sections": 861,
       "books": [
         {
           "book": 1,
           "total": 180,
-          "mapped": 0,
-          "next": "1.1.1"
+          "mapped": 168,
+          "unmapped": 12,
+          "next": null
         },
         {
           "book": 2,
           "total": 195,
-          "mapped": 163,
-          "next": "2.34.2"
+          "mapped": 180,
+          "unmapped": 15,
+          "next": null
         },
         {
           "book": 3,
           "total": 163,
-          "mapped": 0,
-          "next": "3.1.1"
+          "mapped": 153,
+          "unmapped": 10,
+          "next": null
         },
         {
           "book": 4,
           "total": 323,
-          "mapped": 0,
-          "next": "4.1.1"
+          "mapped": 281,
+          "unmapped": 42,
+          "next": null
         }
       ],
-      "scope": "First-pass alignment against the Bible application chapter/verse rows; distinguish quotations, paraphrases, commentary, and allusions. Unmapped sections are not yet assessed.",
-      "assessed_without_specific_reference": 5,
-      "unique_indexed_verses": 227
+      "scope": "First-pass verse index; all unlinked sections classified in data/verse-index.json. Semantic audit and final verification of Filaret numbering pending.",
+      "assessed_without_specific_reference": 79,
+      "unique_indexed_verses": 1219,
+      "reference_ranges": 985
     }
   }
 }
