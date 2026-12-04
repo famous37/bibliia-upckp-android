@@ -675,7 +675,7 @@ function settings(){
 }
 function tr(uk,en){return language==='en'?en:uk;}
 function about(){
-  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.1.0-beta.12';
+  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.1.0';
   const automatic=bridge?.automaticUpdates?.()??false;
   const label=(uk,en)=>'<p class="label">'+esc(tr(uk,en))+'</p>';
   const paragraph=(uk,en)=>'<p>'+esc(tr(uk,en))+'</p>';

@@ -1,4 +1,4 @@
-name: Bilingual internal test
+name: Bilingual Android 3.1.0 release
 on:
   push:
     branches: ['test/bilingual-bible']
@@ -10,7 +10,7 @@ jobs:
   internal:
     if: github.ref_name == 'test/bilingual-bible'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-java@v5
@@ -50,7 +50,7 @@ jobs:
           node tools/test_bilingual_reader.mjs
       - name: Install Android SDK
         run: |
-          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'platforms;android-37.0' 'build-tools;36.0.0'
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'platforms;android-37.0' 'build-tools;36.0.0' 'emulator' 'system-images;android-37.0;google_apis;x86_64'
       - name: Permanent signing
         env:
           KEYSTORE_BASE64: ${{ secrets.BIBLIIA_KEYSTORE_BASE64 }}
@@ -61,7 +61,7 @@ jobs:
           umask 077
           printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/bibliia-release.p12"
           echo "BIBLIIA_KEYSTORE_PATH=$RUNNER_TEMP/bibliia-release.p12" >> "$GITHUB_ENV"
-      - name: Build internal APK and Play AAB
+      - name: Build signed APK and Play AAB
         env:
           BIBLIIA_KEYSTORE_PASSWORD: ${{ secrets.BIBLIIA_KEYSTORE_PASSWORD }}
         run: |
@@ -77,8 +77,8 @@ jobs:
           retry_gradle :app:lintRelease :app:assembleRelease
           retry_gradle -PplayDistribution=true :app:bundleRelease
           mkdir -p dist
-          cp app/build/outputs/apk/release/app-release.apk dist/Bibliia-3.1.0-beta.12-internal.apk
-          cp app/build/outputs/bundle/release/app-release.aab dist/Bibliia-3.1.0-beta.12-internal.aab
+          cp app/build/outputs/apk/release/app-release.apk dist/Bibliia-UPCKP-3.1.0.apk
+          cp app/build/outputs/bundle/release/app-release.aab dist/Bibliia-UPCKP-3.1.0.aab
           "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs dist/*.apk | tee dist/signature.txt
           grep -qi 'b5bd654f490b6ce748453ebe5f68c74c2d37a9117774905f2b8c12882d6bbb60' dist/signature.txt
           python3 - <<'PY'
@@ -106,10 +106,12 @@ jobs:
           for expected in ["application-label:'Bible'", "application-label-uk:'Біблія'", "application-label-ru:'Біблія'"]:
               assert expected in text,expected
           PY
+          grep -q "versionCode='40' versionName='3.1.0'" dist/manifest-labels.txt
+          jarsigner -verify dist/Bibliia-UPCKP-3.1.0.aab
           (cd dist && sha256sum *.apk *.aab > SHA256SUMS.txt)
       - uses: actions/upload-artifact@v4
         with:
-          name: bibliia-bilingual-internal
+          name: bibliia-310-candidate
           path: |
             dist/
             app/src/main/assets/reader/data/en/provenance.json
@@ -120,3 +122,118 @@ jobs:
             commentary-coverage.json
             patristic-editorial-audit.json
           if-no-files-found: error
+      - name: Android 17 upgrade and offline bilingual smoke test
+        run: |
+          set -euo pipefail
+          export PATH="$ANDROID_HOME/platform-tools:$PATH"
+          export ANDROID_USER_HOME="$RUNNER_TEMP/bible-android"
+          export ANDROID_AVD_HOME="$ANDROID_USER_HOME/avd"
+          mkdir -p "$ANDROID_AVD_HOME"
+          sudo setfacl -m "u:$(id -un):rw" /dev/kvm
+          image='system-images;android-37.0;google_apis;x86_64'
+          echo no | "$ANDROID_HOME/cmdline-tools/latest/bin/avdmanager" create avd --name bible --package "$image" --device pixel_6 --path "$ANDROID_AVD_HOME/bible.avd"
+          if [ ! -s "$ANDROID_AVD_HOME/bible.ini" ]; then
+            printf 'avd.ini.encoding=UTF-8\npath=%s/bible.avd\ntarget=android-37.0\n' "$ANDROID_AVD_HOME" > "$ANDROID_AVD_HOME/bible.ini"
+          fi
+          "$ANDROID_HOME/emulator/emulator" -avd bible -no-window -noaudio -no-boot-anim -no-snapshot -gpu swiftshader_indirect >"$RUNNER_TEMP/emulator.log" 2>&1 &
+          emulator_pid=$!
+          trap 'kill "$emulator_pid" 2>/dev/null || true' EXIT
+          adb start-server
+          for attempt in {1..160}; do
+            kill -0 "$emulator_pid" 2>/dev/null || { cat "$RUNNER_TEMP/emulator.log"; exit 1; }
+            if adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' | grep -qx 1; then break; fi
+            sleep 2
+          done
+          adb shell getprop sys.boot_completed | tr -d '\r' | grep -qx 1
+          adb shell input keyevent KEYCODE_WAKEUP
+          adb shell wm dismiss-keyguard
+          adb shell settings put system screen_off_timeout 1800000
+          adb shell settings put global window_animation_scale 0
+          adb shell settings put global transition_animation_scale 0
+          adb shell settings put global animator_duration_scale 0
+          curl --fail --location --retry 3 --max-time 120 'https://github.com/famous37/bibliia-upckp-android/releases/download/v3.0.2/Bibliia-UPCKP-3.0.2.apk' -o "$RUNNER_TEMP/previous-signed.apk"
+          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs "$RUNNER_TEMP/previous-signed.apk" | grep -qi 'b5bd654f490b6ce748453ebe5f68c74c2d37a9117774905f2b8c12882d6bbb60'
+          adb install "$RUNNER_TEMP/previous-signed.apk"
+          python3 - <<'PY'
+          import sys
+          sys.path.insert(0,'tools')
+          from smoke_android import launch,find,tap
+          launch()
+          find("Буття")
+          tap("На початку створив Бог")
+          tap("Додати до закладок")
+          PY
+          adb install -r dist/Bibliia-UPCKP-3.1.0.apk
+          adb shell dumpsys package ua.shlemko.bibliia | grep 'versionName=3.1.0$'
+          adb shell svc wifi disable
+          adb shell svc data disable
+          python3 - <<'PY'
+          import sys
+          sys.path.insert(0,'tools')
+          from smoke_android import launch,find,tap,adb,PACKAGE
+          launch()
+          tap("Закладки")
+          find("Буття 1:1")
+          tap("Читання")
+          find("Буття")
+          tap("Switch to English")
+          find("Genesis")
+          tap("Switch to Ukrainian")
+          find("Буття")
+          tap("Отці")
+          find("Іполит Римський")
+          find("Іоан Золотоустий")
+          find("Феофілакт Болгарський")
+          print("Signed in-place upgrade, retained bookmark, offline bilingual reader and Fathers passed.")
+          PY
+      - name: Capture failure diagnostics
+        if: failure()
+        run: |
+          mkdir -p diagnostics
+          timeout 20 adb logcat -d -t 1000 > diagnostics/logcat.txt || true
+          timeout 15 adb exec-out screencap -p > diagnostics/screen.png || true
+          cp "$RUNNER_TEMP/emulator.log" diagnostics/ || true
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: bibliia-310-diagnostics
+          path: diagnostics/
+          if-no-files-found: ignore
+  publish:
+    needs: internal
+    if: github.ref_name == 'test/bilingual-bible'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: bibliia-310-candidate
+          path: release-artifacts
+      - name: Publish stable GitHub release after checks
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          cd release-artifacts/dist
+          sha256sum -c SHA256SUMS.txt
+          grep -qi 'b5bd654f490b6ce748453ebe5f68c74c2d37a9117774905f2b8c12882d6bbb60' signature.txt
+          if gh release view v3.1.0 >/dev/null 2>&1; then
+            echo 'Release v3.1.0 already exists; leaving it unchanged.'
+            exit 0
+          fi
+          cat > notes.md <<'EOF'
+          ## Українська
+          - Українська та англійська Біблія з офлайн-читанням і перемиканням мови.
+          - Святоотцівська бібліотека: Іполит Римський (4 книги тлумачень на Даниїла), Іоан Золотоустий та Феофілакт Болгарський.
+          - Біблійні відповідники, оновлена навігація, уніфікований інтерфейс, закладки й копіювання з посиланням.
+          - Постійний цифровий підпис; оновлення без видалення попередньої версії.
+          ## English
+          - Offline Ukrainian and English Bible with language switching.
+          - Ukrainian patristic library: Hippolytus of Rome, John Chrysostom and Theophylact of Ohrid.
+          - Improved navigation, unified interface, scripture references and bookmarks.
+          - Signed APK for GitHub and AAB for Google Play.
+          EOF
+          gh release create v3.1.0 Bibliia-UPCKP-3.1.0.apk Bibliia-UPCKP-3.1.0.aab SHA256SUMS.txt --target "$GITHUB_SHA" --title 'Біблія | Bible 3.1.0' --notes-file notes.md --latest
+          gh release view v3.1.0 --json isDraft,isPrerelease,assets,url

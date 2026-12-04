@@ -39,14 +39,14 @@ Commentaries are accessible through the Fathers tab and related chapters and ver
 - [Благовіст](https://blagovist.info/) — Іоан Золотоустий, Феофілакт Болгарський.
 - Hippolytus, Commentary on Daniel (CPG 1873). G. N. Bonwetsch / M. Richard (eds.), GCS N.F. 7, 2000; [Patristic Text Archive (BBAW)](https://github.com/PatristicTextArchive/pta_data/blob/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0037/pta001/pta0037.pta001.pta-grc1.xml), 2020, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Ukrainian translation and biblical index are adaptations; editorial verification remains incomplete.
 
-## Android — internal test branch
+## Android
 
-Version **3.1.0-beta.12** (versionCode 39). Android 8.0+ (API 26), target API 37. Package `ua.shlemko.bibliia`.
+Version **3.1.0** (versionCode 40). Android 8.0+ (API 26), target API 37. Package `ua.shlemko.bibliia`.
 
-[Internal APK / AAB builds](https://github.com/famous37/bibliia-upckp-android/actions/workflows/bilingual-internal.yml) · [Published releases](https://github.com/famous37/bibliia-upckp-android/releases) · [Issues](https://github.com/famous37/bibliia-upckp-android/issues)
+[Automated Android builds](https://github.com/famous37/bibliia-upckp-android/actions/workflows/bilingual-internal.yml) · [Published releases](https://github.com/famous37/bibliia-upckp-android/releases) · [Issues](https://github.com/famous37/bibliia-upckp-android/issues)
 
 ## Збірка | Build
 
-The bilingual internal workflow prepares the English corpus, restores the curated Ukrainian Chrysostom pack from the previous CI artifact, imports Theophylact, expands and audits the verse index, verifies Hippolytus, runs Chromium tests and builds signed APK/AAB files. The same project signing key is retained. A clean checkout alone does not contain all generated assets; use the internal workflow for the complete bilingual distribution.
+The bilingual internal workflow prepares the English corpus, restores the curated Ukrainian Chrysostom pack from the previous CI artifact, imports Theophylact, expands and audits the verse index, verifies Hippolytus, runs Chromium tests, builds signed APK/AAB files, tests in-place installation and offline reading on Android 17, and publishes the stable release only if these checks pass. The same project signing key is retained. A clean checkout alone does not contain all generated assets; use the internal workflow for the complete bilingual distribution.
 
 `./gradlew :app:lintRelease :app:assembleRelease` builds Android from a prepared checkout; `./gradlew -PplayDistribution=true :app:bundleRelease` builds the Google Play bundle. The Google Play variant disables GitHub update checks.
