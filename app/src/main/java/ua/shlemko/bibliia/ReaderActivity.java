@@ -356,7 +356,7 @@ public final class ReaderActivity extends Activity {
             Uri uri = Uri.parse(value);
             String host = uri.getHost();
             if (!"https".equals(uri.getScheme()) || uri.getUserInfo() != null ||
-                    !("parafia.org.ua".equals(host) || "blagovist.info".equals(host) || "azbyka.ru".equals(host) || "azbyka.org".equals(host))) return;
+                    !("parafia.org.ua".equals(host) || "blagovist.info".equals(host) || "azbyka.ru".equals(host) || "azbyka.org".equals(host) || "ccat.sas.upenn.edu".equals(host) || "dev.bakeracademic.com".equals(host) || "www.biblegateway.com".equals(host) || "www.researchgate.net".equals(host) || "bible.usccb.org".equals(host) || "www.newadvent.org".equals(host) || "www.oca.org".equals(host) || "www.vatican.va".equals(host) || "opc.org".equals(host) || "www.crivoice.org".equals(host))) return;
             runOnUiThread(() -> {
                 try { startActivity(new Intent(Intent.ACTION_VIEW, uri)); }
                 catch (android.content.ActivityNotFoundException e) {

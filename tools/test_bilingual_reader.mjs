@@ -41,6 +41,18 @@ try{
  await p.click('#language-switch');
  await p.waitForFunction(()=>language==='en'&&view==='books');
  assert.equal(await p.locator('h1').textContent(),'Books');
+ await p.click('[data-section="app"]');
+ assert.equal(await p.locator('#list [data-book]').first().getAttribute('data-book'),'94');
+ await p.click('[data-book="94"]');
+ await p.waitForFunction(()=>view==='article'&&current?.b.id===94&&!freezing);
+ assert.equal(await p.locator('.canon-source').count(),14);
+ assert.match(await p.locator('.passage').textContent(),/Author: Vasyl Shlemko/);
+ await p.click('#language-switch');
+ await p.waitForFunction(()=>language==='uk'&&view==='article'&&current?.b.id===94&&!freezing);
+ assert.match(await p.locator('.passage').textContent(),/Автор: Василь Шлемко/);
+ await p.locator('[data-action="contents"]').first().click();
+ await p.waitForFunction(()=>view==='books'&&section==='app');
+ assert.equal(await p.locator('#list [data-book]').first().getAttribute('data-book'),'94');
  assert.deepEqual(errors,[]);
  console.log('Bilingual reader, seamless chapter navigation, selection citation and shared About passed');
 }finally{await browser?.close();server.kill();}

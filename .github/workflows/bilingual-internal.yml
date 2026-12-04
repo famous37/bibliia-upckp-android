@@ -71,8 +71,8 @@ jobs:
           retry_gradle :app:lintRelease :app:assembleRelease
           retry_gradle -PplayDistribution=true :app:bundleRelease
           mkdir -p dist
-          cp app/build/outputs/apk/release/app-release.apk dist/Bibliia-3.1.0-beta.2-internal.apk
-          cp app/build/outputs/bundle/release/app-release.aab dist/Bibliia-3.1.0-beta.2-internal.aab
+          cp app/build/outputs/apk/release/app-release.apk dist/Bibliia-3.1.0-beta.3-internal.apk
+          cp app/build/outputs/bundle/release/app-release.aab dist/Bibliia-3.1.0-beta.3-internal.aab
           "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs dist/*.apk | tee dist/signature.txt
           grep -qi 'b5bd654f490b6ce748453ebe5f68c74c2d37a9117774905f2b8c12882d6bbb60' dist/signature.txt
           python3 - <<'PY'
@@ -84,6 +84,9 @@ jobs:
               en=json.loads(z.read(base+'en/catalog.json'))
               assert sum(x['section']=='new' for x in en)==27
               assert sum(x['section']=='old' for x in uk)==50
+              for prefix in ['', 'en/']:
+                  article=json.loads(z.read(base+prefix+'94.json'))[0]
+                  assert len(article['sources'])==14 and article['author'] and len(article['rows'])>30
               for b in en:
                   ch=json.loads(z.read(base+'en/'+str(b['id'])+'.json'))
                   assert len(ch)==b['count']

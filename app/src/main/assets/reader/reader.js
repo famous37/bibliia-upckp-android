@@ -301,6 +301,13 @@ function showCommentaryText(i){
   sheetOpen(title,'<p class="ref commentary-reference">'+esc(citation)+'</p><p class="sub commentary-author">'+esc(metadata)+'</p>'+(v>0&&e.authorId!=='theophylact'?'<p class="sub commentary-note">Повний текст бесіди, що містить тлумачення цього вірша.</p>':'')+workBody(e,v,current?.b.id??null,current?.ch.n??null)+actButton('commentary-list-back','До тлумачень','action','prev'));
   sheet.classList.add('reading-sheet');
 }
+const CANON_ARTICLE_ID=94;
+function loadCatalogFor(lang){
+  return jsonFile(lang==='en'?'data/en/catalog.json':'data/catalog.json').then(list=>{
+    const title=lang==='en'?'The Orthodox Bible: Text and Canon':'Православна Біблія: текст і канон';
+    return list.concat([{id:CANON_ARTICLE_ID,title,original:title,aliases:lang==='en'?['Septuagint','Canon','Orthodox Bible']:['Септуагінта','Канон','Православна Біблія'],section:'app',group:lang==='en'?'Appendices':'Додатки',count:1}]);
+  });
+}
 function getBook(id){
   if(!books.has(id)){
     const job=jsonFile((language==='en'?'data/en/':'data/')+id+'.json').catch(e=>{books.delete(id);throw e;});
@@ -504,6 +511,10 @@ async function openChapter(id,n,r=null,opts={}){
     const saved=new Set(marks.filter(x=>x.b===b.id&&x.c===n).map(x=>x.r));
     let content='',inNotes=false;
     ch.rows.forEach(([v,t],i)=>{
+      if(app&&b.id===CANON_ARTICLE_ID){
+        if(ch.headings?.includes(i)){content+='<h2 class="canon-heading" data-row="'+i+'">'+esc(t)+'</h2>';return;}
+        if(ch.sources?.[i]){content+='<button class="row canon-source" data-row="'+i+'" data-canon-source="'+i+'"><span class="row-main"><span class="row-text">'+esc(t)+'</span></span>'+icon('next','end')+'</button>';return;}
+      }
       if(v<0){
         if(!inNotes){inNotes=true;content+='<details class="notes"><summary>Примітки й паралельні місця</summary>';}
         content+='<p class="note" data-row="'+i+'">'+esc(t)+'</p>';return;
@@ -557,7 +568,7 @@ function markOrSend(a){
     if(!exists)marks.unshift({b:b.id,c:ch.n,r,v,text:t});
     put('marks',marks);page.querySelector('[data-select="'+r+'"]').classList.toggle('marked',!exists);showToast(exists?'Закладку прибрано':'Додано до закладок');
   }else{
-    const clip=t+'\n'+title+(b.section==='app'?'':' · '+editionName(b));
+    const clip=t+'\n'+title+(b.id===CANON_ARTICLE_ID?' · '+ch.author:b.section==='app'?'':' · '+editionName(b));
     if(window.BibleAndroid){if(a==='copy')BibleAndroid.copy(clip);else BibleAndroid.share(clip);if(a==='copy')showToast('Уривок скопійовано');}
     else if(a==='copy'&&navigator.clipboard)navigator.clipboard.writeText(clip).then(()=>showToast('Уривок скопійовано')).catch(()=>{});
     else if(a==='share'&&navigator.share)navigator.share({text:clip}).catch(()=>{});
@@ -625,7 +636,7 @@ function appendixRow(attr,id,title){
 function listBooks(){
   const f=fold(filter);
   const list=catalog.filter(b=>(!f?b.section===section:[b.title,b.original].concat(b.aliases).some(x=>fold(x).includes(f))));
-  const priority=b=>b.section==='app'?(b.id===92?0:b.id===93?1:2):0;
+  const priority=b=>b.section==='app'?(b.id===CANON_ARTICLE_ID?-1:b.id===92?0:b.id===93?1:2):0;
   list.sort((a,b)=>a.section===b.section?priority(a)-priority(b):0);
   let last='',str='';
   list.forEach(b=>{
@@ -796,6 +807,7 @@ document.addEventListener('click',e=>{
   if(el.id==='fullscreen'||el.id==='exit-fullscreen'){if(focusReading||!$('fullscreen').hidden)setFocusReading(!focusReading);return;}
   if(el.id==='brand'){goTab('reader');return;}if(el.id==='appearance'){settings();return;}if(el.id==='about'){about();return;}
   const d=el.dataset;
+  if(d.canonSource!==undefined){const url=current?.b.id===CANON_ARTICLE_ID?current.ch.sources?.[d.canonSource]:null;if(url)openSourceUrl(url);return;}
   if(d.appendix!==undefined){pushHistory();appendixId=d.appendix;scan=0;enter('scans');showScans();animateReading(page);return;}
   if(d.lectionary!==undefined){jumpAppendix(scan+Number(d.lectionary));return;}
   if(d.commentarySource!==undefined){openCommentarySource(Number(d.commentarySource));return;}
@@ -850,7 +862,7 @@ async function start(){
   $('logo').innerHTML=icon('logo');$('about').innerHTML=icon('info');$('appearance').innerHTML=icon('appearance');$('fullscreen').innerHTML=icon('fullscreen');$('exit-fullscreen').innerHTML=icon('exit');
   const bridge=window.BibleAndroid;if(bridge&&typeof bridge.safeInsets==='function'){try{window.readerInsets(...JSON.parse(bridge.safeInsets()));}catch(_){}}
   apply();markNav();
-  try{configureLanguage(get('language','uk'));catalog=await jsonFile(language==='en'?'data/en/catalog.json':'data/catalog.json');byId=new Map(catalog.map(b=>[b.id,b]));if(!byId.has(place.b)||byId.get(place.b).section==='app'){place={b:0,c:1,r:null,y:0};put('position',place);}try{const data=await jsonFile('data/commentaries.json');if(data.schema===1&&Array.isArray(data.entries)){commentaryIndex=data.entries;commentaryEntries=data.entries;commentaryAuthor=data.author;}}catch(_){}if(language==='uk')await ensureUkrainianCorpus();await openChapter(place.b,place.c,place.r,{y:place.y});}
+  try{configureLanguage(get('language','uk'));catalog=await loadCatalogFor(language);byId=new Map(catalog.map(b=>[b.id,b]));if(!byId.has(place.b)||byId.get(place.b).section==='app'){place={b:0,c:1,r:null,y:0};put('position',place);}try{const data=await jsonFile('data/commentaries.json');if(data.schema===1&&Array.isArray(data.entries)){commentaryIndex=data.entries;commentaryEntries=data.entries;commentaryAuthor=data.author;}}catch(_){}if(language==='uk')await ensureUkrainianCorpus();await openChapter(place.b,place.c,place.r,{y:place.y});}
   catch(_){page.innerHTML=empty('reader','Не вдалося відкрити видання','Закрийте застосунок і відкрийте його ще раз.');}
 }
 
@@ -862,7 +874,7 @@ function configureLanguage(value){
   document.documentElement.lang=language;
   document.title=language==='en'?'Bible':'Біблія';
   Object.keys(tabs).forEach(k=>delete tabs[k]);Object.assign(tabs,language==='en'?{reader:'Reading',books:'Books',search:'Search',saved:'Bookmarks'}:ukrainianTabs);
-  Object.keys(sections).forEach(k=>delete sections[k]);Object.assign(sections,language==='en'?{old:'Old Testament',new:'New Testament'}:ukrainianSections);
+  Object.keys(sections).forEach(k=>delete sections[k]);Object.assign(sections,language==='en'?{old:'Old Testament',new:'New Testament',app:'Appendices'}:ukrainianSections);
   $('language-switch').innerHTML='<svg class="ico language-glyph" aria-hidden="true" viewBox="0 0 24 24"><text x="12" y="12" dominant-baseline="central" text-anchor="middle">'+(language==='en'?'EN':'UA')+'</text></svg>';
   $('language-switch').setAttribute('aria-label',language==='en'?'Switch to Ukrainian':'Switch to English');
   const brand=$('brand');for(const n of brand.childNodes)if(n.nodeType===3)n.textContent=language==='en'?'Bible':'Біблія';
@@ -911,10 +923,12 @@ async function switchLanguage(){
   switchingLanguage=true;const toggle=$('language-switch');toggle.disabled=true;
   const next=language==='en'?'uk':'en',oldView=view,oldSection=section,oldQuery=query,oldFilter=filter;
   for(const animation of page.getAnimations())animation.cancel();
+  const articleSwitch=oldView==='article'&&current?.b.id===CANON_ARTICLE_ID;
+  const articleAnchor=articleSwitch?currentPosition():null;
   const anchor=current&&view==='reader'?currentPosition():place;
   const verse=anchor?.r!=null&&current?.b.id===anchor.b?current.ch.rows[anchor.r]?.[0]:null;
   try{
-    const nextCatalog=await jsonFile(next==='en'?'data/en/catalog.json':'data/catalog.json');
+    const nextCatalog=await loadCatalogFor(next);
     if(!Array.isArray(nextCatalog)||!nextCatalog.length)throw Error('Invalid catalog');
     let mapped=anchor?correspondingChapter(anchor,next,nextCatalog):null;
     let data=null,row=null;
@@ -926,8 +940,10 @@ async function switchLanguage(){
     configureLanguage(next);put('language',language);catalog=nextCatalog;byId=new Map(catalog.map(b=>[b.id,b]));
     if(language==='uk')await ensureUkrainianCorpus();
     if(mapped){books.set(mapped.b,Promise.resolve(data));place={b:mapped.b,c:mapped.c,r:row,y:row===null?0:anchor.y};put('position',place);}
-    if(oldView==='books'||oldView==='search'||oldView==='saved'){
-      enter(oldView);section=oldSection==='app'&&language==='en'?'old':oldSection;filter=oldFilter;query=oldQuery;
+    if(articleSwitch){
+      section='app';await openChapter(CANON_ARTICLE_ID,1,articleAnchor?.r??null,{y:articleAnchor?.y??0,seamless:true});
+    }else if(oldView==='books'||oldView==='search'||oldView==='saved'){
+      enter(oldView);section=oldSection;filter=oldFilter;query=oldQuery;
       if(oldView==='books')showBooks();else if(oldView==='search')showSearch();else showMarks();
     }else{
       await openChapter(byId.has(place.b)?place.b:0,place.c,place.r,{y:place.y,seamless:true});
@@ -938,6 +954,7 @@ async function switchLanguage(){
 }
 $('language-switch').addEventListener('click',switchLanguage);
 const englishLabels=new Map(Object.entries({
+ 'Додатки':'Appendices','Усі додатки':'All appendices','До додатків':'Back to appendices',
  'Відкриваємо текст…':'Opening text…','Книги':'Books','Пошук':'Search','Закладки':'Bookmarks','Назад':'Previous','Далі':'Next',
  'Знайти книгу':'Find a book','Слово, фраза або місце':'Word, phrase or reference','Очистити поле':'Clear','Закрити':'Close',
  'Додати до закладок':'Add bookmark','Прибрати із закладок':'Remove bookmark','Скопіювати уривок':'Copy passage','Поділитися':'Share',
@@ -991,11 +1008,11 @@ function selectionQuote(){
     const verses=rows.map(el=>current.ch.rows[Number(el.dataset.row)]?.[0]).filter(v=>parseInt(v,10)>0);
     const {b,ch}=current,first=verses[0],last=verses[verses.length-1];
     const citation=ref(b,ch.n,first)+(first&&last!==first?'–'+last:'');
-    return text+'\n\n'+citation+(b.section==='app'?'':' · '+editionName(b));
+    return text+'\n\n'+citation+(b.id===CANON_ARTICLE_ID?' · '+ch.author:b.section==='app'?'':' · '+editionName(b));
   }
   const block=a.closest('blockquote');
   if(!overlay.hidden&&current&&block&&sheet.contains(block)&&block===z.closest('blockquote')&&current.ch.rows[selectedRow]){
-    return text+'\n\n'+ref(current.b,current.ch.n,current.ch.rows[selectedRow][0])+(current.b.section==='app'?'':' · '+editionName(current.b));
+    return text+'\n\n'+ref(current.b,current.ch.n,current.ch.rows[selectedRow][0])+(current.b.id===CANON_ARTICLE_ID?' · '+current.ch.author:current.b.section==='app'?'':' · '+editionName(current.b));
   }
   return null;
 }

@@ -461,3 +461,6 @@ button:not(:disabled):active{background:transparent;transform:scale(.985)}
 
 /* Explicit scroll restoration owns the reading position, not browser scroll anchoring. */
 main{overflow-anchor:none;scroll-behavior:auto}
+
+/* Scholarly appendix uses existing reading typography and row components. */
+.canon-heading{font-family:var(--face);font-size:calc(var(--size)*1.12);line-height:1.35;margin:1.25em 0 .4em;font-weight:600}.canon-source{min-height:44px;width:100%;text-align:start}.canon-source .row-text{font-family:var(--ui);font-size:.9rem;line-height:1.45;overflow-wrap:anywhere}
