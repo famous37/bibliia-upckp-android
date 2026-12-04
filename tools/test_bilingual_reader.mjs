@@ -40,7 +40,11 @@ try{
  await p.click('[data-tab="fathers"]');
  await p.waitForSelector('.father-author-list');
  const authorRows=p.locator('.father-author-list .father-group');
- assert.equal(await authorRows.count(),2);
+ assert.equal(await authorRows.count(),3);
+ assert.match(await authorRows.filter({hasText:'Іполит'}).textContent(),/II–III ст\./);
+ assert.equal(await p.evaluate(()=>commentaryEntries.filter(e=>e.authorId==='hippolytus').reduce((n,e)=>n+e.paragraphs.length,0)),861);
+ assert.ok(await p.evaluate(()=>hippolytusMatches(40,1,3).length>0));
+ assert.ok(await p.evaluate(()=>commentaryMatches(40,1,3).every(e=>e.authorId!=='hippolytus')));
  assert.match(await authorRows.filter({hasText:'Феофілакт'}).textContent(),/XI–XII ст\./);
  assert.match(await authorRows.filter({hasText:'Золотоустий'}).textContent(),/IV–V ст\./);
  await authorRows.filter({hasText:'Золотоустий'}).click();
