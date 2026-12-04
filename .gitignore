@@ -9,3 +9,5 @@ local.properties
 *.p12
 *.apk
 __pycache__/
+/dist-web/
+/node_modules/

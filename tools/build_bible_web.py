@@ -19,6 +19,7 @@ def change(text, old, new):
 
 p = out / 'index.html'
 s = p.read_text(encoding='utf-8')
+s = change(s, "connect-src 'self';", "connect-src 'self'; manifest-src 'self'; worker-src 'self';")
 s = change(s, '<title>Біблія УПЦ КП</title>', '''<title>Біблія УПЦ КП</title>
 <meta name="description" content="Біблія українською мовою в перекладі Патріарха Філарета. Читання, пошук, закладки та додатки.">
 <meta name="theme-color" content="#faf8f2">
