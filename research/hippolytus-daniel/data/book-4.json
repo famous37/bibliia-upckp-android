@@ -15,8 +15,17 @@
     },
     "uk": "У перший рік Валтасара, царя халдейського, Даниїл бачив сон і видіння голови своєї на своєму ложі, і записав цей сон.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 1,
+        "verse_end": 1,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -35,8 +44,17 @@
     },
     "uk": "Отже, усе те, що Дух відкрив блаженному пророкові через видіння, він щедро розповів і іншим, щоб виявитися пророком, який провіщає майбутнє, не лише для самого себе, але й для інших, які бажають із вірою досліджувати Божественні Писання.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 1,
+        "verse_end": 1,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -55,8 +73,17 @@
     },
     "uk": "Отже, він говорить: «Я, Даниїл, дивився, і ось чотири вітри небесні налягали на велике море, і чотири великі звірі виходили з моря, відмінні один від одного. Перший — немов левиця, і крила в неї — немов в орла. Я дивився, доки її крила не були вирвані, і її було піднято від землі, поставлено на людські ноги й дано їй людське серце. І ось другий звір, подібний до ведмедя, і він став на один бік, і три ребра були в його пащі між зубами. І так говорили йому: встань, їж багато плоті. Після цього я дивився, і ось інший звір, немов леопард, і над ним чотири пташині крила, і чотири голови було у звіра, і влада була дана йому. Після цього я дивився, і ось четвертий звір, страшний, жахливий і надзвичайно сильний. Зуби його залізні, а кігті його мідні; він пожирав і розтрощував, а решту топтав своїми ногами. І він надзвичайно відрізнявся від усіх звірів, які були перед ним, і десять рогів було в нього. Я розглядав його роги, і ось інший, малий ріг виріс серед них, і три з попередніх рогів були вирвані з коренем перед ним. І ось очі, немов людські очі, у цьому розі, й уста, що говорили велике. Я дивився, доки не були поставлені престоли, і Ветхий днями сів. Одяг Його був білий, немов сніг, а волосся голови Його — немов чиста вовна. Престол Його — полум’я вогню, колеса Його — палаючий вогонь. Вогненна ріка текла перед Ним. Тисячі тисяч служили Йому, і десятки тисяч десятків тисяч стояли перед Ним. Суд засів, і книги були розкриті. Я дивився тоді через голос великих слів, які промовляв той ріг, доки звір не був убитий і не загинув, а тіло його було віддане на спалення вогнем. І влада інших звірів була відібрана, і продовження життя було дане їм до визначеного часу».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 2,
+        "verse_end": 14,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -75,8 +102,17 @@
     },
     "uk": "Отже, оскільки блаженному Даниїлові {пророкові} були явлені різні звірі, відмінні один від одного, нам належить зрозуміти, що він говорить не про якихось звірів, але в прообразі й подобі показує царства, що постали в цьому світі й, немов звірі, нищать людство.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 3,
+        "verse_end": 3,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -95,8 +131,17 @@
     },
     "uk": "Бо великим морем він називає весь світ, а чотирма вітрами небесними означає творіння, що простягається на чотири сторони.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 2,
+        "verse_end": 2,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -115,8 +160,17 @@
     },
     "uk": "Отже, говорячи: «Я бачив чотирьох звірів, які виходили з моря», він говорить про царства цього світу.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 3,
+        "verse_end": 3,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -135,8 +189,17 @@
     },
     "uk": "«Перший — немов левиця, і крила в неї — немов в орла». Отже, левицею він називає царство вавилонян, над яким тоді царював Навуходоносор.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -155,8 +218,17 @@
     },
     "uk": "А слова: «Крила в неї — немов в орла» означають, що цар звеличився й повстав проти Бога, загордившись у серці через те, що став великим і славним.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -175,8 +247,17 @@
     },
     "uk": "Далі говорить: «Крила її були вирвані, і її було піднято від землі, поставлено на людські ноги й дано їй людське серце».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -195,8 +276,25 @@
     },
     "uk": "Бо саме це справді сталося з Навуходоносором, як було показано в попередній книзі. І сам він засвідчує, що саме так сталося з ним: його було вигнано з власного царства й відібрано в нього славу та велич, якими він володів раніше.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 28,
+        "verse_end": 30,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -215,8 +313,17 @@
     },
     "uk": "Отже, як усякий птах, коли в нього вирвано крила, стає безсилим і легкою здобиччю, так і тоді від царя відступили війська, завдяки яким він, як йому здавалося, міг хвалитися й гордитися. Злякавшись їх, він тоді втік у пустелю, щоб не бути ними вбитим.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -235,8 +342,25 @@
     },
     "uk": "Отже, слова: «Її було поставлено на людські ноги й дано їй людське серце» означають, що Навуходоносор, смирившись і усвідомивши, що він є людиною, яка перебуває під владою Божою, благав Господа й одержав від Нього милосердя, бувши знову відновленим у своєму царстві та славі.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 31,
+        "verse_end": 34,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -255,8 +379,17 @@
     },
     "uk": "Як і сам він засвідчує, говорячи: «І після завершення тих днів я, Навуходоносор, підвів очі свої до неба, і розум мій повернувся до мене. І благословив я Всевишнього, возхвалив і прославив Того, Хто живе навіки, бо влада Його — влада вічна, і царство Його — з роду в рід. І всі, хто живе на землі, вважаються за ніщо і є немов ніщо».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 31,
+        "verse_end": 34,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -275,8 +408,25 @@
     },
     "uk": "Отже, коли все це сталося з Навуходоносором у ті часи, як блаженний Даниїл показав нам у видінні й як сам цар це визнав, і коли за Валтасара припинилася його влада, бо той за вчинене ним діло був убитий уночі, як показано в попередній книзі, а царство одержав Дарій Мідянин, маючи шістдесят два роки, — пророк цілком слушно розповідає про іншого звіра, що піднімався, а саме про ведмедя, щоб через нього показати царство персів.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 5,
+        "verse_end": 5,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 5,
+        "verse_start": 30,
+        "verse_end": 31,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -295,8 +445,17 @@
     },
     "uk": "«І три, — говорить, — ребра в його пащі». Трьома ребрами він називає три області народів, над якими панував цей звір, а саме мідян, ассирійців і вавилонян.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 5,
+        "verse_end": 5,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -315,8 +474,17 @@
     },
     "uk": "«І так говорили йому: встань, їж багато плоті». Бо перси, повставши в ті часи, спустошили всю країну й, поневоливши багатьох людей, погубили їх.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 5,
+        "verse_end": 5,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -335,8 +503,17 @@
     },
     "uk": "Бо як звір, ведмідь, є нечистою й м’ясоїдною твариною, що роздирає кігтями та зубами, таким стало й царство персів; вони панували протягом двохсот тридцяти років.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 5,
+        "verse_end": 5,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -355,8 +532,17 @@
     },
     "uk": "Деякі ж історіографи записали, що вони панували двісті сорок п’ять років, до правління Дарія, якого переміг Александр Македонський і на сьомому році переніс царство персів до Еллади. Як і Даниїл говорить: «Після цього я дивився, і ось інший звір, немов леопард, і над ним чотири пташині крила, і чотири голови було у звіра, і влада була дана йому».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 6,
+        "verse_end": 6,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -375,8 +561,17 @@
     },
     "uk": "Отже, назвавши леопарда, він означив царство еллінів, над якими царював Александр Македонський. Він уподібнив їх до леопарда через те, що вони були гострими розумом, винахідливими у своїх задумах і жорстокими серцем, подібно до того, як і ця тварина є строкатою на вигляд, але швидкою на заподіяння зла й пиття людської крові.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 6,
+        "verse_end": 6,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -395,8 +590,17 @@
     },
     "uk": "«І чотири, — говорить, — пташині крила над ним, і чотири голови у звіра». Бо після того, як царство Александра звеличилося, зросло й стало відомим у всьому світі, його царство було розділене на чотири володіння.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 6,
+        "verse_end": 6,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -415,8 +619,17 @@
     },
     "uk": "Бо Александр, помираючи, розділив його між своїми соратниками, чотирма мужами зі свого роду: Селевком, Димитрієм, Птолемеєм і Филипом. І всі вони поклали на себе діадеми, як це наперед провіщає Даниїл і як записано в першій книзі Маккавейській.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 6,
+        "verse_end": 6,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -435,8 +648,17 @@
     },
     "uk": "Отже, після того, як елліни панували протягом трьохсот років, пророк знову вказує мені на іншого звіра.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -455,8 +677,17 @@
     },
     "uk": "Бо він говорить так: «Після цього я дивився, і ось четвертий звір, страшний, жахливий і надзвичайно сильний. {І} зуби його залізні, а кігті його мідні; він пожирав і розтрощував, а решту топтав своїми ногами. І він надзвичайно відрізнявся від усіх звірів, які були перед ним, і десять рогів було в нього. Я розглядав його роги, і ось інший, малий ріг виріс серед них, і три з попередніх рогів були вирвані з коренем перед ним. І ось очі, немов людські очі, у цьому розі, й уста, що говорили велике. Я дивився, доки не були поставлені престоли, і Ветхий днями сидів. Одяг Його був білий, немов сніг, а волосся голови Його — немов чиста вовна. Престол Його — полум’я вогню, колеса Його — палаючий вогонь. Вогненна ріка текла перед Ним. Тисячі тисяч служили Йому, і десятки тисяч десятків тисяч стояли перед Ним. Суд засів, і книги були розкриті. Я дивився тоді через голос великих слів, які промовляв той ріг, доки звір не був убитий і не загинув, а тіло його було віддане на спалення вогнем. І влада інших звірів була відібрана, і продовження життя було дане їм до визначеного часу».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 7,
+        "verse_end": 8,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -475,8 +706,17 @@
     },
     "uk": "Отже, усім цілком очевидно, що після царства еллінів не постало жодного іншого царства, окрім того, яке нині панує та існує.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -495,8 +735,17 @@
     },
     "uk": "Воно має залізні зуби, бо всіх підкоряє й розтрощує власною силою, немов залізо. А решту топтало своїми ногами, бо після нього вже не залишається іншого царства, але із самого нього виростуть десять рогів, і серед них підніметься один малий, який викорінить три з попередніх.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 7,
+        "verse_end": 8,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -515,8 +764,17 @@
     },
     "uk": "Бо як щодо леопарда пророк наперед сказав, що звір матиме чотири голови, і так сталося, коли царство Александра було розділене на чотири володіння, так і нині належить очікувати, доки з цього самого царства виростуть десять рогів, коли сповниться час звіра й малий ріг, тобто антихрист, раптово явиться серед них, і праведність буде усунена із землі, і тоді весь світ дійде до свого завершення.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 6,
+        "verse_end": 8,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -655,8 +913,17 @@
     },
     "uk": "Бо як у Содомі, коли сповнилася міра їхніх переступів, негайно зійшов на них вогонь і вони загинули, так буде й нині: коли примножиться беззаконня у світі й нинішній залізний звір розділиться на десять рогів, коли виникнуть заворушення й незгоди, а одні в один бік, інші в інший роздиратимуть царство, тоді прийде на них кінець.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 7,
+        "verse_end": 8,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -695,8 +962,17 @@
     },
     "uk": "Бо блаженний Даниїл, пояснюючи Навуходоносорові видіння, а саме видіння образу, засвідчив, що голова його була золота, далі кисті рук, плечі й груди — срібні, потім живіт і стегна — мідні, далі гомілки — залізні, [а потім стопи, в яких одна частина була] залізна, а інша — глиняна, щоб через це показати те саме, про що він нині розповів у власному видінні через образи звірів.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 31,
+        "verse_end": 35,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -715,8 +991,25 @@
     },
     "uk": "Отже, золото означає царство вавилонян, представлене левицею; срібло — царство персів, представлене ведмедем; потім мідь — царство еллінів, над якими царював Александр Македонський, щоб таким чином указати на леопарда.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 37,
+        "verse_end": 39,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 4,
+        "verse_end": 6,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -735,8 +1028,25 @@
     },
     "uk": "Після цього він говорить про залізні гомілки, щоб означити страшного й жахливого звіра, який має залізні зуби, тобто римлян, що нині панують і є міцними, немов залізо.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 40,
+        "verse_end": 40,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -755,8 +1065,25 @@
     },
     "uk": "Отже, що залишається після залізних гомілок образу, як не стопи, на яких десять пальців, і ті — зі змішаних глини й заліза? Десятьма пальцями означено десять рогів, а глиною й залізом — їхню незгоду, бо вони змішуватимуться через людське сім’я, але не з’єднаються один з одним.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 41,
+        "verse_end": 43,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -775,8 +1102,17 @@
     },
     "uk": "Бо як залізо не змішується з глиною, так і тоді люди не зможуть бути однодумними між собою, безладно спрямовуючись одні сюди, інші туди й розділяючи між собою царство за народами.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 43,
+        "verse_end": 43,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -795,8 +1131,17 @@
     },
     "uk": "Але оскільки благодать Божа щедро навчає тих, хто уповає на Нього й знехтував цим світом, не оминемо й такого питання: чому блаженний пророк назвав усі попередні царства, уподібнивши їх до звірів, а щодо нинішнього царства не сказав, яким саме був звір?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 4,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -815,8 +1160,17 @@
     },
     "uk": "Скажу [про] це ясніше, щоб сказане було краще зрозумілим. Бо, назвавши царство вавилонян левицею, царство персів — ведмедем, а царство еллінів — леопардом, чому щодо царства римлян він не сказав, яким саме був звір, але говорить: «Надзвичайно страшний і жахливий, зуби його залізні, а кігті його мідні»?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 4,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -855,8 +1209,17 @@
     },
     "uk": "Бо оскільки вавилоняни були одним народом і саме вони в ті часи, як здавалося, панували над усіма, то справедливо він назвав їх левицею, як твариною одного виду.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -875,8 +1238,17 @@
     },
     "uk": "Подібно й перси є одним народом, нечистим, проте єдиним за мовою. Тому він і уподібнив їх до ведмедя.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 5,
+        "verse_end": 5,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -895,8 +1267,17 @@
     },
     "uk": "Так само й еллінів назвав леопардом, бо всі вони були еллінами.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 6,
+        "verse_end": 6,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -915,8 +1296,17 @@
     },
     "uk": "Нині ж звір, який панує, — не один народ, але він збирає собі людей з усіх мов і з кожного людського роду й готує військо до битви. Усі вони називаються римлянами, хоча не всі походять з однієї країни.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -935,8 +1325,17 @@
     },
     "uk": "Тому пророк, бувши враженим і передбачаючи майбутнє, слушно не назвав, яким саме був звір, але здивувався, говорячи: «Затремтів дух мій у мені — я, Даниїл, — і видіння голови моєї стривожили мене. І підійшов я до одного з тих, хто стояв, і просив у нього точного пояснення всього цього. І він дав мені точне пояснення й відкрив мені тлумачення слів».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 15,
+        "verse_end": 16,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -955,8 +1354,17 @@
     },
     "uk": "Хто ж були ті, що стояли, як не ангели, які стоять перед лицем слави Господньої, готуючи Йому невпинне служіння й завжди будучи готовими виконувати наказане?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 16,
+        "verse_end": 16,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1035,8 +1443,17 @@
     },
     "uk": "А щоб ми не відхилялися від предмета нашого розгляду, щоб було показано правдивість видінь пророка й точність того, що ми зрозуміли та висловили благодаттю Господньою, погляньмо, чи засвідчує наші слова ангел, який навчав блаженного Даниїла. Бо він говорить так: «Ці чотири звірі — чотири царства, які постануть на землі й будуть усунені. І приймуть царство святі Всевишнього та володітимуть ним навіки віків».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 17,
+        "verse_end": 18,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1055,8 +1472,17 @@
     },
     "uk": "Отже, це необхідно. Бо коли три звірі вже минули й були усунені, як показано вище, а один іще перебуває в розквіті, то, коли й він буде усунений, припиниться нарешті земне й почнеться небесне, щоб явилося непорушне й вічне царство святих і щоб небесний Цар явно постав перед усіма, вже не видимий через образ, як на горі Синай, і не явлений у хмарному стовпі на вершині гори, але з силами й воїнствами ангелів, як Бог у плоті й людина, Син Божий і Син Людський, що приходить із небес як Суддя світу.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 17,
+        "verse_end": 18,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1075,8 +1501,25 @@
     },
     "uk": "Він усуне всі царства цього світу, розмолотить, провіє й розсіє їх, немов порох із літнього току, і дасть царство святим Всевишнього, збираючи пшеницю до Своєї житниці, а полову спалюючи вогнем невгасимим. Нині ж Його зневажають безбожні й нечестиві та хулять невіруючі, не розуміючи ані написаного, ані того, Кому передано владу суду.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 35,
+        "verse_end": 35,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 27,
+        "verse_end": 27,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1115,8 +1558,17 @@
     },
     "uk": "Отже, усі ви, хто благочестиво приступає до Бога, пізнайте Того, Хто колись був показаний народові через Мойсея, явлений на горі, наперед проповіданий пророками й побачений блаженним Даниїлом як людина, про Якого той говорить: «Я дивився в нічному видінні, і ось із хмарами небесними йшов немов Син Людський, і досяг Ветхого днями, і був приведений до Нього. І Йому було дано владу, честь і царство, і всі народи, племена й мови служитимуть Йому. Влада Його — влада вічна, яка не мине, і царство Його не буде зруйноване».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 13,
+        "verse_end": 13,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1135,8 +1587,17 @@
     },
     "uk": "Отже, Ветхим днями він називає не когось іншого, а Господа, Бога й Владику всього, Отця Самого Христа, Того, Хто робить дні давніми, Сам не старіючи від часу чи днів. Про Нього вище сказано: «Були поставлені престоли, і Ветхий днями сидів. Одяг Його був білий, немов сніг, а волосся голови Його — немов чиста вовна. Престол Його — полум’я вогню, колеса Його — палаючий вогонь. Вогненна ріка текла перед Ним. Тисячі тисяч служили Йому, і десятки тисяч десятків тисяч стояли перед Ним. Суд засів, і книги були розкриті».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 9,
+        "verse_end": 10,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1155,8 +1616,17 @@
     },
     "uk": "До Нього був приведений Син Людський, несений хмарою та піднесений архангелами, щоб одержати від Нього всяке начальство, владу, силу й царство, щоб усі народи, племена й мови служили Йому.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 13,
+        "verse_end": 14,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1175,8 +1645,17 @@
     },
     "uk": "І щоб ніхто не припустив, ніби царство, дане Йому Отцем, є тимчасовим або земним, пророк говорить: «Влада Його — влада вічна, яка не мине, і царство Його не буде зруйноване».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 14,
+        "verse_end": 14,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1195,8 +1674,17 @@
     },
     "uk": "Отже, Отець, підкоривши Своєму Синові все, що на небесах, на землі й під землею, через усе показав Його первородним у всьому: первородним від Бога, щоб Він явився Сином Божим, другим після Отця; первородним перед ангелами, щоб явився і Господом ангелів; первородним від Діви, щоб явити, як Він відтворює в Собі первоствореного Адама; первородним {і} з мертвих, щоб Сам Він став начатком нашого воскресіння.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 14,
+        "verse_end": 14,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1255,8 +1743,17 @@
     },
     "uk": "Бо належить уважно розглянути, що говорить пророк: «І я бажав точно дізнатися про четвертого звіра, бо він відрізнявся від усякого звіра й був надзвичайно страшним. Зуби його залізні, а кігті його мідні; він пожирав і розтрощував, а решту топтав своїми ногами. І про десять його рогів, що були на його голові, та про інший, який виріс і скинув три з попередніх, у якого були очі й уста, що говорили велике, і вигляд його {став} величнішим за інших. Я дивився, і той ріг вів війну зі святими й перемагав їх, доки не прийшов Ветхий днями й не дав суд святим Всевишнього; і настав час, і святі одержали царство».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 19,
+        "verse_end": 22,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1275,8 +1772,17 @@
     },
     "uk": "Отже, як ми вже сказали раніше, цим означено четверте царство, понад яке не постало на землі іншого, більшого [або] навіть подібного царства. З нього мають вирости десять рогів, бо воно розділиться на десять діадем, і серед них виросте інший, малий ріг, тобто ріг антихриста. Він викорінить три з попередніх, тобто умертвить трьох царів — Єгипту, лівійців та ефіопів, бажаючи привласнити собі все царство.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 19,
+        "verse_end": 20,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1295,8 +1801,17 @@
     },
     "uk": "Заволодівши рештою сімома рогами й загордившись через чужий і лукавий дух, який перебуває в ньому, він почне нарешті вести війну проти святих і переслідувати всіх повсюди, бажаючи, щоб усі прославляли його й поклонялися йому як Богові.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 21,
+        "verse_end": 21,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1395,8 +1910,17 @@
     },
     "uk": "Бо Даниїл говорить так: «І сказав мені ангел: четвертий звір — четверте царство, яке буде на землі й перевершить усі царства; воно пожере всю землю, потопче її й розтрощить. А десять його рогів — десять царів, які постануть, і після них постане інший, який перевершить злом усіх попередніх, промовлятиме слова проти Всевишнього, вводитиме в оману святих Всевишнього й замислить змінити часи й закон. І буде віддано в його руку до часу, часів і половини часу. І суд засів, і владу його усунуть, щоб знищити її та погубити до кінця. А царство, влада й велич царів під усім небом були дані святим Всевишнього, і царство Його — царство вічне, і всі власті служитимуть Йому та слухатимуться Його. Тут кінець слова».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 23,
+        "verse_end": 27,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1415,8 +1939,17 @@
     },
     "uk": "Отже, пророк, бажаючи в усьому переконати нас і привести до розуміння істинності побаченого ним, запитує одного з ангелів, що стояли там, щоб і самому точніше дізнатися про четвертого звіра. Бо говорить: «Я бажав точніше дізнатися про нього, бо він був страшний і жахливий». Отже, ангел, навчаючи його, а точніше, через нього переконуючи й нас вірити тому, що він правильно бачив, розповідає йому все, що має статися в останні часи: поділ четвертого звіра на десять рогів, які постануть із нього, явлення серед них антихриста, його війну проти святих і час, протягом якого він пануватиме.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 19,
+        "verse_end": 20,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1435,8 +1968,25 @@
     },
     "uk": "Бо говорить: «Буде віддано в його руку до часу, часів і половини часу», що означає три з половиною роки. А після цього — майбутній суд. Бо говорить: «Були поставлені престоли, і суд засів, і царство було дане святим Всевишнього», а тіло звіра було віддане на спалення вогнем.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 25,
+        "verse_end": 27,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 9,
+        "verse_end": 11,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1455,8 +2005,17 @@
     },
     "uk": "Бо настав час, тобто сповнився весь час, і святі володітимуть царством, коли нарешті прийде з небес Суддя суддів і Цар царів, Який усуне всю владу й силу супротивника та спалить усіх неправедних, караючи їх вічним вогнем, а Своїм слугам, пророкам і мученикам та всім, хто боїться Його, дасть вічне царство.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 26,
+        "verse_end": 27,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1475,8 +2034,17 @@
     },
     "uk": "Як говорить пророк: «Тут кінець слова. Мене, Даниїла, помисли мої ще більше стривожили, і вигляд мій змінився, а слово я зберіг у своєму серці».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 28,
+        "verse_end": 28,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1495,8 +2063,17 @@
     },
     "uk": "Отже, кожній людині, яка читає Божественні Писання, належить наслідувати пророка Даниїла й не бути легковажною та необачною, не шукати часу раніше часу й не бажати побачити незрілі плоди смоковниці, але зі страхом зберігати таємницю Божу в серці, щоб, потрапивши в пастку через власні уста, не стати винною щодо власної душі.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 28,
+        "verse_end": 28,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1775,8 +2352,17 @@
     },
     "uk": "Отже, якщо мерзота ще не прийшла, а четвертий звір іще один панує, то як може відбутися явлення Господа?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 7,
+        "verse_end": 8,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2215,8 +2801,17 @@
     },
     "uk": "Хто ж є тим, хто утримує донині, як не четвертий звір, після усунення якого прийде обманщик?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 7,
+        "verse_end": 8,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2235,8 +2830,17 @@
     },
     "uk": "Але ти, безперечно, з допитливості досліджуєш, скільки років ще залишається звірові до його усунення, не розуміючи, що, досліджуючи це, ти шукаєш небезпеки для самого себе й бажаєш швидше побачити суд.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2595,8 +3199,17 @@
     },
     "uk": "Бо оскільки перси панували, царюючи двісті тридцять років, а після них елліни, будучи славнішими, — триста років, то необхідно, щоб четвертий звір, як сильніший і більший за всіх попередніх, царював п’ятсот років. Коли сповняться ці часи й в останні часи з нього постануть десять рогів, серед них явиться антихрист, про якого ми говорили раніше.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2615,8 +3228,17 @@
     },
     "uk": "Коли він {тоді} вестиме війну й переслідуватиме святих, належить очікувати явлення Господа з небес, щоб Цар царів явно постав перед усіма й Суддя суддів був явлений, приходячи відкрито {і зі славою}.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 21,
+        "verse_end": 22,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2655,8 +3277,17 @@
     },
     "uk": "Отже, завершивши цей предмет розгляду й з усією точністю навчивши нас про достовірність майбутнього, пророк знову перейшов до царства персів та еллінів, розповідаючи нам про інше видіння, яке здійснилося у свій час, щоб, утвердивши нас через це у вірі, зробити нас ще вірнішими Богові щодо того, що має статися.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 8,
+        "verse_start": 1,
+        "verse_end": 1,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2675,8 +3306,17 @@
     },
     "uk": "Бо говорить так: «На третьому році царювання царя Валтасара явилося мені, Даниїлові, видіння після того, яке явилося мені спочатку. І був я в Сузах, у фортеці, що в країні Елам, і був я при Уваї. І підвів я очі свої та побачив: ось один баран стояв при Уваї, і роги в нього були високі, один вищий за інший, а вищий виріс пізніше. {І} бачив я барана, який буцав на захід, на північ і на південь; і жоден звір не встоїть перед ним, і не було того, хто визволив би з його влади. І він чинив за своєю волею та звеличився. І я розмірковував, і ось козел ішов із південного заходу по поверхні всієї землі, і козел мав ріг між очима. І прийшов він до барана, що мав роги, якого я бачив стоячим при Уваї, і кинувся на нього в пориві своєї сили. І бачив я, як він наблизився до барана, розлютився на нього, ударив барана й зламав обидва його роги, і не було в барана сили встояти перед ним. І кинув він його на землю й розтоптав його, і не було того, хто визволив би барана з його влади. І козел надзвичайно звеличився, а коли зміцнів, зламався великий його ріг, і виросли замість нього чотири роги на чотири вітри небесні. І з одного з них вийшов один сильний ріг і надзвичайно звеличився на південь та до воїнства; {і} звеличився аж до воїнства небесного, і частина воїнства й зірок упала на землю, і він розтоптав їх. І аж доки Архистратиг не визволить полонених, через нього було порушено жертвоприношення, і це сталося, і він мав успіх, і святиня буде спустошена. І було накладено гріх на жертвоприношення, і праведність була скинута на землю, і він діяв та мав успіх. І почув я одного святого, який говорив, і сказав один святий Фелмуні, який говорив: доки триватиме видіння, {і} буде усунене жертвоприношення, і буде допущений гріх запустіння, і святиня та воїнство будуть розтоптані? І сказав він йому: до вечора й ранку — тисяча триста днів, і святиня буде піднята».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 8,
+        "verse_start": 1,
+        "verse_end": 14,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2695,8 +3335,17 @@
     },
     "uk": "Отже, те, про що він розповів у першому видінні, знову, вдруге, пояснює від початку для духовного збудування віруючих.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 8,
+        "verse_start": 3,
+        "verse_end": 8,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2715,8 +3364,17 @@
     },
     "uk": "Бо бараном, що буцає на захід, на північ і на південь, він називає Дарія, царя персів, який переміг усі народи. Бо говорить: «Жоден звір не встоїть перед ним».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 8,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2735,8 +3393,17 @@
     },
     "uk": "А козлом, що йде з південного заходу, називає Александра Македонського, царя еллінів.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 8,
+        "verse_start": 5,
+        "verse_end": 5,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2755,8 +3422,17 @@
     },
     "uk": "Отже, те, що козел прийшов до барана, розлютився на нього, ударив його в лице, розтрощив, кинув на землю й розтоптав, означає те, що й сталося. Бо Александр, розпочавши війну проти Дарія, здолав його й переміг усю його силу, знищивши та розтоптавши його військо.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 8,
+        "verse_start": 6,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2775,8 +3451,17 @@
     },
     "uk": "Потім, після звеличення козла, зламався великий його ріг, і виросли замість нього чотири роги на чотири вітри небесні.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 8,
+        "verse_start": 8,
+        "verse_end": 8,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2795,8 +3480,17 @@
     },
     "uk": "Бо Александр, заволодівши всією землею персів і підкоривши їх, згодом помирає, розділивши своє царство на чотири володіння, як було показано вище, а саме між Селевком, Димитрієм, Птолемеєм і Филипом. Із них піднявся один ріг і звеличився аж до воїнства небесного.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 8,
+        "verse_start": 8,
+        "verse_end": 8,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2815,8 +3509,17 @@
     },
     "uk": "«І через нього, — говорить, — було порушено жертвоприношення, і праведність була скинута на землю». Бо царем став Антіох, прозваний Епіфаном, який походив із роду Александра. Запанувавши над Сирією й підкоривши собі весь Єгипет, він згодом пішов на Єрусалим, увійшов у святиню й забрав усі скарби, що були в домі Господньому, золотий світильник, трапезу й жертовник. Він учинив велике кровопролиття в країні, промовляв пихаті слова, заборонив жертвоприношення й приношення, спорудив святилища та ідольські зображення по місту, і приносили в жертву свиней та нечисту худобу, щоб здійснилося сказане пророком: «І через нього було порушено жертвоприношення, і праведність була скинута на землю, і святиня та воїнство будуть розтоптані до вечора й ранку — тисяча триста днів».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 8,
+        "verse_start": 9,
+        "verse_end": 12,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2835,8 +3538,17 @@
     },
     "uk": "Бо сталося так, що в той час святиня залишалася спустошеною три з половиною роки, так що сповнилося тисяча триста днів, аж доки Іуда Маккавей, повставши після смерті свого батька Маттафії, не виступив проти нього, не знищив війська Антіоха й не визволив місто. І вони повернули собі святиню та відновили її, учинивши все згідно із законом.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 8,
+        "verse_start": 13,
+        "verse_end": 14,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2855,8 +3567,17 @@
     },
     "uk": "А що все це справді сталося так, як було сказано, засвідчує сам Даниїл.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 8,
+        "verse_start": 15,
+        "verse_end": 26,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2875,8 +3596,17 @@
     },
     "uk": "Бо говорить так: «І сталося, коли я побачив видіння й шукав його розуміння, ось переді мною став хтось, подібний на вигляд до мужа. І почув я голос мужа посеред Уваю, який покликав і сказав: Гавриїле, поясни йому це видіння. І він прийшов та став поблизу того місця, де я стояв. І коли він прийшов, я був вражений і впав на лице своє. І сказав він мені: зрозумій, сину людський, бо видіння стосується кінця визначеного часу. І коли він говорив зі мною, я був вражений і впав лицем на землю, а він доторкнувся до мене, поставив мене на ноги мої й сказав: ось я сповіщаю тобі те, що станеться наприкінці гніву, бо видіння стосується кінця визначеного часу. Баран, якого ти бачив, що мав роги, — цар персів і мідян. А козел — цар еллінів, і великий ріг, який був між його очима, — це перший цар. А замість зламаного рогу постали чотири роги: чотири царі з його народу постануть, але не з його силою. І наприкінці їхнього царювання, коли сповняться їхні гріхи, постане цар безсоромний лицем і здатний розуміти загадки; і міцною буде його сила, {але не його власною силою}, і він надзвичайно спустошуватиме, матиме успіх і діятиме, і погубить сильних та святий народ, і ярмо його нашийника матиме успіх. Підступ буде в його руці, і у своєму серці він звеличиться, і підступом погубить багатьох, і постане на погибель багатьох, і, немов яйця в руці, розтрощить їх. А видіння про вечір і ранок, про яке було сказано, правдиве. Ти ж запечатай це видіння, бо воно стосується багатьох днів. І я, Даниїл, зліг та захворів, а потім підвівся й виконував царські справи; і дивувався я видінню, і не було того, хто розумів його».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 8,
+        "verse_start": 15,
+        "verse_end": 26,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2895,8 +3625,17 @@
     },
     "uk": "Отже, оскільки й ангел Гавриїл так само пояснив це пророкові, як ми зрозуміли, і як воно справді сталося та як усе ясно записано в книгах Маккавейських, погляньмо, що він говорить {і} про седмини.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 8,
+        "verse_start": 20,
+        "verse_end": 25,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2915,8 +3654,17 @@
     },
     "uk": "Бо, прочитавши книгу пророка Єремії, у якій написано, що святиня буде спустошена протягом сімдесяти років, він у постах і благаннях, сповідуючись, молився, щоб народ швидше повернувся з полону до міста Єрусалима.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 2,
+        "verse_end": 3,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2935,8 +3683,17 @@
     },
     "uk": "Отже, розповідаючи, він говорить так: «У перший рік Дарія, сина Ассуїра, з роду мідян, який запанував над царством халдеїв, я, Даниїл, зрозумів із книг число років, про які було слово Господнє до пророка Єремії: сімдесят років до сповнення запустіння Єрусалима. І звернув я лице своє до Господа, Бога мого, [щоб шукати Його в молитві й благаннях, у постах і вретищі. І молився я Господу, Богові моєму], і сповідався, і сказав: Господи, Боже великий і дивний, Який зберігаєш Свій завіт і милість до тих, хто любить Тебе й зберігає Твої заповіді! Ми згрішили, чинили неправду й беззаконня, відступили й ухилилися від Твоїх заповідей і Твоїх судів, і [не] слухали Твоїх слуг, пророків, які говорили в ім’я Твоє до наших царів, наших начальників, наших батьків і всього народу землі. Тобі ж, Господи, праведність, а нам — сором на обличчі, як і в цей день, мужам Юди й мешканцям Єрусалима».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 1,
+        "verse_end": 19,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2955,8 +3712,17 @@
     },
     "uk": "Отже, сповідуючись від імені народу, він розповідає це, сповіщаючи про гріхи народу та його батьків, які не слухали Його слуг, пророків, посланих до них говорити в ім’я Господнє.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 4,
+        "verse_end": 19,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2975,8 +3741,17 @@
     },
     "uk": "І коли він до кінця промовляв своє благання у смиренномудрості, постах і вретищі, до нього був посланий ангел Гавриїл, щоб дати йому розуміння того, чого він шукав.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 20,
+        "verse_end": 23,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2995,8 +3770,17 @@
     },
     "uk": "Бо Даниїл говорить так: «І коли я ще говорив, молився та сповідував свої гріхи й гріхи мого народу та приносив своє благання про милість перед Господом, Богом моїм, щодо святої гори, і коли я ще говорив у молитві, ось муж Гавриїл, якого я бачив у першому видінні, прилетів і доторкнувся до мене близько години вечірнього жертвоприношення. І дав мені розуміння, і говорив зі мною, і сказав: Даниїле, [нині] я вийшов, щоб навчити тебе розуміння. На початку твого благання вийшло слово, і я прийшов сповістити тобі, бо ти — муж бажань».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 20,
+        "verse_end": 27,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3015,8 +3799,17 @@
     },
     "uk": "Поглянь, як пророк уподібнив швидкість ангелів до крилатого птаха через легкість і рухливість ангелів. Адже вони є духами, які швидко літають, слухняно виконуючи наказане. Як говорить Соломон: «Не проклинай царя у своїх внутрішніх покоях, щоб крилатий птах не переніс до нього твоїх слів».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 21,
+        "verse_end": 21,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3035,8 +3828,17 @@
     },
     "uk": "Отже, Гавриїл {ангел} говорить йому так: «Від того дня, коли ти звернув своє лице, щоб смиритися перед лицем Господа, Бога твого, було почуте твоє благання, і я був посланий дати тобі розуміння, щоб ти не шукав часу раніше часу. Бо ти — муж бажань. Адже ти бажаєш побачити те, що має бути повідомлене тобі через моє служіння; але це здійсниться у свій час».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 24,
+        "verse_end": 25,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3055,8 +3857,17 @@
     },
     "uk": "І додав, говорячи: «Сімдесят седмин визначено для твого народу й для святого міста, щоб довершити гріхи, запечатати гріхи, стерти неправди [і спокутувати беззаконня], привести вічну праведність, запечатати видіння й пророка та помазати Святого святих. І пізнаєш, і зрозумієш: від виходу слів про відповідь і відбудову Єрусалима до помазаника-володаря — сім седмин і шістдесят дві седмини».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 25,
+        "verse_end": 25,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3075,8 +3886,17 @@
     },
     "uk": "Отже, назвавши сімдесят седмин, він розділив їх на дві частини, щоб сказане ним пророкові було краще зрозумілим.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 25,
+        "verse_end": 25,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3095,8 +3915,17 @@
     },
     "uk": "Бо говорить так: «До помазаника-володаря — сім седмин», що становить сорок дев’ять років. Адже на двадцять першому році Даниїл бачить це у Вавилоні.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 25,
+        "verse_end": 25,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3115,8 +3944,25 @@
     },
     "uk": "Отже, коли до двадцять першого року додаємо сорок дев’ять років, сповнюється сімдесят років, про які сказав блаженний {пророк} Єремія: що протягом сімдесяти років святиня буде спустошеною від часу полону, який спіткав їх за Навуходоносора. А після цього народ повернеться, і буде принесено жертву й приношення, коли їх очолюватиме помазаник.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 2,
+        "verse_end": 2,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 25,
+        "verse_end": 25,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3135,8 +3981,17 @@
     },
     "uk": "Про якого ж помазаника він говорить, як не про Ісуса, сина Іоседека, який тоді повернувся разом із народом і на сімдесятому році, коли було відбудовано святиню, приніс жертву згідно із законом?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 25,
+        "verse_end": 25,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3155,8 +4010,17 @@
     },
     "uk": "Бо всі царі та священники називалися помазаниками через те, що їх помазували святим єлеєм, який колись приготував Мойсей.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 25,
+        "verse_end": 25,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3175,8 +4039,17 @@
     },
     "uk": "Отже, вони носили Господнє ім’я, наперед сповіщаючи прообраз і являючи подобу, доки з небес не прийшов досконалий Цар і Священник — Христос, Який один виконав волю Отця, як написано в книгах Царств: «І поставлю Собі вірного священника, який чинитиме все за серцем Моїм».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 25,
+        "verse_end": 25,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3195,8 +4068,17 @@
     },
     "uk": "Отже, щоб показати час, коли має прийти Той, Кого бажав побачити блаженний Даниїл, він говорить: «І після семи седмин — інші шістдесят дві седмини», які охоплюють чотириста тридцять чотири роки.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 25,
+        "verse_end": 25,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3215,8 +4097,17 @@
     },
     "uk": "Бо після повернення народу з Вавилона під проводом Ісуса, сина Іоседека, книжника Ездри й Зоровавеля, сина Салафиїла, який був із коліна Юдиного, минуло чотириста тридцять чотири роки до пришестя Христа, щоб у світі явився Священник священників і відкрито був показаний Той, Хто бере на Себе гріхи світу, як Іоан говорить про Нього: «Ось Агнець Божий, Який бере на Себе гріх світу».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 25,
+        "verse_end": 25,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3235,8 +4126,17 @@
     },
     "uk": "Так само й Гавриїл говорить: «І щоб стерти неправди та спокутувати гріхи».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3255,8 +4155,17 @@
     },
     "uk": "А Хто стер наші неправди, навчає тебе апостол Павло, говорячи: «Він Сам став миром нашим, Який зробив із двох одне й зруйнував середостіння огорожі — ворожнечу — у плоті, скасувавши закон заповідей {у} постановах і стерши рукописання гріхів, яке було проти нас і вороже нам, і усунув його, прибивши до хреста». Отже, це й означає стерти неправди та спокутувати неправди.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3275,8 +4184,17 @@
     },
     "uk": "Хто ж ті, що спокутують свої неправди, як не ті, хто вірує в Його ім’я й добрими ділами умилостивляє Його лице?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3295,8 +4213,17 @@
     },
     "uk": "А що після повернення народу з Вавилона минуло чотириста тридцять чотири роки до народження Христа, легко зрозуміти [з] викладеного.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 25,
+        "verse_end": 25,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3315,8 +4242,17 @@
     },
     "uk": "Бо оскільки перший завіт був даний синам Ізраїлевим після чотирьохсот тридцяти чотирьох років, необхідно було, щоб і другий так само був визначений тим самим проміжком часу, аби народ очікував його, а віруючі легко його розпізнали.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 25,
+        "verse_end": 25,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3335,8 +4271,17 @@
     },
     "uk": "Тому й Гавриїл говорить: «І щоб помазати Святого святих».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3355,8 +4300,17 @@
     },
     "uk": "А Святим святих є ніхто інший, як лише Син Божий. Він, прийшовши й показуючи, що Сам є Тим, Кого Отець помазав і послав у світ, сказав їм: «Дух Господній на Мені, бо Він помазав Мене, послав Мене благовістити вбогим, зціляти скрушених серцем, проповідувати полоненим визволення й сліпим прозріння, проповідувати літо Господнє сприятливе».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3375,8 +4329,17 @@
     },
     "uk": "Отже, усі, хто вірував у небесного Священника, очищалися Самим Священником, і гріхи їхні стиралися. А гріхи тих, хто не вірував у Нього, зневажаючи Його як лише людину, запечатувалися як такі, що не підлягають усуненню.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3395,8 +4358,17 @@
     },
     "uk": "Тому ангел, передбачаючи, що не всі увірують у Нього, сказав: «Щоб довершити гріхи й запечатати гріхи».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3415,8 +4387,17 @@
     },
     "uk": "Бо в тих, хто до кінця залишався непокірним Йому, гріхи довершилися й були запечатані, зберігаючись до суду. А в тих, хто мав увірувати в Нього й сповідатися перед Ним як перед Тим, Хто може відпускати гріхи, гріхи стиралися.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3435,8 +4416,17 @@
     },
     "uk": "Тому й говорить: «І щоб запечатати видіння й пророка».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3455,8 +4445,17 @@
     },
     "uk": "Бо оскільки Він Сам прийшов як сповнення закону й пророків — адже закон і пророки до Іоана, — належало, щоб сказане ними було запечатане, аби під час пришестя Господа все, будучи розв’язаним, було просвічене, щоб запечатане й недоступне для пізнання легко стало зрозумілим, а те, що здавна було зв’язане, нині було Ним розв’язане.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3475,8 +4474,17 @@
     },
     "uk": "Як і Сам Господь сказав начальникам народу, які, побачивши, що Він чинить чудеса в день суботній і зціляє всяку хворобу й усяку неміч, обурювалися. Він же сказав їм: «Лицеміри! Кожен із вас відв’язує вола й осла від ясел і, відвівши, напуває. А цю дочку Авраамову, яку сатана зв’язав на вісімнадцять років, хіба не належало звільнити в день суботній?»",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3495,8 +4503,17 @@
     },
     "uk": "Отже, усіх, кого сатана, уловивши в тенета, зв’язав, Господь, прийшовши, визволив із пут смерті, зв’язавши самого сильного супротивника нашого й звільнивши людство. Як і Ісая говорить: «Тоді скаже тим, хто в путах: виходьте, а тим, хто в темряві: просвітіться».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3515,8 +4532,17 @@
     },
     "uk": "А що все сказане здавна через закон і пророків було запечатане й залишалося невідомим людям, говорить Ісая: «І дадуть запечатану книгу людині, яка знає письмена, і скажуть їй: прочитай це. А вона скаже: не можу прочитати, бо книга запечатана».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3535,8 +4561,17 @@
     },
     "uk": "І це було необхідно. Бо належало, щоб сказане здавна через пророків залишалося запечатаним для невіруючих фарисеїв, які вважали, що знають письмена закону, а для віруючих усе було відкрито.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3555,8 +4590,17 @@
     },
     "uk": "Отже, усе, що здавна було запечатане, нині благодаттю Господа відкрите святим. Бо Він Сам був досконалою печаттю й ключем Давидовим, Тим, Хто відчиняє — і ніхто не зачиняє, і зачиняє — і ніхто не відчиняє.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3595,8 +4639,17 @@
     },
     "uk": "Отже, Він узяв книгу й розпечатав її, щоб те, що здавна таємно говорилося про Нього, нині відкрито проповідувалося з покрівель.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3615,8 +4668,25 @@
     },
     "uk": "Тому Даниїлові ангел говорив: «Запечатай ці слова, бо видіння стосується кінця визначеного часу». Христові ж не було сказано: «Запечатай», але: «Розв’яжи те, що здавна було зв’язане», щоб через Його благодать ми пізнали волю Отця й увірували в Того, Кого Він послав, — Ісуса Христа, Господа нашого, задля спасіння людей.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 8,
+        "verse_start": 26,
+        "verse_end": 26,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3635,8 +4705,17 @@
     },
     "uk": "Отже, говорить: «І повернеться, і будуть відбудовані площа та мур». І справді так сталося. Бо народ, повернувшись, відбудував місто, храм і мур навколо міста.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 25,
+        "verse_end": 25,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3655,8 +4734,17 @@
     },
     "uk": "Потім говорить: «Після шістдесяти двох седмин вичерпаються часи, і одна седмина укладе завіт із багатьма. А посеред седмини буде усунено жертву й узливання, і на святині — мерзота запустінь».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 26,
+        "verse_end": 27,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3675,8 +4763,17 @@
     },
     "uk": "Бо після сповнення шістдесяти двох седмин, пришестя Христа й проповідування Євангелія в кожному місці, коли вичерпаються часи, залишиться одна, остання седмина, протягом якої прийдуть Ілля та Єнох. А посеред неї явиться мерзота запустіння — антихрист, провіщаючи світові спустошення. Коли він прийде, буде усунено жертву й узливання, які нині повсюди приносяться Богові народами.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 26,
+        "verse_end": 27,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3695,8 +4792,17 @@
     },
     "uk": "Після того, як це було сказано, пророк знову розповідає нам про інше видіння. Бо блаженний Даниїл ні про що інше не дбав, як лише про те, щоб, в усьому точно навчившись того, що має статися, і самому навчати нас.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 1,
+        "verse_end": 1,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3715,8 +4821,17 @@
     },
     "uk": "Отже, говорить: «На третьому році Кира, царя перського, було відкрито слово Даниїлові, якого було названо ім’ям Валтасар. І слово правдиве, і сила велика, і дано йому розуміння у видінні. У ті дні я, Даниїл, перебував у скорботі три седмини днів. Бажаного хліба я не їв, м’ясо й вино не входили в мої уста, і не намащувався я маззю до сповнення трьох седмин днів. У двадцять четвертий день першого місяця».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 1,
+        "verse_end": 6,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3735,8 +4850,17 @@
     },
     "uk": "«Я смирявся, — говорить, — двадцять один день, молячись Богові живому й просячи в Нього відкриття таємниць».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 2,
+        "verse_end": 3,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3755,8 +4879,17 @@
     },
     "uk": "І ось Отець, почувши його, послав Своє Слово, показуючи те, що мало здійснитися через Нього. І ось сталося це біля великої ріки. Бо належало там явити Сина, де Він мав і відпускати гріхи.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 4,
+        "verse_end": 5,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3775,8 +4908,25 @@
     },
     "uk": "«І підвів я, — говорить, — очі мої та побачив: ось один муж, одягнений у баддін». Отже, у першому видінні говорить: «Ось ангел Гавриїл, що летить», а тут не так, але бачить Самого Господа, ще не цілковито як людину, а як Того, Хто являється в людському образі, як і говорить: «І ось один муж, одягнений у баддін».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 5,
+        "verse_end": 5,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 21,
+        "verse_end": 21,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3795,8 +4945,17 @@
     },
     "uk": "Бо Христос, зодягнений у розмаїття покликання й дарувань, являв різнобарвний хітон таємниць. Адже священницький хітон був виготовлений із різних кольорів на означення розмаїтих народів, які очікують пришестя Христа, щоб ми могли бути довершені різноманітними даруваннями.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 5,
+        "verse_end": 5,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3815,8 +4974,17 @@
     },
     "uk": "«І поперек Його був підперезаний золотом Уфаз». А Уфаз у перекладі з єврейської мови на грецьку означає чисте золото.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 5,
+        "verse_end": 5,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3835,8 +5003,17 @@
     },
     "uk": "Отже, Він був підперезаний чистим поясом навколо Свого попереку. Бо Слово мало носити всіх нас навколо Свого тіла, міцно з’єднавши нас Своєю любов’ю, немов поясом. Адже досконалим тілом був Він Сам, а ми — Його члени, з’єднані в досконалому тілі й несені Самим Словом.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 5,
+        "verse_end": 5,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3855,8 +5032,17 @@
     },
     "uk": "«І тіло Його — немов Фарсис». Фарсис же тлумачиться як «ефіопи». Бо пророк уже наперед сповістив, що Його буде важко пізнати, оскільки Слово, явившись у світі у плоті, залишатиметься важким для пізнання багатьма.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 6,
+        "verse_end": 6,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3875,8 +5061,17 @@
     },
     "uk": "«І лице Його — немов блискавка, а очі Його — немов вогненні світильники». Бо належало наперед означити вогненну й суддівську силу Слова, щоб Воно, справедливо навівши вогонь на нечестивих, спалило їх, а праведним і тим, хто уповав на Нього, дарувало вічне безсмертя.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 6,
+        "verse_end": 6,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3895,8 +5090,17 @@
     },
     "uk": "І додав, говорячи: «І руки Його та ноги подібні до блискучої міді», щоб означити подібність першого покликання отців і другого — з-поміж народів. Бо останнє буде, як перше: «Поставлю, — говорить, — начальників твоїх, як від початку, і володарів твоїх, як раніше».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 6,
+        "verse_end": 6,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3915,8 +5119,17 @@
     },
     "uk": "«І голос Його — немов голос великого натовпу». Бо всі ми, хто нині вірує в Нього, промовляємо слова Христові, немов Його устами говорячи те, що Він наказав.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 6,
+        "verse_end": 6,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3935,8 +5148,17 @@
     },
     "uk": "«І я, Даниїл, один бачив видіння». Бо лише святим і тим, хто боїться Його, Він відкриває Самого Себе.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3955,8 +5177,17 @@
     },
     "uk": "Бо якщо хтось і нині, як здається, живе в Церкві, але не має страху Божого, то перебування разом зі святими не приносить йому жодної користі, оскільки він не має в собі сили Духа.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3975,8 +5206,17 @@
     },
     "uk": "Адже й тоді багато було тих, хто стояв разом із Даниїлом, але вони не бачили видіння, бо не були достойними. Натомість великий жах охопив їх, і вони втекли зі страхом.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3995,8 +5235,17 @@
     },
     "uk": "«І я, — говорить, — залишився один і впав лицем на землю, і ось немов людська рука доторкнулася до мене». Рука, говорить, людська, але ще не людина; через руку він означає майбутнє домобудівництво спасіння.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 8,
+        "verse_end": 10,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4015,8 +5264,17 @@
     },
     "uk": "«І поставив мене на коліна мої, і сказав мені: Даниїле, муже бажань, зрозумій слова, які я говорю тобі, і стань на своєму місці, бо нині я посланий до тебе. І коли він промовив це слово, я підвівся, тремтячи. І сказав він мені: не бійся, Даниїле, бо від першого дня, коли ти спрямував своє серце до розуміння й упокорення себе перед Богом, були почуті твої слова».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 10,
+        "verse_end": 14,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4035,8 +5293,17 @@
     },
     "uk": "Поглянь, яку велику силу має благочестя праведного мужа: те, чому ще не належало явитися в цьому світі, було відкрито йому одному як достойному.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 12,
+        "verse_end": 14,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4055,8 +5322,25 @@
     },
     "uk": "І спершу він одержав розуміння через ангела Гавриїла, а вдруге був умудрений Самим Господом.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 21,
+        "verse_end": 23,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 10,
+        "verse_end": 14,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4075,8 +5359,25 @@
     },
     "uk": "Бо говорить так: «І побачив я, і ось хтось, подібний на вигляд до сина людського, доторкнувся до мене». Отже, спершу сказав: «Немов людська рука», а нині говорить: «Немов вигляд сина людського», щоб спочатку явити Його частково, а вдруге — означити повне вочоловічення.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 16,
+        "verse_end": 16,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4095,8 +5396,17 @@
     },
     "uk": "Бо Слово Боже було наперед сповіщене як людина в людському образі, як людина, що має явитися у світі у плоті, хоча тоді Воно ще не було Сином Людським. А коли настала повнота часу, Бог послав Свого Сина, народженого від жінки, щоб Він, зодягнувшись у людину від Діви, явився Сином Божим і Сином Людським.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 16,
+        "verse_end": 16,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4115,8 +5425,17 @@
     },
     "uk": "«І відкрив я, — говорить, — уста мої та сказав Тому, Хто стояв переді мною: Господи, від Твого видіння перевернулося нутро моє в мені, і не залишилося в мене сили». Бо при пришесті Господа належало тому, що вгорі, стати внизу, щоб і те, що внизу, могло піднестися вгору.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 16,
+        "verse_end": 17,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4135,8 +5454,17 @@
     },
     "uk": "«І знову, — говорить, — доторкнувся до мене хтось, подібний на вигляд до людини, зміцнив мене й сказав мені: не бійся, муже бажань, мир тобі, будь мужнім і міцним». Бо коли вся сила й слава нашого земного життя ослабнуть, тоді ми зміцнюємося Христом, Який простягає руку й піднімає нас, немов оживлених із мертвих і немов з аду до воскресіння життя.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 18,
+        "verse_end": 19,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4155,8 +5483,17 @@
     },
     "uk": "«І коли Він говорив зі мною, я зміцнів і сказав: нехай говорить Господь мій, бо Ти зміцнив мене».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 19,
+        "verse_end": 19,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4175,8 +5512,17 @@
     },
     "uk": "Бо коли Слово сповнило нас доброю надією щодо майбутнього, ми можемо легко слухати і Його голос.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 19,
+        "verse_end": 19,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4195,8 +5541,17 @@
     },
     "uk": "Отже, говорить йому: «Чи знаєш, чому Я прийшов до тебе? І нині повернуся, щоб воювати з князем персів. Але сповіщу тобі те, що записано в Писанні істини, і немає нікого, хто підтримував би Мене в цьому, окрім Михаїла, князя вашого, якого Я й залишив там. Бо від того дня, коли ти звернув своє лице, щоб упокорити себе перед Господом, Богом твоїм, було почуте твоє благання, і Я був посланий воювати з князем персів». Адже виник задум не відпускати народ. «Тому, щоб твоє прохання швидко здійснилося, Я виступив проти нього й залишив там Михаїла, князя вашого».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 20,
+        "verse_end": 21,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4215,8 +5570,17 @@
     },
     "uk": "А хто є Михаїл, як не ангел, приставлений до народу, як і говорить Він Мойсеєві: «Не піду з вами дорогою, бо народ цей жорстоковийний, але ангел Мій піде з вами»?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 21,
+        "verse_end": 21,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4255,8 +5619,17 @@
     },
     "uk": "«І нині, — говорить, — сповіщу тобі істину». Хіба могла Істина сповістити щось інше, крім істини? Істиною був Той, Хто явився Даниїлові, й істину Він сповістив. І знову Сам Він, Істина, явившись у світі, навчав істини. О блаженні ученики, яких Христос навчав істини!",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 2,
+        "verse_end": 2,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4275,8 +5648,17 @@
     },
     "uk": "Отже, говорить йому: «Ось іще три царі постануть у Персії, а четвертий збагатиться великим багатством понад усіх. І коли зміцниться завдяки своєму багатству, повстане проти всіх царств еллінів. І постане могутній цар, і володітиме великою владою, і чинитиме за своєю волею. А коли постане його царство, воно буде розтрощене й розділене на чотири вітри небесні».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 2,
+        "verse_end": 4,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4295,8 +5677,17 @@
     },
     "uk": "Отже, це ми вже виклали вище, коли вели мову про чотирьох звірів. Але оскільки Писання нині знову докладно розповідає {все} це, нам також необхідно вдруге говорити про це, щоб не залишити Писання без розгляду й доказу.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 2,
+        "verse_end": 4,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4315,8 +5706,17 @@
     },
     "uk": "«Іще три, — говорить, — царі постануть у Персії, а четвертий збагатиться великим багатством». Так і сталося. Бо після Кира постав Дарій, потім Артаксеркс, далі Ксеркс. Ось три царі, і Писання здійснилося.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 2,
+        "verse_end": 2,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4335,8 +5735,17 @@
     },
     "uk": "«А четвертий збагатиться великим багатством». Хто це, як не Дарій, який, запанувавши й здобувши славу, збагатився та повстав проти всіх царств еллінів?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 2,
+        "verse_end": 2,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4355,8 +5764,17 @@
     },
     "uk": "Проти нього повстав Александр Македонський, син Филипа, і знищив його царство. А після того, як Александр підкорив персів, його царство було розділене на чотири вітри небесні. Бо Александр, помираючи, розділив своє царство на чотири володіння.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 3,
+        "verse_end": 4,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4375,8 +5793,17 @@
     },
     "uk": "«І постане інший могутній цар, і ввійде до укріплень царя Єгипту».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4635,8 +6062,17 @@
     },
     "uk": "Отже, здійснюється сказане блаженному Даниїлові: «І ввійде він під час походів, і звеличиться його серце проти святого завіту, і забажає чинити все за своїм серцем, і зазнають утисків та ослабнуть слуги Мої від голоду, меча й полону».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 28,
+        "verse_end": 35,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4695,8 +6131,17 @@
     },
     "uk": "А Даниїл говорить: «І буде подана їм невелика допомога».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 34,
+        "verse_end": 34,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4715,8 +6160,17 @@
     },
     "uk": "Бо тоді повстав Маттафія, повстав Іуда Маккавей, і вони допомогли їм та визволили їх із рук еллінів, і здійснилося сказане в Писанні.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 34,
+        "verse_end": 34,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4735,8 +6189,17 @@
     },
     "uk": "Знову говорить: «І прийде дочка південного царя до північного царя, щоб укласти з ним угоди. І не встоять руки того, хто веде її, і буде вона розтрощена, і впаде як вона сама, так і той, хто веде її».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 6,
+        "verse_end": 6,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4755,8 +6218,17 @@
     },
     "uk": "І це також сталося. Бо одна жінка на ім’я Птолемаїда, що тоді царювала над Єгиптом, вирушає разом із двома своїми синами, Птолемеєм і Філометором, щоб укласти угоди з Антіохом, царем Сирії. І ось, прибувши до Скифополя, вона там гине, бо той, хто вів її, зрадив її. Тоді обидва брати розпочинають війну один проти одного, і Філометор гине, а Птолемей здобуває владу.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 6,
+        "verse_end": 6,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4775,8 +6247,17 @@
     },
     "uk": "Отже, знову відбувається зіткнення Птолемея з Антіохом. Бо Писання говорить так: «І повстане південний цар проти північного царя, і постане потомство від неї».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 7,
+        "verse_end": 8,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4795,8 +6276,17 @@
     },
     "uk": "Яке ж потомство, як не Птолемей, який розпочав війну проти Антіоха?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4815,8 +6305,17 @@
     },
     "uk": "Проти нього виступає Антіох, але, не здолавши його, утік і знову повернувся до Антіохії, збираючи численніше військо.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 7,
+        "verse_end": 10,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4835,8 +6334,17 @@
     },
     "uk": "Отже, Птолемей забирає все його озброєння й відвозить до Єгипту. І здійснюється Писання, як говорить Даниїл: «І богів їхніх, і литі образи їхні, і все дорогоцінне золото відвезе до Єгипту».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 8,
+        "verse_end": 8,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5095,8 +6603,17 @@
     },
     "uk": "І, подавши правиці на знак миру, він вирушає геть, і здійснюється сказане в Писанні: «І звістки та тривоги збентежать його зі сходу й заходу».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 44,
+        "verse_end": 44,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5115,8 +6632,17 @@
     },
     "uk": "Коли це сталося, Писання знову говорить: «І повстане інший цар, і він зміцниться на землі, і повстане південний цар, і візьме він одну з його дочок за дружину».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 17,
+        "verse_end": 17,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5175,8 +6701,17 @@
     },
     "uk": "І ось Птолемей, узявши свою дочку, приводить її до Птолемаїди й віддає Александрові за дружину. І здійснюється Писання, як говорить: «І візьме одну з його дочок за дружину».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 17,
+        "verse_end": 17,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5195,8 +6730,17 @@
     },
     "uk": "А говорить: «І погубить її, і вона не буде його». Воістину й це здійснилося. Бо коли Птолемей віддав йому власну дочку, то, повертаючись, побачив, що царство Александра дивовижне й славне. І, запрагнувши заволодіти ним, підступно розмовляв з Александром.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 17,
+        "verse_end": 17,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5215,8 +6759,17 @@
     },
     "uk": "А Писання говорить: «І за одним столом обидва царі говоритимуть неправду». Бо Птолемей, бажаючи заволодіти царством Александра й споживаючи з ним їжу за одним столом, чинив підступно, не маючи з ним згоди. Отже, здійснюється Писання.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 27,
+        "verse_end": 27,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5275,8 +6828,17 @@
     },
     "uk": "Отже, приходить Димитрій, і Птолемей віддає йому за дружину свою дочку, яка була дружиною Александра. І здійснюється сказане: «Погубить її, і вона не буде його й не залишиться з ним. Бо серця обох царів спрямовані до зла, і за одним столом обидва царі говоритимуть неправду».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 17,
+        "verse_end": 17,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5335,8 +6897,17 @@
     },
     "uk": "Бо говорить так: «І постане інший цар, безсоромний, і звеличиться понад усякого бога, і стане великим, і промовлятиме пихаті слова, і матиме успіх, доки не сповниться гнів, бо це відбувається до завершення. І не зважатиме на жодного бога своїх отців, ані на бажання жінок, і на жодного бога не зважатиме, бо звеличиться понад усіх. І бога Мазоеїм на його місці прославить, і бога, якого не знали його отці, прославить золотом, сріблом і дорогоцінним камінням; і примножить славу, і підкорить їм багатьох, і розділить землю як дарунки. І ось хто врятується з його руки: Едом, Моав і провідники синів Аммонових. І простягне свою руку на землю, і земля Єгипетська не матиме спасіння. І заволодіє прихованими скарбами золота й срібла та всіма коштовностями Єгипту, лівійців та ефіопів у їхніх укріпленнях. І поставить свій намет Ефадано між морями, на святій горі Сабір, і дійде до своєї частки».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 36,
+        "verse_end": 45,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5355,8 +6926,17 @@
     },
     "uk": "Отже, так пророк розповідає про антихриста: він буде безсоромним, войовничим тираном, який наважиться звеличити себе понад усякого бога. Хвалячись власною силою, руйнуючи міські укріплення й гордячись золотом, сріблом та дорогоцінним камінням, він промовлятиме пихаті слова проти Бога, бажаючи, щоб лише йому самому поклонялися як Богові.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 36,
+        "verse_end": 36,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5375,8 +6955,17 @@
     },
     "uk": "Про нього не промовчало жодне Писання: пророки наперед сповістили про нього як про того, хто прийде на погибель багатьох; Господь засвідчив їхні слова, апостоли навчали про нього того самого, а Іоан в Одкровенні таємниче відкрив його ім’я через число.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 36,
+        "verse_end": 45,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5395,8 +6984,17 @@
     },
     "uk": "Господь назвав його мерзотою запустіння, а апостол навчав, що він, син диявола, прийде за дією сатани.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 27,
+        "verse_end": 27,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5415,8 +7013,17 @@
     },
     "uk": "Він уразить місто Тир і спустошить його, піде війною на землю Єгипетську й підкорить її, зруйнує всю країну лівійців, а царя ефіопів разом із його військом погубить мечем.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 42,
+        "verse_end": 43,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5435,8 +7042,17 @@
     },
     "uk": "Звеличившись понад усіх царів і понад усякого бога, він відбудує місто Єрусалим і відновить зруйнований храм, поверне юдеям усю країну та її землі й, покликавши їхній народ із поневолення серед інших народів, проголосить себе їхнім царем. І непокірні поклонятимуться йому як Богові та схилятимуть перед ним коліна, вважаючи його Христом, не розуміючи сказаного пророком про те, що він є обманщиком, а не істинним.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 36,
+        "verse_end": 36,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5515,8 +7131,17 @@
     },
     "uk": "Як і Даниїлові Він сказав: «І одна седмина укладе завіт із багатьма, і буде так, що посеред седмини буде усунено Мою жертву й узливання», — щоб показати, що одна седмина розділяється надвоє: протягом трьох із половиною років проповідуватимуть два свідки, а протягом решти седмини антихрист воюватиме проти святих і спустошуватиме весь світ, щоб здійснилося сказане: «І поставлять мерзоту запустіння на тисячу двісті дев’яносто днів. Блаженний той, хто витерпів заради Христа й досяг тисячі трьохсот тридцяти п’яти днів».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 27,
+        "verse_end": 27,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5775,8 +7400,25 @@
     },
     "uk": "Отже, Даниїл наперед сказав про дві мерзоти: одну — знищення, а іншу — запустіння. Що є мерзотою знищення, як не те, що тоді поставив там Антіох? А що є мерзотою запустіння, як не всезагальна мерзота, коли прийде антихрист?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 31,
+        "verse_end": 31,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 11,
+        "verse_end": 11,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5795,8 +7437,17 @@
     },
     "uk": "Як говорить Даниїл: «І він постане на погибель багатьох, і розділить землю як дарунки, і насипле на ній землі, і земля Єгипетська не матиме спасіння. А ось хто спасеться з його руки: Едом, Моав і перші із синів Аммонових».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 39,
+        "verse_end": 42,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5815,8 +7466,17 @@
     },
     "uk": "Бо це ті, хто приєднується до нього через спорідненість і першими проголошують його царем. Едомляни — сини Ісава, які населяють гору Сеїр, а Моав і Аммон — сини Лота, народжені від двох його дочок. Як і Ісая говорить: «І полетять вони на кораблях чужоплемінників морем, разом грабуючи, і ті, що зі сходу й заходу, і ті, що з півночі, віддадуть славу, а сини Аммонові першими підкоряться».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 41,
+        "verse_end": 41,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5835,8 +7495,17 @@
     },
     "uk": "Проголошений ними царем і прославлений усіма, ставши мерзотою запустіння для світу, він пануватиме тисячу двісті дев’яносто днів. [Як] і Даниїл говорить: «І поставлять мерзоту запустіння — тисяча двісті дев’яносто днів. Блаженний той, хто витерпів і досяг тисячі трьохсот тридцяти п’яти днів».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 11,
+        "verse_end": 12,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5855,8 +7524,17 @@
     },
     "uk": "Бо коли прийде мерзота й вестиме війну проти святих, той, хто переживе її дні й досягне ще сорока п’яти днів, коли наближатиметься П’ятдесятниця, досягне Царства Небесного.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 11,
+        "verse_end": 12,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5875,8 +7553,17 @@
     },
     "uk": "Бо антихрист приходить на частину П’ятдесятниці, ніби маючи успадкувати царство разом із Христом.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 12,
+        "verse_end": 12,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed",
     "revision_note": "Грецький текст стверджувальний; німецький має заперечення nicht. Переклад відповідає грецькому."
   },
@@ -5936,8 +7623,17 @@
     },
     "uk": "Отже, оскільки все це має так статися, він додав, говорячи: «І багато з тих, хто спить у земному поросі, воскреснуть: одні — до вічного життя, а інші — на наругу й вічний сором. І розумні засяють, немов сяйво небесної тверді, а з-поміж багатьох праведників — немов зірки навіки й далі».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 2,
+        "verse_end": 3,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5956,8 +7652,17 @@
     },
     "uk": "Хто ж ті, що сплять у земному поросі, як не тіла людей, які, знову одержавши власні душі, воскреснуть? Одні — до воскресіння життя, одержуючи свої тіла чистими, світлими й сяючими, немов сяйво небесної тверді; інші — до воскресіння суду, одержуючи їх здатними витримати вічне покарання. Як і Павло говорить: «Сам же спасеться, немов через вогонь».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 2,
+        "verse_end": 3,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed",
     "revision_note": "Німецький відповідник неповний; збережено повний грецький текст."
   },
@@ -6038,8 +7743,17 @@
     },
     "uk": "Ці, говорить він, воскреснуть до життя — ті, що увірували в істинне Життя і записані в книзі життя; а ті — до наруги й вічного сорому, що стають на бік антихриста й разом із ним будуть вкинуті у вічне покарання.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 2,
+        "verse_end": 2,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -6078,8 +7792,17 @@
     },
     "uk": "Після того, як це було сказано, Даниїл говорить: «І я побачив, і ось стояли двоє інших мужів: один на цьому березі ріки, а другий — на тому березі ріки. І звернулися вони до мужа, що стояв над [водою] ріки, і сказали йому: Коли ж настане завершення дивних слів, які ти промовив? І я почув мужа, одягненого в лляне вбрання, що був над водою ріки; він підніс свою правицю і свою лівицю до неба й поклявся Тим, Хто живе повік, що через час, часи й половину часу, коли завершиться розсіяння, пізнають усе це».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 5,
+        "verse_end": 7,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed",
     "revision_note": "βαδδίν: лляне вбрання; німецький відповідник має Purpur."
   },
@@ -6099,8 +7822,17 @@
     },
     "uk": "Хто ж були ті двоє мужів, що стояли біля берега ріки, як не Закон і пророки?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 5,
+        "verse_end": 5,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -6119,8 +7851,17 @@
     },
     "uk": "І хто був Той, що стояв над водою, як не Сам Той, про Кого вони здавна провіщали, про Кого в останні часи на Йордані мав відкрито засвідчити Отець і Кого Іоан мав відкрито показати народові? Він носив при стегнах приладдя писаря і був одягнений у лляне вбрання — різнобарвний хітон.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 6,
+        "verse_end": 6,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed",
     "revision_note": "κάστυ τοῦ γραμματέως: приладдя писаря (пор. Єз. 9); німецький відповідник має пояс священника."
   },
@@ -6140,8 +7881,17 @@
     },
     "uk": "Вони запитують Його, знаючи, що Йому дано всяке панування і владу, щоб точно довідатися від Нього, коли Він має навести на світ суд і коли сповниться сказане Ним.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 6,
+        "verse_end": 6,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -6160,8 +7910,17 @@
     },
     "uk": "А Він, бажаючи всіляко переконати їх, підніс Свою правицю і Свою лівицю до неба й поклявся Тим, Хто живе повік.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -6180,8 +7939,17 @@
     },
     "uk": "Хто ж і Ким поклявся? Син — Отцем, кажучи, що Отець живе повік: «Воістину, через час, часи й половину часу, коли завершиться розсіяння, пізнають усе це».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -6200,8 +7968,17 @@
     },
     "uk": "Отже, простягнувши обидві Свої руки, Він цим показав Свої страждання.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -6220,8 +7997,25 @@
     },
     "uk": "А словами «через час, часи й половину часу» Він означив три з половиною роки антихриста. Бо часом називає рік, часами — два роки, а половиною часу — половину року. Це і є тисяча двісті дев’яносто днів, про які провістив Даниїл.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 11,
+        "verse_end": 11,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -6240,8 +8034,17 @@
     },
     "uk": "Отже, коли завершаться страждання і станеться розсіяння за присутності антихриста, у ті дні пізнають усе це.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -6260,8 +8063,17 @@
     },
     "uk": "Чому ж ти, людино, ще вагаєшся щодо сказаного, або як не віриш тому, що промовив Господь, коли перше Його пришестя вже відбулося, і Той, Хто тоді стояв над водою і явився Даниїлові, нині явився світові, і Його страждання всім стали відомі, і римляни розсіяли юдейський народ?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 6,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -6280,8 +8092,17 @@
     },
     "uk": "Адже «коли завершиться розсіяння, пізнають усе це». Коли Господь тоді прийшов до них, а вони Його не пізнали, їх було розсіяно по всьому світу: вони стали вигнанцями з власної країни, зазнавши війни від ворогів, були вигнані з Єрусалима й стали посміховиськом для всіх народів, щоб Євангеліє Господнє було проповідане по всьому світу, щоб сповнився весь час, настав останній тиждень, були послані двоє предтеч Христових, після них явилася мерзота запустіння, з небес відкрився Суддя суддів, відбулося воскресіння святих і всього світу, вічне Царство було дане гідним і запалився невгасимий та невсипущий вогонь для нечестивих.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -6300,8 +8121,25 @@
     },
     "uk": "Після того, як це було сказано, пророк, бажаючи докладніше дослідити, що буде після воскресіння, звернувся до Нього й сказав: «Господи, що буде наприкінці всього цього?» І Він сказав: «Іди, Даниїле, бо ці слова закриті й запечатані до кінця часу, доки багато хто не буде обраний, вибілений і випробуваний вогнем; беззаконні чинитимуть беззаконня, а розумні зрозуміють. А ти йди й спочивай, бо ще залишаються дні до звершення кінця; і воскреснеш до свого жереба наприкінці днів».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 8,
+        "verse_end": 10,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 13,
+        "verse_end": 13,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -6320,8 +8158,17 @@
     },
     "uk": "Бо того, що Бог приготував святим, людина нині не може до кінця оповісти: адже ні її око не бачило, ні вухо не чуло, ні на серце людське не спадало те, у що й ангели бажають проникнути поглядом. Тому Він сказав йому: «Ці слова закриті до кінця часу, доки багато хто не буде обраний, вибілений і випробуваний вогнем».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 9,
+        "verse_end": 10,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -6340,8 +8187,17 @@
     },
     "uk": "А хто ті, кого обирають, як не ті, що виявляються гідними Царства?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -6360,8 +8216,17 @@
     },
     "uk": "І хто ті, що вибілюються, як не ті, що вірують у слово істини, щоб через нього вибілитися і, скинувши бруд гріхів, зодягнутися в чистого й світлого Святого Духа з небес, аби, коли прийде Жених, відразу ввійти разом із Ним?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -6380,8 +8245,17 @@
     },
     "uk": "І хто ті, що випробовуються вогнем, як не ті, що проходять крізь вогонь і воду через духовну купіль відродження і виконують волю Божу серед вогненних випробувань — численних спокус і скорбот?",
     "translation_status": "draft_grc",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed",
     "revision_note": "Німецький відповідник відсутній (S fehlt); звірено за грецьким."
   },
@@ -6401,8 +8275,17 @@
     },
     "uk": "«І беззаконні чинитимуть беззаконня, а розумні зрозуміють»: одні за власною вільною волею чинять беззаконня, а інші тією ж вільною волею розуміють і догоджають Богові.",
     "translation_status": "draft_grc",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed",
     "revision_note": "Німецький відповідник відсутній (S fehlt); звірено за грецьким."
   },
@@ -6442,8 +8325,17 @@
     },
     "uk": "Поглянь тепер, людино: те, що колись було запечатане й не могло бути пізнане, нині відкрито проповідується з покрівель; і книга життя, розгорнута, вже явно розпростерта на дереві, маючи напис латинською, грецькою та єврейською мовами, щоб і римляни, і греки, і євреї були навчені; щоб люди, очікуючи майбутніх благ, увірували в написане в цій книзі життя, що його також проповідано по всьому світу, і, пізнавши прийдешні лиха та злякавшись суду, уникнули вічного покарання; щоб ми всі, виявившись гідними Царя, прийняли Його, Чистого, з чистими тілами й душами, зодягнувшись у світлі й пахучі одежі та приготувавши свої світильники з чистою оливою; щоб, зведені ненажерливістю, пияцтвом, усілякою оманою й насолодою цього життя, не визнали ми тимчасового, земного й тлінного більшим за вічні, нетлінні й незаймані блага та, задрімавши, не позбулися вічного життя.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
