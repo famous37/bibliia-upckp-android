@@ -106,6 +106,7 @@ const THEOPHYLACT_INDEX='https://blagovist.info/dukhovna-literatura/feofilakt-bo
 const THEOPHYLACT_LINKS=new Map([[61,"https://blagovist.info/arkhiiepyskop-okhrydskyy/tlumachennia-na-yevanheliie-vid-matfeia"],[62,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-yevanheliie-vid-marka"],[59,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-yevanheliie-vid-luky"],[60,"https://blagovist.info/arkhiiepyskop-okhrydskyy/tlumachennia-na-yevanheliie-vid-ioanna"],[87,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-diiannia-sviatykh-apostoliv"],[65,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-pershe-soborne-poslannia-apostola-yakova"],[66,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-1-e-poslannia-apostola-petra"],[67,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-2-he-poslannia-sviatoho-apostola-petra"],[68,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-1-e-poslannia-sviatoho-apostola-ioanna"],[69,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-2-he-poslannia-sviatoho-apostola-ioanna"],[70,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-3-tie-poslannia-sviatoho-apostola-ioanna"],[71,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-sviatoho-apostola-iudy"],[73,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-rymlian-sviatoho-apostola-pavla"],[74,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-1-e-poslannia-do-korynfian-sviatoho-apostola-pavla"],[75,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-2-he-poslannia-do-korynfian-sviatoho-apostola-pavla"],[76,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-halativ-sviatoho-apostola-pavla"],[77,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-efesian-sviatoho-apostola-pavla"],[78,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-filippiytsiv-sviatoho-apostola-pavla"],[79,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-kolosian-sviatoho-apostola-pavla"],[80,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-1-e-poslannia-do-fessalonikiytsiv-sviatoho-apostola-pavla"],[81,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-2-he-poslannia-do-fessalonikiytsiv-sviatoho-apostola-pavla"],[82,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-1-e-poslannia-do-tymofiia-sviatoho-apostola-pavla"],[83,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-2-he-poslannia-do-tymofiia-sviatoho-apostola-pavla"],[84,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-tyta"],[85,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-sviatoho-apostola-pavla-do-fylymona"],[86,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-yevreiv"]]);
 function theophylactAvailable(b){return THEOPHYLACT_LINKS.has(b);}
 function fatherName(id){return id==='theophylact'?THEOPHYLACT_AUTHOR:commentaryAuthor;}
+function fatherCentury(id){const centuries={theophylact:['XI–XII ст.','11th–12th century'],chrysostom:['IV–V ст.','4th–5th century']};return centuries[id]?.[language==='en'?1:0]||'';}
 function theophylactBookRow(b){
   const book=byId.get(b);
   return book&&theophylactAvailable(b)?fatherGroupRow('theophylact-book:'+b,book.title,'Благовіст · онлайн'):'';
@@ -206,7 +207,7 @@ function showFathers(){
     syncFullscreenControl();return;
   }
   const title=depth===0?'Святі отці':depth===1?fatherName(fatherPath[0]):depth===2?(fatherPath[0]==='theophylact'?fatherPath[1]:fatherPath[1]==='other'?'Інші видання':'Том '+fatherPath[1]):fatherPath[2];
-  page.innerHTML=back+heading(title)+(depth===0?commentaryAuthors(all).map(g=>fatherGroupRow('father-select:'+encodeURIComponent(g.key),g.name,'',g.entries.length)).join(''):field('father-query','Знайти твір',fatherQuery)+'<div id="father-list"></div>');
+  page.innerHTML=back+heading(title)+(depth===0?'<div class="father-author-list">'+commentaryAuthors(all).map(g=>fatherGroupRow('father-select:'+encodeURIComponent(g.key),g.name,fatherCentury(g.key),g.entries.length)).join('')+'</div>':(depth===1&&fatherCentury(fatherPath[0])?'<p class="sub father-century">'+esc(fatherCentury(fatherPath[0]))+'</p>':'')+field('father-query','Знайти твір',fatherQuery)+'<div id="father-list"></div>');
   if(depth)listFathers();
   syncFullscreenControl();
 }
@@ -266,7 +267,7 @@ function showCommentaries(verse=false,author=null,openSingle=false){
   if(selected){
     html+=actButton('commentary-authors','До отців','action','prev')+selected.entries.map(e=>workRow(e,false,context)).join('');
   }else{
-    html+=groups.map(g=>fatherGroupRow('commentary-author:'+encodeURIComponent(g.key),g.name,'',g.entries.length)).join('')||'<p class="sub">Немає точних офлайн-тлумачень.</p>';
+    html+=groups.map(g=>fatherGroupRow('commentary-author:'+encodeURIComponent(g.key),g.name,fatherCentury(g.key),g.entries.length)).join('')||'<p class="sub">Немає точних офлайн-тлумачень.</p>';
 
     if(verse)html+=actButton('commentary-back','До вірша','action','prev');
   }
@@ -584,7 +585,7 @@ function settings(){
 }
 function tr(uk,en){return language==='en'?en:uk;}
 function about(){
-  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.1.0-beta.5';
+  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.1.0-beta.6';
   const automatic=bridge?.automaticUpdates?.()??false;
   const label=(uk,en)=>'<p class="label">'+esc(tr(uk,en))+'</p>';
   const paragraph=(uk,en)=>'<p>'+esc(tr(uk,en))+'</p>';
@@ -859,7 +860,7 @@ document.addEventListener('keydown',e=>{
   }
 });
 async function start(){
-  $('logo').innerHTML=icon('logo');$('about').innerHTML=icon('info');$('appearance').innerHTML=icon('appearance');$('fullscreen').innerHTML=icon('fullscreen');$('exit-fullscreen').innerHTML=icon('exit');
+  $('logo').innerHTML=icon('logo');$('about').innerHTML=icon('info');$('appearance').innerHTML='<span class="toolbar-letter" aria-hidden="true">Aa</span>';$('fullscreen').innerHTML=icon('fullscreen');$('exit-fullscreen').innerHTML=icon('exit');
   const bridge=window.BibleAndroid;if(bridge&&typeof bridge.safeInsets==='function'){try{window.readerInsets(...JSON.parse(bridge.safeInsets()));}catch(_){}}
   apply();markNav();
   try{configureLanguage(get('language','uk'));catalog=await loadCatalogFor(language);byId=new Map(catalog.map(b=>[b.id,b]));if(!byId.has(place.b)||byId.get(place.b).section==='app'){place={b:0,c:1,r:null,y:0};put('position',place);}try{const data=await jsonFile('data/commentaries.json');if(data.schema===1&&Array.isArray(data.entries)){commentaryIndex=data.entries;commentaryEntries=data.entries;commentaryAuthor=data.author;}}catch(_){}if(language==='uk')await ensureUkrainianCorpus();await openChapter(place.b,place.c,place.r,{y:place.y});}
@@ -875,7 +876,7 @@ function configureLanguage(value){
   document.title=language==='en'?'Bible':'Біблія';
   Object.keys(tabs).forEach(k=>delete tabs[k]);Object.assign(tabs,language==='en'?{reader:'Reading',books:'Books',search:'Search',saved:'Bookmarks'}:ukrainianTabs);
   Object.keys(sections).forEach(k=>delete sections[k]);Object.assign(sections,language==='en'?{old:'Old Testament',new:'New Testament',app:'Appendices'}:ukrainianSections);
-  $('language-switch').innerHTML='<span class="language-glyph" aria-hidden="true">'+(language==='en'?'EN':'UA')+'</span>';
+  $('language-switch').innerHTML='<span class="toolbar-letter language-glyph" aria-hidden="true">'+(language==='en'?'EN':'UA')+'</span>';
   $('language-switch').setAttribute('aria-label',language==='en'?'Switch to Ukrainian':'Switch to English');
   const brand=$('brand');for(const n of brand.childNodes)if(n.nodeType===3)n.textContent=language==='en'?'Bible':'Біблія';
   brand.setAttribute('aria-label',language==='en'?'Bible, reading':'Біблія, до читання');

@@ -37,6 +37,17 @@ try{
  await p.click('#language-switch');
  await p.waitForFunction(()=>language==='uk'&&current?.b.id===60&&current?.ch.n===3&&!freezing);
  assert.equal(await p.locator('[data-tab="fathers"]').count(),1);
+ await p.click('[data-tab="fathers"]');
+ await p.waitForSelector('.father-author-list');
+ const authorRows=p.locator('.father-author-list .father-group');
+ assert.equal(await authorRows.count(),2);
+ assert.match(await authorRows.filter({hasText:'Феофілакт'}).textContent(),/XI–XII ст\./);
+ assert.match(await authorRows.filter({hasText:'Золотоустий'}).textContent(),/IV–V ст\./);
+ await authorRows.filter({hasText:'Золотоустий'}).click();
+ await p.waitForSelector('.father-century');
+ assert.equal(await p.locator('.father-century').textContent(),'IV–V ст.');
+ await p.click('[data-action="father-back"]');
+ await p.waitForSelector('.father-author-list');
  await p.click('[data-tab="books"]');
  await p.click('#language-switch');
  await p.waitForFunction(()=>language==='en'&&view==='books');
@@ -70,6 +81,12 @@ try{
      assert.ok(metrics.rects.every(r=>Math.abs(r.w-a.w)<1&&Math.abs(r.h-a.h)<1&&Math.abs(r.y-a.y)<1&&r.r<=width+1));
      assert.ok(metrics.font>=17);
      assert.equal(metrics.weight,500);
+     const sameTypography=await p.evaluate(()=>{
+       const a=getComputedStyle(document.querySelector('#language-switch .toolbar-letter'));
+       const b=getComputedStyle(document.querySelector('#appearance .toolbar-letter'));
+       return ['fontFamily','fontSize','fontWeight','letterSpacing','lineHeight','color'].every(k=>a[k]===b[k]);
+     });
+     assert.ok(sameTypography,'Language and font controls must share typography');
      assert.equal(await p.locator('#appearance').getAttribute('aria-label'),lang==='en'?'Reading appearance':'Вигляд читання');
      assert.equal(await p.locator('#about').getAttribute('aria-label'),lang==='en'?'About':'Про застосунок');
      assert.equal(metrics.label,lang==='uk'?'UA':'EN');

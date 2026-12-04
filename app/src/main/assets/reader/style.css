@@ -450,8 +450,8 @@ button:not(:disabled):active{background:transparent;transform:scale(.985)}
 
 /* Bilingual controls use the same touch targets, color and optical scale as the toolbar. */
 .tools .icon-button,.tools .type{display:inline-grid;place-items:center;padding:0;flex-shrink:0}
-.tools .language-glyph{display:grid;place-items:center;width:28px;height:24px;font:500 18px/1 var(--ui);letter-spacing:-.4px;color:currentColor;white-space:nowrap;font-variant-numeric:tabular-nums}
-@media(max-width:355px){.tools .language-glyph{font-size:17px;width:26px}}
+.tools .toolbar-letter{display:grid;place-items:center;width:28px;height:24px;font:500 18px/1 var(--ui);letter-spacing:-.4px;color:currentColor;white-space:nowrap}
+@media(max-width:355px){.tools .toolbar-letter{font-size:17px;width:26px}}
 #language-switch:disabled{opacity:.7}
 .passage .words,.commentary-text,blockquote,.note{-webkit-user-select:text;user-select:text}
 .passage .num,.tools,.hero-button{-webkit-user-select:none;user-select:none}
@@ -468,3 +468,11 @@ main{overflow-anchor:none;scroll-behavior:auto}
 /* One toolbar rhythm, preserving the existing 48/44px tap targets and chrome. */
 .tools>button{box-sizing:border-box;flex:0 0 auto;align-self:center;color:var(--green)}
 .tools>button[hidden]{display:none!important}
+
+/* Author metadata: preserve the existing navigation, list rows and touch targets. */
+.father-author-list{margin-top:-6px}
+.father-author-list .father-group{min-height:66px;padding-block:10px;align-items:center}
+.father-author-list .row-main{gap:2px}
+.father-author-list .sub,.father-group[data-action^="commentary-author:"] .sub,.father-century{font:400 .78rem/1.4 var(--ui);color:var(--muted);margin:0}
+.father-author-list .count{font-size:.8rem;font-weight:400}
+.father-century{margin:-8px 0 12px}
