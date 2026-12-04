@@ -53,6 +53,26 @@ try{
  await p.locator('[data-action="contents"]').first().click();
  await p.waitForFunction(()=>view==='books'&&section==='app');
  assert.equal(await p.locator('#list [data-book]').first().getAttribute('data-book'),'94');
+ // All visible toolbar buttons use the same touch area and vertical center.
+ for(const width of [320,355,393,768]){
+   await p.setViewportSize({width,height:852});
+   for(const lang of ['uk','en']){
+     if(await p.evaluate(()=>language)!==lang){await p.click('#language-switch');await p.waitForFunction(l=>language===l&&!switchingLanguage,lang);}
+     const metrics=await p.evaluate(()=>{
+       const buttons=[...document.querySelectorAll('.tools>button')].filter(b=>b.getClientRects().length);
+       const rects=buttons.map(b=>{const r=b.getBoundingClientRect();return {w:r.width,h:r.height,y:r.y+r.height/2,l:r.left,r:r.right};});
+       const label=document.querySelector('.language-glyph');
+       const brand=document.querySelector('.brand').getBoundingClientRect();
+       return {rects,font:parseFloat(getComputedStyle(label).fontSize),label:label.textContent,brandRight:brand.right,viewport:innerWidth};
+     });
+     const a=metrics.rects[0];
+     assert.ok(a.w>=44&&a.h>=44);
+     assert.ok(metrics.rects.every(r=>Math.abs(r.w-a.w)<1&&Math.abs(r.h-a.h)<1&&Math.abs(r.y-a.y)<1&&r.r<=width+1));
+     assert.ok(metrics.font>=17);
+     assert.equal(metrics.label,lang==='uk'?'UA':'EN');
+     assert.ok(metrics.brandRight<=a.l+1,'Brand overlaps toolbar at '+width+'px');
+   }
+ }
  assert.deepEqual(errors,[]);
  console.log('Bilingual reader, seamless chapter navigation, selection citation and shared About passed');
 }finally{await browser?.close();server.kill();}

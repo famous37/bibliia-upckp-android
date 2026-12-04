@@ -875,7 +875,7 @@ function configureLanguage(value){
   document.title=language==='en'?'Bible':'Біблія';
   Object.keys(tabs).forEach(k=>delete tabs[k]);Object.assign(tabs,language==='en'?{reader:'Reading',books:'Books',search:'Search',saved:'Bookmarks'}:ukrainianTabs);
   Object.keys(sections).forEach(k=>delete sections[k]);Object.assign(sections,language==='en'?{old:'Old Testament',new:'New Testament',app:'Appendices'}:ukrainianSections);
-  $('language-switch').innerHTML='<svg class="ico language-glyph" aria-hidden="true" viewBox="0 0 24 24"><text x="12" y="12" dominant-baseline="central" text-anchor="middle">'+(language==='en'?'EN':'UA')+'</text></svg>';
+  $('language-switch').innerHTML='<span class="language-glyph" aria-hidden="true">'+(language==='en'?'EN':'UA')+'</span>';
   $('language-switch').setAttribute('aria-label',language==='en'?'Switch to Ukrainian':'Switch to English');
   const brand=$('brand');for(const n of brand.childNodes)if(n.nodeType===3)n.textContent=language==='en'?'Bible':'Біблія';
   brand.setAttribute('aria-label',language==='en'?'Bible, reading':'Біблія, до читання');
