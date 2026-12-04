@@ -53,3 +53,27 @@ jobs:
         id: deployment
         with:
           artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Verify published website bytes (bypass stale CDN cache)
+        env:
+          SITE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          set -euo pipefail
+          base="${SITE_URL%/}"
+          for attempt in {1..15}; do
+            ok=1
+            for asset in version.json index.html reader.js browser.js sw.js; do
+              if ! curl --fail --silent --show-error --location --max-time 20 -H 'Cache-Control: no-cache' "$base/$asset?check=$GITHUB_SHA-$attempt" -o "$RUNNER_TEMP/live-$asset" || ! cmp -s "dist-web/$asset" "$RUNNER_TEMP/live-$asset"; then
+                echo "Live asset not yet current: $asset"
+                ok=0
+                break
+              fi
+            done
+            if [ "$ok" = 1 ]; then
+              cat "$RUNNER_TEMP/live-version.json"
+              echo "Public website matches the tested 3.1.0 deployment."
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::GitHub Pages did not serve the verified website assets."
+          exit 1

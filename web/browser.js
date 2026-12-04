@@ -56,4 +56,16 @@ async function boot(){
  setRoute(['reader','article'].includes(view)&&current?chapterRoute(current.b.id,current.ch.n,initial?.view==='reader'?initial.r:null):view,true);
 }
 boot();
-if('serviceWorker' in navigator){const controlled=Boolean(navigator.serviceWorker.controller);let reloading=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(controlled&&!reloading){reloading=true;savePlace();location.reload();}});navigator.serviceWorker.register('./sw.js').catch(()=>{});}
+if('serviceWorker' in navigator){
+ const controlled=Boolean(navigator.serviceWorker.controller);let reloading=false,registration=null,lastCheck=0;
+ navigator.serviceWorker.addEventListener('controllerchange',()=>{if(controlled&&!reloading){reloading=true;savePlace();location.reload();}});
+ async function checkUpdate(force=false){
+  if(!registration||!navigator.onLine||(!force&&Date.now()-lastCheck<60000))return;
+  lastCheck=Date.now();
+  try{await registration.update();}catch(_){}
+ }
+ navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(r=>{registration=r;checkUpdate(true);}).catch(()=>{});
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkUpdate();});
+ window.addEventListener('online',()=>checkUpdate(true));
+ window.addEventListener('focus',()=>checkUpdate());
+}

@@ -57,6 +57,7 @@ s = change(s, "connect-src 'self';", "connect-src 'self'; manifest-src 'self'; w
 s = change(s, '<title>Біблія</title>', '''<title>Біблія УПЦ КП</title>
 <meta name="description" content="Українська та англійська Біблія. Переклад Патріарха Філарета, Септуагінта, тлумачення Іполита Римського, Іоана Золотоустого та Феофілакта Болгарського. Offline Ukrainian and English Bible.">
 <meta name="theme-color" content="#faf8f2">
+<meta name="bible-version" content="3.1.0">
 <link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-192.png">
 <link rel="manifest" href="site.webmanifest"><script src="init.js"></script>''')
 s = change(s, '<link rel="stylesheet" href="style.css"><script defer src="reader.js"></script>', '<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="browser.css"><script defer src="reader.js"></script><script defer src="browser.js"></script>')
@@ -75,13 +76,15 @@ d.line([(417,624),(663,754)],fill='#F9EDCE',width=56)
 for n in (192,512):
     im.resize((n,n),Image.Resampling.LANCZOS).save(out/f'icon-{n}.png',optimize=True)
 (out/'.nojekyll').touch()
+(out/'version.json').write_text(json.dumps({'version':'3.1.0','apk_sha256':hashlib.sha256(apk.read_bytes()).hexdigest()},sort_keys=True)+'\n',encoding='utf-8')
 files=sorted(p.relative_to(out).as_posix() for p in out.rglob('*') if p.is_file() and p.name not in ('sw.js','.nojekyll'))
 digest=hashlib.sha256()
 for name in files:
     digest.update(name.encode());digest.update((out/name).read_bytes())
 digest.update((out/'sw.js').read_bytes())
 p=out/'sw.js'
-p.write_text(p.read_text().replace('__REVISION__',digest.hexdigest()[:16]).replace('__FILES__',json.dumps(files)),encoding='utf-8')
+checksums={name:hashlib.sha256((out/name).read_bytes()).hexdigest() for name in files}
+p.write_text(p.read_text().replace('__REVISION__',digest.hexdigest()[:16]).replace('__FILES__',json.dumps(files)).replace('__CHECKSUMS__',json.dumps(checksums)),encoding='utf-8')
 # Verify data are byte-identical to the published release.
 with zipfile.ZipFile(apk) as z:
     for n in z.namelist():
