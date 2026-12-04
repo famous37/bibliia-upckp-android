@@ -10,6 +10,7 @@ import android.content.Intent;
 import android.content.res.Configuration;
 import android.graphics.Color;
 import android.graphics.Insets;
+import android.graphics.Rect;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
@@ -103,7 +104,7 @@ public final class ReaderActivity extends Activity {
     private final class CitationWebView extends WebView {
         CitationWebView(Context context) { super(context); }
         @Override public ActionMode startActionMode(ActionMode.Callback callback, int type) {
-            return super.startActionMode(new ActionMode.Callback() {
+            return super.startActionMode(new ActionMode.Callback2() {
                 @Override public boolean onCreateActionMode(ActionMode mode, Menu menu) {
                     return callback.onCreateActionMode(mode,menu);
                 }
@@ -124,6 +125,10 @@ public final class ReaderActivity extends Activity {
                         evaluateJavascript("window.getSelection()?.removeAllRanges()",null);
                     });
                     return true;
+                }
+                @Override public void onGetContentRect(ActionMode mode, View view, Rect outRect) {
+                    if (callback instanceof ActionMode.Callback2) ((ActionMode.Callback2) callback).onGetContentRect(mode,view,outRect);
+                    else super.onGetContentRect(mode,view,outRect);
                 }
                 @Override public void onDestroyActionMode(ActionMode mode) { callback.onDestroyActionMode(mode); }
             },type);

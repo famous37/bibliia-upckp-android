@@ -792,7 +792,7 @@ function act(a){
   }
 }
 document.addEventListener('click',e=>{
-  const el=e.target.closest('button');if(!el||el.disabled||!el.isConnected)return;
+  const el=e.target.closest('button');if(!el||el.disabled||!el.isConnected||switchingLanguage)return;
   if(el.id==='fullscreen'||el.id==='exit-fullscreen'){if(focusReading||!$('fullscreen').hidden)setFocusReading(!focusReading);return;}
   if(el.id==='brand'){goTab('reader');return;}if(el.id==='appearance'){settings();return;}if(el.id==='about'){about();return;}
   const d=el.dataset;
