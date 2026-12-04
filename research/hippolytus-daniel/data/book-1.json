@@ -2642,7 +2642,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо як ті, що стали зловмисниками й руйнівниками Церкви, можуть судити справедливо або з чистим серцем підводити погляд до неба, якщо стали рабами князя цього віку?",
+    "uk": "Бо як ті, що стали зловмисниками й руйнівниками Церкви, можуть судити справедливо або з чистим серцем підводити погляд до неба, будучи рабами князя цього віку?",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2655,7 +2655,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.16.4",
@@ -2671,7 +2672,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "І обоє були охоплені пожадливістю до неї, але не відкривали один одному своєї муки, бо соромилися зізнатися у своїй пожадливості, у тому, що бажали зійтися з нею. І справді можна зрозуміти сказане: обидва народи, повсякчас підбурювані сатаною, який діє в них, замишляють підняти гоніння й утиски проти Церкви, ревно прагнучи знищити її, хоча самі між собою не згодні.",
+    "uk": "І обоє були охоплені пожадливістю до неї, але не відкривали один одному своєї муки, бо соромилися зізнатися у своїй пожадливості — у тому, що бажали зійтися з нею. І справді можна збагнути сказане: обидва народи, повсякчас підбурювані сатаною, який діє в них, замишляють здійняти гоніння й утиски проти Церкви, ревно прагнучи знищити її, хоча самі між собою не згодні.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2684,7 +2685,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Полемічне тлумачення двох народів збережено як історичну позицію автора, без розширення чи актуалізації."
   },
   {
     "id": "hippolytus_daniel.1.16.5",
@@ -2700,7 +2703,7 @@
       "supplied": 3,
       "surplus": 0
     },
-    "uk": "І сказав один другому: «Ходімо додому, бо настав час трапези». Вийшовши, вони розійшлися, але, повернувшись, знову прийшли в те саме місце. Те, що вони розійшлися в час трапези [й повернулися] в те саме місце, означає, що в споживанні земної їжі юдеї не згодні з язичниками, але в поглядах і в кожній мирській справі сходяться з ними та мають із ними спільність.",
+    "uk": "І сказав один другому: «Ходімо додому, бо настав час трапези». Вийшовши, вони розійшлися, але, повернувшись, знову зійшлися в тому самому місці. Те, що вони розійшлися в час трапези [й повернулися] в те саме місце, означає, що у споживанні земної їжі юдеї не згодні з язичниками, але в поглядах і в кожній мирській справі сходяться з ними та мають із ними спільність.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2713,7 +2716,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ἄριστον — денна трапеза; θεωρίαι — погляди або споглядання. Реконструйований зворот збережено."
   },
   {
     "id": "hippolytus_daniel.1.16.6",
@@ -2729,7 +2734,7 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Отже, Писання говорить: «І, розпитавши [один одного] про причину, вони зізналися у своїй пожадливості». Цим вони самі собі пророкували, що, будучи допитувані ангелами, дадуть Богові звіт за кожен учинений ними гріх, як говорить Соломон: «Розслідування ж погубить нечестивих». Бо їх викривають через розслідування їхнього зла.",
+    "uk": "Отже, Писання говорить: «І, розпитавши [один одного] про причину, вони зізналися у своїй пожадливості». Цим вони самі собі пророкували, що, допитувані ангелами, дадуть Богові звіт за кожен учинений ними гріх, як говорить Соломон: «Розслідування ж погубить нечестивих». Бо вони будуть викриті через розслідування їхнього зла.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2750,7 +2755,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Збережено словесний зв’язок ἐτασμός / ἐτάσις з мотивом допиту та розслідування."
   },
   {
     "id": "hippolytus_daniel.1.17.1",
@@ -2766,7 +2773,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "І сталося, коли вони чатували, вичікуючи слушного дня, що вона одного разу увійшла, як і вчора та позавчора, лише з двома дівчатами й захотіла скупатися в саду, бо була спека.",
+    "uk": "І сталося, коли вони чатували, вичікуючи слушного дня, що вона одного разу увійшла, як і вчора та позавчора, лише з двома дівчатами й захотіла скупатися в саду, бо стояла спека.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2779,7 +2786,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.17.2",
@@ -2808,7 +2816,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Пасхальна купіль — авторська хрещальна типологія, а не дата події в історії Сусанни."
   },
   {
     "id": "hippolytus_daniel.1.17.3",
@@ -2824,7 +2834,7 @@
       "supplied": 4,
       "surplus": 0
     },
-    "uk": "Отже, слова Писання: «Вона увійшла, як і вчора та позавчора, [лише з двома дівчатами й захотіла скупатися в саду]», означають, [що], коли Церква бажає прийняти духовну купіль за встановленим звичаєм, її неодмінно повинні супроводжувати дві служниці. Бо через віру в Христа та любов до Бога Церква, сповідуючи, приймає купіль. […]",
+    "uk": "Отже, слова Писання: «Вона увійшла, як і вчора та позавчора, [лише з двома дівчатами й захотіла скупатися в саду]», означають, [що], коли Церква бажає прийняти духовну купіль за звичаєм, її неодмінно повинні супроводжувати дві служниці. Бо через віру в Христа та любов до Бога Церква приймає купіль, сповідуючи віру. […]",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2837,7 +2847,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Кінцеву лакуну не заповнено з німецького свідка. Об’єкт сповідання уточнено контекстуально."
   },
   {
     "id": "hippolytus_daniel.1.17.4",
@@ -2866,7 +2878,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Початкову лакуну збережено; σμήγματα — засоби очищення під час обмивання."
   },
   {
     "id": "hippolytus_daniel.1.17.5",
@@ -2882,7 +2896,7 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Чим же були засоби для обмивання, якщо не заповідями Слова? А олія — чим іншим, як не [силою] Святого Духа? Ними віруючі після купелі помазуються, немов миром.",
+    "uk": "Чим же були засоби для обмивання, якщо не заповідями Слова? А олія — чим іншим, як не силою Святого Духа? Ними віруючі після купелі помазуються, немов миром.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2895,7 +2909,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Грецька вставка [ἡ] є артиклем, а не реконструкцією слова δύναμις; в українській мові артикль не відтворюється. Множину αἷς збережено як «ними»."
   },
   {
     "id": "hippolytus_daniel.1.17.6",
@@ -2911,7 +2927,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Це було здавна явлено в прообразі блаженної Сусанни заради нас, щоб ми, які нині віруємо в Бога, не вважали чужим те, що тепер відбувається в Церкві, але вірили, що все це було здавна явлено в прообразах через патріархів, як і апостол говорить: «Це ставалося з ними як прообрази, а написано для нашого напоумлення, для нас, яких досягло завершення віків».",
+    "uk": "Це було здавна явлено нам у прообразі блаженної Сусанни, щоб ми, які нині віруємо в Бога, не вважали чужим те, що тепер відбувається в Церкві, але вірили, що все це було здавна явлено в прообразах через патріархів, як і апостол говорить: «Це ставалося з ними як прообрази, а написано для нашого напоумлення, для нас, яких досягло завершення віків».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2924,7 +2940,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.18.1",
@@ -2953,7 +2970,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.18.2",
@@ -2969,7 +2987,7 @@
       "supplied": 2,
       "surplus": 0
     },
-    "uk": "Бо в земному [належить] споглядати, немов у дзеркалі, небесне, з прообразів пізнавати духовне [і] від тимчасового очікувати вічного. Так і Мойсеєві Бог наказав спорудити скинію за прообразом, показаним йому на горі.",
+    "uk": "Бо в земному [належить] споглядати небесне, немов у дзеркалі, з прообразів пізнавати духовне [і] від тимчасового очікувати вічного. Так і Мойсеєві Бог наказав спорудити скинію за зразком, показаним йому на горі.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2982,7 +3000,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "τύπος стосовно скинії передано як зразок; в попередньому реченні — прообраз."
   },
   {
     "id": "hippolytus_daniel.1.18.3",
@@ -2998,7 +3018,7 @@
       "supplied": 4,
       "surplus": 0
     },
-    "uk": "Що ж він бачив, як не образи небесної слави й небесних форм? Наслідуючи їх, він [спорудив] матеріальну скинію з нетлінного дерева, щоб [тим, хто] мислить по плоті, [явилося земне], а духовним — небесне, що [має настати]?",
+    "uk": "Що ж він бачив, як не образи небесної слави й небесних форм? Наслідуючи їх, він [спорудив] тілесну скинію з негниючого дерева, щоб [тим, хто] мислить по плоті, [явилося земне], а духовним — небесне, що [має настати]?",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3011,7 +3031,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "κατὰ σάρκα — тілесна, матеріальна; ἄσηπτος — негниючий, стійкий до гниття."
   },
   {
     "id": "hippolytus_daniel.1.18.4",
@@ -3040,7 +3062,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.18.5",
@@ -3056,11 +3079,12 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Бо ані саме лише місце не може називатися Церквою, [ані] дім, споруджений із каменю та глини, ані сама по собі окрема людина не може називатися Церквою. Адже дім руйнується, а людина помирає.",
+    "uk": "Бо ані саме лише місце, [ані] дім, споруджений із каменю та глини, не можуть називатися Церквою; ані окрема людина сама по собі не може називатися Церквою. Адже дім руйнується, а людина помирає.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.18.6",
@@ -3080,7 +3104,9 @@
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "σύστημα ἁγίων — зібрання святих; ἐν ἀληθείᾳ — в істині, а не в праведності, як у німецькому свідку."
   },
   {
     "id": "hippolytus_daniel.1.18.7",
@@ -3109,7 +3135,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Збережено образ Церкви як духовного дому та авторський перелік церковних чинів; реконструкції потребують остаточної звірки з апаратом."
   },
   {
     "id": "hippolytus_daniel.1.18.8",
@@ -3125,7 +3153,7 @@
       "supplied": 2,
       "surplus": 0
     },
-    "uk": "І [все це], прикрашене всіляким розмаїттям, [квітне] у Церкві, не підлягаючи тлінню. Причащаючись їхніх плодів, ми радіємо, споживаючи духовну й небесну поживу, яка від них походить.",
+    "uk": "І [все це], прикрашене всіляким розмаїттям, [квітне] у Церкві й не може зотліти. Споживаючи їхні плоди, ми радіємо, живлячись духовною й небесною поживою, яка від них походить.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3138,7 +3166,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.18.9",
@@ -3154,7 +3183,7 @@
       "supplied": 2,
       "surplus": 0
     },
-    "uk": "Бо самі блаженні патріархи послужили нам, передавши слова Божі, немов квітучі дерева, насаджені в раю, які повсякчас носять на собі плід, щоб ми [пізнавали й донині] Христа — солодкий плід, що походить від них, плід життя, даний нам.",
+    "uk": "Бо самі блаженні патріархи передали нам Божі віщування, немов квітучі дерева, насаджені в раю, які повсякчас носять на собі плід, щоб ми [пізнавали й донині] Христа — солодкий плід, що походить від них, плід життя, даний нам.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3167,7 +3196,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "λόγια — Божі віщування, слова Божі; збережено образ Христа як плоду життя."
   },
   {
     "id": "hippolytus_daniel.1.18.10",
@@ -3204,7 +3235,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Складна реконструкція грецького тексту; німецький свідок відрізняється за змістом. Не замінювати авторську атрибуцію цитати пророкові; перевірка критичного апарату потрібна."
   },
   {
     "id": "hippolytus_daniel.1.18.11",
@@ -3220,7 +3253,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, в раю були явлені дерево пізнання і дерево життя, як нині в Церкві закон і Слово являються немов два насаджені дерева. Бо через закон приходить пізнання гріха, а через Слово даруються життя і відпущення гріховних провин.",
+    "uk": "Отже, в раю були явлені дерево пізнання і дерево життя, як нині в Церкві закон і Слово являються немов два насаджені дерева. Бо через закон приходить пізнання гріха, а через Слово даруються життя і відпущення провин.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3241,7 +3274,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.18.12",
@@ -3257,7 +3291,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо й тоді Адам, не послухавшись Бога та скуштувавши від дерева пізнання, був вигнаний із раю: узятий із землі, він знову розпався на землю.",
+    "uk": "Бо й тоді Адам, не послухавшись Бога та скуштувавши від дерева пізнання, був вигнаний із раю: узятий із землі, він знову повернувся в землю.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3270,7 +3304,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.18.13",
@@ -3299,7 +3334,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Збережено буквальний образ повернення до ветхої людини й редакційно позначене читання."
   },
   {
     "id": "hippolytus_daniel.1.19.1",
@@ -3315,7 +3352,7 @@
       "supplied": 7,
       "surplus": 0
     },
-    "uk": "Бо [коли] Писання говорить, що [Сусанна] входила й прогулювалася в саду свого чоловіка, це означає, що всі [царі] та знатні люди насаджують собі сади для [насолоди в містах] і країнах, як зробив й Іоаким у Вавилоні.",
+    "uk": "Бо [коли] Писання говорить, що [Сусанна] входила й прогулювалася в саду свого чоловіка, це означає, що всі [царі] та знатні люди насаджують собі сади для [насолоди в містах] і країнах, як зробив і Іоаким у Вавилоні.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3328,7 +3365,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.19.2",
@@ -3365,7 +3403,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Надлишковий прийменник {ἐν} не відтворено окремо в українському синтаксисі."
   },
   {
     "id": "hippolytus_daniel.1.19.3",
@@ -3402,7 +3442,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "[ταῖς] — артикль, окремого українського відповідника немає. Збережено хрещальну типологію води та вузьких дверей."
   },
   {
     "id": "hippolytus_daniel.1.19.4",
@@ -3418,7 +3460,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "І вони не побачили старців, бо ті сховалися. Як колись у раю диявол сховався в змієві, так і тепер, сховавшись у старцях, він вселив у них власну пожадливість, щоб знову, вдруге, погубити Єву.",
+    "uk": "І вони не побачили старців, бо ті сховалися. Як колись у раю диявол сховався в змієві, так і тепер, сховавшись у старцях, він вселив у них власну пожадливість, щоб удруге погубити Єву.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3439,7 +3481,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.20.1",
@@ -3455,7 +3498,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "І сталося, коли дівчата вийшли, що двоє старців підвелися, кинулися до неї й сказали: «Ось двері саду зачинені, і ніхто нас не бачить, а ми палаємо пожадливістю до тебе. Тож погодься з нами й зійдися з нами. Якщо ж ні, то засвідчимо проти тебе, що з тобою був юнак і що саме тому ти відіслала від себе дівчат».",
+    "uk": "І сталося, коли дівчата вийшли, що двоє старців підвелися, кинулися до неї й сказали: «Ось двері саду зачинені, і ніхто нас не бачить, а ми палаємо пожадливістю до тебе. Тож погодься на нашу вимогу й зійдися з нами. Якщо ж ні, то засвідчимо проти тебе, що з тобою був юнак і що саме тому ти відіслала від себе дівчат».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3468,7 +3511,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.20.2",
@@ -3497,7 +3541,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.20.3",
@@ -3534,7 +3579,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Збережено форму риторичних запитань та реконструкцію [αὐτός]."
   },
   {
     "id": "hippolytus_daniel.1.20.4",
