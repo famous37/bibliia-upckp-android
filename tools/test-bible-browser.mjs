@@ -15,9 +15,17 @@ try{
   assert.equal(await p.locator('.hero h1').textContent(),'Буття');
   assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
   const counts=await p.evaluate(()=>Object.fromEntries(commentaryAuthors(commentaryEntries.filter(isOffline)).map(g=>[g.key,g.entries.length])));
-  assert.ok(counts.chrysostom>0&&counts.theophylact>0,JSON.stringify(counts));
+  assert.ok(counts.chrysostom===299&&counts.theophylact===259&&counts.hippolytus>0,JSON.stringify(counts));
   await p.getByRole('button',{name:'Отці',exact:true}).click();
-  assert.equal(await p.locator('.father-group').count(),2);
+  assert.equal(await p.locator('.father-group').count(),3);
+  await p.locator('[data-action="father-select:hippolytus"]').click();
+  assert.deepEqual(await p.locator('#father-list .row-title').allTextContents(),['Книга I','Книга II','Книга III','Книга IV']);
+  await p.locator('.father-group').first().click();
+  await p.locator('.work-row').first().click();
+  await p.locator('.hippolytus-paragraph').first().waitFor();
+  await p.locator('[data-action="father-back"]').click();
+  await p.locator('[data-action="father-back"]').click();
+  await p.locator('[data-action="father-back"]').click();
   await p.locator('[data-action="father-select:theophylact"]').click();
   await p.locator('.father-group').first().click();
   await p.locator('.work-row').first().click();
@@ -39,6 +47,16 @@ try{
   assert.equal(await p.locator('[data-open="60"]').count(),1);
   await p.getByRole('button',{name:'Читання',exact:true}).click();
   await p.locator('.verse').first().waitFor();
+  await p.click('#language-switch');
+  await p.waitForFunction(()=>language==='en'&&current?.b.id===60&&!freezing&&!switchingLanguage);
+  assert.equal(await p.locator('.hero h1').textContent(),'John');
+  assert.match(new URL(p.url()).hash,/lang=en$/);
+  assert.equal(await p.locator('[data-tab="fathers"]').count(),0);
+  await p.reload();
+  await p.waitForFunction(()=>language==='en'&&current?.b.id===60&&!freezing);
+  await p.click('#language-switch');
+  await p.waitForFunction(()=>language==='uk'&&current?.b.id===60&&!freezing&&!switchingLanguage);
+  assert.match(new URL(p.url()).hash,/lang=uk$/);
   await p.locator('#appearance').click();await p.getByRole('button',{name:'AMOLED',exact:true}).click();
   assert.equal(await p.locator('html').getAttribute('data-theme'),'amoled');
   await p.locator('#sheet [data-action="close"]').click();
@@ -46,7 +64,7 @@ try{
   await p.keyboard.press('Escape');assert.equal(await p.locator('#nav').isVisible(),true);
   await p.waitForFunction(()=>!!navigator.serviceWorker.controller,{},{timeout:90000});
   await ctx.setOffline(true);await p.reload();await p.locator('.verse').first().waitFor();
-  await p.getByRole('button',{name:'Отці',exact:true}).click();assert.equal(await p.locator('.father-group').count(),2);
+  await p.getByRole('button',{name:'Отці',exact:true}).click();assert.equal(await p.locator('.father-group').count(),3);
   assert.deepEqual(errors,[]);console.log('Verified '+width+'x'+height,counts);await ctx.close();
  }
 }finally{await browser?.close();server.kill();}

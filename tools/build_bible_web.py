@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw
 
 root = Path(__file__).resolve().parents[1]
 apk = Path(sys.argv[1])
-assert hashlib.sha256(apk.read_bytes()).hexdigest() == '7b5ef7782464c19e2cb8f50cc2884457e40ca1f6a6cf8144d3f92dcc69a265fc', 'Unexpected APK digest'
+assert hashlib.sha256(apk.read_bytes()).hexdigest() == '3db2665a50bb06765625c8538d6f9f21f601280acb565db0a575784f8cc5146d', 'Unexpected APK digest'
 out = root / 'dist-web'
 if out.exists():
     shutil.rmtree(out)
@@ -21,7 +21,7 @@ with zipfile.ZipFile(apk) as z:
             dest=out/rel
             dest.parent.mkdir(parents=True,exist_ok=True)
             dest.write_bytes(z.read(name))
-for name in ('offline-commentaries.json','theophylact-commentaries.json'):
+for name in ('offline-commentaries.json','theophylact-commentaries.json','hippolytus-daniel.json'):
     pack=json.loads((out/'data'/name).read_text(encoding='utf-8'))
     assert pack['entries'] and all(e.get('paragraphs') for e in pack['entries']), name
     print(name, len(pack['entries']), 'works')
@@ -30,6 +30,18 @@ assert Counter(b['section'] for b in catalog)=={'old':50,'new':27,'app':4}
 for b in catalog:
     chapters=json.loads((out/'data'/f"{b['id']}.json").read_text(encoding='utf-8'))
     assert len(chapters)==b['count']
+
+english=json.loads((out/'data/en/catalog.json').read_text(encoding='utf-8'))
+assert Counter(b['section'] for b in english)=={'old':52,'new':27}
+for b in english:
+    chapters=json.loads((out/'data/en'/f"{b['id']}.json").read_text(encoding='utf-8'))
+    assert len(chapters)==b['count'] and all(ch['rows'] for ch in chapters)
+hip=json.loads((out/'data/hippolytus-daniel.json').read_text(encoding='utf-8'))
+assert sum(len(e['paragraphs']) for e in hip['entries'])==861
+assert sum(len(s['refs']) for e in hip['entries'] for s in e['sections'])==1185
+for lang in ('','en/'):
+    article=json.loads((out/'data'/lang/'94.json').read_text(encoding='utf-8'))[0]
+    assert len(article['sources'])==14 and article['author']
 
 for f in (root / 'web').iterdir():
     if f.is_file():
@@ -43,7 +55,7 @@ p = out / 'index.html'
 s = p.read_text(encoding='utf-8')
 s = change(s, "connect-src 'self';", "connect-src 'self'; manifest-src 'self'; worker-src 'self';")
 s = change(s, '<title>Біблія</title>', '''<title>Біблія УПЦ КП</title>
-<meta name="description" content="Біблія українською мовою в перекладі Патріарха Філарета. Читання, пошук, закладки, додатки та тлумачення святих отців.">
+<meta name="description" content="Українська та англійська Біблія. Переклад Патріарха Філарета, Септуагінта, тлумачення Іполита Римського, Іоана Золотоустого та Феофілакта Болгарського. Offline Ukrainian and English Bible.">
 <meta name="theme-color" content="#faf8f2">
 <link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-192.png">
 <link rel="manifest" href="site.webmanifest"><script src="init.js"></script>''')
