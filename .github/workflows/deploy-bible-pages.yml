@@ -1,0 +1,53 @@
+name: Publish Bible Website (GitHub Pages)
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'app/src/main/assets/reader/**'
+      - 'web/**'
+      - 'tools/build_bible_web.py'
+      - 'tools/check_edition.py'
+      - 'tools/test-bible-browser.mjs'
+      - '.github/workflows/deploy-bible-pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: bible-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify Bible edition and build website
+        run: |
+          python tools/check_edition.py
+          python -m pip install Pillow==11.3.0
+          python tools/build_bible_web.py
+          for f in dist-web/*.js; do node --check "$f"; done
+      - name: Test mobile, tablet, desktop and offline reading
+        run: |
+          npm install --no-save --no-package-lock playwright@1.56.1
+          npx playwright install --with-deps chromium
+          node tools/test-bible-browser.mjs
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist-web
+      - uses: actions/deploy-pages@v4
+        id: deployment
