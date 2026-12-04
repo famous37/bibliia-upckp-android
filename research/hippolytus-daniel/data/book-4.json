@@ -2338,8 +2338,17 @@
     },
     "uk": "Отже, це в Євангелії сказав Сам Господь наш, навчаючи учеників.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 42,
+        "verse_end": 51,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2387,8 +2396,17 @@
     },
     "uk": "Отже, оскільки Він приховав від них той день, але сповістив про нього через знамення, що відбуватимуться і за якими людина легко зможе його розпізнати, нам належить розуміти те, що стається у свій час, і, знаючи, мовчати.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 32,
+        "verse_end": 36,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2772,8 +2790,17 @@
     },
     "uk": "Бо Друге Його пришестя буде не таким, яким було перше. Тоді Він являвся лише як проста, нічим не примітна людина, нині ж приходить як Суддя всього світу. Тоді Він прийшов спасти людину, нині ж приходить покарати всіх грішників і тих, хто вчинив нечестя проти Нього.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 60,
+        "chapter": 12,
+        "verse_start": 47,
+        "verse_end": 47,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2792,8 +2819,17 @@
     },
     "uk": "Це ж говоримо для зміцнення вірних братів, щоб вони не випереджали задуму Божого, щоб кожен знав: у той день, коли він відійде з цього світу, він уже буде суджений, бо для нього настав кінець.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 86,
+        "chapter": 9,
+        "verse_start": 27,
+        "verse_end": 27,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2952,8 +2988,17 @@
     },
     "uk": "Таке трапляється з необізнаними й легковажними людьми, які не приділяють пильної уваги Писанням, а натомість охочіше довіряють людським переданням, власним оманам і снам, вигаданим оповідям та бабським байкам.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 82,
+        "chapter": 4,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3009,8 +3054,17 @@
     },
     "uk": "І нині деякі наважуються чинити подібне, дослухаючись до марних видінь і вчень демонів та нерідко встановлюючи піст у суботу й у день Господній, якого Христос не встановлював, щоб зневажити Євангеліє Христове.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 82,
+        "chapter": 4,
+        "verse_start": 1,
+        "verse_end": 3,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3219,8 +3273,17 @@
     },
     "uk": "Бо якби Бог не виявляв до нас довготерпіння через Своє безмірне милосердя, то вже давно все перестало б існувати.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 67,
+        "chapter": 3,
+        "verse_start": 9,
+        "verse_end": 9,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -8207,8 +8270,17 @@
     },
     "uk": "Бо тоді всі вірні будуть вигнані з кожного місця, силоміць виведені зі своїх домівок, вигнані з міст, потягнуті до громадських в’язниць, піддані всіляким мукам і витіснені з усього світу.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 59,
+        "chapter": 21,
+        "verse_start": 12,
+        "verse_end": 12,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
