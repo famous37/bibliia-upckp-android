@@ -32,12 +32,43 @@
       "3.13.2"
     ]
   },
-  "translation_status": "not_started",
+  "translation_status": "in_progress",
   "reference_status": "not_mapped",
   "notes": [
     "German is a historical translation of the Church Slavonic witness, not a direct modern translation from Greek.",
     "The PTA digital edition excludes the critical apparatus.",
     "Greek quotations have no identified Bible references in PTA; do not infer verse mappings from section IDs.",
     "Derived JSON: whitespace normalized; editorial supplied and surplus marked; authoritative XML preserved."
-  ]
+  ],
+  "progress": {
+    "translated_sections": 350,
+    "total_sections": 861,
+    "remaining_sections": 511,
+    "books": [
+      {
+        "book": 1,
+        "translated": 180,
+        "total": 180
+      },
+      {
+        "book": 2,
+        "translated": 170,
+        "total": 195
+      },
+      {
+        "book": 3,
+        "translated": 0,
+        "total": 163
+      },
+      {
+        "book": 4,
+        "translated": 0,
+        "total": 323
+      }
+    ],
+    "next_section": "2.35.5",
+    "phase": "initial_translation",
+    "philological_revision": "not_completed",
+    "reference_mapping": "not_mapped"
+  }
 }
