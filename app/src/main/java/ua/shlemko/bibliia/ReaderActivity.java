@@ -15,6 +15,9 @@ import android.os.Build;
 import android.os.Bundle;
 import android.os.SystemClock;
 import android.view.View;
+import android.view.ActionMode;
+import android.view.Menu;
+import android.view.MenuItem;
 import android.view.WindowInsets;
 import android.webkit.*;
 import android.widget.FrameLayout;
@@ -80,7 +83,7 @@ public final class ReaderActivity extends Activity {
     @SuppressLint("SetJavaScriptEnabled")
     private void openReader() {
         if (reader != null || isFinishing() || isDestroyed()) return;
-        reader = new WebView(this);
+        reader = new CitationWebView(this);
         root.addView(reader, new FrameLayout.LayoutParams(-1, -1));
         applyBars(barMode);
         WebSettings settings = reader.getSettings();
@@ -94,6 +97,37 @@ public final class ReaderActivity extends Activity {
         reader.setWebViewClient(new LocalEdition());
         reader.addJavascriptInterface(new Actions(), "BibleAndroid");
         reader.loadUrl("https://" + HOST + "/reader/index.html");
+    }
+    // Keep a single native selection toolbar; the Copy action appends a
+    // source in the reader before setting the Android clipboard.
+    private final class CitationWebView extends WebView {
+        CitationWebView(Context context) { super(context); }
+        @Override public ActionMode startActionMode(ActionMode.Callback callback, int type) {
+            return super.startActionMode(new ActionMode.Callback() {
+                @Override public boolean onCreateActionMode(ActionMode mode, Menu menu) {
+                    return callback.onCreateActionMode(mode,menu);
+                }
+                @Override public boolean onPrepareActionMode(ActionMode mode, Menu menu) {
+                    return callback.onPrepareActionMode(mode,menu);
+                }
+                @Override public boolean onActionItemClicked(ActionMode mode, MenuItem item) {
+                    if(item.getItemId()!=android.R.id.copy) return callback.onActionItemClicked(mode,item);
+                    evaluateJavascript("window.copySelectionWithSource ? window.copySelectionWithSource() : ''", result -> {
+                        String value="";
+                        try { value=new JSONArray("["+result+"]").optString(0,""); } catch(Exception ignored) { }
+                        if(value.isEmpty() || "null".equals(value)) {
+                            callback.onActionItemClicked(mode,item);
+                            return;
+                        }
+                        ((ClipboardManager)getSystemService(Context.CLIPBOARD_SERVICE)).setPrimaryClip(ClipData.newPlainText("Bible",value));
+                        mode.finish();
+                        evaluateJavascript("window.getSelection()?.removeAllRanges()",null);
+                    });
+                    return true;
+                }
+                @Override public void onDestroyActionMode(ActionMode mode) { callback.onDestroyActionMode(mode); }
+            },type);
+        }
     }
     @SuppressWarnings("deprecation")
     private void applyBars(boolean dark) { applyBars(dark ? "dark" : "light"); }
