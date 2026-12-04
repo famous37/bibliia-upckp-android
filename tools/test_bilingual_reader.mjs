@@ -63,12 +63,15 @@ try{
        const rects=buttons.map(b=>{const r=b.getBoundingClientRect();return {w:r.width,h:r.height,y:r.y+r.height/2,l:r.left,r:r.right};});
        const label=document.querySelector('.language-glyph');
        const brand=document.querySelector('.brand').getBoundingClientRect();
-       return {rects,font:parseFloat(getComputedStyle(label).fontSize),label:label.textContent,brandRight:brand.right,viewport:innerWidth};
+       return {rects,font:parseFloat(getComputedStyle(label).fontSize),weight:Number(getComputedStyle(label).fontWeight),label:label.textContent,brandRight:brand.right,viewport:innerWidth};
      });
      const a=metrics.rects[0];
      assert.ok(a.w>=44&&a.h>=44);
      assert.ok(metrics.rects.every(r=>Math.abs(r.w-a.w)<1&&Math.abs(r.h-a.h)<1&&Math.abs(r.y-a.y)<1&&r.r<=width+1));
      assert.ok(metrics.font>=17);
+     assert.equal(metrics.weight,500);
+     assert.equal(await p.locator('#appearance').getAttribute('aria-label'),lang==='en'?'Reading appearance':'Вигляд читання');
+     assert.equal(await p.locator('#about').getAttribute('aria-label'),lang==='en'?'About':'Про застосунок');
      assert.equal(metrics.label,lang==='uk'?'UA':'EN');
      assert.ok(metrics.brandRight<=a.l+1,'Brand overlaps toolbar at '+width+'px');
    }

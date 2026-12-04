@@ -584,7 +584,7 @@ function settings(){
 }
 function tr(uk,en){return language==='en'?en:uk;}
 function about(){
-  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.1.0-beta.2';
+  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.1.0-beta.5';
   const automatic=bridge?.automaticUpdates?.()??false;
   const label=(uk,en)=>'<p class="label">'+esc(tr(uk,en))+'</p>';
   const paragraph=(uk,en)=>'<p>'+esc(tr(uk,en))+'</p>';
@@ -879,6 +879,14 @@ function configureLanguage(value){
   $('language-switch').setAttribute('aria-label',language==='en'?'Switch to Ukrainian':'Switch to English');
   const brand=$('brand');for(const n of brand.childNodes)if(n.nodeType===3)n.textContent=language==='en'?'Bible':'Біблія';
   brand.setAttribute('aria-label',language==='en'?'Bible, reading':'Біблія, до читання');
+  // Reset persistent toolbar accessibility labels in both directions.
+  for(const [id,uk,en] of [
+    ['appearance','Вигляд читання','Reading appearance'],
+    ['fullscreen','Повноекранне читання','Fullscreen reading'],
+    ['exit-fullscreen','Вийти з повноекранного режиму','Exit fullscreen'],
+    ['about','Про застосунок','About'],
+    ['nav','Основна навігація','Main navigation']
+  ]) $(id).setAttribute('aria-label',language==='en'?en:uk);
   nav.innerHTML='';markNav();
   marks=get('marks',[]);if(!Array.isArray(marks))marks=[];
   place=get('position',{b:0,c:1,r:null,y:0});
