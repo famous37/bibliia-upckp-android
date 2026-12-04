@@ -1214,7 +1214,7 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Скажу [про] це ясніше, щоб сказане було краще зрозумілим. Бо, назвавши царство вавилонян левицею, царство персів — ведмедем, а царство еллінів — леопардом, чому щодо царства римлян він не сказав, яким саме був звір, але говорить: «Надзвичайно страшний і жахливий, зуби його залізні, а кігті його мідні»?",
+    "uk": "Скажу [про] це ясніше, щоб сказане було краще зрозумілим. Бо, назвавши царство вавилонян левицею, царство персів — ведмедем, а царство еллінів — леопардом, чому щодо царства римлян він не сказав, яким саме був звір, а говорить: «Надзвичайно страшний і жахливий, зуби його залізні, а кігті його мідні»?",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1227,7 +1227,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.8.3",
@@ -1247,7 +1248,8 @@
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.8.4",
@@ -1263,7 +1265,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо оскільки вавилоняни були одним народом і саме вони в ті часи, як здавалося, панували над усіма, то справедливо він назвав їх левицею, як твариною одного виду.",
+    "uk": "Бо оскільки вавилоняни були одним народом і саме вони в ті часи, як здавалося, панували над усіма, то слушно він назвав їх левицею — твариною одного виду.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1276,7 +1278,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.8.5",
@@ -1305,7 +1308,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.8.6",
@@ -1334,7 +1338,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.8.7",
@@ -1350,7 +1355,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Нині ж звір, який панує, — не один народ, але він збирає собі людей з усіх мов і з кожного людського роду й готує військо до битви. Усі вони називаються римлянами, хоча не всі походять з однієї країни.",
+    "uk": "Нині ж звір, який панує, — не один народ: він збирає собі людей з усіх мов і з кожного людського роду та готує військо до битви. Усі вони називаються римлянами, хоча не всі походять з однієї країни.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1363,7 +1368,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.8.8",
@@ -1379,7 +1385,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Тому пророк, бувши враженим і передбачаючи майбутнє, слушно не назвав, яким саме був звір, але здивувався, говорячи: «Затремтів дух мій у мені — я, Даниїл, — і видіння голови моєї стривожили мене. І підійшов я до одного з тих, хто стояв, і просив у нього точного пояснення всього цього. І він дав мені точне пояснення й відкрив мені тлумачення слів».",
+    "uk": "Тому пророк, вражений і передбачаючи майбутнє, слушно не назвав, яким саме був звір, а здивувався, говорячи: «Затремтів дух мій у мені — я, Даниїл, — і видіння голови моєї стривожили мене. І підійшов я до одного з тих, хто стояв, і просив у нього точного пояснення всього цього. І він дав мені точне пояснення й відкрив мені тлумачення слів».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1392,7 +1398,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.8.9",
@@ -1408,7 +1415,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Хто ж були ті, що стояли, як не ангели, які стоять перед лицем слави Господньої, готуючи Йому невпинне служіння й завжди будучи готовими виконувати наказане?",
+    "uk": "Хто ж були ті, що стояли, як не ангели, які стоять перед лицем слави Господньої, готуючи Йому невпинне служіння та завжди служачи у виконанні Його велінь?",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1421,7 +1428,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.9.1",
@@ -1441,7 +1449,8 @@
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.9.2",
@@ -1457,7 +1466,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо Господь народився на сорок другому році за Августа кесаря, від якого розквітло царство римлян; і через апостолів Господь покликав усі народи й усі мови та утворив народ вірних християн, які носять у серці Господнє й нове ім’я. Так само, наслідуючи це, учинило й нинішнє царство, яке панує за дією сатани: воно також збирає з усіх народів наймужніших і готує їх до війни, називаючи їх римлянами.",
+    "uk": "Бо Господь народився на сорок другому році за Августа кесаря, від якого розквітло царство римлян; і через апостолів Господь покликав усі народи й усі мови та утворив народ вірних християн, які носять у серці Господнє й нове ім’я. Так само наслідувало це й нинішнє царство, яке панує за дією сатани: воно також збирає з усіх народів наймужніших і готує їх до війни, називаючи їх римлянами.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1470,7 +1479,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.9.3",
@@ -1499,7 +1509,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.10.1",
@@ -1515,7 +1526,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "А щоб ми не відхилялися від предмета нашого розгляду, щоб було показано правдивість видінь пророка й точність того, що ми зрозуміли та висловили благодаттю Господньою, погляньмо, чи засвідчує наші слова ангел, який навчав блаженного Даниїла. Бо він говорить так: «Ці чотири звірі — чотири царства, які постануть на землі й будуть усунені. І приймуть царство святі Всевишнього та володітимуть ним навіки віків».",
+    "uk": "А щоб ми не відхилялися від предмета нашого розгляду, щоб було показано правдивість видінь пророка й точність того, що ми зрозуміли та висловили благодаттю Господньою, погляньмо, чи підтверджує наші слова ангел, який навчав блаженного Даниїла. Бо він говорить так: «Ці чотири звірі — чотири царства, які постануть на землі й будуть усунені. І приймуть царство святі Всевишнього та володітимуть ним навіки віків».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1528,7 +1539,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.10.2",
@@ -1544,7 +1556,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, це необхідно. Бо коли три звірі вже минули й були усунені, як показано вище, а один іще перебуває в розквіті, то, коли й він буде усунений, припиниться нарешті земне й почнеться небесне, щоб явилося непорушне й вічне царство святих і щоб небесний Цар явно постав перед усіма, вже не видимий через образ, як на горі Синай, і не явлений у хмарному стовпі на вершині гори, але з силами й воїнствами ангелів, як Бог у плоті й людина, Син Божий і Син Людський, що приходить із небес як Суддя світу.",
+    "uk": "Отже, це необхідно. Бо три звірі вже минули й були усунені, як показано вище, а один іще перебуває в розквіті. Коли й він буде усунений, припиниться нарешті земне й почнеться небесне, щоб явилося непорушне й вічне царство святих і щоб небесний Цар явився відкрито всім, уже не видимий через образ, як на горі Синай, і не явлений у хмарному стовпі на вершині гори, а з силами й воїнствами ангелів, як Бог у плоті й людина, Син Божий і Син Людський, що приходить із небес як Суддя світу.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1557,7 +1569,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.10.3",
@@ -1602,7 +1615,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.10.4",
@@ -1618,7 +1632,7 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Бо хоча Він нині й зволікає, не бажаючи передчасно навести суд на світ, виконуючи веління Свого Отця, проте неодмінно прийде зі Своїми [воїнствами] й віддасть кожному за його ділами.",
+    "uk": "Бо хоча Він нині й зволікає, не бажаючи передчасно навести суд на світ і виконуючи веління Свого Отця, проте неодмінно прийде зі Своїми [воїнствами] й віддасть кожному за його ділами.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1631,7 +1645,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.11.1",
@@ -1660,7 +1675,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.11.2",
@@ -1676,7 +1692,7 @@
       "supplied": 0,
       "surplus": 1
     },
-    "uk": "Отже, Ветхим днями він називає не когось іншого, а Господа, Бога й Владику всього, Отця Самого Христа, Того, Хто робить дні давніми, Сам не старіючи від часу чи днів. Про Нього вище сказано: «Були поставлені престоли, і Ветхий днями сидів. Одяг Його був білий, немов сніг, а волосся голови Його — немов чиста вовна. Престол Його — полум’я вогню, колеса Його — палаючий вогонь. Вогненна ріка текла перед Ним. Тисячі тисяч служили Йому, і десятки тисяч десятків тисяч стояли перед Ним. Суд засів, і книги були розкриті».",
+    "uk": "Отже, Ветхим днями він називає не когось іншого, а Господа, Бога й Владику всього, Отця Самого Христа, Того, Хто робить дні давніми, Сам не старіючи від часів чи днів. Про Нього вище сказано: «Були поставлені престоли, і Ветхий днями сидів. Одяг Його був білий, немов сніг, а волосся голови Його — немов чиста вовна. Престол Його — полум’я вогню, колеса Його — палаючий вогонь. Вогненна ріка текла перед Ним. Тисячі тисяч служили Йому, і міріади міріад стояли перед Ним. Суд засів, і книги були розкриті».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1689,7 +1705,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.11.3",
@@ -1705,7 +1722,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "До Нього був приведений Син Людський, несений хмарою та піднесений архангелами, щоб одержати від Нього всяке начальство, владу, силу й царство, щоб усі народи, племена й мови служили Йому.",
+    "uk": "До Нього був приведений Син Людський, несений хмарою та піднесений архангелами, щоб одержати від Нього всю владу, повноваження, силу й царство, щоб усі народи, племена й мови служили Йому.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1718,7 +1735,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.11.4",
@@ -1747,7 +1765,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.11.5",
@@ -1763,7 +1782,7 @@
       "supplied": 0,
       "surplus": 1
     },
-    "uk": "Отже, Отець, підкоривши Своєму Синові все, що на небесах, на землі й під землею, через усе показав Його первородним у всьому: первородним від Бога, щоб Він явився Сином Божим, другим після Отця; первородним перед ангелами, щоб явився і Господом ангелів; первородним від Діви, щоб явити, як Він відтворює в Собі первоствореного Адама; первородним {і} з мертвих, щоб Сам Він став начатком нашого воскресіння.",
+    "uk": "Отже, Отець, підкоривши Своєму Синові все, що на небесах, на землі й під землею, у всьому показав Його первородним: первородним від Бога, щоб Він явився Сином Божим, другим після Отця; первородним перед ангелами, щоб явився і Господом ангелів; первородним від Діви, щоб явити, як Він відтворює в Собі первоствореного Адама; первородним {і} з мертвих, щоб Сам Він став начатком нашого воскресіння.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1784,7 +1803,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.12.1",
@@ -1800,11 +1820,12 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, оскільки про Нього свідчать усі пророки й апостоли, а беззаконні, не корячись, хулять Його, зневажають сказане, переслідують і виснажують Його слуг та не очікують цих подій, ніби вони не мають статися, погляньмо ми, які віруємо слову істини, яких Саме Слово веде до вічного життя, яких навчають пророки й просвічує Дух, щоб, умудрені Його благодаттю, ми пізнали те, що було сповіщене здавна, що здійснилося у визначені часи й що ще здійсниться. І, маючи перед очима суд Божий, бережімо себе від усякого зла, щоб уникнути вічного вогню й нескінченного покарання.",
+    "uk": "Отже, оскільки про Нього свідчать усі пророки й апостоли, а беззаконні, не корячись, хулять Його, зневажають сказане, переслідують і мучать Його слуг та не очікують цих подій, ніби вони не мають статися, погляньмо ми, які віруємо слову істини, яких Саме Слово веде до вічного життя, яких навчають пророки й просвічує Дух, щоб, умудрені Його благодаттю, ми пізнали те, що було сповіщене здавна, що здійснилося у визначені часи й що ще здійсниться. І, маючи перед очима суд Божий, бережімо себе від усякого зла, щоб уникнути вічного вогню й нескінченного покарання.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.12.2",
@@ -1833,7 +1854,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.12.3",
@@ -1862,7 +1884,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.12.4",
@@ -1878,7 +1901,7 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Отже, як ми вже сказали раніше, цим означено четверте царство, понад яке не постало на землі іншого, більшого [або] навіть подібного царства. З нього мають вирости десять рогів, бо воно розділиться на десять діадем, і серед них виросте інший, малий ріг, тобто ріг антихриста. Він викорінить три з попередніх, тобто умертвить трьох царів — Єгипту, лівійців та ефіопів, бажаючи привласнити собі все царство.",
+    "uk": "Отже, як ми вже сказали, цим означено четверте царство, понад яке не постало на землі іншого, більшого [або] навіть подібного царства. З нього мають вирости десять рогів, бо воно розділиться на десять діадем, і серед них виросте інший, малий ріг, тобто ріг антихриста. Він вирве з коренем три з попередніх, тобто умертвить трьох царів — Єгипту, лівійців та ефіопів, бажаючи привласнити собі все царство.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1891,7 +1914,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.12.5",
@@ -1907,7 +1931,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Заволодівши рештою сімома рогами й загордившись через чужий і лукавий дух, який перебуває в ньому, він почне нарешті вести війну проти святих і переслідувати всіх повсюди, бажаючи, щоб усі прославляли його й поклонялися йому як Богові.",
+    "uk": "Заволодівши рештою сімома рогами й загордившись під дією чужого й лукавого духа, який перебуває в ньому, він почне вести війну проти святих і переслідувати всіх повсюди, бажаючи, щоб усі прославляли його й поклонялися йому як Богові.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -1920,7 +1944,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.12.6",
@@ -1957,7 +1982,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.12.7",
@@ -1986,7 +2012,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.13.1",
@@ -2006,7 +2033,8 @@
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.13.2",
@@ -2026,7 +2054,8 @@
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.13.3",
@@ -2055,7 +2084,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.14.1",
@@ -2071,7 +2101,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, пророк, бажаючи в усьому переконати нас і привести до розуміння істинності побаченого ним, запитує одного з ангелів, що стояли там, щоб і самому точніше дізнатися про четвертого звіра. Бо говорить: «Я бажав точніше дізнатися про нього, бо він був страшний і жахливий». Отже, ангел, навчаючи його, а точніше, через нього переконуючи й нас вірити тому, що він правильно бачив, розповідає йому все, що має статися в останні часи: поділ четвертого звіра на десять рогів, які постануть із нього, явлення серед них антихриста, його війну проти святих і час, протягом якого він пануватиме.",
+    "uk": "Отже, пророк, бажаючи в усьому переконати нас і привести до розуміння істинності побаченого ним, запитує одного з ангелів, що стояли там, щоб і самому точніше дізнатися про четвертого звіра. Бо говорить: «Я бажав точніше дізнатися про нього, бо він був страшний і жахливий». Ангел же, навчаючи його, а точніше, через нього переконуючи й нас вірити тому, що він правильно бачив, розповідає йому все, що має статися в останні часи: поділ четвертого звіра на десять рогів, які постануть із нього, явлення серед них антихриста, його війну проти святих і час, протягом якого він пануватиме.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2084,7 +2114,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.14.2",
@@ -2121,7 +2152,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.14.3",
@@ -2150,7 +2182,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.14.4",
@@ -2179,7 +2212,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.15.1",
@@ -2195,7 +2229,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, кожній людині, яка читає Божественні Писання, належить наслідувати пророка Даниїла й не бути легковажною та необачною, не шукати часу раніше часу й не бажати побачити незрілі плоди смоковниці, але зі страхом зберігати таємницю Божу в серці, щоб, потрапивши в пастку через власні уста, не стати винною щодо власної душі.",
+    "uk": "Отже, кожній людині, яка читає Божественні Писання, належить наслідувати пророка Даниїла й не бути легковажною та необачною, не шукати часу раніше часу й не бажати побачити незрілі плоди смоковниці, а зі страхом зберігати таємницю Божу в серці, щоб, потрапивши через власні уста у власну пастку, не стати винною у погибелі своєї душі.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2208,7 +2242,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.15.2",
@@ -2237,7 +2272,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.16.1",
@@ -2253,11 +2289,12 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Але хтось скаже: «І коли це станеться? У яку пору чи в який час має явитися обманщик? І який день явлення Господа?»",
+    "uk": "Але хтось скаже: «І коли це станеться? У яку пору чи в який час має явитися ошуканець? І який день явлення Господа?»",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.16.2",
@@ -2286,7 +2323,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.16.3",
@@ -2302,7 +2340,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо Він говорить: «Пильнуйте, бо не знаєте, в який день чи в яку годину прийде Господь ваш: чи ввечері, чи опівночі, чи вранці».",
+    "uk": "Бо Він говорить: «Пильнуйте, бо не знаєте, в який день чи в яку годину приходить Господь ваш: чи ввечері, чи опівночі, чи вранці».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -2323,7 +2361,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.16.4",
@@ -2360,7 +2399,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.16.5",
@@ -2389,7 +2429,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.16.6",
@@ -2418,7 +2459,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.17.1",
@@ -2447,7 +2489,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.17.2",
