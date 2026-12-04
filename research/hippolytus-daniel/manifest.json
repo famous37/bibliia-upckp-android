@@ -76,7 +76,7 @@
     "reference_mapping": "in_progress",
     "revision": {
       "scope": "First-pass section-by-section comparison with preserved Greek and German witness; critical apparatus and final literary review pending.",
-      "reviewed_sections": 318,
+      "reviewed_sections": 343,
       "total_sections": 861,
       "books": [
         {
@@ -88,8 +88,8 @@
         {
           "book": 2,
           "total": 195,
-          "reviewed": 138,
-          "next": "2.30.3"
+          "reviewed": 163,
+          "next": "2.34.2"
         },
         {
           "book": 3,
@@ -104,7 +104,7 @@
           "next": "4.1.1"
         }
       ],
-      "next_section": "2.30.3",
+      "next_section": "2.34.2",
       "notes": [
         "Retain authorial chronology and historical discrepancies rather than silently harmonizing with biblical text.",
         "Retain lacunae and mark reconstructed text; editorial surplus policy requires final consistency review."
@@ -112,7 +112,7 @@
     },
     "reference_index": {
       "numbering": "filaret_app",
-      "mapped_sections": 138,
+      "mapped_sections": 163,
       "total_sections": 861,
       "books": [
         {
@@ -124,8 +124,8 @@
         {
           "book": 2,
           "total": 195,
-          "mapped": 138,
-          "next": "2.30.3"
+          "mapped": 163,
+          "next": "2.34.2"
         },
         {
           "book": 3,
@@ -142,7 +142,7 @@
       ],
       "scope": "First-pass alignment against the Bible application chapter/verse rows; distinguish quotations, paraphrases, commentary, and allusions. Unmapped sections are not yet assessed.",
       "assessed_without_specific_reference": 5,
-      "unique_indexed_verses": 192
+      "unique_indexed_verses": 227
     }
   }
 }
