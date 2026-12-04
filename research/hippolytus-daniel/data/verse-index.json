@@ -440,6 +440,18 @@
       {
         "section_id": "hippolytus_daniel.2.11.3",
         "relation": "paraphrase"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.11.9",
+        "relation": "paraphrase"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.1",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.2",
+        "relation": "commentary"
       }
     ],
     "40:2:32": [
@@ -454,6 +466,22 @@
       {
         "section_id": "hippolytus_daniel.2.11.3",
         "relation": "paraphrase"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.11.5",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.11.9",
+        "relation": "paraphrase"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.1",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.2",
+        "relation": "commentary"
       }
     ],
     "40:2:33": [
@@ -468,6 +496,18 @@
       {
         "section_id": "hippolytus_daniel.2.11.3",
         "relation": "paraphrase"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.11.9",
+        "relation": "paraphrase"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.1",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.2",
+        "relation": "commentary"
       }
     ],
     "40:2:34": [
@@ -482,6 +522,26 @@
       {
         "section_id": "hippolytus_daniel.2.11.3",
         "relation": "paraphrase"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.11.9",
+        "relation": "paraphrase"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.1",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.2",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.13.1",
+        "relation": "quotation"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.13.2",
+        "relation": "commentary"
       }
     ],
     "40:2:35": [
@@ -496,6 +556,22 @@
       {
         "section_id": "hippolytus_daniel.2.11.3",
         "relation": "paraphrase"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.11.9",
+        "relation": "paraphrase"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.1",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.2",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.13.2",
+        "relation": "commentary"
       }
     ],
     "40:2:36": [
@@ -505,6 +581,14 @@
       },
       {
         "section_id": "hippolytus_daniel.2.11.1",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.1",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.2",
         "relation": "commentary"
       }
     ],
@@ -520,6 +604,18 @@
       {
         "section_id": "hippolytus_daniel.2.11.4",
         "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.1",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.2",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.3",
+        "relation": "commentary"
       }
     ],
     "40:2:38": [
@@ -534,6 +630,22 @@
       {
         "section_id": "hippolytus_daniel.2.11.4",
         "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.1",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.2",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.3",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.15.2",
+        "relation": "quotation"
       }
     ],
     "40:2:39": [
@@ -543,6 +655,30 @@
       },
       {
         "section_id": "hippolytus_daniel.2.11.1",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.11.5",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.11.6",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.1",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.2",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.4",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.5",
         "relation": "commentary"
       }
     ],
@@ -554,6 +690,22 @@
       {
         "section_id": "hippolytus_daniel.2.11.1",
         "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.11.7",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.1",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.2",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.6",
+        "relation": "commentary"
       }
     ],
     "40:2:41": [
@@ -563,6 +715,30 @@
       },
       {
         "section_id": "hippolytus_daniel.2.11.1",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.11.8",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.11.9",
+        "relation": "allusion"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.1",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.2",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.7",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.13.2",
         "relation": "commentary"
       }
     ],
@@ -574,6 +750,30 @@
       {
         "section_id": "hippolytus_daniel.2.11.1",
         "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.11.8",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.11.9",
+        "relation": "allusion"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.1",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.2",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.7",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.13.2",
+        "relation": "commentary"
       }
     ],
     "40:2:43": [
@@ -583,6 +783,26 @@
       },
       {
         "section_id": "hippolytus_daniel.2.11.1",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.11.8",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.1",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.2",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.7",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.13.2",
         "relation": "commentary"
       }
     ],
@@ -594,6 +814,22 @@
       {
         "section_id": "hippolytus_daniel.2.11.1",
         "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.1",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.2",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.13.2",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.13.3",
+        "relation": "quotation"
       }
     ],
     "40:2:45": [
@@ -604,6 +840,22 @@
       {
         "section_id": "hippolytus_daniel.2.11.1",
         "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.1",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.12.2",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.13.2",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.13.4",
+        "relation": "quotation"
       }
     ],
     "40:2:46": [
@@ -674,6 +926,140 @@
       {
         "section_id": "hippolytus_daniel.2.10.3",
         "relation": "commentary"
+      }
+    ],
+    "40:3:1": [
+      {
+        "section_id": "hippolytus_daniel.2.14.1",
+        "relation": "quotation"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.15.1",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.15.2",
+        "relation": "commentary"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.15.3",
+        "relation": "paraphrase"
+      }
+    ],
+    "40:3:2": [
+      {
+        "section_id": "hippolytus_daniel.2.14.1",
+        "relation": "quotation"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.15.4",
+        "relation": "paraphrase"
+      }
+    ],
+    "40:3:3": [
+      {
+        "section_id": "hippolytus_daniel.2.14.1",
+        "relation": "quotation"
+      }
+    ],
+    "40:3:4": [
+      {
+        "section_id": "hippolytus_daniel.2.14.1",
+        "relation": "quotation"
+      }
+    ],
+    "40:3:5": [
+      {
+        "section_id": "hippolytus_daniel.2.14.1",
+        "relation": "quotation"
+      }
+    ],
+    "40:3:6": [
+      {
+        "section_id": "hippolytus_daniel.2.14.1",
+        "relation": "quotation"
+      }
+    ],
+    "40:3:7": [
+      {
+        "section_id": "hippolytus_daniel.2.15.5",
+        "relation": "commentary"
+      }
+    ],
+    "40:3:8": [
+      {
+        "section_id": "hippolytus_daniel.2.16.1",
+        "relation": "quotation"
+      }
+    ],
+    "40:3:9": [
+      {
+        "section_id": "hippolytus_daniel.2.16.1",
+        "relation": "quotation"
+      }
+    ],
+    "40:3:10": [
+      {
+        "section_id": "hippolytus_daniel.2.16.1",
+        "relation": "quotation"
+      }
+    ],
+    "40:3:11": [
+      {
+        "section_id": "hippolytus_daniel.2.16.1",
+        "relation": "quotation"
+      }
+    ],
+    "40:3:12": [
+      {
+        "section_id": "hippolytus_daniel.2.16.1",
+        "relation": "quotation"
+      }
+    ],
+    "40:3:13": [
+      {
+        "section_id": "hippolytus_daniel.2.16.1",
+        "relation": "quotation"
+      }
+    ],
+    "40:3:14": [
+      {
+        "section_id": "hippolytus_daniel.2.16.1",
+        "relation": "quotation"
+      }
+    ],
+    "40:3:15": [
+      {
+        "section_id": "hippolytus_daniel.2.16.1",
+        "relation": "quotation"
+      },
+      {
+        "section_id": "hippolytus_daniel.2.17.1",
+        "relation": "commentary"
+      }
+    ],
+    "61:10:28": [
+      {
+        "section_id": "hippolytus_daniel.2.17.1",
+        "relation": "quotation"
+      }
+    ],
+    "40:3:16": [
+      {
+        "section_id": "hippolytus_daniel.2.17.2",
+        "relation": "quotation"
+      }
+    ],
+    "40:3:17": [
+      {
+        "section_id": "hippolytus_daniel.2.17.2",
+        "relation": "quotation"
+      }
+    ],
+    "40:3:18": [
+      {
+        "section_id": "hippolytus_daniel.2.17.2",
+        "relation": "quotation"
       }
     ]
   }
