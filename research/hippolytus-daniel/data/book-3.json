@@ -110,8 +110,17 @@
     },
     "uk": "Бо благодать і дар Божий походять згори, з небес, даруючи своє багатство достойним. Їхніми причасниками були блаженні пророки, яких повсякчас напоумлював Святий Дух.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 65,
+        "chapter": 1,
+        "verse_start": 17,
+        "verse_end": 17,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -572,8 +581,17 @@
     },
     "uk": "Але благодать Божа щедро напоумлює людину, щоб ми, маючи в усьому вільний від перешкод розум, не зважали на особи земних царів — бо марна надія на людину — і не лестили начальникам, поставленим при владі, заради дарунків, а, залишаючись відданими єдиному Богові й чинячи угодне Йому, безпечно провели нинішнє життя та легко уникнули майбутнього суду.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 27,
+        "chapter": 59,
+        "verse_start": 13,
+        "verse_end": 13,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2073,9 +2091,27 @@
     },
     "uk": "Отже, після смерті Навуходоносора його царство успадкував його син Евіл-Меродах, про якого Писання не згадує, чи то тому, що він жив благочестиво, чи то тому, що за нього не сталося нічого чудесного.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "bible_refs": [
+      {
+        "book_id": 12,
+        "chapter": 25,
+        "verse_start": 27,
+        "verse_end": 30,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 35,
+        "chapter": 52,
+        "verse_start": 31,
+        "verse_end": 34,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "reference_note": "Іполит каже, що Писання не згадує Евіл-Меродаха; однак його ім’я засвідчено у 4 Цар. 25:27–30 та Єр. 52:31–34. Посилання наведені для зіставлення, а не як цитати."
   },
   {
     "id": "hippolytus_daniel.3.14.2",
@@ -3164,9 +3200,19 @@
     },
     "uk": "Бо й [згодом] Аман, бажаючи умертвити Мардохея та його рід, прийшов до царя Артаксеркса й дав подібну пораду, щоб за царською постановою чотирнадцятого дня дванадцятого місяця, в один день, були умертвлені всі юдеї.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "bible_refs": [
+      {
+        "book_id": 21,
+        "chapter": 3,
+        "verse_start": 8,
+        "verse_end": 13,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "reference_note": "У тексті Іполита — чотирнадцятий день Адара; у біблійному тексті Есф. 3:13 — тринадцятий. Авторське читання збережено."
   },
   {
     "id": "hippolytus_daniel.3.21.1",
@@ -3985,8 +4031,17 @@
     },
     "uk": "Бо у визначені часи Богові не бракує людини, щоб через таких людей Він був прославлений, як говорить пророк: «Той, Хто творить Свої воїнства, кожного з них покличе на ім’я».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 34,
+        "chapter": 40,
+        "verse_start": 26,
+        "verse_end": 26,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4638,9 +4693,35 @@
     },
     "uk": "Так само сталося згодом і з Аманом, який бажав за один день погубити Мардохея та його рід. Приготувавши для нього дерево заввишки п’ятдесят ліктів, він сам з усім своїм домом був повішений на ньому.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "bible_refs": [
+      {
+        "book_id": 21,
+        "chapter": 5,
+        "verse_start": 14,
+        "verse_end": 14,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 21,
+        "chapter": 7,
+        "verse_start": 9,
+        "verse_end": 10,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 21,
+        "chapter": 9,
+        "verse_start": 13,
+        "verse_end": 14,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "reference_note": "Есф. 7:9–10 і 9:13–14 розрізняють повішення Амана та його десятьох синів; Іполит стисло об’єднує ці події."
   },
   {
     "id": "hippolytus_daniel.3.30.6",
