@@ -1,0 +1,3095 @@
+[
+  {
+    "id": "hippolytus_daniel.3.1.1",
+    "section": "3.1.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.1.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.1.1"
+    },
+    "greek": "Ναβουχοδονόσορ [ὁ] βασιλεὺς πᾶσιν τοῖς λαοῖς φυλαῖς γλώσσαις τοῖς οἰκοῦσιν ἐν πάσῃ τῇ γῇ· εἰρήνη ὑμῖν πληθυνθείη. τὰ σημεῖα καὶ τὰ τέρατα, ἃ ἐποίησεν μετ’ ἐμοῦ ὁ θεός, ἤρεσεν ἐναντίον μου ἀπαγγεῖλαι ὑμῖν ὡς μεγάλα καὶ ἰσχυρά· ἡ βασιλεία αὐτοῦ βασιλεία αἰώνιος καὶ ἡ ἐξουσία αὐτοῦ εἰς γενεὰν καὶ γενεάν. ἐγὼ Ναβουχο[δονόσορ] εὐθηνῶν ἤμην [ἐν τῷ] οἴκῳ μου καὶ εὐθαλῶν. ἐνύπνιον ἴδον καὶ ἐφοβέρισέ με καὶ ἐταράχθην ἐπὶ τῆς κοίτης μου καὶ αἱ ὁράσεις τῆς κεφαλῆς μου συνετάραξάν με. καὶ δι’ ἐμοῦ ἐτέθη δόγμα τοῦ εἰσαγαγεῖν ἐνώπιόν μου πάντας τοὺς σοφοὺς Βαβυλῶνος, ὅπως τὴν σύγκρισιν τοῦ ἐνυπνίου γνωρίσωσίν μοι. καὶ εἰσεπορεύοντο Μάγοι, Γαζαρηνοί, Χαλδαῖοι· καὶ τὸ ἐνύπνιον εἶπον ἐγὼ ἐνώπιον αὐτῶν, καὶ τὴν σύγκρισιν αὐτοῦ οὐκ ἐγνώρισάν μοι, ἕως οὗ ἦλθεν Δανιήλ, οὗ τὸ ὄνομα Βαλτάσαρ κατὰ τὸ ὄνομα τοῦ θεοῦ μου, ὃς πνεῦμα θεοῦ ἅγιον ἐν αὑτῷ ἔχει· ᾧ εἶπα· Βαλτάσαρ ὁ ἄρχων τῶν ἐπαοιδῶν, ὃν ἐγὼ ἔγνων ὅτι πνεῦμα θεοῦ ἅγιον ἐν σοὶ καὶ πᾶν μυστήριον οὐκ ἀδυνατήσει σοι, ἄκουσον τοῦ ἐνυπνίου οὗ ἴδον καὶ τὴν σύγκρισιν αὐτοῦ εἶπόν μοι.",
+    "german": "Der König Nabuchodonosor allen Völkern, Geschlechtern, Sprachen: Der Friede möge sich euch mehren! Die Zeichen und Wunder, welche Gott mit mir getan, gefiel mir euch zu verkünden, als groß und stark; und sein Reich ist ein ewiges Reich und seine Macht von Geschlecht zu Geschlecht. Ich, Nabuchodonosor, war die Fülle habend in meinem Hause und blühend auf meinem Stuhle. Ich sah einen Traum und er erschreckte mich, und ich geriet in Bestürzung auf meinem Lager und das Gesicht meines Hauptes bestürzte mich. Und ich befahl herbeizuführen vor mich alle Weisen Babylons, damit sie die Deutung mir kundtäten. Und es kamen die Ärzte und Magier und Beschwörer und Sterndeuter, und den Traum bekannte ich ihnen, und seine Deutung taten sie mir nicht kund, bis daß Daniel kam, welchem der Name Baltasar ist nach dem Namen meines Gottes, welcher den heiligen Geist Gottes in sich hat; zu welchem ich sprach: Baltasar, Fürst der Ärzte, welchen ich kenne, daß der heilige Geist Gottes in dir ist, und jedes Geheimnis ist dir nicht unmöglich, höre meinen Traum, welchen ich sah, und seine Deutung tue mir kund.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 3,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.2.1",
+    "section": "3.2.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.2.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.2.1"
+    },
+    "greek": "Τὰ μὲν οὖν συμβάντα τότε ἐπὶ τῶν τριῶν παίδων θαυμάσια ἰδὼν Ναβουχοδονόσορ καὶ καταπλαγείς, πᾶσιν τοῖς ὑπ’ αὐτὸν οὖσιν λαοῖς, φυλαῖς, γλώσσαις προθεὶς διὰ δόγματος δημοσίως ἀνήγγειλεν, ὅπως καὶ αὐτοὶ ἀκούσαντες τὰ γενόμενα τὸν θεὸν φοβηθέντες δοξάσωσιν, καθὼς καὶ αὐτὸς αἰνῶν ἔλεγεν ἡ βασιλεία αὐτοῦ βασιλεία αἰώνιος καὶ ἡ ἐξουσία αὐτοῦ εἰς γενεὰν καὶ γενεάν.",
+    "german": "Nabuchodonosor, die damals bei den drei Jünglingen widerfahrenen Wunder gesehen habend und sich gewundert habend, zeigte allen Geschlechtern und Sprachen, welche unter seiner Gewalt, offen durch Befehl an, damit auch sie, das Geschehene gehört und sich gefürchtet habend, Gott preisen, wie er auch selbst rühmend gesprochen: Sein Reich ist ein ewiges Reich und seine Gewalt von Geschlecht zu Geschlecht.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.2.2",
+    "section": "3.2.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.2.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.2.2"
+    },
+    "greek": "ἔπειτα τὸ συμβὰν ἐπὶ τῷ δευτέρῳ αὐτοῦ ὁράματι διηγήσατο, ὡς οὐδεὶς τῶν μάγων, γαζαρηνῶν, Χαλδαίων ἠδυνήθη τὸ ῥῆμα ἀπαγγεῖλαι τῷ βασιλεῖ, ἕως ἐκλήθη Δανιήλ ὁ καὶ τὸ πρῶτον αὐτῷ ὅραμα διηγησάμενος, ἵνα ἐν πᾶσιν ὁ θεὸς τοὺς ἰδίους αὐτοῦ δούλους τοὺς προφήτας δοξάσῃ παρὰ τὰ λοιπὰ βάρβαρα καὶ ἀλλόφυλα ἔθνη, ἃ ἐδόκουν ἐν τῇ ἑαυτῶν {τῇ} ἀνθρωπίνῃ σοφίᾳ ἐπαίρεσθαι ἐπίγειον μάθησιν ἠσκημένα.",
+    "german": "Und hernach zeigte er an das in seinem zweiten Traum Widerfahrene, wie niemand von den Magiern und Beschwörern und von den Sterndeutern konnte das Wort dem König anzeigen, bis daß gerufen ward Daniel, welcher ihm auch den ersten Traum anzeigte, damit der Herr überall seine Knechte und Propheten verherrliche vor den Fremdlingen und Heiden, welche meinen durch ihre menschliche Weisheit sich zu erheben, sich mit irdischer Klugheit geschmückt habend.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 1
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.2.3",
+    "section": "3.2.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.2.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.2.3"
+    },
+    "greek": "ἡ μὲν γὰρ παρὰ θεοῦ χάρις καὶ δωρεὰ ἄνωθέν ἐστιν ἀπ’ οὐρανοῦ {ἦν} παρέχουσα [τὸ]ν ἑαυτῆς πλοῦτον τοῖς ἀξίοις, ἧς μετεῖχον οἱ μακάριοι προφῆται ὑπὸ τοῦ ἁγίου πνεύματος ἀεὶ συνετιζόμενοι.",
+    "german": "Denn die Gnade und Gabe, welche von Gott, war von oben vom Himmel, gebend ihren Reichtum den Würdigen, welcher teilhaftig wurden die seligen Propheten, durch den heiligen Geist beständig unterrichtet werdend.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 1,
+      "surplus": 1
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.2.4",
+    "section": "3.2.4",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.2.4",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.2.4"
+    },
+    "greek": "καθὰ καὶ ὁ ἀπόστολος πρὸς Κορινθίους γράφων φησίν· κἀγὼ ἦλθον πρὸς ὑμᾶς οὐκ ἐν διδακτοῖς ἀνθρωπίνης σοφίας λόγοις, καταγγέλλων ὑμῖν τὸ μυστήριον τοῦ Χριστοῦ , ἀλλ’ ἐν διδακτοῖς πνεύματος, πνευματικοῖς πνευματικὰ συγκρίνοντες.",
+    "german": "Wie auch der heilige Apostel an die Korinther schreibend spricht: Und ich kam zu euch nicht mit Lehren menschlicher Weisheit und Worten, verkündigend euch das Geheimnis Christi, sondern mit der Lehre des Geistes, mit Geistlichen Geistliches urteilend.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.2.5",
+    "section": "3.2.5",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.2.5",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.2.5"
+    },
+    "greek": "οὕτως οὖν καὶ ἐν Βαβυλῶνι τῶν μὲν σοφῶν πάντων ἡ ἐπίγειος σοφία ἐμωράνθη, μὴ δυνηθέντων τὸ ἐνύπνιον τοῦ βασιλέως συγκρῖναι, ἕως οὗ [ἦλθεν] Δανιήλ , ὃς πνεῦμα [θεοῦ] ἅγιον εἶχεν ἐν αὑτῷ, καθ’ ὃ καὶ αὐτὸς ὁ βασιλεὺς ἐν πολλοῖς τοῦτον δοκιμάσας ἐμαρτύρησεν, καὶ τοῦτο γραπτῶς δημοσίᾳ προέθηκεν, ἵνα μὴ μόνον ὑπ’ αὐτοῦ τοῦ βασιλέως ἔντιμος ὢν φανῇ, ἀλλὰ καὶ ὑπὸ πάντων τῶν ὑποτεταγμένων τῷ βασιλεῖ ὡς θεοῦ ἄνθρωπος καὶ μέγας προφήτης ὀνομασθῇ.",
+    "german": "So nun ward auch in Babylon aller Weisen irdische Weisheit töricht, die nicht konnten den Traum des Königs richten, bis daß Daniel kam, welcher den heiligen Geist Gottes in sich hatte, wie auch der König selbst, nachdem er oftmals ihn erprobt hatte, ihm bezeugte, und dies geschrieben offen niederlegte, damit er nicht nur bei dem König geehrt seiend erscheine, sondern auch bei allen, welche dem König Unterworfene waren, denn ein Mensch Gottes und ein großer Prophet wird er genannt.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 2,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.2.6",
+    "section": "3.2.6",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.2.6",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.2.6"
+    },
+    "greek": "ὥσπερ καὶ οἱ Αἰγύπτιοι πάλαι ἰδόντες τὰ διὰ Μωϋσέως θαυμάσια ἔργα ἐπὶ τῇ δεκαπλήγῳ γεγενημένα φοβηθέντες Μεννουθὶμ τοῦτον ὠνόμασαν, ὅ ἐστιν αἰγυπτιστὶ ἄνθρωπος τοῦ θεοῦ· τὸ γὰρ μεννοῦ καλεῖται ἄνθρωπος, θὶμ δὲ θεός· οὕτως καὶ Ναβουχοδονόσορ περὶ τοῦ Δανιήλ ἐμαρτύρησεν, ὅτι πνεῦμα θεοῦ ἅγιον ἐν αὑτῷ ἔχει.",
+    "german": "Wie ‹auch› einstmals die Ägypter, als sie gesehen hatten die wunderbaren Taten Moses, sich nun wegen der zehn Plagen gefürchtet habend, diesen Menuphim nannten, welches ist Mensch Gottes — denn menu heißt auf ägyptisch der Mensch, phim aber Gott —, so gab auch Nabuchodonosor ein Zeugnis von Daniel, welcher sprach: Gottes heiligen Geist hat er in sich.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.3.1",
+    "section": "3.3.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.3.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.3.1"
+    },
+    "greek": "Οὗ κληθέντος τότε καὶ ἐνώπιον τοῦ βασιλέως σταθέντος ἀπεκρίθη πρὸς αὐτόν· ἐπὶ τῆς κοίτης μου ἐθεώρουν, καὶ ἰδοὺ δένδρον ἐν μέσῳ τῆς γῆς καὶ τὸ ὕψος αὐτοῦ πολύ. ἐμεγαλύνθη τὸ δένδρον καὶ ἴσχυσεν καὶ τὸ ὕψος αὐτοῦ ἔφθασεν ἕως τοῦ οὐρανοῦ καὶ τὸ κύτος αὐτοῦ εἰς τὸ πέρας πάσης τῆς γῆς· τὰ φύλλα αὐτοῦ ὡραῖα καὶ ὁ καρπὸς αὐτοῦ πολύς, καὶ τροφὴ πάντων ἐν αὐτῷ· ὑποκάτω αὐτοῦ κατεσ[κήν]ουν τὰ θηρία τὰ ἄγρια, καὶ ἐν τοῖς κλάδοις αὐτοῦ κατῴκουν τὰ ὄρνεα τοῦ οὐρανοῦ [καὶ] ἐξ αὐτοῦ ἐτρέφετο πᾶσα σάρξ. ἐθεώρουν ἐν ὁράματι τῆς νυκτὸς ἐπὶ τῆς κοίτης μου, καὶ ἰδοὺ εἲρ καὶ ἅγιος κατέβη ἀπὸ τοῦ οὐρανοῦ καὶ ἐφώνησεν ἐν ἰσχύϊ καὶ εἶπεν· ἐκκόψατε τὸ δένδρον καὶ ἐκτίλατε τοὺς κλάδους αὐτοῦ καὶ ἐκτινάξατε τὰ φύλλα αὐτοῦ καὶ διασκορπίσατε τὸν καρπὸν αὐτοῦ· σαλευθήτω τὰ θηρία ὑποκάτωθεν αὐτοῦ καὶ τὰ ὄρνεα ἀπὸ τῶν κλάδων αὐτοῦ· πλὴν τὴν φυὴν τῶν ῥιζῶν αὐτοῦ ἐν τῇ γῇ ἐάσατε καὶ ἐν δεσμῷ χαλκῷ καὶ σιδηρῷ καὶ ἐν τῇ χλόῃ τῇ ἔξω καὶ ἐν τῇ δρόσῳ τοῦ οὐρανοῦ κοιτασθήσεται [καὶ] μετὰ τῶν θηρίων ἡ μερὶς αὐτοῦ καὶ ἐν τῷ χόρτῳ τῆς γῆς. ἡ καρδία αὐτοῦ ἀπὸ τῶν ἀνθρώπων ἀλλοιωθήσεται [καὶ καρδία θηρίου δοθήσεται] αὐτῷ καὶ ἑπτὰ καιροὶ ἀλλαγήσονται ἐπ’ αὐτόν· διὰ συγκρίματος εἲρ ὁ λόγος [καὶ] ῥῆμα ἅγιον τὸ ἐπερώτημα, ἵνα γνῶσιν οἱ ζῶντες, ὅτι κυριεύει ὁ ὕψιστος τῆς βασιλείας τῶν ἀνθρώπων καὶ ᾧ ἐὰν δόξῃ δώσει αὐτήν, καὶ ἐξουδένωμα ἀνθρώπων ἀναστήσει ἐπ’ αὐτήν. τοῦτο τὸ ἐνύπνιον ἴδον ἐγὼ Ναβουχοδονόσορ ὁ βασιλεύς, καὶ σὺ Βαλτάσαρ τὸ σύγκριμα αὐτοῦ εἶπον· ὅτι πάντες οἱ σοφοὶ τῆς βασιλείας μου οὐ δύνανται τὸ σύγκριμα αὐτοῦ δηλῶσαί μοι, σὺ δὲ Δανιήλ δύνασαι, ὅτι πνεῦμα ἅγιον ἐν σοί.",
+    "german": "Da er aber gerufen worden war und vor den König getreten, antwortete er ihm: Ich sah auf meinem Lager, und siehe, ein Baum inmitten des Landes, und seine Höhe groß. Es ward groß der Baum und stark, und seine Höhe gelangte bis an den Himmel und seine Breite bis an das Ende der ganzen Erde; seine Blätter schöne, und seine Frucht viel, und Speise aller an ihm, unter ihm wohnten die wilden Tiere, und in seinen Zweigen wohnten die Vögel des Himmels, und von ihm nährte sich alles Fleisch. Ich sah im Gesicht des Nachts auf meinem Lager, und siehe, Regenbogen und Licht (lies ein Heiliger) kam herab vom Himmel und rief laut und sprach: Haut ab den Baum und haut weg seine Zweige, und seine Blätter reißt weg und seine Frucht zerstreut, es mögen sich bewegen die Tiere, welche unter ihm sind, und die Vögel von seinen Zweigen. Nur die Sprossen der Wurzel laßt ihm in der Erde, und in eherner und eiserner Fessel und auf dem Grase draußen und im Tau des Himmels wird er wohnen und mit den Tieren sein Teil auf dem Gras der Erde. [Und] Sein Herz wird sich verändern von den Menschen und ein Herz eines Tieres wird ihm gegeben werden, und sieben Zeiten werden wechseln über ihm. Durch das Gericht des erschienenen Regenbogens ‹erging das Wort›, und heilig die Frage, damit erkennen die Lebenden, daß Gott der Höchste ist der Herrscher über das Reich der Menschen; welchem er will, gibt er es, und die Ordnung der Menschen macht er. Diesen Traum sah ich, der König Nabuchodonosor; und du, Baltasar, sage seine Deutung; denn alle die Weisen meines Reiches können nicht seine Deutung anzeigen, du aber, Daniel, kannst (sie) anzeigen, denn der heilige Geist ist bei dir.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 5,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.4.1",
+    "section": "3.4.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.4.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.4.1"
+    },
+    "greek": "Ἦν μὲν τὸ ἐνύπνιον τὸ ὑπὸ τοῦ Ναβουχοδονόσορ ἑωραμένον πρὸς ἐπιτιμίαν αὐτῷ τῷ βασιλεῖ δεδειγμένον· ἀνθ’ ὧν γὰρ ὑψώθη ἡ καρδία αὐτοῦ καὶ κατὰ τοῦ θεοῦ ἐπήρθη εἰκόνα χρυσῆν ἀναστήσας καὶ πάντας εἰδωλολάτρας εἶναι ἀναγκάσας, ἐπεδείχθη αὐτῷ δι’ ὁράματος, ὅτι καὶ αὐτὸς ἐν τῇ τοῦ θεοῦ ἐξουσίᾳ ὢν τυγχάνει, εἰ καὶ ἐδόκει ὑπὲρ πάντας τότε βα[σιλ]εῖ[ς βα]σιλεύειν.",
+    "german": "Es war nun der Traum, welchen Nabuchodonosor sah, zur Strafe (Epitimie) dem König selbst gezeigt. Da er nun sich mit dem Herzen erhöhte und sich erhob wider Gott, indem er das goldene Bild aufgestellt und alle genötigt hatte, die Götzen zu verehren, ward ihm im Traum gezeigt, daß er auch selbst unter der Gewalt Gottes ist, wenn er auch damals schien mehr denn alle Könige zu herrschen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 2,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.4.2",
+    "section": "3.4.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.4.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.4.2"
+    },
+    "greek": "[καὶ ἵνα δειχθῇ] ὅτι πα[ρὰ] θεοῦ ἦν αὐτῷ δεδομέ[νον τὸ] βασίλειον, ὁ Δανιήλ πρὸς αὐτὸν ἔφη· σὺ βασιλεῦ, βασιλεὺς βασιλέων, ᾧ ὁ θεὸς τοῦ οὐρανοῦ βασιλείαν ἰσχυρὰν καὶ κραταιὰν [καὶ ἔντιμον] ἔδωκεν ἐν παντὶ τόπῳ, ᾧ κατοικοῦσιν οἱ υἱοὶ τῶν ἀνθρώπων.",
+    "german": "Und innewerdend, daß ihm von Gott das Reich gegeben war, sprach er: Du, o König ... der Könige, welchem der Gott des Himmels das Reich stark und kräftig und ehrenreich gegeben hat an allen Orten, wo wohnen die Söhne der Menschen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 4,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.4.3",
+    "section": "3.4.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.4.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.4.3"
+    },
+    "greek": "καὶ αὐτὸς δὲ Ναβουχοδονόσορ ἐπὶ τῷ συγκρῖναι τὸν Δανιήλ τὸ ἐνύπνιον θαυμάσας ὁμοίως ἔφη· ἐπ’ ἀληθείας ὁ θεὸς ὑμῶν αὐτός ἐστιν θεὸς θεῶν καὶ κύριος κυρίων, ὅτι ἠδυνήθης ἀποκαλύψαι τὸ μυστήριον τοῦτο.",
+    "german": "Und Nabuchodonosor selbst aber, über die Deutung des Traumes sich gewundert habend, sprach ebenso: In Wahrheit euer Gott, [denn] er ist der Gott der Götter und der Herr der Herren, daß du konntest offenbaren dieses Geheimnis.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.4.4",
+    "section": "3.4.4",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.4.4",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.4.4"
+    },
+    "greek": "ἐπεὶ οὖν ἐπιλαθόμενος τῶν προτέρων αὐτοῦ ῥημάτων ἐπήρθη ὕστερον ὑπερηφάνως, ἔλαβεν ταύτην παρὰ θεοῦ ἐπιτιμίαν ὑπόδειγμα καὶ ὑπογραμμὸς πᾶσιν ἀνθρώποις τυράννοις τε καὶ βασιλεῦσιν γενόμενος, ὡς μὴ τὰ ὑπὲρ ἄνθρωπον φρονοῦντας ἀλαζονεύεσθαι καὶ κατὰ τοῦ θεοῦ ἐπαιρομένους καυχᾶσθαι, ἀλλὰ καὶ αὐτοὺς προορῶντας τὸν ἑαυτῶν κίνδυνον τὸν θεὸν φοβεῖσθαι εἰδότες ὅτι καὶ αὐτοὶ κύριον ἔχουσιν ἐν οὐρανοῖς.",
+    "german": "Da er nun, vergessen habend seine früheren Worte, sich erhob hernach übermütig, empfing er diese Strafe (Epitimie) von Gott, ein Bild und Beispiel allen Menschen, Tyrannen und Königen geworden, damit sie nicht das über die Menschen hinaus sinnend ‹und› sich erhebend [und] sich rühmen, sondern auch sie vorausschauend auf ihre Gefahren, Gott fürchten, wissend, daß auch sie selbst einen Herrn im Himmel haben.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.4.5",
+    "section": "3.4.5",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.4.5",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.4.5"
+    },
+    "greek": "καὶ γὰρ Ἀντίοχος ὁ ἐπικληθεὶς Ἐπιφανής, βασιλεὺς τῆς Συρίας γεγονώς, ποικίλαις βασάνοις αἰκισάμενος τοὺς δούλους τοῦ θεοῦ καὶ τὰ χείριστα τολμήσας, ὕστερον καὶ αὐτὸς τῆς παρὰ θεοῦ ἀξίας ἔτυχεν τιμωρίας θείᾳ μάστιγι ἐπιπληχθείς, ὡς μὴ δύνασθαι αὐτὸν μηδὲ τὴν ἑαυτοῦ ὀσμὴν ὑπενεγκεῖν, ἀλλ’ ἔτι ζῶντος αὐτοῦ ἐκ τῶν ὀφθαλμῶν τοῦ δυσσεβοῦς σκώληκας ἀναζεῖν, δι’ ὃ καὶ πολλαῖς λιτανείαις καὶ ἐξομολογήσεσιν πρὸς τὸν θεὸν χρησάμενος οὐκ ἔτυχεν τῆς παρ’ αὐτοῦ σωτηρίας.",
+    "german": "Denn auch Antiochus, welcher genannt ward Epiphanes, als er König geworden mit verschiedenen Peinigungen die Knechte Gottes gepeinigt und des Schlimmsten sich erdreistet hatte, als er hernach auch selbst von Gott die gebührende Pein empfangen und durch die Züchtigung Gottes Plage empfangen hatte, so daß auch er selbst nicht seinen Gestank ertragen konnte, sondern, während er noch lebendig war, aus den Augen des Gottlosen Würmer fielen und ‹er› deshalb auch mit vielen Gebeten zu Gott gefleht hatte, empfing keine Rettung davon.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.4.6",
+    "section": "3.4.6",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.4.6",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.4.6"
+    },
+    "greek": "ὃς καὶ ἀφελπίσας ἑαυτὸν καὶ εἰς ἐπίγνωσιν λοιπὸν τῶν ἀνθρωπίνων ἐλθών, μέλλων τελευτᾶν οὕτως ἔφησεν· δίκαιον ὑποτάσσεσθαι θεῷ, καὶ μὴ θνητὸν ὄντα ἰσόθεα φρονεῖν.",
+    "german": "Welcher auch, als er bereut hatte und zur Erkenntnis des Menschlichen gelangt war, so sprach: Es ist gerecht, Gott sich zu unterwerfen, und sterblich seiend Gottgleiches nicht zu sinnen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.4.7",
+    "section": "3.4.7",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.4.7",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.4.7"
+    },
+    "greek": "ὥστε ὅσοι βασιλεῖς εὐλαβῶς καὶ θεοφιλῶς ἀνεστράφησαν, οὗτοι καὶ παρὰ θεοῦ ἐτιμήθησαν, ὅσοι δὲ κατὰ φυσίωσιν τὴν ἑαυτῶν ὑπὲρ τὸ δέον ἐπήρθησαν, οὗτοι ἀξίαν καὶ δικαίαν τὴν παρὰ τοῦ θεοῦ τιμωρίαν ἀνταπέλαβον.",
+    "german": "So daß, so viele von den Königen fromm und Gott liebend lebten, diese auch von Gott Ehre empfingen, und (aber) so viele von ihnen sich wegen ihrer Größe über Gebühr erhöhten, diese haben von Gott die geziemende und gerechte Strafe empfangen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.4.8",
+    "section": "3.4.8",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.4.8",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.4.8"
+    },
+    "greek": "ὃν τρόπον καὶ ὁ Σενναχερεὶμ καυχησάμενος ἐπὶ τῇ ἰδίᾳ καὶ πολλῇ δυνάμει, λόγοις ψευδέσιν τὸν θεὸν ὀνειδίσας ὑπὸ τοῦ ἀγγέλου ἐπατάχθη ἑκατὸν ὀγδοήκοντα πέντε χιλιάδας μιᾷ νυκτὶ ἀπολέσας· ὕστερον δὲ καὶ αὐτὸς ὑπὸ τῶν υἱῶν αὐτοῦ ἐν τῇ ἰδίᾳ γῇ ἀνῃρέθη κατὰ τὸ ῥῆμα κυρίου ὃ ἐλάλησεν διὰ Ἡσαΐου τοῦ προφήτου, ἵνα ἐπιγνῶσιν πάντες ἄνθρωποι τὴν ἐξουσίαν τὴν ἐπουράνιον.",
+    "german": "Wie auch Sennacherim, welcher sich gerühmt hatte seiner vielen Stärke, und mit lügnerischen Worten Gott geschmäht hatte, von dem Engel Züchtigung empfangen habend [und] in einer Nacht hundertfünfundachtzigtausend verlor, hernach auch selbst in seinem Lande von seinen Söhnen getötet ward, nach dem Worte des Herrn, welches er redete durch den Propheten Jesaja, damit alle Menschen erkennen die Gewalt des Himmels.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.5.1",
+    "section": "3.5.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.5.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.5.1"
+    },
+    "greek": "Ὁμοίως οὖν καὶ [τῷ] Ναβουχοδονόσορ συνέβη· ὀκτωκαιδεκάτου μέντοι γὰρ ἔτους ἀρχομένου ἔστησεν τὴν εἰκόνα, καθὼς ἐν τῇ πρὸ ταύτης βίβλῳ εἴρηται καὶ τὰ μέτρα ταύτης ἀποδέδεικται· πληρωθέντος δὲ τοῦ ἐνιαυτοῦ μετὰ δωδεκάμηνον ἀφῃρέθη ἀπ’ αὐ[τοῦ ἡ] βασιλεία, ἵνα τὸ ἐνύπνιον τὸ ὑπ’ αὐτοῦ ἑωραμένον πληρωθῇ καὶ ὁ ἑτέρους αἰχμαλωτεύσας αὐτὸς ἐν τοῖς ὄρεσιν φυγὰς γένηται καὶ ὁ ἐν γῇ ἀλλοτρίᾳ τοὺς Ἑβραίους κολάσας καὶ αὐτὸς ἐν γῇ ἐρήμῳ ἀξίως κολασθήσεται·",
+    "german": "Ähnliches aber widerfuhr auch dem Nabuchodonosor. Von dem Beginn des achtzehnten Jahres stellte er auf das goldene Bild, wie [gesagt] ich oben geschrieben habe, und seine Maße gezeigt worden sind. Als aber ausging das Jahr, nach dem zwölften Monat, [und] ward das Reich von ihm genommen, damit sein Traum erfüllt würde, und der, welcher andere gefangen geführt hatte, selbst ein Flüchtling durch die Berge werde, und der die Juden im fremden Land gepeinigt hatte, selbst in den Wüsten geziemend gepeinigt werde.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 2,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.5.2",
+    "section": "3.5.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.5.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.5.2"
+    },
+    "greek": "καθὰ ἡ γραφὴ ὑφηγεῖται λέγουσα· τότε Δανιήλ, οὗ τὸ ὄνομα Βαλτάσαρ, ἀπηνεώθη ὡσεὶ ὥραν μίαν, καὶ οἱ διαλογισμοὶ αὐτοῦ συνετάρασσον αὐτόν. καὶ ἀπεκρίθη Βαλτάσαρ καὶ εἶπεν· κύριε, ἔστω τὸ ἐνύπνιον τοῖς μισοῦσίν σε καὶ ἡ σύγκρισις αὐτοῦ τοῖς ἐχθροῖς σου. τὸ δένδρον ὃ εἶδες τὸ μεγαλυνθὲν καὶ ἰσχυκός, οὗ τὸ ὕψος ἔφθασεν εἰς τὸν οὐρανὸν καὶ τὸ κύτος αὐτοῦ εἰς πᾶσαν τὴν γῆν καὶ τὰ φύλλα αὐτοῦ εὐθαλῆ καὶ ὁ καρπὸς αὐτοῦ πολὺς καὶ τροφὴ πᾶσιν ἦν ἐν αὐτῷ, ὑποκάτω αὐτοῦ κατῴκουν τὰ θηρία τὰ ἄγρια καὶ ἐν τοῖς κλάδοις αὐτοῦ κατεσκήνουν τὰ ὄρνεα τοῦ οὐρανοῦ — σὺ εἶ, βασιλεῦ, ὅτι ἐμεγαλύνθης καὶ ἴσχυσας, καὶ ἡ μεγαλωσύνη σου ἐμεγαλύνθη καὶ ἔφθασεν εἰς τὸν οὐρανόν, καὶ ἡ κυρεία σου εἰς τὰ πέρατα τῆς γῆς. καὶ ὅτι εἶδεν ὁ βασιλεὺς εἲρ καὶ ἅγιον καταβαίνοντα ἀπ’ οὐρανοῦ καὶ εἶπεν· ἐκτίλατε τὸ δένδρον καὶ διαφθείρατε αὐτό, πλὴν τὴν φυὴν τῶν ῥιζῶν αὐτοῦ ἐν τῇ γῇ ἐάσατε, καὶ [ἐν] δεσμῷ χαλκῷ καὶ σιδηρῷ καὶ ἐν τῇ χλόῃ τῇ ἔξω καὶ τῇ δρόσῳ τοῦ οὐρανοῦ αὐλισθήσεται καὶ μετὰ θηρίων ἀγρίων ἡ μερὶς αὐτοῦ, ἕως οὗ ἑπτὰ καιροὶ ἀλλαγήσονται ἐπ’ αὐτῷ. τοῦτο ἡ σύγκρισις αὐτοῦ, βασιλεῦ, καὶ σύγκριμα ὑψίστου ἐστίν, ὃ ἔφθασεν ἐπὶ τὸν κύριόν μου τὸν βασιλέα· καὶ σὲ ἐκδιώξουσιν ἀπὸ τῶν ἀνθρώπων καὶ μετὰ θηρίων ἀγρίων ἡ κατοικία σου, καὶ χόρτον ὡς βοῦν ψωμιοῦσίν σε, καὶ ἀπὸ τῆς δρόσου τοῦ οὐρανοῦ αὐλισθή[σῃ, καὶ ἑπτὰ καιροὶ] ἀλλαγήσονται [ἐπί σε], ἕως οὗ γνῷς, ὅτι κυριεύει ὁ ὕψιστος τῆς βασιλείας τῶν ἀνθρώπων, καὶ ᾧ ἂν δόξῃ δώσει αὐτήν. καὶ ὅτι εἶπεν· ἐάσατε τὴν φυὴν τῶν ῥιζῶν τοῦ δένδρου, ἡ βασιλεία σού σοι μενεῖ, ἀφ’ ἧς ἂν γνῴς τὴν ἐξουσίαν τὴν οὐράνιον. διὰ τοῦτο, βασιλεῦ, ἡ βουλή μου ἀρεσάτω σοι καὶ τὰς ἁμαρτίας σου ἐν ἐλεημοσύναις λύτρωσαι καὶ τὰς ἀδικίας σου ἐν οἰκτιρμοῖς πενήτων· ἴσως ἔσται μακροθυμία τοῖς παραπτώμασίν σου. — ταῦτα πάντα ἔφθασεν ἐπὶ Ναβουχοδονόσορ τὸν βασιλέα. μετὰ δωδεκάμηνον ἐν τῷ ναῷ τῆς βασιλείας αὐτοῦ ἐν Βαβυλῶνι περιπατῶν ἀπεκρίθη ὁ βασιλεὺς καὶ εἶπεν· οὐχ αὕτη ἐστὶν Βαβυλὼν ἡ μεγάλη, ἣν ἐγὼ ᾠκοδόμησα εἰς οἶκον βασιλείας ἐν τῷ κράτει τῆς ἰσχύος μου εἰς τιμὴν τῆς δόξης μου; ἔτι τοῦ λό[γ]ου ἐν τῷ στόματι τοῦ [βα]σιλέως ὄ[ντος] φωνὴ ἀπ’ οὐρανοῦ ἐγένε[το]· σοὶ λέγου[σιν], Ναβουχοδονόσορ βασιλεῦ, ἡ βασιλεία σου παρῆλθεν ἀπὸ σοῦ καὶ ἀπὸ τῶν ἀνθρώπων σε ἐκδιώξουσιν, καὶ μετὰ θηρίων ἀγρίων ἡ κατοικία σου, καὶ χόρτον ὡς βοῦν ψωμιοῦσίν σε, καὶ ἑπτὰ καιροὶ ἀλλαγήσονται ἐπὶ σοί, ἕως οὗ γνῷς ὅτι κυριεύει ὁ ὕψιστος τῆς βασιλείας τῶν ἀνθρώπων καὶ ᾧ ἂν δόξῃ δώσει αὐτήν. αὐτῇ τῇ ὥρᾳ ὁ λόγος συνετελέσθη ἐπὶ Ναβουχοδονόσορ, καὶ ἀπὸ τῶν ἀνθρώπων ἐξ εδιώχθη καὶ χόρτον ὡς βοῦς ἤσθιεν καὶ ὑπὸ τῆς δρόσου τοῦ οὐρανοῦ τὸ σῶμα αὐτοῦ ἐβάφη, ἕως αἱ τρίχες αὐτοῦ ὡς λεόντων ἐμεγαλύνθησαν καὶ οἱ ὄνυχες αὐτοῦ ἐγένοντο ὡς ὀρνέων. καὶ μετὰ τὸ τέλος τῶν ἡμερῶν ἐγὼ Ναβουχοδονόσορ τοὺς ὀφθαλμούς μου εἰς τὸν οὐρανὸν ἀνέλαβον καὶ αἱ φρένες μου ἐπ’ ἐμὲ ἐπεστράφησαν, καὶ τὸν ὕψιστον [ηὐλόγησα καὶ τῷ ζῶντι] εἰς τὸν αἰῶνα ᾔνεσα καὶ ἐδόξασα, ὅτι ἡ ἐξουσία αὐτοῦ ἐξουσία αἰώνιος καὶ ἡ βασιλεία αὐτοῦ εἰς γενεὰν καὶ γενεάν, καὶ πάντες οἱ κατοικοῦντες τὴν γῆν εἰς οὐδὲν ἐλογίσθησαν, καὶ κατὰ τὸ θέλημα αὐτοῦ ποιεῖ ἐν τῇ δυνάμει τοῦ οὐρανοῦ καὶ ἐν τῇ κατοικίᾳ τῆς γῆς, καὶ οὐκ ἔστιν ὃς ἀντιστήσεται τῇ χειρὶ αὐτοῦ καὶ ἐρεῖ αὐτῷ· τί ἐποίησας;",
+    "german": "Wie auch die Schrift anzeigt, redend: ‹Da› ward ‹Daniel›, dessen Name Baltasar, ohne seinen Sinn bis zu einer Stunde, und seine Gedanken brachten ihn in Verwirrung. Und es antwortete und sprach Baltasar zum König: Herr, es möge der Traum denen werden, die dich hassen, und seine Entscheidung deinen Feinden. Der Baum, welchen du sahst, der groß und stark geworden war, dessen Höhe bis zum Himmel und seine Breite über die ganze Erde, und seine Blätter leuchtend, und seine Frucht viel, und Nahrung allen an ihm, unter ihm wohnten die wilden Tiere, und in seinen Zweigen wohnten die Vögel des Himmels. Du bist es, o König, denn du bist groß und stark geworden, und deine Größe ist groß geworden und gelangte bis zum Himmel, und dein Haupt bis an das Ende der Erde. ‹Und› daß der König sah den Regenbogen und ein großes Licht herabkommend vom Himmel und er sprach: Haut ab den Baum, und zerteilt (oder zerhaut) ihn, nur einen Sproß seiner Wurzel laßt in der Erde, ‹und› in eiserner und eherner Fessel und auf dem Gras draußen und im Tau des Himmels soll er wohnen und mit den wilden Tieren sein Teil, bis sieben Zeiten über ihm wechseln werden. Dieses ist die Entscheidung des Traumes, o König, und ist die Entscheidung des Höchsten, welche kam über meinen Herrn, den König. Und sie werden dich austreiben von den Menschen und mit den wilden Tieren wird dein Wohnen (Leben) sein, und Gras wie einem Stier wird man dir geben zu kauen, und im Tau des Himmels wirst du wohnen, und sieben Zeiten werden wechseln über dir, bis daß du erkennst, daß der Höchste herrscht über das Reich der Menschen, und gibt es, wem er will. ‹Und› daß er sprach: Sprossen der Wurzel des Baumes laßt! — dein Reich wird dir wieder bleiben, wenn du erkennst die himmlische Gewalt. Deshalb, o König, möge mein Rat dir gefallen: deine Sünden tilge aus mit Almosen und deine Ungerechtigkeiten mit Freigebigkeitserweisungen, welche gegen die Armen, ob er schweige in betreff deiner Sünden. — Dieses alles erreichte den König Nabuchodonosor. Nach der Zeit von zwölf Monaten, auf dem Tempel seines Königreichs in Babylon wandelnd, antwortete der König und sprach: Ist dies nicht Babylon die Große, welche ich erbaut habe zum Haus meines Reiches durch meine Kraft und Stärke zur Ehre meiner Herrlichkeit? Und da noch das Wort im Munde des Königs war, geschah eine Stimme vom Himmel: Dir wird gesagt, o König Nabuchodonosor, dein Reich wird von dir gehen und von den Menschen werden sie dich vertreiben und mit den wilden Tieren wird deine Wohnung sein, und mit Gras wird man dich nähren, und sieben Zeiten werden über dir sich ändern, bis daß du beginnst zu erkennen, daß der Höchste herrscht über das Reich der Menschen und gibt, welchem er will. Zu der Stunde ward erfüllt das Wort über Nabuchodonosor, und er ward von den Menschen ausgetrieben und Gras wie ein Stier kaute er und vom Tau des Himmels ward sein Leib benetzt und seine Haare wurden groß wie eines Löwen. — Und nach dem Ende der Tage blickte ich, Nabuchodonosor, auf mit meinen Augen zum Himmel und mein Verstand kehrte wieder zu mir, und ich benedeite den Höchsten und rühmte und pries den in Ewigkeit Lebenden, daß seine Gewalt eine ewige Gewalt und sein Reich in Geschlecht und Geschlecht, und alle auf Erden Lebenden werden wie für Nichts geachtet, und nach seinem Willen handelt er in der Kraft des Himmels und in der Wohnung der Erde, und nicht ist, welcher ihm widersteht und der zu ihm spricht: Was hast du getan?",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 9,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.6.1",
+    "section": "3.6.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.6.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.6.1"
+    },
+    "greek": "Τὸ μὲν οὖν ἐνύπνιον δοκεῖ αὐθερμήνευτον εἶναι καὶ πᾶσιν εὔδηλον, καθὼς καὶ ἡ γραφὴ διδάσκει ταῦτα οὕτως γεγενῆσθαι, καὶ αὐτὸς δὲ ὁ βασιλεὺς ὕστερον ἐξομολογούμενος τὰ συμβάντα αὐτῷ διηγήσατο.",
+    "german": "Der Traum nun schien sich selbst deutend und allen sehr deutlich, wie auch die Schrift selbst lehrt, daß dieses so geschehen sei, und der König selbst hernach bekennend das ihm Widerfahrene kundtat.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.6.2",
+    "section": "3.6.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.6.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.6.2"
+    },
+    "greek": "ἀλλὰ γοῦν ἡ χάρις τοῦ θεοῦ ἀφθόνως συνετίζει τὸν ἄνθρωπον, ἵνα ἐν πᾶσιν τὸν νοῦν ἀνεμπόδιστον ἔχοντες μὴ προσώποις ἀνθρώπων βασιλέων προσέχωμεν — ματαία γὰρ ἐλπὶς ἐπ’ ἄνθρωπον —, μηδὲ ἄρχοντας τοὺς ἐπ’ ἐξουσιῶν {ὄντας} τεταγμένους ἕνεκεν δόματος κολακεύωμεν, ἀλλὰ μόνῳ θεῷ προσκαρτεροῦντες καὶ τὰ εὐάρεστα τούτῳ ποιοῦντες καὶ τὸν νῦν βίον ἀκίνδυνον διατελέσωμεν καὶ τὴν μέλλουσαν κρίσιν εὐκόλως ἐκφύγωμεν.",
+    "german": "Aber die göttliche Gnade macht neidlos den Menschen verständig, damit auf jede Weise den Sinn unbehindert habend, wir auf die Personen menschlicher Könige nicht sehen, noch den zu herrschen gesetzten Fürsten schmeicheln der Gaben halber, sondern bei Gott allein ausharrend und das ihm Wohlgefällige tuend sowohl dies Leben ohne Gefahr verbringen als auch dem zukünftigen Gericht leicht entrinnen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 1
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.6.3",
+    "section": "3.6.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.6.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.6.3"
+    },
+    "greek": "τί γὰρ ὠφελῆσαι δύναται βασιλεὺς καὶ δυνάστης ἄνθρωπον, ὁπότε καὶ αὐτὸς θνητὸς ὢν ὑπὸ τὴν τοῦ πεποιηκότος αὐτὸν κινεῖται ἐξουσίαν;",
+    "german": "Was kann helfen ein König oder ein Gewaltiger dem Menschen, da er, auch selbst ein Sterblicher [und] seiend, auch selbst unter der Gewalt dessen, der ihn gemacht hat, ist.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.6.4",
+    "section": "3.6.4",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.6.4",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.6.4"
+    },
+    "greek": "δύναται μὲν γὰρ ἐν τῷ νῦν βίῳ δόματά σοι πολλὰ καὶ μεγάλα παρασχεῖν, ἀλλὰ καὶ ταῦτα ἐπίγεια ὄντα {ἐστὶν} καὶ πρόσκαιρα τυγχάνει.",
+    "german": "Denn er kann nun (oder zwar) in diesem Leben dir viele und große Gaben geben; aber dieses Irdische ist auch von kurzer Zeit (zeitlich).",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 1
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.6.5",
+    "section": "3.6.5",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.6.5",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.6.5"
+    },
+    "greek": "πολλοὶ δὲ καὶ τιμῆς καὶ δωρεᾶς ὑπὸ βασιλέως λαχόντες καὶ ἐπ’ ἐξουσιῶν τινῶν κατασταθέντες, ὕστερον αὐτοὶ δι’ ἑαυτοὺς ἐκιν δύνευσαν, ἢ ὡς ἐπίβουλοι εὑρεθέντες, ἢ ὡς φίλοι βασιλέως ὑπὸ ἑτέρων ἀναιρεθέντες.",
+    "german": "Viele aber, welche Ehren und Gaben von einem König empfangen haben und zu herrschen eingesetzt worden sind, sind hernach selbst durch sie selbst umgekommen: sei es als Feinde erfunden, sei es als Freunde des Königs von anderen umgebracht.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.6.6",
+    "section": "3.6.6",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.6.6",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.6.6"
+    },
+    "greek": "τί τούτους ὠφέλησεν ἡ πρὸς τὸν βασιλέα φιλία, οἳ μήτε τῶν δομάτων ὧν ἔλαβον ἐνεπλήσθησαν, προσέτι δὲ καὶ τὴν ἑαυτῶν ψυχὴν προσαπώλεσαν;",
+    "german": "Was brachte diesen für Nutzen die Liebe des Königs, welche auch nicht die Gaben, die sie empfangen hatten, genossen, vielmehr aber auch ihre eigene Seele ins Verderben wandten?",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.6.7",
+    "section": "3.6.7",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.6.7",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.6.7"
+    },
+    "greek": "φεῦγε οὖν τὰ τοιαῦτα πρόσωπα, ὦ ἄνθρωπε, μήποτε κινδυνεύσῃς δι’ αὐτούς. πᾶσα γὰρ σὰρξ χόρτος καὶ πᾶσα δόξα ἀνθρώπου ὡς ἄνθος χόρτου· ὁ χόρτος ἐξηράνθη καὶ τὸ ἄνθος ἐξέπεσεν.",
+    "german": "Kehre dich also ‹ab›, o Mensch, von solchen Personen, damit du nicht ihretwegen in Gefahr geratest. Denn alles Fleisch ist Gras und alle Herrlichkeit des Menschen wie des Grases Blume. Verdorrt ist das Gras und die Blume ist abgefallen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.6.8",
+    "section": "3.6.8",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.6.8",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.6.8"
+    },
+    "greek": "ἄκουσον τὸ ὑπὸ τοῦ ἀποστόλου Παύλου εἰρημένον, πῶς παραινεῖ Τιμοθέῳ γράφων· τοῖς πλουσίοις τοῦ νῦν αἰῶνος παράγγελλε μὴ ὑψηλοφρονεῖν, μηδὲ πεποιθέναι ἐπὶ πλούτου ἀδηλότητι, ἀλλ’ ἠλπικέναι ἐπὶ θεὸν ζῶντα, ὅς ἐστιν σωτὴρ πάντων ἀνθρώπον, μάλιστα δὲ πιστῶν.",
+    "german": "Höre das vom Apostel Gesagte, wie er ermahnt den Timotheus, schreibend: Den Reichen dieser Welt gebiete, daß sie nicht hochmütig seien und daß sie nicht hoffen auf den Reichtum, sondern daß sie hoffen auf den lebendigen Gott, welcher ist ein Heiland aller Menschen, am meisten der Gläubigen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.7.1",
+    "section": "3.7.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.7.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.7.1"
+    },
+    "greek": "Εἰ γὰρ [ἡ] τῶν ἐν ὑπεροχῇ κειμένων δόξα φύλλοις ξηροῖς ἔοικεν, πρὸς ὀλίγον ἀκμάσασιν, εὐθέως δὲ μαρανθεῖσιν, τί ὠφέλησεν Ναβουχοδονόσορ τὸν βασιλέα τὸ ὑπέρογκον ῥῆμα ἐν τῷ εἰπεῖν· οὐχ αὕτη ἐστὶν Βαβυλὼν ἡ μεγάλη, ἣν ἐγὼ ᾠκοδόμησα εἰς οἶκον βασιλείας ἐν τῷ κράτει τῆς ἰσχύος μου εἰς τιμὴν τῆς δόξης μου, ὁπότε φυγαδευθεὶς χλόην μετὰ τῶν θηρίων ἐν τοῖς ὄρεσιν ἤσθιεν;",
+    "german": "Wenn nun der in der Würde Seienden Herrlichkeit dürren Blättern verglichen wird, welche ein wenig sind und bald verwelken, was für ein Nutzen war dem König Nabuchodonosor das stolze Wort, welches er sprach: Ist nicht dieses die große Babylon, welche ich erbaut habe zum Haus meines Reichs durch meine Kraft und Stärke zu Ehren meiner Herrlichkeit, als er fliehend Gras mit den Tieren in den Bergen kaute?",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 1,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.7.2",
+    "section": "3.7.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.7.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.7.2"
+    },
+    "greek": "ποῦ τὸ θράσος ἐκεῖνο καὶ ἡ πολλὴ τῶν λόγων ὑπερηφανία καὶ ἡ τῆς καμίνου μεγάλη καὶ δεινὴ φλόξ, ὁπότε οὐδὲ τῆς ἰδίας αὐτοῦ ψυχῆς ἐκυρίευσεν;",
+    "german": "Wo war damals der Stolz und die hochmütigen Worte, und des Ofens große und wilde Flamme? Ja auch über seine Seele vermochte er nicht Herr zu sein.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.7.3",
+    "section": "3.7.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.7.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.7.3"
+    },
+    "greek": "καὶ διὰ τοῦτο σύμβουλος τούτου ἐγένετο ὁ μακάριος Δανιήλ, ὡς καλὸς ἰατρὸς τὰ τούτου τραύματα θεραπεῦσαι βουλόμενος· νῦν ἡ βουλή μου λέγων ἀρεσάτω σοι, βασιλεῦ, καὶ τὰς ἁμαρτίας σου ἐν ἐλεημοσύναις λύτρωσαι καὶ τὰς ἀδικίας σου ἐν οἰκτιρμοῖς πενήτων· ἴσως μακρόθυμος ἔσται τοῖς παραπτώμασίν σου.",
+    "german": "Und deshalb ward ihm Berater der selige Daniel, wie ein guter Arzt ihm die Wunden heilen wollend, und sprach: Jetzt möge mein Rat dir gefällig sein, o König, und deine Sünden tilge mit Almosen und deine Ungerechtigkeiten mit Freigebigkeitserweisungen an die Armen, daß (ob) er schweige von deinen Sünden.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.7.4",
+    "section": "3.7.4",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.7.4",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.7.4"
+    },
+    "greek": "δι’ ὃ καὶ συγκρίνων τὸ ἐνύπνιον τοῦ βασιλέως σύνδακρυς γενάμενος ἐλυπήθη καὶ ὡσεὶ ὥραν μίαν ἀπηνεώθη καὶ οἱ διαλογισμοὶ αὐτοῦ συνετάρασσον αὐτόν, μὴ βουλόμενος μηδὲ φωνὴν διὰ στόματος προΐεσθαι, ἐνδεικνύμενος ἣν εἶχεν περὶ τὸν βασιλέα φιλοστοργίαν, ἵν’ ἐν τούτῳ καὶ αὐτὸς κατανυγῇ καὶ τὰ λεγόμενα ὑπὸ τοῦ προφήτου ποιήσας σωθῆναι δυνηθῇ.",
+    "german": "Deshalb auch ward er, den Traum des Königs überdenkend, geweint habend betrübt, und ward eine Stunde ohne seinen Verstand, und seine Gedanken verwirrten ihn, und nicht wollte er ein Wort aus dem Munde hervorgehen lassen, zeigend die Liebe, welche er hatte zu dem König, damit auch jener sich hierdurch demütige und das von dem Propheten Gesagte getan habend gerettet werde.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.7.5",
+    "section": "3.7.5",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.7.5",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.7.5"
+    },
+    "greek": "τοῦ μὲν οὖν Δανιήλ ἐπὶ μίαν ὥραν ἀφώνου ἑστῶτος καὶ πολλῆς ἡσυχίας γεγενημένης, ἑώρων πάντες ὑπὸ τῶν διαλογισμῶν τοῦτον ταρασσόμενον καὶ τὸ τούτου πρόσωπον ἀλλοιούμενον, καί ποτε μὲν ὠχρὸν γινόμενον διὰ τὸν φόβον τοῦ συγκρίματος, μήπως ἀκούσας ὁ βασιλεὺς τὰ περὶ αὐτοῦ λεγόμενα θυμωθεὶς κελεύσῃ αὐτὸν ἀποκτανθῆναι, ποτὲ δὲ ὑπὸ τοῦ πνεύματος ἐνδυναμούμενον καὶ πρόσωπον ἀγγέλου ἀναλαμβάνοντα, τήν [τε] ὄψιν τούτου ἔκπυρον γινομένην καὶ ὀφθαλμοὺς ὡς φλόγα πυρὸς λάμποντας, ἵνα καὶ ἐν τούτῳ καταπλαγεὶς ὁ βασιλεὺς φοβηθῇ.",
+    "german": "Indem nun Daniel eine Stunde stumm stand und viel Schweigen geworden war, sahen ihn alle durch die Gedanken verwirrt und sein Antlitz sich verändernd, bald nun blaß werdend wegen der Furcht der (über die) Deutung (Entscheidung), ob nicht der König, nachdem er das über ihn Gesagte gehört, zornig geworden befehle, ihn zu töten, bald aber durch den Geist Kraft empfangend und ein Antlitz eines Engels machend und feurige Augen, damit auch hierdurch der König sich fürchte.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 1,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.7.6",
+    "section": "3.7.6",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.7.6",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.7.6"
+    },
+    "greek": "εἰ γὰρ τοῦ μακαρίου Μωϋσέως τὸ πρόσωπον οἱ υἱοὶ Ἰσραὴλ ἰδεῖν οὐκ ἠδυνήθησαν διὰ τὴν δόξαν τοῦ προσώπου αὐτοῦ, πῶς οὐχὶ τότε οἱ Βαβυλώνιοι ἰδόντες τὸ πρόσωπον τοῦ Δανιήλ ἀλλοιούμενον ἐφοβήθησαν; καί ποτε μὲν ἄνθρωπος ὢν ἐφαίνετο, {καὶ} ποτὲ δὲ ὡς ἄγγελος θεοῦ ἐδείκνυτο. πάντες δὲ εἱστήκεισαν ἐνεοί, περιμένοντες τοὺς ἐκ τῆς καρδίας αὐτοῦ προερχομένους διαλογισμούς.",
+    "german": "Wenn nun des seligen Moses Antlitz die Söhne Israel nicht sehen konnten wegen der Herrlichkeit seines Antlitzes, wie sollten auch die Babylonier, nachdem sie gesehen das Antlitz Daniels sich verändert habend, sich nicht fürchten? Denn bald erschien er wie ein Mensch, bald aber zeigte er sich wie ein Engel Gottes. Stets aber standen sie erstaunt, erwartend aber die aus seinem Herzen kommenden Gedanken.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 1
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.7.7",
+    "section": "3.7.7",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.7.7",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.7.7"
+    },
+    "greek": "τότε μὲν ἀπὸ τῆς πολλῆς δόξης καὶ ἀγωνίας κατασταλεὶς καὶ εἰς τὴν ἰδίαν ἕξιν τῆς ἀνθρωπίνης φύσεως ἐλθών, ἀπεκρίθη τῷ βασιλεῖ καὶ εἶπεν· ἔστω δή, βασιλεῦ, τὸ ἐνύπνιον τοῖς μισοῦσίν σε καὶ ἡ σύγκρισις αὐτοῦ τοῖς ἐχθροῖς σου.",
+    "german": "Und als er nun von der großen Herrlichkeit und Kampf zurückkehrte und wieder in seine menschliche Natur kam, antwortete er dem König und sprach: Es möge, o König, dein Traum werden den dich Hassenden und seine Deutung (Entscheidung) deinen Feinden.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.7.8",
+    "section": "3.7.8",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.7.8",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.7.8"
+    },
+    "greek": "καὶ οὕτως ἀρξάμενος καθ’ ἕκαστον αὐτῷ τὸ εἰς αὐτὸν συμβησόμενον ἀπήγγειλεν καὶ τοῦτον λόγοις παρακλητικοῖς παραμυθούμενος εὐέλπιδα πάλιν πρὸς τὰ μέλλοντα κατήρτιζεν.",
+    "german": "Und so angefangen habend, tut er eines nach dem anderen ihm kund, was ihm widerfahren sollte, und machte diesen mit tröstenden Worten wieder hoffend auf das Zukünftige.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.7.9",
+    "section": "3.7.9",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.7.9",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.7.9"
+    },
+    "greek": "φησὶν γὰρ πρὸς αὐτόν· καὶ ἐπεὶ ἴδεν ὁ βασιλεὺς εἲρ καὶ ἅγιον ἀπ’ οὐρανοῦ καταβαίνοντα καὶ εἶπεν· ἐκκόψατε τὸ δένδρον καὶ ἐκτίλατε τὰ φύλλα αὐτοῦ καὶ ἐκτινάξατε τοὺς κλάδους αὐτοῦ, πλὴν τὴν φυὴν τῶν ῥιζῶν τοῦ δένδρου ἐάσατε ἐν τῇ γῇ· ἡ βασιλεία σού σοι μενεῖ, βασιλεῦ, ἕως ἂν ἐπιγνῷς τὴν ἐξουσίαν τὴν ἐπουράνιον, ὅτι κυριεύει ὁ ὕψιστος τῆς βασιλείας τῶν ἀνθρώπων καὶ ᾧ ἂν θέλῃ δώσει αὐτήν.",
+    "german": "Denn er sprach zu ihm: Und da der König sah einen Regenbogen und einen Heiligen herabkommend vom Himmel, und er sprach: Haut um den Baum und haut ab seine Zweige und zerstreut seine Blätter, nur die Wurzel des Baumes laßt in der Erde: dein Königreich wird dir warten, o König, bis daß du erkennst die himmlische Gewalt, daß der Höchste herrscht über die Reiche der Menschen, und wem er will, gibt er es.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.8.1",
+    "section": "3.8.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.8.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.8.1"
+    },
+    "greek": "Ταῦτα μὲν οὖν ἅπαντα συνέβη τῷ βασιλεῖ Ναβουχοδονόσορ μετὰ δωδεκάμηνον.",
+    "german": "Dies nun widerfuhr dem König Nabuchodonosor nach zwölf Monaten.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.8.2",
+    "section": "3.8.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.8.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.8.2"
+    },
+    "greek": "οὔτε γὰρ ἡ γραφὴ ἐψεύσατο, οὔτε Δανιήλ τοῦτον ἐπλάνησεν, ἀλλὰ τὰ μέλλοντα ἐπ’ αὐτὸν τελεῖσθαι ταῦτα τοῦτον προεδίδαξεν.",
+    "german": "Denn nicht log die Schrift, noch hat Daniel ihn getäuscht, sondern was über ihn sich vollenden sollte, das hat er ihn zuvor gelehrt.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.8.3",
+    "section": "3.8.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.8.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.8.3"
+    },
+    "greek": "τὸ γὰρ δένδρον τὸ μεγαλυνθὲν καὶ ἰσχυκός, οὗ τὸ ὕψος ἔφθασεν ἕως τοῦ οὐρανοῦ καὶ τὸ κύτος αὐτοῦ εἰς τὸ πέρας πάσης τῆς γῆς σημαίνει ἡ γραφὴ αὐτὸν εἶναι τὸν βασιλέα, ὡς καὶ Δανιήλ τοῦτο ῥητῶς διεσάφησεν· διὰ τὸ ὑψωθῆναι τὸν βασιλέα καὶ ἔνδοξον γενέσθαι καὶ κυριεῦσαι πάσης τῆς γῆς καὶ τῶν μακρόθεν ἐθνῶν περικρατῆσαι.",
+    "german": "Denn den Baum, welcher groß geworden war und mächtig, dessen Höhe bis zum Himmel reichte und seine Breite bis ans Ende der Erde, deutet die Schrift auf den König selbst, wie auch Daniel dies im Einzelnen deutete, wegen der Erhebung und (des Herrschens) über die ganze Erde zu herrschen und die Herrschaft zu haben über die fernen Nationen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.8.4",
+    "section": "3.8.4",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.8.4",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.8.4"
+    },
+    "greek": "{οἱ δὲ κλάδοι αὐτοῦ ὑπῆρχον ὕπατοι καὶ στρατηγοὶ καὶ τοπάρχαι καὶ πάντες οἱ ὑπ’ αὐτοῦ καθεστηκότες ὡς ἐκ δένδρου κλάδοι προβεβλημένοι.}",
+    "german": "Die Zweige aber des Baumes waren die Großen und Heerführer und Fürsten, und alle die zu herrschen von ihm Gesetzten, wie Zweige, welche hervorgewachsen sind aus einem Baume.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 1
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.8.5",
+    "section": "3.8.5",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.8.5",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.8.5"
+    },
+    "greek": "τὰ δὲ φύλλα τοῦ δένδρου δείκνυσι τὰ διὰ τῶν λόγων αὐτοῦ διατάγματα, ἃ ἀπέστειλεν εἰς πᾶσαν τὴν γῆν, κελεύων καὶ διατάσσων καθὼς ἠβούλετο.",
+    "german": "Die Blätter aber des Baumes bedeuten die Gebote in Worten, welche er sandte in alle Lande, befehlend und ordnend, wie er wollte.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.8.6",
+    "section": "3.8.6",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.8.6",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.8.6"
+    },
+    "greek": "{τὸν δὲ καρπὸν τὸν πολὺν ὃν εἶχεν τὸ δένδρον δηλοῖ τὴν πολλὴν πρόσοδον καὶ τοὺς φόρους τοὺς ἀναφερομένους αὐτῷ ἀφ’ ἑνὸς ἑκάστου ἔθνους.}",
+    "german": "Die viele Frucht aber, welche der Baum hatte, bedeutet den großen Gewinn und die ihm dargebrachten Tribute von einer jeden Nation.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 1
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.8.7",
+    "section": "3.8.7",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.8.7",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.8.7"
+    },
+    "greek": "{τὸ δὲ κύτος αὐτοῦ τὸ ἐπὶ τῆς γῆς ἡδρασμένον σημαίνει αὐτὴν εἶναι τὴν βασιλείαν διὰ τὸ ἐπίγειον αὐτὴν τυγχάνειν ὡς ἐπὶ γῆς ἡδρασμένην.}",
+    "german": "Seine Breite aber, welche bis ans Ende der Erde, bedeutet das Reich selbst, weil es irdisch war und wie auf Erden gegründet.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 1
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.8.8",
+    "section": "3.8.8",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.8.8",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.8.8"
+    },
+    "greek": "ὁ δὲ καρπὸς αὐτοῦ πολὺς καὶ τροφὴ πάντων ἡ οὖσα ἐν αὐτῷ, τὰ ὀψώνια καὶ τὰς τιμὰς καὶ τὰ χαρίσματα τὰ ὑπὸ τοῦ βασιλέως πᾶσιν διδόμενα, ἅτινα ἦσαν ὡς τροφὴ ἀπὸ δένδρου τοῖς ἀνθρώποις διδομένη.",
+    "german": "Wiederum aber die viele Frucht und Speise, welche an diesem Baum war, sind die Gaben und Ehren und Geschenke, welche von dem König allen gegeben werden, welche waren wie Speise, welche von einem Baum den Menschen gegeben wird.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.8.9",
+    "section": "3.8.9",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.8.9",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.8.9"
+    },
+    "greek": "τὰ δὲ θηρία τὰ ἄγρια τὰ ὑποκάτω αὐτοῦ κατασκηνοῦντα σημαίνονται εἶναι τὰ στρατόπεδα καὶ αἱ δυνάμεις, αἳ ἀεὶ παρέμενον καὶ προσεκαρτέρουν τῷ βασιλεῖ πρὸς τὰ κελευόμενα ἐξυπηρετοῦντες, ὡς θηρία ἄγρια ὑπάρχοντες ἕτοιμοι εἰς τὸ πολεμεῖν καὶ διαφθείρειν καὶ τοὺς ἀνθρώπους ὥσπερ θηρία διασπαράσσειν.",
+    "german": "Die wilden Tiere aber, welche unter ihm wohnen, bedeuten die Krieger und Heere, welche beständig verharrten, des Königs Befehle vollbringend und wie wilde Tiere bereit seiend zum Verderben und zur Vernichtung der Menschen und wie Tiere die Menschen zerreißend.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.8.10",
+    "section": "3.8.10",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.8.10",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.8.10"
+    },
+    "greek": "τὰ δὲ ὄρνεα τὰ ἐν τοῖς κλάδοις αὐτοῦ κατοικοῦντα ἡ πάντων τῶν ἐθνῶν οὖσα εἰς αὐτὸν ὑπακοή, ἅτινα πόρρωθεν καὶ μακρόθεν ἐρχόμενα τοῖς ἄρχουσιν τοῖς ὑπ’ αὐτοῦ κατασταθεῖσιν ὑπετάσσοντο, ὡς κλάδοις ἀπὸ δένδρου ὑπάρχουσιν.",
+    "german": "Und die Vögel aber, ‹welche› in den Zweigen des Baumes wohnten, der Gehorsam aller Völker (Zungen) gegen ihn, welche von Ferne kommend gehorchten den von ihm bestellten Fürsten, die wie die Zweige des Baumes sind.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.9.1",
+    "section": "3.9.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.9.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.9.1"
+    },
+    "greek": "Ἐν τῷ οὖν καταβῆναι τὸν ἄγγελον ἀπ’ οὐρανοῦ καὶ εἰπεῖν· ἐκκόψατε τὸ δένδρον καὶ ἐκτινάξατε τοὺς κλάδους αὐτοῦ, καὶ ἐκτίλατε τὰ φύλλα αὐτοῦ καὶ διασκορπίσατε τὸν καρπὸν αὐτοῦ, σαλευθήτωσαν τὰ θηρία ὑποκάτωθεν αὐτοῦ καὶ τὰ ὄρνεα ἀπὸ τῶν κλάδων αὐτοῦ σημαίνει τὴν γενομένην ἐπιβουλὴν ὑπὸ τῶν σατραπῶν τῷ βασιλεῖ καὶ τῶν ὑπ’ αὐτὸν οὐσῶν δυνάμεων.",
+    "german": "Daß nun der Engel herabkam vom Himmel und sprach: Haut um den Baum und haut ab seine Zweige und schüttelt ab seine Blätter und zerstreut seine Frucht, damit bewegt werden die Tiere unter ihm und die Vögel von seinen Zweigen, bedeutet den Aufstand, welcher geschah von den Großen gegen den König und von den unter ihm seienden Kräften.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.9.2",
+    "section": "3.9.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.9.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.9.2"
+    },
+    "greek": "ὁ δὲ ἐκδιωχθεὶς ὑπ’ αὐτῶν ἔφυγεν εἰς τὴν ἔρημον καὶ ἀφῃρέθη ἡ τούτου βασιλεία καὶ ἡ ἐξουσία καὶ ἡ μεγαλωσύνη ἣν εἶχεν τὸ πρότερον, καὶ ὁ ποτὲ καυχώμενος καὶ λέγων· ὅτι τίς ἐστιν θεός, ὃς ἐξελεῖται ὑμᾶς ἐκ τῶν χειρῶν μου; ὕστερον {κεκυφὼς πρὸς τὴν γῆν ἐλεεινῶς} ἐν τοῖς ὄρεσιν βρυχώμενος μετὰ τῶν θηρίων διῆγεν φοβούμενος τοὺς ἑαυτοῦ σατράπας, μήποτε ὑπ’ αὐτῶν ἀναιρεθῇ.",
+    "german": "Denn ausgetrieben worden von ihnen, floh er in die Wüste, und es ward genommen das Reich von ihm, und die Herrlichkeit und Größe, welche er zuvor hatte, und der einst sich Rühmende und sprechend: Wer ist der Gott, welcher euch erretten wird aus meiner Hand? lebte hernach in den Bergen brüllend und mit den Tieren, fürchtend seine Großen, daß sie ihn töteten.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 1
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.9.3",
+    "section": "3.9.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.9.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.9.3"
+    },
+    "greek": "καὶ διὰ τοῦτο ἡ γραφὴ λέγει· ἐν τῇ χλόῃ τῇ ἔξω καὶ ἐν τῇ δρόσῳ τοῦ οὐρανοῦ κοιτασθήσεται καὶ μετὰ θηρίων ἀγρίων ἡ μερὶς αὐτοῦ ἐν τῷ χόρτῳ τῆς γῆς· ἡ καρδία αὐτοῦ ἀπὸ τῶν ἀνθρώπων ἀλλοιωθήσεται, καὶ καρδία θηρίου δοθήσεται αὐτῷ.",
+    "german": "Und deshalb spricht die Schrift: Er wird auf dem Gras draußen und im Tau des Himmels liegen und mit den wilden Tieren wird sein Teil sein. Sein Herz wird von den Menschen sich verändern und ein Herz eines Tieres wird ihm sein.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.9.4",
+    "section": "3.9.4",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.9.4",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.9.4"
+    },
+    "greek": "οὐκέτι γὰρ ὡς ἄνθρωπος [ὁ] μέγας βασιλεὺς καὶ δυνάστης ἐν τοῖς βασιλείοις διαιτώμενος διῆγεν, ἀλλὰ μονάζων ἐν ἐρημίαις χόρτον καὶ χλόην ἤσθιεν, ἕως [οὗ] ἡ καρδία αὐτοῦ ἀλλοιωθεῖσα ἐγενήθη ὡς θηρίου ἐν ὕλαις καὶ σπηλαίοις νεμομένου, ἕως οὗ ἡ θρὶξ αὐτοῦ ὡς λεόντων ηὔξησεν καὶ οἱ ὄνυχες αὐτοῦ ὡς ὀρνέων ἐμεγαλύνθησαν καὶ ἑπτὰ καιροὶ ἠλλάγησαν ἐπ’ αὐτόν. —",
+    "german": "Denn fortan nicht wie ein großer Mensch und mächtiger König blieb er in den Palästen, sondern einsam seiend in der Wüste kaute er Heu und Gras, bis daß sein Herz sich verändert habend ward wie eines Tiers in Wäldern und Höhlen weidend, bis daß seine Haare ihm wuchsen wie einem Löwen und die Nägel ihm wie Vögeln groß wurden, und sieben Zeiten sich über ihm änderten. —",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 2,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.9.5",
+    "section": "3.9.5",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.9.5",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.9.5"
+    },
+    "greek": "συνέκρινεν μὲν γὰρ ταῦτα οὕτως γενέσθαι ὁ θεὸς ὁ ὕψιστος, καθὼς Δανιήλ λέγει· σύγκριμα ὑψίστου ἐστὶν ὃ ἔφθασεν ἐπὶ τὸν κύριόν μου τὸν βασιλέα.",
+    "german": "Es hatte nun Gott, der Höchste, entschieden, daß dies so sei, wie auch Daniel sprach: Entscheidung des Höchsten ist es, welches erreicht hat meinen Herrn, den König.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.9.6",
+    "section": "3.9.6",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.9.6",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.9.6"
+    },
+    "greek": "ὁ δὲ λόγος ἀκούσας τὴν βουλὴν τοῦ πατρὸς καταβὰς ἀπ’ οὐρανῶν τὸ θέλημα τοῦ πατρὸς τοῖς ἀγγέλοις ἀνήγγειλεν, ὡς λέγει ἡ γραφή· ἅγιος ἀπ’ οὐρανῶν κατέβη.",
+    "german": "Das Wort, nachdem es gehört den Rat des Vaters, und vom Himmel herabkommend, tat es den Engeln den Willen des Vaters kund, wie die Schrift spricht: Ein Heiliger vom Himmel kam herab.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.9.7",
+    "section": "3.9.7",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.9.7",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.9.7"
+    },
+    "greek": "οἱ δὲ ἄγγελοι τὸν λόγον ἐπηρώτησαν· τί ἐκέλευσεν ἡμᾶς ποιῆσαι ὁ δεσπότης; ἁγίων γὰρ τὸ ἐπερώτημα.",
+    "german": "Die Engel aber fragten das Wort: Was gebietet uns zu tun der Herrscher? Denn Heiliger (Gen. plur.) ist die Frage.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.9.8",
+    "section": "3.9.8",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.9.8",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.9.8"
+    },
+    "greek": "ὁ δὲ λόγος πρὸς αὐτούς· τάδε λέγει ὁ θεὸς ὁ ὕψιστος· ἐκκόψατε τὸ δένδρον καὶ ἐκτίλατε τοὺς κλάδους αὐτοῦ καὶ ἐκτινάξατε τὰ φύλλα αὐτοῦ.",
+    "german": "Das Wort aber sprach zu ihnen: Dies spricht Gott der Höchste: Haut um den Baum und haut ab seine Zweige und schüttelt weg (zerreißt) seine Blätter.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.9.9",
+    "section": "3.9.9",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.9.9",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.9.9"
+    },
+    "greek": "οἱ δὲ ἀκούσαντες ἐτάραξαν τὰς δυνάμεις τοῦ βασιλέως, ἵνα ἀφέλωσιν αὐτοῦ τὴν βασιλείαν.",
+    "german": "Als sie dies aber gehört hatten, empörte sich das Heer des Königs, damit sie sein Reich von ihm nähmen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.9.10",
+    "section": "3.9.10",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.9.10",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.9.10"
+    },
+    "greek": "τὰ γὰρ ἔθνη πάντα ἀγγέλοις ἐστίν παραδεδομένα, ὡς λέγει Ἰωάννης ἐν τῇ Ἀποκαλύψει· καὶ ἤκουσα ἑνὸς λέγοντος· λῦσον τοὺς τέσσαρας ἀγγέλους τοὺς καθημένους ἐπὶ τῷ ποταμῷ τῷ μεγάλῳ Εὐφράτῃ · οἵτινες ἦσαν [Περσῶν] , Μήδων, Ἀσσυρίων, Βαβυλωνίων.",
+    "german": "Denn alle Nationen sind Engeln übergeben, wie Johannes in der Offenbarung spricht: Und ich hörte einen, welcher sprach: Löse die vier Engel, welche sitzen auf dem großen Strom Euphrat, welche waren die der Perser, Meder, Assyrer, Babylonier.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 1,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.10.1",
+    "section": "3.10.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.10.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.10.1"
+    },
+    "greek": "Εἶτα λέγει· καὶ ἐν τῇ χλόῃ τῇ ἔξω καὶ ἐν τῇ δρόσῳ τοῦ οὐρανοῦ αὐλισθήσεται, καὶ ἑπτὰ καιροὶ ἀλλαγήσονται ἐπ’ αὐτόν, ἕως οὗ γνῷ ὅτι κυριεύει ὁ θεὸς ὁ ὕψιστος τῆς βασιλείας τῶν ἀνθρώπων.",
+    "german": "Darnach spricht er: Auf deinem Gras draußen und im Tau des Himmels soll er wohnen, und sieben Zeiten werden sich über ihn verändern, bis daß er erkennt, daß Gott der Himmlische herrscht über das Reich der Menschen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.10.2",
+    "section": "3.10.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.10.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.10.2"
+    },
+    "greek": "ἑπτὰ μὲν οὖν καιρούς τινες ἑπτὰ ἐνιαυτοὺς ψηφίζουσιν· τινὲς δὲ ἑπτὰ καιροὺς κατὰ τρίμηνον ἀλλασσομένους — ὁ γὰρ ἐνιαυτὸς τέσσαρας καιροὺς ἔχει, χειμῶνα, ἔαρ, θέρος καὶ μετόπωρον —, ὡς ἑπτὰ καιροὺς τότε ἐπὶ τὸν βασιλέα ἀλλαγῆναι.",
+    "german": "Die sieben Zeiten nun halten die einen für sieben Jahre, die anderen für sieben Zeiten zu je drei Monaten, welche sich verändern. Denn das Jahr hat vier Zeiten: Winter, Frühling, Sommer, Herbst. Sieben solcher Zeiten nun veränderten sich über den König.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.10.3",
+    "section": "3.10.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.10.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.10.3"
+    },
+    "greek": "τὸ δὲ εἰπεῖν αὐτὸν τὴν φυὴν τῶν ῥιζῶν τοῦ δένδρου ἐάσατε ἐν τῇ γῇ [δηλοῖ] ὅτι ἤμελλεν πάλιν κατὰ βούλησιν θεοῦ ἀποκαθίστασθαι εἰς τὴν ἰδίαν ἀρχήν.",
+    "german": "Aber das Sagen: Laßt die Sprößlinge der Wurzel dem Baum in der Erde, weil er wieder sollte nach dem Gebot Gottes in seine Gewalt gelangen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 1,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.10.4",
+    "section": "3.10.4",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.10.4",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.10.4"
+    },
+    "greek": "τοῦτο γὰρ πρὸς παιδείαν ἐγένετο τῷ βασιλεῖ, ἵνα μηκέτι ὑψηλοφρονῶν δυνηθῇ λοιπὸν λέγειν· καὶ πάντας τοὺς πορευομένους ἐν ὑπερηφανίᾳ δύναται ταπεινῶσαι.",
+    "german": "Denn dies ward zur Züchtigung dem König, damit er nicht ferner hochmütig seiend sagen könne: Wer ist Gott?, sondern damit er erkenne, daß er alles lebende Stolze demütigen kann.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.11.1",
+    "section": "3.11.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.11.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.11.1"
+    },
+    "greek": "Εὑρίσκομεν οὖν ἐν τοῖς ὑπομνήμασιν τὸν Ναβουχοδονόσορ εἴκοσι πέντε ἔτη βεβασιλευκότα·",
+    "german": "Wir finden nun in den Schriften zur Erinnerung Nabuchodonosors, daß er fünfundzwanzig Jahre regiert hat.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.11.2",
+    "section": "3.11.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.11.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.11.2"
+    },
+    "greek": "ὀκτωκαίδεκα μὲν γὰρ τὰ πρῶτα ἔτη ἐβασίλευσεν, ὅτε ἐπαρθεὶς ἔστησεν τὴν εἰκόνα. ἔπειτα μετὰ δωδεκάμηνον τοῦτο αὐτῷ συνέβη, καὶ ἐξεδιώχθη ἀπὸ τῶν ἀνθρώπων καὶ ἀφῃρέθη ἀπ’ αὐτοῦ ἡ βασιλεία.",
+    "german": "Achtzehn Jahre nun regierte er zuerst, als er sich überhoben habend das Bild aufstellte. Im zwölften Monat aber widerfuhr ihm dies, ‹und› er wurde ausgetrieben aus dem Reich.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.11.3",
+    "section": "3.11.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.11.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.11.3"
+    },
+    "greek": "καὶ ἐν τῷ ταπεινωθῆναι αὐτὸν καὶ δεηθῆναι τοῦ κυρίου καὶ ἐξομολογήσασθαι καὶ λιτανεῦσαι τὸν θεὸν τὸν ὕψιστον, ἐκζητηθεὶς ὑπὸ τῶν μεγιστάνων αὐτοῦ [καὶ] ὑποστρέψας πάλιν ἑπτὰ ἔτη ἐβασίλευσεν.",
+    "german": "Und als er sich demütigte und bekannte und anflehte den Herrn, Gott den Höchsten, ward er gesucht von seinen Großen, und zurückgekehrt regierte er sieben Jahre wieder.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 1,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.11.4",
+    "section": "3.11.4",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.11.4",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.11.4"
+    },
+    "greek": "καθὰ καὶ αὐτὸς διηγεῖται λέγων· καὶ μετὰ τὸ τέλος τῶν ἡμερῶν ἐγὼ Ναβουχοδονόσορ τοὺς ὀφθαλμούς μου εἰς τὸν οὐρανὸν ἀνέλαβον, καὶ αἱ φρένες μου ἐπ’ ἐμὲ ἐπεστράφησαν καὶ τὸν ὕψιστον ηὐλόγησα καὶ τῷ ζῶντι εἰς τοὺς αἰῶνας ᾔνεσα καὶ ἐδόξασα, ὅτι ἡ ἐξουσία αὐτοῦ ἐξουσία αἰώνιος καὶ ἡ βασιλεία αὐτοῦ εἰς γενεὰν καὶ γενεάν, καὶ πάντες οἱ κατοικοῦντες τὴν γῆν εἰς οὐδὲν ἐλογίσθησαν· καὶ κατὰ τὸ θέλημα αὐτοῦ ποιεῖ ἐν τῇ δυνάμει τοῦ οὐρανοῦ καὶ ἐν τῇ κατοικίᾳ τῆς γῆς· καὶ οὐκ ἔστιν ὃς ἀντιστήσεται τῇ χειρὶ αὐτοῦ καὶ ἐρεῖ αὐτῷ· τί ἐποίησας; — αὐτῷ τῷ καιρῷ αἱ φρένες μου ἐπεστράφησαν ἐπ’ ἐμὲ καὶ εἰς τὴν τιμὴν τῆς βασιλείας μου ἦλθον· καὶ ἡ μορφή μου ἐπέστρεψεν ἐπ’ ἐμὲ καὶ οἱ τύραννοί μου καὶ οἱ μεγιστᾶνές μου ἐξεζήτουν με, καὶ ἐπὶ τὴν βασιλείαν μου ἐκραταιώθην καὶ μεγαλωσύνη περισσοτέρα προσετέθη μοι. νῦν οὖν ἐγὼ Ναβουχοδονόσορ αἰνῶ καὶ ὑψῶ καὶ δοξάζω τὸν βασιλέα τοῦ οὐρανοῦ, ὅτι πάντα τὰ ἔργα αὐτοῦ ἀληθινὰ καὶ αἱ τρίβοι α[ὐτοῦ] κρίσεις καὶ πάντας τοὺς πορευομένους ἐν ὑπερηφανίᾳ δύναται ταπεινῶσαι. —",
+    "german": "Wie er auch selbst bekennt sprechend: Und nach dem Ende der Tage erhob ich, Nabuchodonosor, meine Augen zum Himmel, und mein Sinn kehrte zurück zu mir und ich benedeite den Höchsten und den, der lebt in Ewigkeit, rühmte und pries ich, daß seine Gewalt ist eine ewige Gewalt und sein Reich in Geschlecht und Geschlecht und alle die auf Erden Wohnenden sind wie nichts, und nach seinem Willen handelt er in der Kraft des Himmels und in der Wohnung der Erde, und nicht ist, der sich ihm widersetzte und zu ihm spricht: Was hast du gemacht? — Zu jener Zeit kehrte mein Sinn zurück zu mir, und ich kam zur Ehre meines Reichs, und meine Schönheit kehrte zurück zu mir; und meine Großen suchten mich und in mein Reich wurde ich gefestigt, und Größe ward mir reichlicher zuteil. Jetzt nun ich, der König Nabuchodonosor, rühme und erhebe und preise den König des Himmels, daß (denn) alle seine Werke sind wahrhaftig und seine Pfade Gericht, und alle hochmütig Wandelnden kann er demütigen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 1,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.11.5",
+    "section": "3.11.5",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.11.5",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.11.5"
+    },
+    "greek": "ἐν τῷ ἀποθέσθαι αὐτὸν τὴν ὑπερηφανίαν [τὴν πολλὴν] ἣν ἐκέκτητο καὶ ἐν τοῖς ὄρεσιν ὀδυνηθέντα ἐξομολογήσασθαι τῷ θεῷ, ἐπιγνόντα τὴν ἐξουσίαν τὴν ἐπουράνιον, ἀπεκατέστη πάλιν ἐπὶ τὴν ἀρχὴν τῆς βασιλείας αὐτοῦ, ἐκζητησάντων τε αὐτὸν τῶν μεγιστάνων καὶ τυράννων καὶ πάντων τῶν ὑπ’ αὐτὸν ὄντων, οἳ καὶ περισσοτέραν τιμὴν καὶ δόξαν περιέθηκαν αὐτῷ, ἵνα πληρωθῇ τὸ ἐν τῷ ὁράματι εἰρημένον· πλὴν τὴν φυὴν τῶν ῥιζῶν τοῦ δένδρου ἐάσατε ἐν τῇ γῇ, ἕως οὗ γνῷ ὅτι κυριεύει ὁ ὕψιστος τῆς βασιλείας τῶν ἀνθρώπων καὶ ᾧ ἂν δόξῃ δώσει αὐτήν.",
+    "german": "Als er nun wegwarf den großen Hochmut, welchen er hatte, und in den Bergen Gott mit Schmerz bekannte und kennenlernte die Gewalt des Himmels, gelangte er wieder in die Gewalt des Reichs. Nachdem seine Großen und Heerführer ihn gesucht hatten, haben sie reichlichere Ehre und Herrlichkeit ihm bereitet, damit sich erfülle das im Gesicht Gesagte: Nur die Schößlinge des Baumes laßt in der Erde, bis daß er erkenne, daß der Höchste herrscht über das Reich der Menschen, und wem er will, gibt er es.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 1,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.12.1",
+    "section": "3.12.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.12.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.12.1"
+    },
+    "greek": "Τὰ μὲν οὖν συμβάντα τῷ βασιλεῖ Ναβουχοδονόσορ τοῖς τότε καιροῖς τοιαῦτα ἦν πρὸς [νουθε]σίαν καὶ ὑπόμνησιν [πάντων τῶν] ἀνθρώπων ἀναγραφέντα, [ὡς] καὶ Δανιήλ ἐν τοῖς εἴδε[σιν καὶ] ὁράμασιν ὄντως ταῦτα γενόμενα διηγήσατο, περὶ ὧν ἐὰν ἐπιβησώμεθα ἐπὶ τὸν τόπον, ἀμφότερα συγκρίναντες ὅμοια καὶ ἀληθῆ ταῦτα εἶναι ἐπιδείξομεν.",
+    "german": "Dies nun, welches dem König Nabuchodonosor in jenen Zeiten widerfahren war, ward zum Leiden (Furcht) und Gedächtnis aller Menschen geschrieben. Wie auch Daniel in seinen Gesichten dies ‹als› geschehen kundtat, von welchen, wenn wir an der Stelle sein werden, wir beides komponierend dies ähnlich und wahr seiend zeigen werden.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 4,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.12.2",
+    "section": "3.12.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.12.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.12.2"
+    },
+    "greek": "δύο μὲν γὰρ ἐνύπνια εἶδεν Ναβουχοδονόσορ, τὸ τῆς ποικίλης εἰκόνος, ἔπειτα περὶ τοῦ δένδρου, ἅτινα Δανιήλ μὲν συνέκρινεν, κατὰ καιρὸν δὲ καὶ πληρωθήσεται.",
+    "german": "Zwei Träume nun sah Nabuchodonosor: ‹den› des verschiedenartigen Bildes und von dem Baum, welche Daniel deutete, und die zu ihren Zeiten sollen vollendet werden.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.12.3",
+    "section": "3.12.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.12.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.12.3"
+    },
+    "greek": "ὁμοίως ἃ καὶ Δανιήλ τέσσαρα θηρία θεωρεῖ ἀναβαίνοντα ἐκ τῆς θαλάσσης, ἐξ ὧν τινὰ μὲν ἤδη ἐγένοντο, τινὰ δὲ γενήσεται, ἵνα ἐπιδείξωμεν τὴν προφητείαν τοῦ Δανιήλ ὁμοίαν τοῖς λοιποῖς καὶ ἴσην, ἐν μηδενὶ διαλλάσσουσαν, πρὸς ἀπόδειξιν τῶν ἤδη μὲν γεγονότων καὶ ὄντων καὶ αὖθις ἐσομένων.",
+    "german": "Ebenso sieht auch Daniel vier Tiere aus dem Meer emporsteigend, von welchen die einen waren, die anderen aber sein werden, damit wir zeigen die Weissagung Daniels ähnlich den übrigen und gleich, auf keine Weise sich verändernd, zur Überführung durch das Geschehene auch von dem Zukünftigen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.12.4",
+    "section": "3.12.4",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.12.4",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.12.4"
+    },
+    "greek": "εἰ γὰρ πιστεύομεν τοῖς ἤδη γεγονόσιν ὡς ἀληθεύει, πῶς οὐχὶ καὶ ἅπαντα [τὰ] ἐρχόμενα [ἔστ]αι ἀληθῆ, ἅτινα οἱ μακάριοι προφῆται ἐσόμενα προαπήγγειλαν; κατὰ δὲ βουλὴν [θεοῦ ἰ]δί[οις] καιροῖς προκόπτ[οντα] ἅπαντα πληρωθήσεται.",
+    "german": "Denn wenn wir dem Geschehenen glauben, wie wird nicht auch das, was geschehen soll, wahr sein, was die seligen Propheten geschehen sollend anzeigten? Nach dem Willen Gottes aber wird zu seiner Zeit alles erfüllt werden.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 5,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.13.1",
+    "section": "3.13.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.13.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.13.1"
+    },
+    "greek": "Ἴδωμεν οὖν τί λέγει ἡ γραφή· Βαλτάσαρ [ὁ] βασιλεὺς ἐποίησεν δεῖπνον μέγα τοῖς μεγιστᾶσιν αὐτοῦ χιλίοις, [καὶ] κατέναντι τούτων ὁ οἶνος, [καὶ] πίνων Βαλτάσαρ εἶπεν ἐν τῇ γεύσει τοῦ οἴνου ἐνεγκεῖν τὰ σκεύη τὰ χρυσᾶ καὶ τὰ ἀργυρᾶ, ἃ ἐξήνεγκεν Ναβουχοδονόσορ ὁ πατὴρ αὐτοῦ ἐκ τοῦ ναοῦ τοῦ ἐν Ἱερουσαλήμ, καὶ πινέτωσαν ἐν αὐτοῖς ὁ βασιλεὺς καὶ οἱ μεγιστᾶνες αὐτοῦ καὶ αἱ παλλακαὶ αὐτοῦ καὶ αἱ παράκοιτοι αὐτοῦ. [καὶ ἠνέχθησαν τὰ σκεύη τὰ χρυσᾶ καὶ τὰ ἀργυρᾶ, ἃ ἐξήνεγκεν Ναβουχοδονόσορ ὁ πατὴρ αὐτοῦ ἐκ τοῦ ναοῦ τοῦ θεοῦ τοῦ ἐν Ἱερουσαλήμ, καὶ ἔπινον ἐν αὐτοῖς ὁ βασιλεὺς καὶ οἱ μεγιστᾶνες αὐτοῦ καὶ αἱ παλλακαὶ αὐτοῦ καὶ αἱ παράκοιτοι αὐτοῦ.] ἔπινον οἶνον καὶ ᾔνεσαν τοὺς θεοὺς τοὺς χρυσοῦς καὶ ἀργυροῦς καὶ χαλκοῦς καὶ σιδηροῦς καὶ ξυλίνους καὶ λιθίνους. ἐν αὐτῇ τῇ ὥρᾳ ἐξῆλθον δάκτυλοι χειρὸς ἀνθρώπου καὶ ἔγραφον κατέναντι τῆς λαμπάδος ἐπὶ τῷ κονιάματι τοῦ τοίχου τοῦ οἴκου τοῦ βασιλέως, καὶ ὁ βασιλεὺς ἐθεώρει τοὺς ἀστραγάλους τῆς χει[ρὸς] τῆς γραφούσης. τότε τοῦ βασιλέως ἡ μορφὴ ἠλλοιώθη καὶ οἱ διαλογισμοὶ αὐτοῦ συνετάρασσον αὐτὸν καὶ οἱ σύνδεσμοι τῆς ὀσφύος αὐτοῦ διελύοντο καὶ τὰ γόνατα αὐτοῦ συνεκροτοῦντο. καὶ ἐβόησεν ὁ βασιλεὺς ἐν ἰσχύϊ τοῦ εἰσαγαγεῖν μάγους Χαλδαίους γαζαρηνούς· καὶ εἶπεν τοῖς σοφοῖς Βαβυλῶνος· ὃς ἂν ἀναγνῷ τὴν γραφὴν ταύτην καὶ τὴν σύγκρισιν αὐτῆς γνωρίσῃ μοι, πορφύραν ἐνδύσεται καὶ ὁ μανιάκης ὁ χρυσοῦς ἐπὶ τὸν τράχηλον αὐτοῦ καὶ τρίτος ἐν τῇ βασιλείᾳ μου ἄρξει. καὶ εἰσεπορεύοντο [πάντες] οἱ σοφοὶ τοῦ βασι λέως καὶ οὐκ ἠδύναντο τὴν γραφὴν ἀναγνῶναι οὐδὲ τὴν σύγκρισιν γνωρίσαι τῷ βασιλεῖ. καὶ ὁ Βαλτάσαρ ἐταράχθη καὶ ἡ μορφὴ αὐτοῦ ἠλλοιώθη καὶ οἱ μεγιστᾶνες αὐτοῦ συνεταράσσοντο.",
+    "german": "Wohlan nun, sehen wir, was die heilige Schrift spricht. Denn sie spricht so:",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 6,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.13.2",
+    "section": "3.13.2",
+    "source_urns": {
+      "grc": null,
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.13.2"
+    },
+    "greek": null,
+    "german": "Der König Baltasar machte ein großes Mahl seinen Großen und Tausendmännern und viel Wein brachte er vor sie. Trinkend aber sprach Baltasar im Wein, zu bringen die goldenen und silbernen Gefäße, welche herausgebracht hatte der König Nabuchodonosor, sein Vater, aus dem Tempel, welcher in Jerusalem, [und] damit trinke aus ihnen der König und seine Großen und seine Kebsweiber und seine Konkubinen. Und man brachte die goldenen und silbernen Gefäße, welche herausgebracht hatte sein Vater Nabuchodonosor aus dem Tempel, welcher in Jerusalem, und es trank aus ihnen der König und seine Großen und seine Kebsweiber und seine Konkubinen, und sie rühmten ihre goldenen und silbernen und ehernen und eisernen und steinernen Götter. Zu der Stunde ging heraus der Finger (die Spitze) einer Hand und schrieb gegenüber dem Licht auf der mit Kalk getünchten Wand des Hauses (Tempels) des Königs. Und der König sah den Finger der schreibenden Hand. Da veränderte sich das Antlitz des Königs, und seine Gedanken verwirrten ihn und die Bande seiner Lenden erschlafften und seine Knie schlugen zusammen. Und es rief der König mit Kraft, hereinzuführen die Zauberer und Beschwörer und Sterndeuter, und er sprach zu den Weisen Babylons: Welcher liest diese Schrift und mir anzeigt ihre Deutung, in Purpur werde ich ‹ihn› kleiden und ein goldenes Halsband wird um seinen Nacken sein und er wird der Dritte nach mir herrschen. Und es gingen hinein alle Weisen des Königs, und sie konnten die Schrift nicht lesen, noch anzeigen seine Deutung dem König. Und der König ward bestürzt und seine Großen wurden verwirrt.",
+    "editorial_greek": null,
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.14.1",
+    "section": "3.14.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.14.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.14.1"
+    },
+    "greek": "Μετὰ οὖν τὴν τελευτὴν [τοῦ] Ναβουχοδονόσορ διαδέχεται τὴν βασιλείαν αὐτοῦ ὁ υἱὸς αὐτοῦ Εὐιλὰτ Μαρωδάκ, οὗ ἡ γραφὴ οὐ μέμνηται, ἤ[τοι] διὰ τὸ εὐλαβῶς αὐτὸν βεβιωκέναι, ἤτοι διὰ τὸ μηδὲν ἐπ’ αὐτῷ τεράστιον γεγενῆσθαι.",
+    "german": "Nach dem Tode des Königs Nabuchodonosor empfing das Reich sein Sohn Eyilat-Mardarok, dessen die Schrift nicht gedenkt, sei es, weil er nicht Gott wohlgefällig lebte, sei es, weil bei ihm keinerlei Wunder geschah.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 2,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.14.2",
+    "section": "3.14.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.14.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.14.2"
+    },
+    "greek": "οὗτος βασιλεύει ἔτη δεκαδύο, καὶ μετὰ τοῦτον ὁ ἀδελφὸς αὐτοῦ Βαλτάσαρ, περὶ οὗ νῦν ἡ γραφὴ τὴν διήγησιν ποιεῖται.",
+    "german": "Dieser herrschte zwölf Jahre und nach diesem sein Bruder Baltasar, von welchem jetzt die Schrift erzählt.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.14.3",
+    "section": "3.14.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.14.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.14.3"
+    },
+    "greek": "οὗτος ἐν τῷ τετάρτῳ ἔτει τῆς βασιλείας αὐτοῦ ἐποίησεν δεῖπνον μέγα τοῖς μεγιστᾶσιν αὐτοῦ χιλίοις.",
+    "german": "Dieser nun machte im vierten Jahr seines Königreichs eine große Mahlzeit seinen Großen, den Tausendmännern.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.14.4",
+    "section": "3.14.4",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.14.4",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.14.4"
+    },
+    "greek": "ὄντων δὲ αὐτῶν ἐν τῷ πότῳ, φυσιωθεὶς ὁ βασιλεὺς ἐκέλευσεν τὰ σκεύη τὰ χρυσᾶ καὶ τὰ ἀργυρᾶ ἃ ἤνεγκεν Ναβουχοδονόσορ ὁ πατὴρ αὐτοῦ ἐκ τοῦ ναοῦ τοῦ ἐν Ἱερουσαλὴμ προσενεχθῆναι, πίνειν τε ἐν αὐτοῖς τοὺς μεγιστᾶνας καὶ τὰς παλλακὰς αὐτοῦ, καὶ τὰ ὑπὸ ἑτέρων βασιλέων εἰς δόξαν καὶ τιμὴν θεῷ ἀνατεθέντα, ταῦτα ταῖς μιεραῖς χερσὶν λαμβάνοντες ἔσπενδον ἐν αὐτοῖς καὶ ᾔνουν τὰ ἄψυχα καὶ ἀκίνητα εἴδωλα.",
+    "german": "Als sie aber tranken, gebot der König sich überhebend, die goldenen und silbernen Gefäße, welche Nabuchodonosor, sein Vater, gebracht hatte aus dem Tempel Jerusalems, zu bringen, damit er aus ihnen tränke und seine Großen und seine Kebsweiber, und welche von anderen Königen Gott geweiht worden waren zu seiner Herrlichkeit und Ehre, diese mit befleckten Händen haltend opferten sie und rühmten die leblosen und unvernünftigen Götzen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.14.5",
+    "section": "3.14.5",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.14.5",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.14.5"
+    },
+    "greek": "τούτου τοίνυν γεναμένου ἐξῆλθον δάκτυλοι χειρὸς ἀνθρώπου καὶ ἔγραφον κατέναντι τῆς λαμπάδος ἐπὶ τὸ κονίαμα τοῦ τοίχου τοῦ οἴκου τοῦ βασιλέως.",
+    "german": "Als dieses nun geschah, gingen hervor die Finger einer menschlichen Hand und schrieben gegenüber dem Licht auf der mit Kalk getünchten Wand des Hauses des Königs.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.14.6",
+    "section": "3.14.6",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.14.6",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.14.6"
+    },
+    "greek": "ἐπὶ μὲν τοῦ Ναβουχοδονόσορ εἴρηται ἅγιος ἀπ’ οὐρανοῦ κατέβη, ἐνθάδε λέγει ἐξῆλθον δάκτυλοι χειρός σημαίνουσα ἡ γραφὴ μελλήσειν αὐτὸν τὸν λόγον ἐπ’ ἐσχάτων σωματοποιεῖσθαι καὶ σχῆμα ἀνθρώπου ἀναλαμβάνειν, ἵνα μηκέτι ὡς διὰ εἴδους βλέπηται, ἀλλὰ σαρκικῶς ἄνθρωπος γενόμενος καὶ μετὰ ἀνθρώπων συναναστραφεὶς τὸ θέλημα τοῦ πατρὸς ἐπιτελέσῃ·",
+    "german": "Bei Nabuchodonosor nun ist gesagt: ein Heiliger kam vom Himmel. Hier aber spricht er (oder sie): Es gingen hervor Finger einer Hand, indem die Schrift anzeigt, wie am Ende das Wort Fleisch werden soll und die Gestalt des Menschen annehmen, damit es nicht ferner wie durch ein Gesicht gesehen werde, sondern ein Mensch von Fleisch geworden und mit den Menschen lebend den Willen des Vaters tue.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.14.7",
+    "section": "3.14.7",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.14.7",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.14.7"
+    },
+    "greek": "ἐν τῷ οὖν γράψαι τὴν γραφὴν ἐν τῷ τοίχῳ, ἐσήμανεν ἡ γραφὴ ἐν τούτῳ αὐτὸν εἶναι τὸν ἐν τῷ ὄρει ἐν ταῖς πλαξὶν τὸν νόμον τοῦ θεοῦ ἐγχαράξαντα. ὡς ἡ γραφὴ λέγει· καὶ ἦσαν αἱ πλάκες γεγραμμέναι δακτύλῳ θεοῦ, καὶ ἡ γραφὴ γραφὴ θεοῦ ἦν ἐγγεγραμμένη ἐν ταῖς πλαξίν.",
+    "german": "Das nun auf der Wand Schreiben der Schrift zeigt die Schrift als eben desselben seiend, welcher auf dem Berg in den Steinen das Gesetz Gottes eingegraben hatte, wie die Schrift sagt: Und es waren die Steine beschrieben mit dem Finger Gottes, und die Schrift eine Schrift Gottes war geschrieben auf dem Stein.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.14.8",
+    "section": "3.14.8",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.14.8",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.14.8"
+    },
+    "greek": "οὕτως οὖν καὶ ἐνθάδε μόνῳ τῷ βασιλεῖ οἱ δάκτυλοι τῆς χειρὸς ἐδείκνυντο κατέναντι τῆς λαμπάδος ἀστράπτοντες, ἵνα τὰ ἐκεῖ γραφόμενα θεοῦ γραφὴ εἶναι νομισθῇ.",
+    "german": "So nun auch hier. Nur nun dem König allein erschienen die Finger der Hand, gegenüber dem Licht glänzend, damit, was dort geschrieben ist, eine Schrift Gottes dort erscheine.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.14.9",
+    "section": "3.14.9",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.14.9",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.14.9"
+    },
+    "greek": "τὸ γὰρ φῶς τῆς χειρὸς ἀντιλάμψαν τῷ φωτὶ τῆς λαμπάδος ἤμβλυνεν τὸ ταύτης φῶς, ἵνα οἱ δάκτυλοι οἱ ἐν τῷ τοίχῳ γράφοντες ὁραθῶσιν.",
+    "german": "Denn das Licht der Hand, gegenüber dem Licht der Lampe leuchtend, verdunkelte ihr Licht, damit die schreibenden Finger auf der Wand schreibend erscheinen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.15.1",
+    "section": "3.15.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.15.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.15.1"
+    },
+    "greek": "Οὓς ἰδὼν ὁ βασιλεὺς καὶ ἔμφοβος γενόμενος τρόμῳ τε πολλῷ συσχεθεὶς ἐβόησεν ἐν ἰσχύϊ τοῦ εἰσαγαγεῖν μάγους Χαλδαίους Γαζαρηνούς · μὴ νοῶν, ὅτι οὐ τούτοις ἐξὸν ἦν τὰ τοῦ θεοῦ γράμματα ἀναγινώσκειν, ἀλλὰ τοῖς ἐκ παιδὸς νόμον θεοῦ ἠσκηκόσιν καὶ τὰ θεῖα γράμματα ἐκ πατέρων ἐπεγνωκόσιν.",
+    "german": "Welche der König gesehen habend und erschrocken und erbebend geworden rief mit Kraft hereinzuführen die Zauberer und Wahrsager und Sterndeuter, nicht erkennend, daß diesen nicht möglich ist, die Schriften Gottes zu lesen, sondern denen, welche von Kind auf das Gesetz Gottes gelernt haben und die heilige Schrift vom Vater gelehrt worden sind.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.15.2",
+    "section": "3.15.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.15.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.15.2"
+    },
+    "greek": "κληθέντων οὖν πάντων ἔφη πρὸς αὐτοὺς ὁ βασιλεύς· ὃς ἂν ἀναγνῷ τὴν γραφὴν ταύτην καὶ τὴν σύγκρισιν αὐτῆς γνωρίσῃ μοι, πορφύραν ἐνδύσεται καὶ ὁ μανιάκης ὁ χρυσοῦς ἐπὶ τὸν τράχηλον αὐτοῦ καὶ τρίτος ἐν τῇ βασιλείᾳ μου ἄρξει. καὶ ἐπορεύοντο πάντες οἱ σοφοὶ τοῦ βασιλέως καὶ οὐκ ἠδύναντο τὴν γραφὴν ἀναγνῶναι, οὐδὲ τὴν σύγκρισιν αὐτῆς γνωρίσαι τῷ βασιλεῖ.",
+    "german": "[Und] Nachdem aber alle zusammen gerufen worden waren, sprach zu ihnen der König: Welcher liest diese Schrift und mir anzeigt ihre Deutung, der wird in Purpur gekleidet werden, und eine goldene Halskette wird ihm um den Nacken sein und er wird der dritte von mir herrschen. Und es kamen herzu alle Weisen des Königs, und sie konnten nicht die Schrift verstehen, noch ihre Deutung dem König sagen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.15.3",
+    "section": "3.15.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.15.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.15.3"
+    },
+    "greek": "πόσοι γὰρ τότε τῶν Βαβυλωνίων πολλοῖς τρόποις μηχανώμενοι ἐβούλοντό τι ξένον ῥῆμα πλάσαντες ἀρέσαι τῷ βασιλεῖ καὶ πορφύραν ἐνδύσασθαι καὶ ἐπὶ θρόνῳ τρίτῳ δοξασθῆναι; ἀλλ’ ἦν ἀποκεκρυμμένον ἀπ’ αὐτῶν τὸ ῥῆμα. ἠμβλύνθησαν γὰρ οἱ ὀφθαλμοὶ αὐτῶν καὶ ἐπηρώθη τὰ νοήματα τῆς καρδίας αὐτῶν· γινώσκει γὰρ [ὁ] κύριος τοὺς διαλογισμοὺς τῶν σοφῶν, ὅτι εἰσὶν μάταιοι.",
+    "german": "Wie viele nun von den Babyloniern damals, auf viele Weisen sich wendend, wollten irgendein wunderbares Wort komponierend dem König gefallen und in Purpur gekleidet werden und auf dem dritten Thron verherrlicht werden! Aber es war vor ihnen das Wort (die Sache) verborgen. Denn es wurden ihre Augen blind, und es waren verschlossen die Gedanken ihrer Herzen. Denn es kennt der Herr die Erwägungen der Menschen, wie sie eitel sind.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 1,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.15.4",
+    "section": "3.15.4",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.15.4",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.15.4"
+    },
+    "greek": "πάντων οὖν παραιτουμένων ἐταράχθη ἡ καρδία τοῦ βασιλέως καὶ ἡ μορφὴ αὐτοῦ ἠλλοιώθη, καὶ οἱ μεγιστᾶνες αὐτοῦ συνεταράσσοντο.",
+    "german": "Als alle aber sich weigerten, ward bestürzt das Herz des Königs und sein Antlitz veränderte sich und seine Großen wurden verwirrt.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.15.5",
+    "section": "3.15.5",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.15.5",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.15.5"
+    },
+    "greek": "τότε δὴ ἀκούσασα ἡ βασίλισσα τὸ γεγονὸς εἰσῆλθεν εἰς τὸν οἶκον τοῦ πότου καὶ εἶπεν τῷ βασιλεῖ· μὴ ταρασσέτωσάν σε οἱ διαλογισμοί σου, καὶ ἡ μορφή σου μὴ ἀλλοιούσθω· ἔστιν ἀνὴρ ἐν τῇ βασιλείᾳ σου, ἐν ᾧ πνεῦμα θεοῦ, καὶ ἐν ταῖς ἡμέραις τοῦ πατρός σου γρηγόρησις καὶ σύνεσις εὑρέθη ἐν αὐτῷ· καὶ ὁ βασιλεὺς Ναβουχοδονόσορ ὁ πατήρ σου ἄρχοντα ἐπαοιδῶν, μάγων, Χαλδαίων γαζαρηνῶν κατέστησεν αὐτόν. ὅτι πνεῦμα θεοῦ περισσὸν ἐν αὐτῷ καὶ φρόνησις καὶ σύνεσις, συγκρίνων ἐνύπνια καὶ ἀναγγέλλων κρατούμενα καὶ λύων συνδέσμους, Δανιήλ· καὶ ὁ βασιλεὺς ἐπέθηκεν αὐτῷ ὄνομα Βαλτάσαρ. νῦν οὖν κληθήτω καὶ τὴν σύγκρισιν ἀναγγελεῖ σοι.",
+    "german": "Alsdann nun, nachdem die Königin das Geschehene gehört hatte, kam sie dorthin, wo sie tranken, und sprach zum König: Nicht mögen dich bestürzt machen deine Gedanken und dein Antlitz möge sich nicht verändern! Es ist ein Mann in deiner Gewalt, in welchem ist der Geist Gottes; auch bei deinem Vater ward Wachsamkeit und Verstand in ihm erfunden; und der König Nabuchodonosor, dein Vater, hat zum Fürsten den Beschwörern und Zauberern und Sterndeutern ihn gesetzt, denn der Geist Gottes war reichlich in ihm, und Weisheit und Verstand Träume zu deuten, und kundzutun Verborgenes und aufzulösen Verbindungen. Und der König legte ihm bei den Namen Baltasar. Jetzt nun möge man ihn rufen, und er möge seine Deutung dir kundtun.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.16.1",
+    "section": "3.16.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.16.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.16.1"
+    },
+    "greek": "Τίς οὖν ἡ αἰτία τοῦ τὴν βασίλισσαν εἰσελθεῖν καὶ μνείαν ποιεῖσθαι τοῦ Δανιήλ; πάντες γὰρ οἱ μεγιστᾶνες καὶ οἱ φίλοι τοῦ βασιλέως οὐκ ᾔδεσαν τοῦτον; ἢ οὐκ ἔγνωσαν τὰ ἐπὶ Ναβουχοδονόσορ συμβάντα, ὡς αὐτὸς μόνος τὰ ἐνύπνια αὐτῷ διέκρινεν, καὶ ἄρχοντα ἐπὶ τοὺς σοφοὺς Βαβυλῶνος τοῦτον κατέστησεν;",
+    "german": "Was nun war die Ursache, daß die Königin eintrat und über Daniel in Erinnerung brachte? Wußten etwa alle Großen und die Freunde des Königs nicht das bei dem König Nabuchodonosor Geschehene? Denn dieser allein hatte ihm die Träume aufgelöst, und er hatte zum Fürsten über die Weisen Babylons ihn gesetzt.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.16.2",
+    "section": "3.16.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.16.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.16.2"
+    },
+    "greek": "ᾔδεσαν καὶ αὐτοί, ἀλλὰ διαφθονούμενοι αὐτῷ, ἐπειδὴ σοφίᾳ ἐπουρανίῳ ἦν κεκοσμημένος, οὐκ ἠβούλοντο ἀναγγεῖλαι τῷ βασιλεῖ περὶ αὐτοῦ, ἵνα μὴ ἐλθόντος αὐτοῦ καὶ εἰπόντος τὴν γραφὴν ὕστερον αὐτοὶ καταισχυνθῶσιν.",
+    "german": "Es wußten es auch diese, aber sie beneideten ihn, weil er mit der Weisheit des Himmels geschmückt war, und wollten ihn nicht kundtun dem König, damit nicht, nachdem er gekommen und die Schrift angezeigt, hernach sie selbst beschämt würden.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.16.3",
+    "section": "3.16.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.16.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.16.3"
+    },
+    "greek": "τοῦτο δὲ οὐ μόνον τότε ἐπὶ τῷ Δανιήλ ἐγένετο, ἀλλὰ καὶ ἕως νῦν ἐπὶ πολλοῖς συμβαίνει.",
+    "german": "Dies aber geschah nicht damals nur bei Daniel, sondern widerfährt auch noch jetzt vielen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.16.4",
+    "section": "3.16.4",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.16.4",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.16.4"
+    },
+    "greek": "ἡνίκα γάρ τις ἄξιος γενάμενος χάριν παρὰ θεοῦ κτήσηται καὶ σοφώτερος τῶν ἄλλων εὑρεθῇ, εὐθέως πάντες περιβλεπόμενοι μισοῦσιν τοῦτον, διώκουσιν, ὑβρίζουσιν, ἀτιμάζουσιν, καταλαλοῦσιν, ἐξουθενοῦσιν, ἵνα ἐν τούτῳ δόξωσιν αὐτοὶ εἶναί τι, μηδὲν ὄντες.",
+    "german": "Denn wo jemand ist, der würdig geworden die Gnade von Gott empfängt und weiser als die anderen wird, sofort werden alle ihn beneiden, verfolgen, schmähen, entehren, lästern, damit sie erscheinen etwas seiend.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.16.5",
+    "section": "3.16.5",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.16.5",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.16.5"
+    },
+    "greek": "τὸ ὅμοιον γὰρ καὶ ἐπὶ τοῖς προφήταις συνέβη καὶ ἐπὶ τῷ [κυρίῳ καὶ ἐπὶ τοῖς ἀ]ποστόλοις. [οὕτως καὶ ἐ]πὶ τοῦ Δανιήλ [τὰ ἐν] [Βα]βυλῶνι συμβάντα νοή[σομ]εν· προκόπτουσα γὰρ ἡ γραφὴ δείξει ταῦτα οὕτως γεγενημένα.",
+    "german": "Dasselbe trug sich zu bei den Propheten und bei dem Herrn und bei den Aposteln; ebenso auch bei Daniel, damit (oder wollen, vielleicht werden) wir das sich in Babylon zugetragen Habende verstehen, denn die (voran)gehende Schrift zeigt (oder wird zeigen) dieses so geschehen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 5,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.17.1",
+    "section": "3.17.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.17.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.17.1"
+    },
+    "greek": "Τότε τοίνυν ἀκούσας ὁ βασιλεὺς τὰ περὶ αὐτοῦ ἐκέλευσεν ἀχθῆναι τὸν Δανιήλ καί φησιν πρὸς αὐτόν· σὺ εἶ Δανιήλ ὁ ἀπὸ τῶν υἱῶν τῆς αἰχμαλωσίας τῆς Ἰουδαίας, ἧς ἤγαγεν Ναβουχοδονόσορ ὁ πατήρ μου; ἤκουσα περὶ σοῦ, ὅτι δύνασαι κρίματα συγκρῖναι. νῦν οὖν ἐὰν δυνηθῇς τὴν γραφὴν ταύτην ἀναγνῶναι καὶ τὴν σύγκρισιν αὐτῆς γνωρίσαι μοι, πορφύραν ἐνδύσῃ καὶ ὁ μανιάκης ὁ χρυσοῦς ἔσται ἐπὶ τὸν τράχηλόν σου, καὶ τρίτος ἐν τῇ βασιλείᾳ μου ἄρξεις.",
+    "german": "Alsdann nun, nachdem der König von ihm gehört hatte, gebot er, daß man Daniel herbeiführe, und sprach zu ihm: Bist du Daniel, welcher von den Söhnen der Gefangenschaft Judas, welche herführte mein Vater Nabuchodonosor? Ich habe von dir gehört, daß du kannst Urteile entscheiden. Jetzt nun, wenn du kannst die Schrift lesen und ihre Deutung anzeigen, [und] wirst du in Purpur gekleidet werden, und wird ein goldenes Halsband um deinen Nacken sein, und du wirst der dritte in meinem Reich herrschen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.17.2",
+    "section": "3.17.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.17.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.17.2"
+    },
+    "greek": "ὁ δὲ μακάριος Δανιήλ, μὴ δώροις ἐπιγείοις χαιρόμενος, μηδὲ δόξῃ βασιλικῇ ὑπεραιρόμενος ἀπεκρίθη· τὰ δόματά σου, βασιλεῦ, σοὶ ἔστω, καὶ τὴν δωρεὰν τοῦ οἴκου σου ἑτέ[ρῳ δός·] ἐγὼ δὲ [τὴν] γραφὴν ἀναγνώσομαι καὶ τὴν σύγκρισιν αὐτ[ῆς] γνωρίσω σοι.",
+    "german": "Der selige Daniel aber, weder durch irdische Gabe ‹froh› seiend, noch durch die Herrlichkeit des Königs sich erhoben habend, antwortete: Deine Gaben, o König, seien dir und die Gabe deines Hauses gib einem andern; ich aber werde die Schrift lesen, und ihre Deutung dir sagen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 3,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.17.3",
+    "section": "3.17.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.17.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.17.3"
+    },
+    "greek": "καὶ οὕτως ἀρξάμενος πάντα καθεξῆς τὰ τῷ πατρὶ αὐτοῦ συμβάντα διηγήσατο τῷ βασιλεῖ, ἅμα μὲν ἐκδιδάσκων αὐτὸν τὰ γενόμενα, ἅμα δὲ καὶ συνετίζων μὴ ἀλαζονεύεσθαι μηδὲ ὑπερηφανεῖν παρὰ τὸ δέον ἐν τῇ τοῦ θεοῦ ἐξουσίᾳ ὑπάρχοντα.",
+    "german": "Und so angefangen habend erzählte (zeigte) er alles der Reihe nach, was widerfahren war seinem Vater, dem König; zugleich tat er ihm kund das Geschehene, zugleich aber ihn lehrend, sich nicht zu überheben noch stolz zu sein, überaus in Gottes Gewalt seiend.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.17.4",
+    "section": "3.17.4",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.17.4",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.17.4"
+    },
+    "greek": "φησὶν οὖν πρὸς αὐτόν· ὁ θεὸς ὁ ὕψιστος τὴν βασιλείαν καὶ τὴν μεγαλωσύνην καὶ τὴν τιμὴν καὶ τὴν δόξαν ἔδωκεν Ναβουχοδονόσορ τῷ πατρί σου. καὶ ἀπὸ τῆς μεγαλωσύνης ἧς ἔδωκεν αὐτῷ πάντες οἱ λαοί, φυλαί, γλῶσσαι ἦσαν τρέμοντες καὶ φοβούμενοι ἀπὸ προσώπου αὐτοῦ. οὓς ἠβούλετο αὐτὸς ἀνῄρει καὶ οὓς ἠβούλετο αὐτὸς ἔτυπτεν καὶ οὓς ἠβούλετο αὐτὸς ὕψου [καὶ οὓς ἠβούλετο αὐτὸς ἐταπείνου]. καὶ ὅτε ὑψώθη ἡ καρδία αὐτοῦ καὶ τὸ πνεῦμα αὐτοῦ ἐκραταιώθη τοῦ ὑπερηφανεύεσθαι, κατηνέχθη ἀπὸ τοῦ θρόνου τῆς βασιλείας [καὶ ἡ τιμὴ ἀφῃ]ρέθη ἀπ’ αὐτοῦ· καὶ [ἀπὸ] τῶν ἀνθρώπων ἐξεδιώχθη καὶ ἡ καρδία αὐτοῦ μετὰ θηρίων ἐδόθη καὶ μετὰ ὀνάγρων ἡ κατοικία αὐτοῦ, χόρτον ὡς βοῦν ἐψώμιζον αὐτόν, καὶ ἀπὸ τῆς δρόσου τοῦ οὐρανοῦ τὸ σῶμα αὐτοῦ ἐβάφη, ἕως οὗ ἔγνω, ὅτι κυριεύει ὁ ὕψιστος τῆς βασιλείας τῶν ἀνθρώπων καὶ ᾧ ἂν δόξῃ δώσει αὐτήν.",
+    "german": "Er sprach nun zu ihm: Der Gott des Himmels (oder der himmlische) hat das Reich und die Größe und die Ehre und die Herrlichkeit deinem Vater Nabuchodonosor gegeben. Und von der Größe, welche er ihm gegeben, waren alle Völker, Stämme und Sprachen zitternd und ihn fürchtend; welche er wollte, die erhöhte er selbst, welche er aber wollte, die demütigte er. Und als er sich erhob in seinem Herzen und sein Geist kräftig ward, stolz zu sein, [und] ward er hinweggestoßen von dem Stuhl des Reichs, und die Ehre ward von ihm genommen, und er ward vertrieben von den Menschen, und sein Herz ward ihm mit den Tieren gegeben, und mit den wilden Eseln seine Wohnung (oder sein Leben); und Gras wie ein Stier aß er, und vom Tau des Himmels ward ihm der Leib gefärbt, bis daß er erkannte, daß der Höchste herrscht über das Reich der Menschen und er gibt es, wem er will.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 3,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.17.5",
+    "section": "3.17.5",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.17.5",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.17.5"
+    },
+    "greek": "καὶ ταῦτα εἰπὼν ἐπήνεγκεν τὰ ἀκόλουθα· ἅμα μὲν ἐπιπλήσσων τῷ βασιλεῖ καὶ πρόσωπον τούτου μὴ λαμβάνων, ἵνα ἀκούσας φοβηθῇ καὶ ὃ ἐποίησεν ἁμάρτημα εὐθέως ἐπιγνῷ.",
+    "german": "Und nachdem er dieses geredet, fing er an das Folgende und den König geißelnd und seine Person nicht ehrend, damit er gehört habend sich fürchte und seine Sünden erkenne.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.17.6",
+    "section": "3.17.6",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.17.6",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.17.6"
+    },
+    "greek": "λέγει οὖν· καὶ σὺ ὁ υἱὸς αὐτοῦ Βαλτάσαρ οὐκ ἐταπείνωσας τὴν καρδίαν σου κατέναντι τοῦ θεοῦ οὗ ταῦτα πάντα ἔγνως, καὶ ἐπὶ κύριον τὸν θεὸν τοῦ οὐρανοῦ ὑψώθης καὶ τὰ σκεύη τοῦ οἴκου αὐτοῦ ἤνεγκας ἐνώπιόν σου, καὶ σὺ καὶ οἱ μεγιστᾶνές σου καὶ αἱ [παλλακαί σου καὶ αἱ] παράκοιτοί σου οἶνον ἐπίνετε ἐν αὐτοῖς, καὶ τοὺς θεοὺς τοὺς χρυσοῦς καὶ ἀργυροῦς [καὶ χαλκοῦς] καὶ σιδηροῦς καὶ [ξυ]λίνους καὶ λιθίνους, [οἳ] οὐ βλέπουσιν καὶ οἳ οὐκ ἀκούουσιν [καὶ οὐ γινώσκουσιν] ᾔνεσας [καὶ] τὸν θεόν, οὗ ἡ πνοή σου ἐν χειρὶ αὐτοῦ καὶ πᾶσαι αἱ ὁδοί σου, αὐτὸν οὐκ ἐδόξασας. διὰ τοῦτο ἐκ προσώπου αὐτοῦ ἀπεστάλη ἀστράγαλος χειρὸς καὶ τὴν γραφὴν ταύτην ἔταξεν· μανὴ θεκὲλ φαρές. τοῦτο τὸ σύγκριμα τοῦ ῥήματος· μανή, ἐμέτρησεν ὁ θεὸς τὴν βασιλείαν σου καὶ ἐπλήρωσεν αὐτήν· θεκέλ, ἐστάθη ἐν ζυγῷ καὶ εὑρέθη ὑστεροῦσα· φαρές, διῄρηται ἡ βασιλεία σου καὶ ἐδόθη Μήδοις καὶ Πέρσαις .",
+    "german": "Und er sprach zu ihm: Und du, sein Sohn, o Baltasar, hast nicht gedemütigt dein Herz gegen Gott, hast nicht erkannt alles dieses: und hast dich wider den Herrn, den Gott des Himmels, erhöht, und die Gefäße seines Tempels vor dich gebracht, und du und deine Großen und deine Kebsweiber und deine Konkubinen haben Wein aus ihnen getrunken, und die goldenen und silbernen und ehernen und eisernen und hölzernen und steinernen Götter, welche nicht sehen noch hören und nicht fühlen, hast du gerühmt, aber den Gott, in dessen Hand dein Geist ist und in allen deinen Taten, ihn hast du nicht gepriesen. Deshalb ist auch gesandt der Finger der Hand und hat er diese Schrift geordnet: Mane, Thekel, Fares. Dies aber ist die Deutung des Wortes: Mane, es hat Gott ausgemessen dein Reich und es beendet: Thekel, es wurde gestellt in die Waage und wurde ungenügend erfunden; Fares, es ward geteilt dein Reich und ward gegeben den Medern und Persern.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 6,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.18.1",
+    "section": "3.18.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.18.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.18.1"
+    },
+    "greek": "Ὁ μὲν γὰρ βασιλεὺς ἀκούσας τὴν γραφὴν καὶ τὸ ταύτης σύγκριμα ἐλυπήθη ἐπὶ τοῖς εἰρημένοις, ἐκέλευσεν δὲ ἐνδυθῆναι τὸν Δανιήλ πορφύραν καὶ εἶναι αὐτὸν τρίτον ἄρχοντα ἐν τῇ βασιλείᾳ.",
+    "german": "Der König nun, nachdem er gehört die Schrift und ihre Deutung, [und] ward betrübt und wunderte sich über das Gesagte. Er gebot aber den Daniel zu kleiden in Purpur, und er ward gemacht zum dritten Großen in seinem Reich.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.18.2",
+    "section": "3.18.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.18.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.18.2"
+    },
+    "greek": "ἐν αὐτῇ τῇ νυκτὶ ἀνῃρέθη Βαλτάσαρ ὁ βασιλεὺς ὁ Χαλδαῖος, καὶ Δαρεῖος ὁ Μῆδος παρέλαβεν τὴν βασιλείαν ὢν ἐτῶν ἑξήκοντα δύο. —",
+    "german": "In derselben Nacht ward getötet Baltasar, der König der Chaldäer, und Darius von Medien empfing sein Reich, seiend zweiundsechzig Jahre.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.18.3",
+    "section": "3.18.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.18.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.18.3"
+    },
+    "greek": "τοῦ δὲ συγκρίματος, καθὼς ἡ γραφὴ περιέχει, ὑπὸ τοῦ Δανιήλ ἐπιλυθέντος, [ἐν] αὐτῇ τῇ νυκτὶ [τό τε ῥῆμα ἐπληρώθη καὶ ἡ βασιλεία τῶν Βαβυλωνίων παρῆλθεν] ἐπὶ τοὺς Μήδους, καθὼς {ἂν} ὑπὸ τοῦ Δανιήλ εἴρηται· καθιστᾷ βασιλεῖς καὶ μεθιστᾷ γινώσκων τὰ ἐν τῷ σκότει, καὶ τὸ φῶς μετ’ αὐτοῦ ἐστιν.",
+    "german": "Nachdem die Schrift und die Deutung durch Daniel geschehen war, in derselben Nacht ward auch die Tatsache erfüllt, und ging das Reich der Babylonier über an die Meder, wie der heilige Daniel sagte: Er setzt ein Könige und wandelt, der, welcher weiß, was in der Finsternis; denn das Licht ist mit ihm.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 2,
+      "surplus": 1
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.19.1",
+    "section": "3.19.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.19.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.19.1"
+    },
+    "greek": "Παραλαβὼν οὖν Δαρεῖος ὁ ἐπικληθεὶς Ἀσουῆρος [τὴν βασιλείαν] κατέστησεν σατράπας ἑκατὸν εἴκοσι καὶ ἐπάνω αὐτῶν τακτικοὺς τρεῖς, ὃς ἦν Δανιήλ εἷς ἐξ αὐτῶν, τοῦ ἀποδιδόναι αὐτοῖς τοὺς σατράπας λόγον, ὅπως ὁ βασιλεὺς μὴ ἐνοχλῆται. καὶ ἦν Δανιήλ ὑπὲρ αὐτούς, ὅτι πνεῦμα περισσὸν ἐν αὐτῷ, καὶ ὁ βασιλεὺς κατέστησεν αὐτὸν ἐφ’ ὅλης τῆς βασιλείας αὐτοῦ. —",
+    "german": "Nachdem nun Darius, genannt Asuer, das Reich empfangen hatte, setzte er hundertundzwanzig Heerführer ein und über ihnen drei Große, von welchen war auch Daniel, damit den Heerführern die Großen Antwort geben, damit der König ohne Mühe sei. Und es war Daniel über ihnen, denn der Geist Gottes war reichlich in ihm und der König setzte ihn über alle.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 1,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.19.2",
+    "section": "3.19.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.19.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.19.2"
+    },
+    "greek": "ἀκούσας γὰρ τὰ περὶ αὐτοῦ Δαρεῖος ὁ Μῆδος τήν τε σοφίαν ἣν ἐκέκτητο καὶ τὸ τούτου ἐκ παιδὸς πιστόν τε καὶ εὐλαβές, κατέστησεν αὐτὸν πρωτεύειν πάντων τῶν φίλων αὐτοῦ καὶ κυριεύειν πάσης τῆς βασιλείας αὐτοῦ, ὡς ἐποίησεν ὁ Φαραώ, τῷ Ἰωσήφ δευτέρας τιμὰς τοῦ θρόνου τῆς αὐτοῦ βασιλείας χαρισάμενος καὶ πάντας τοὺς ἄρχοντας Αἰγύπτου ὑπηκόους τούτῳ ὑποτάξας.",
+    "german": "Denn nachdem Darius, der Meder, von ihm gehört hatte, die Weisheit, welche er hatte und seine Frömmigkeit und Glauben von Kind auf, setzte er ihn über alle seine Freunde und zu herrschen [und] in seinem ganzen Reich. Wie Pharao dem Joseph tat, ihm den zweiten Stuhl seines Reiches gebend und alle Fürsten Ägyptens ihm unterworfen gemacht habend.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.19.3",
+    "section": "3.19.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.19.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.19.3"
+    },
+    "greek": "τούτου τοίνυν γεναμένου, φθόνῳ κινηθέντες οἱ τακτικοὶ καὶ οἱ σατράπαι ἐζήτουν πρόφασιν εὑρεῖν κατὰ Δανιήλ , ὅπως ἀφορμήν τινα κατ’ αὐτοῦ λαβόντες κατηγορήσαντες τοῦτον ἀποκτείνωσιν· [ὅ]πως τὸ ῥητὸν πληρωθῇ, ὃ πρὸ μικροῦ εἴπαμεν, ὅτι ἐπὰν εὐλαβής τις ᾖ τὸν θεὸν φοβούμενος, ἔχων χάριν καὶ σοφίαν παρὰ θεοῦ, ὑπὸ τῶν λοιπῶν ἀνθρώπων μισεῖται, διότι καὶ αὐτοὶ τῆς αὐτῆς χάριτος οὐκ ἠξιώθησαν.",
+    "german": "Nachdem dieses geschehen war, durch Neid aufgestanden die Großen und Heerführer suchten eine Ursache zu finden wider Daniel, damit sie, irgendeine Ursache gefunden habend, verleumdet habend ihn [und] umbrächten, damit das Gesagte erfüllt werde, welches wir kurz zuvor gesagt haben, daß, wenn jemand fromm wird, Gott fürchtend, die Gabe der Weisheit habend, er von anderen Menschen beneidet wird, weil sie selbst diese Gabe nicht erlangt haben.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 1,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.19.4",
+    "section": "3.19.4",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.19.4",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.19.4"
+    },
+    "greek": "οὕτως καὶ οἱ σατράπαι καὶ οἱ τακτικοὶ διὰ φθόνου ἐμίσουν τὸν Δανιήλ, ἐπειδὴ σοφώτερος καὶ πιστικώτερος πάντων ἦν.",
+    "german": "So auch die Großen und Heerführer neidend haßten den Daniel, weil er weiser und zuverlässiger war.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.19.5",
+    "section": "3.19.5",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.19.5",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.19.5"
+    },
+    "greek": "τοῦτο γὰρ ἡ γραφὴ ἐμαρτύρησεν λέγουσα· καὶ πᾶσαν πρόφασιν καὶ παράπτωμα καὶ ἀμπλάκημα οὐχ εὗρον κατ’ αὐτοῦ, ὅτι πιστὸς ἦν.",
+    "german": "Denn dies bezeugte auch die Schrift sprechend: Und jede Ursache und Sünde und Ärgernis fanden sie nicht gegen ihn, denn er war zuverlässig.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.19.6",
+    "section": "3.19.6",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.19.6",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.19.6"
+    },
+    "greek": "οὐ γὰρ μόνον τὰς τοῦ θεοῦ ἐντολὰς κατὰ τὸν νόμον ἐφύλαττεν, ἀλλὰ καὶ τὰ τοῦ βασιλέως πράγματα μετὰ πολλῆς ἐπιμελείας καὶ ἀκριβείας διέπων ἦν, ἐν μηδενὶ ῥυπαρῷ πράγματι κέρδους ὀλίγου χάριν τὴν ἑαυτοῦ καθαρὰν συνείδησιν μολῦναι βουλόμενος.",
+    "german": "Denn nicht nur die Gebote Gottes bewahrte er nach dem Gesetz, sondern auch die Befehle des Königs verwaltete er sehr eifrig und fleißig, mit keiner schmutzigen Handlung aber um des Gewinns willen sich befassend, sein reines Gewissen nicht wollend beflecken.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.20.1",
+    "section": "3.20.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.20.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.20.1"
+    },
+    "greek": "Πόσοι γὰρ τότε προσποιούμενοι ἦσαν φίλοι μὲν εἶναι τῷ Δανιήλ, τῇ δὲ καρδίᾳ τοῦτον μισοπονηροῦντες, καὶ δῶρα δι’ ἑτέρων προσώπων ὑπέπεμπον καὶ χρήματα ἱκανὰ δώσειν ἐπηγγείλαντο, τὴν τούτου ἁπλότητα πειράζειν βουλόμενοι, ὡς λοιπὸν πρόφασιν κατ’ αὐτοῦ ἐσχηκότες ἐντύχωσιν τῷ βασιλεῖ ὡς χαριζόμενον αὐτὸν τὰ τοῦ βασιλέως κτήματα, καὶ οὕτως ὡς ἐπίβουλος ἀναιρεθῇ.",
+    "german": "Wie viele nun damals stellten sich als Freunde Daniels, aber in ihrem arglistigen Herzen haßten sie ihn, und Geschenke sandten ‹sie› durch andere zu ihm und versprachen viel Gold zu geben, seine Einfalt versuchend, ob sie vielleicht gegen ihn eine Ursache gefunden habend dem König kundtäten, daß er das Haus des Königs verderbe, und daß sie ihn so als einen Feind töteten.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.20.2",
+    "section": "3.20.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.20.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.20.2"
+    },
+    "greek": "πάντοτε οὖν πολυμηχάνως ἐζήτουν κατ’ αὐτοῦ αἰτίαν· καὶ μὴ εὑρίσκοντες ὕστερον συνεβουλεύσαντο λέγοντες· οὐχ εὑρήσομεν κατὰ Δανιήλ πρόφασιν εἰ μὴ ἐν νομίμοις θεοῦ αὐτοῦ.",
+    "german": "Als sie aber auf jede Weise eine Ursache gesucht und nicht gefunden hatten, hernach ratschlagten sie sprechend: Wir finden keine Ursache wider Daniel außer in dem Gesetz seines Gottes.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.20.3",
+    "section": "3.20.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.20.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.20.3"
+    },
+    "greek": "τότε μὲν μίαν γνώμην ποιησάμενοι προσῆλθον τῷ βασιλεῖ καὶ εἶπαν· Δαρεῖε βασιλεῦ, εἰς τοὺς αἰῶνας ζῆθι· συνεβουλεύσαντο οἱ ἐπὶ τῆς βασιλείας σου στρατηγοὶ καὶ σατράπαι, ὕπατοι καὶ τοπάρχαι, τοῦ στῆσαι στάσει βασιλικῇ καὶ ἐνισχῦσαι ὁρισμόν, ὅπως ὃς ἂν αἰτήσῃ αἴτημα παρὰ παντὸς θεοῦ καὶ ἀνθρώπου ἕως ἡμερῶν τριάκοντα, ἀλλ’ ἢ παρὰ σοῦ, βασιλεῦ, ἐμβληθήσεται εἰς τὸν λάκκον τῶν λεόντων. νῦν οὖν, βασιλεῦ, στῆσον τὸν ὁρισμὸν καὶ ἔκθες γραφήν, ὅπως μὴ ἀλλοιωθῇ τὸ δόγμα Περσῶν καὶ Μήδων.",
+    "german": "Alsdann kamen sie mit einem Rat zum König und sprachen: Darius, o König, lebe in Ewigkeit. Es haben geratschlagt deine Heerführer, Fürsten und Obersten, festzustellen ein Gesetz mit Warnung (Weisung), daß, wenn ‹jemand› etwas bittet bei einem Menschen oder bei einem Gott bis zu dreißig Tagen, außer bei dir, o König, daß er geworfen werde in die Löwengrube. Jetzt nun, o König, setze fest die Festsetzung und setze eine Schrift, damit nicht geändert werde die Festsetzung der Perser und Meder.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.20.4",
+    "section": "3.20.4",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.20.4",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.20.4"
+    },
+    "greek": "τότε Δαρεῖος , ἀγνοῶν τὴν τούτων κακομήχανον ἣν ἐβουλεύσαντο γνώμην, ἐκέλευσεν γραφῆναι τὸ δόγμα καὶ δημοσίως τοῦτο προτεθῆναι. —",
+    "german": "Da befahl Darius, nicht kennend ihren bösen Sinn und Rat, wie sie geratschlagt hatten, zu schreiben die Festsetzung und vor allen zu verlesen. —",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.20.5",
+    "section": "3.20.5",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.20.5",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.20.5"
+    },
+    "greek": "καὶ γὰρ [ὕστερον] Ἀμάν, βουλόμενος ἀποκτεῖναι τὸν Μαρδοχαῖον καὶ τὸ τούτου γένος, προσελθὼν τῷ βασιλεῖ Ἀρταξέρξῃ τὰ ὅμοια συνεβουλεύσατο, ὅπως ἐκ βασιλικοῦ δόγματος τῇ τεσσαρεσκαιδεκάτῃ τοῦ δωδεκάτου μηνὸς μιᾷ ἡμέρᾳ οἱ πάντες Ἰουδαῖοι ἀποκτανθῶσιν.",
+    "german": "Denn auch hernach ist Haman, umbringen wollend den Mardachai und sein Geschlecht, gekommen zu dem König Artaxerxes und hat ebenso geraten, daß durch eine Festsetzung des Königs am Vierzehnten des zwölften Monats auf einen Tag alle Juden umgebracht würden.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 1,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.21.1",
+    "section": "3.21.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.21.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.21.1"
+    },
+    "greek": "Ὁ μὲν οὖν Δανιήλ ἡνίκα ἔγνω τὸ γεγραμμένον, νοήσας τὴν εἰς αὐτὸν γεγενημένην ἐπιβουλὴν οὐκ ἐφοβήθη οὐδὲ ἐδειλίασεν, ἑτοίμως ἔχων βρῶμα τοῖς θηρίοις παραδοθῆναι ἢ ὑποταγῆναι τῷ προστάγματι τοῦ βασιλέως· καί τι ἔχων προκέντημα τὸ ἐπὶ τῶν τριῶν παίδων γεγενημένον, ὡς μὴ βουληθέντες τῇ εἰκόνι τοῦ βασιλέως προσκυνῆσαι ἐκ καμίνου πυρὸς διεσώθησαν.",
+    "german": "Daniel nun, als er erfuhr die Schrift, erkannt habend, daß der Ratschlag gegen ihn geschehen war, fürchtete sich nicht, noch erschrak er, bereit seiend, lieber eine Speise der Tiere zu werden, als zu gehorchen dem Befehl des Königs, habend nun auch das Beispiel, welches geschehen war bei den drei Jünglingen, daß sie, nicht angebetet habend das Bild des Königs, aus dem feurigen Ofen bewahrt blieben.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.21.2",
+    "section": "3.21.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.21.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.21.2"
+    },
+    "greek": "καὶ δὴ εἰσελθὼν εἰς τὸν οἶκον αὐτοῦ ἤνοιξεν τὰς θυρίδας ἐν τοῖς ὑπερῴοις κατέναντι Ἱερουσαλὴμ καὶ καιροὺς τρεῖς τῆς ἡμέρας ἦν κάμπτων ἐπὶ τὰ γόνατα αὐτοῦ καὶ προσευχόμενος καὶ ἐξομολογούμενος ἐναντίον τοῦ θεοῦ αὐτοῦ, καθὼς ἦν ποιῶν ἔμπροσθεν.",
+    "german": "Und gegangen in sein Haus, öffnete er die Fenster des Hauses gegenüber Jerusalem und zu drei Zeiten des Tages beugte er sich (betete er an), das Gebet verrichtend und bekennend vor seinem Gott, wie er früher getan.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.22.1",
+    "section": "3.22.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.22.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.22.1"
+    },
+    "greek": "Χρὴ οὖν ὁρᾶν τὴν εὐλάβειαν τοῦ μακαρίου Δανιήλ, πῶς εἰ καὶ ἐδόκει ἐν τοῖς βασιλικοῖς πράγμασιν ἀποσχολεῖσθαι, ἀλλὰ γοῦν τῇ προσευχῇ τὸ καθ’ ἡμέραν προσεκαρτέρει, ἀποδιδοὺς τὰ μὲν Καίσαρος τῷ Καίσαρι, τὰ δὲ τοῦ θεοῦ τῷ θεῷ. —",
+    "german": "Es gebührt sich zu sehen die Frömmigkeit des seligen Daniel, wie er, wenn er auch schien getäuscht (versucht) zu werden in den Sachen des Königs, aber auch alle Tage im Gebet verharrte, gebend dem Kaiser das des Kaisers und das Gottes Gott.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.22.2",
+    "section": "3.22.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.22.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.22.2"
+    },
+    "greek": "ἀλλ’ ἴσως ἐρεῖ τις· τί οὖν; οὐκ ἠδύνατο τὴν μὲν ἡμέραν ἐν τῇ καρδίᾳ πρὸς τὸν θεὸν εὔχεσθαι, τὴν δὲ νύκτα ὡς ἐβούλετο ἐν τῷ οἴκῳ λαθραίως τῇ προσευχῇ σχολάζειν, ἵνα μὴ κινδυνεύσῃ; ἠδύνατο· ἀλλ’ οὐκ ἠθέλησεν.",
+    "german": "Aber mir scheint, es spricht jemand: Was nun? Konnte er nicht des Tages Gott im Herzen anflehen, aber des Nachts wie er wollte heimlich im Hause zu Gott beten, damit er nicht Gefahr laufe? Er konnte es, aber er wollte nicht.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.22.3",
+    "section": "3.22.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.22.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.22.3"
+    },
+    "greek": "εἰ γὰρ τοῦτο [ἐ]πεποιήκει, εἶχον ἂν οἱ τακτικοὶ καὶ οἱ σατράπαι εἰπεῖν· πῶς φοβεῖται τὸν θεόν, ὁπότε τὸ δόγμα τοῦ βασιλέως ἐφοβήθη καὶ τοῖς ὑπ’ αὐτοῦ κελευσθεῖσιν ὑπετάγη; καὶ ἤμελλον μομφήν τινα καὶ ψόγον ἀπιστίας καταφέρειν κατ’ αὐτοῦ· ὑποκρίσεως γὰρ τοῦτο ἔργον ἦν, οὐ φόβου καὶ πίστεως τῆς πρὸς τὸν θεόν.",
+    "german": "Denn wenn er so getan hätte, so hätten die Großen und Heerführer gesprochen: Wie fürchtet er Gott, welcher den Befehl des Königs fürchtend und seinem Befehl gehorchend? Und sie hätten Schmach und eine gewisse Lästerung des Unglaubens gegen ihn erhoben. Denn ein Werk der Heuchelei ist dies, aber nicht Verwaltung des Glaubens Gottes.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 1,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.22.4",
+    "section": "3.22.4",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.22.4",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.22.4"
+    },
+    "greek": "καὶ διὰ τοῦτο οὐκ ἔδωκεν ἀφορμὴν καταλαλίας τοῖς ἀντικειμένοις· ᾧ γὰρ ἄν τις ὑποταγῇ τούτῳ καὶ δεδούλωται.",
+    "german": "Deswegen gab er keine Ursache der Lästerung den Widersachern. Denn wem jemand gehorcht, unter den ist er geknechtet.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.23.1",
+    "section": "3.23.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.23.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.23.1"
+    },
+    "greek": "Οἱ γὰρ θεῷ πιστεύοντες οὐκ ὀφείλουσιν οὔτε ὑποκρίνεσθαι οὔτε τοὺς ἐπ’ ἐξουσιῶν τεταγμένους φοβεῖσθαι, χωρὶς ἐὰν μή τι κακὸν ποιήσωσιν· εἰ δὲ ἕνεκεν τῆς εἰς θεὸν πίστεως ἕτερόν τι ποιεῖν [αὐτοὺς] ἀναγκάζουσιν, ἡδέως ἀποθνήσκειν μᾶλλον ἢ ποιεῖν τὰ ὑπ’ αὐτῶν κελευόμενα.",
+    "german": "Denn den an Gott Gläubigen gebührt es nicht zu heucheln, noch sich vor den Gewalten zu fürchten, wenn sie nichts Böses tun. Wenn sie aber um des Glaubens an Gott willen ihnen befehlen, etwas anderes zu tun, so ist süß zu sterben, statt das von ihnen Befohlene zu tun.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 1,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.23.2",
+    "section": "3.23.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.23.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.23.2"
+    },
+    "greek": "τῷ γὰρ εἰπεῖν τὸν ἀπόστολον πάσαις ἐξουσίαις ὑπερεχούσαις ὑποτάσσεσθαι οὐ περὶ τούτου λέγει, ἵνα ἀρνησάμενοι τὴν πίστιν ἡμῶν καὶ τὰ ὑπὸ [τοῦ] θεοῦ προστεταγμένα ἅπερ οἱ ἄνθρωποι κελεύουσιν ταῦτα καὶ ποιῶμεν, ἀλλὰ φοβουμένους τὰς ἐξουσίας μηδὲν κακὸν πράσσειν, ἵνα μὴ ὑπ’ αὐτῶν ὡς κακοποιοὶ κολασθῶμεν.",
+    "german": "Denn was der Apostel sagt, gehorsam zu sein aller Gewalt, welche die Gewalt übt, spricht er nicht davon, daß wir, verleugnet habend unseren Glauben und das von Gott Befohlene, tun, was die Menschen tun (lies befehlen), sondern daß wir die Gewalt fürchtend nichts Böses tun, damit wir nicht von ihnen als ... Strafe empfangen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 1,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.23.3",
+    "section": "3.23.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.23.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.23.3"
+    },
+    "greek": "καὶ διὰ τοῦτο λέγει· θεοῦ διάκονός ἐστιν ὁ ἔκδικος τοῖς τὸ κακὸν πράσσουσιν. τί; θέλεις μὴ φοβεῖσθαι τὴν ἐξουσίαν; τὸ ἀγαθὸν ποίει, καὶ ἕξεις ἔπαινον ἐξ αὐτῆς. ἐὰν δὲ τὸ κακὸν ποιῇς, φοβοῦ· οὐ γὰρ εἰκῇ τὴν μάχαιραν φορεῖ. ὥστε κατὰ τοῦτο εἶπεν ὑποτάσσεσθαι τῷ ὁσίως καὶ εὐλαβῶς ἐν τῷ νῦν βίῳ ζῆν, πρὸ ὀφθαλμῶν ἔχοντας τὸν τῆς μαχαίρας κίνδυνον.",
+    "german": "Und deshalb spricht er: Sie ist Gottes Dienerin, Rache den Übeltätern; willst du aber die Gewalt nicht fürchten, so tue das Gute und sie wird dich loben, wenn du aber das Böse tust, so fürchte dich, denn sie trägt nicht umsonst das Schwert; damit er hierdurch sage, daß der rein und fromm in diesem Leben Lebende gehorchen soll, vor den Augen habend den Schlag des Schwertes.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.23.4",
+    "section": "3.23.4",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.23.4",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.23.4"
+    },
+    "greek": "οἱ μὲν οὖν ἀπό στολοι κωλυόμενοι ὑπὸ τῶν ἀρχόντων καὶ γραμματέων τὸν λόγον λαλεῖν οὐκ ἐπαύοντο, πειθαρχοῦντες θεῷ μᾶλλον ἢ ἀνθρώποις, καὶ διὰ τοῦτο ἀγανακτήσαντες ἔθεντο αὐτοὺς ἐν τηρήσει δημοσίᾳ· ἀλλ’ ὁ ἄγγελος διὰ νυκτὸς ἐξαγαγὼν αὐτοὺς εἶπεν· πορευθέντες λαλεῖτε τὰ ῥήματα τῆς ζωῆς ταύτης. —",
+    "german": "Die Apostel nun, verhindert von den Fürsten und Schriftgelehrten das Wort Gottes zu reden, hielten nicht inne, mehr Gott gehorchend als den Menschen, und deshalb setzte man sie erzürnend ins Gefängnis, aber ein Engel führte sie während der Nacht heraus ‹und› sprach: Hingegangen lehret das Wort dieses Lebens.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.24.1",
+    "section": "3.24.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.24.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.24.1"
+    },
+    "greek": "Οὕτως οὖν καὶ ὁ Δανιήλ, κωλυόμενος προσεύχεσθαι, τῷ δόγματι τοῦ βασιλέως οὐχ ὑπετάγη, ἵνα μὴ δόξαν θεοῦ θῇ ὑποκάτω δόξης ἀνθρώπων.",
+    "german": "So nun auch Daniel, gehindert zu beten gehorchte er nicht dem Befehl des Königs, damit er nicht die Herrlichkeit Gottes setze unter die Herrlichkeit der Menschen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.24.2",
+    "section": "3.24.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.24.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.24.2"
+    },
+    "greek": "εἰ γὰρ διὰ θεόν τις ἀποθνήσκει, χαίρεσθαι ὀφείλει ἐπὶ τούτῳ ζωὴν αἰώνιον εὑρών.",
+    "german": "Denn wenn jemand wegen Gottes stirbt, gebührt ihm sich zu freuen, dadurch das ewige Leben gefunden habend.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.24.3",
+    "section": "3.24.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.24.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.24.3"
+    },
+    "greek": "[δεῖ ο]ὖ[ν] τοὺς εὖ ἐπι[πόν]ους [ἁγ]νῶ[ς κ]αὶ με[τὰ] φόβου ἐν τῷ κόσμῳ τούτῳ [ζ]ῶ[ν]τας, μηδεμίαν ἀφορμὴν διδόναι τοῖς ζητοῦσιν ἀφορμήν, ἵνα ἐν τούτῳ αὐτοὶ μᾶλλον καταισχύνωνται· ὃν τρόπον καὶ οἱ τακτικοὶ ἐζήτουν τότε κατὰ Δανιήλ ἀφορμὴν εὑρεῖν καὶ οὐχ ηὕρισκον, ὅτι πιστὸς ἦν.",
+    "german": "Es gebührt nun den sich um (für) Gott Mühenden, rein mit Furcht in dieser Welt Lebenden, auch keine einzige Ursache zu geben den eine Ursache Suchenden, damit jene hierdurch vielmehr beschämt werden, [und] wie auch damals die Großen eine Ursache gegen Daniel suchten und nicht fanden, denn er war zuverlässig.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 8,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.24.4",
+    "section": "3.24.4",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.24.4",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.24.4"
+    },
+    "greek": "εἰ δέ τινες βιάζονται τὸν θεὸν μὴ σέβειν μηδὲ αἰτεῖσθαι παρ’ αὐτοῦ, θάνατον ἡμῖν ἀπειλοῦντες, ἥδιστον μᾶλλον ἀποθνήσκειν ἢ ποιεῖν τὰ ὑπὸ τούτων κελευόμενα. τίς γὰρ ἡμᾶς χωρίσει ἀπὸ τῆς ἀγάπης τοῦ θεοῦ; θλῖψις ἢ στενοχωρία ἢ διωγμὸς ἢ λιμὸς ἢ κίνδυνος ἢ μάχαιρα;",
+    "german": "Wenn aber einige uns Gefahr bereiten, Gott nicht zu ehren, noch etwas von ihm zu erbitten, indem sie mit dem Tod bedrohen, ist es süßer, lieber zu sterben, als dieses zu tun, das von ihnen Befohlene. Denn wer wird uns scheiden von der Liebe Gottes? Trübsal oder Bedrängnis (Angst) oder Hunger oder Verfolgung oder Gefahr oder Schwert?",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.24.5",
+    "section": "3.24.5",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.24.5",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.24.5"
+    },
+    "greek": "καὶ διὰ τοῦτο ὁ μακάριος Δανιήλ τὸν θεὸν μᾶλλον φοβηθεὶς καὶ παραδοὺς ἑαυτὸν τῷ θανάτῳ ὑπὸ τοῦ ἀγγέλου ἐκ τῶν λεόντων διεσώθη.",
+    "german": "Und deshalb ward der selige Daniel, mehr Gott fürchtend und sich dem Tod übergeben habend, durch den Engel von den Löwen gerettet.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.24.6",
+    "section": "3.24.6",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.24.6",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.24.6"
+    },
+    "greek": "εἰ γὰρ εὐλαβηθεὶς τὸ δόγμα ἡσύχασεν ἐν ταῖς τριάκοντα ἡμέραις, οὐκέτι ἡ τούτου πίστις πρὸς τὸν θεὸν [ἁ]γν[ὴ ἂν ἦν]· οὐδεὶς γὰρ δύναται δυσὶν κυρί[οις δουλ]εύειν.",
+    "german": "Denn wenn er, den Befehl des Königs gefürchtet habend, verstummt wäre alle die dreißig Tage, so wäre fortan sein Glaube an Gott nicht rein gewesen. Denn niemand kann zwei Herren dienen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 3,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.24.7",
+    "section": "3.24.7",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.24.7",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.24.7"
+    },
+    "greek": "τοῦ γὰρ διαβόλου ἀεὶ ἡ τέχνη τοιαύτη γεγένηται εἰς τὸ διώκειν καὶ θλίβειν καὶ καταπονεῖν τοὺς ἁγίους, ἵνα μὴ ἐπαίρωσιν προσευχόμενοι χεῖρας ὁσίους τῷ θεῷ, εἰδὼς ὅτι ἡ τῶν ἁγίων προσευχὴ τῷ μὲν κόσμῳ εἰρήνην παρέχει, τῷ δὲ πονηρῷ κόλασιν.",
+    "german": "Denn des Teufels List war immer eine solche, zu verfolgen ‹und› anzufechten und zu peinigen die Heiligen, damit sie nicht betend reine Hände zu Gott erheben, wissend, daß das Gebet der Heiligen der Welt Frieden gibt, dem Bösen aber Pein.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.24.8",
+    "section": "3.24.8",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.24.8",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.24.8"
+    },
+    "greek": "ὥσπερ καὶ ἐν τῇ ἐρήμῳ, ἡνίκα ἂν ἐπῆρεν τὰς χεῖρας Μωϋσῆς, ὑπερίσχυσεν ὁ Ἰσραήλ, ἡνίκα δ’ ἂν κατέθηκεν, ὑπερίσχυσεν Ἀμαλήκ .",
+    "german": "Wie auch in der Wüste: wann Moses die Hände empor- hob, siegten die Juden, wann er aber ermattete, siegten die Amalekiter.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.24.9",
+    "section": "3.24.9",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.24.9",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.24.9"
+    },
+    "greek": "ὥσπερ τοῦτο ἕως νῦν γίνεται καὶ ἐφ’ ἡμῖν πληροῦται. ἡνίκα γὰρ ἂν παυσώμεθα προσευχόμενοι, ὑπερισχύει καθ’ ἡμῶν ὁ ἀντικείμενος, ἡνίκα δὲ τῇ προσευχῇ προσκαρτεροῦμεν, κεκατάργηται ἡ τοῦ πονηροῦ δύναμις καὶ ἐξουσία.",
+    "german": "Welches auch noch jetzt geschieht und an uns sich erfüllt. Denn wann wir ermatten zu Gott zu beten, besiegt uns der Widersacher, wann wir aber zu Gott betend ausharren, so läßt nach die Kraft und Gewalt des Feindes.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.25.1",
+    "section": "3.25.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.25.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.25.1"
+    },
+    "greek": "Οὗτως οὖν καὶ ἐν τοῖς τακτικοῖς καὶ σατράπαις ἐνήργησεν τότε, ἵνα τὸ ἴδιον θέλημα δι’ αὐτῶν ἐπιτελέσ[ῃ καὶ τ]ὸν μα[κάρι]ον Δανιήλ εἰς [τ]ὸν λάκκον ἐμβάλῃ τῶν λεόντων.",
+    "german": "Jenes nun geschah damals in den Großen und Heerführern, damit der Teufel durch sie seinen Willen tue ‹und› den seligen Daniel in die Grube werfe.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 3,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.25.2",
+    "section": "3.25.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.25.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.25.2"
+    },
+    "greek": "ὃν {καὶ} παρατηρησάμενοι καὶ ἰδόντες αὐτὸν τρεῖς τῆς ἡμέρας καιροὺς προσευχόμενον προσῆλθον λέγοντες τῷ βασιλεῖ· Δαρεῖε βασιλεῦ· οὐχὶ ὁρισμὸν ἔταξας ὅπως πᾶς ἄνθρωπος ὃς ἂν αἰτήσῃ παρὰ παντὸς θεοῦ καὶ ἀνθρώπου αἴτημα ἕως ἡμερῶν τριάκοντα ἀλλ’ ἢ παρὰ σοῦ, βασιλεῦ, ἐμβληθήσεται εἰς τὸν λάκκον τῶν λεόντων; ὁ δὲ εἶπεν· ἀληθινὸς ὁ λόγος καὶ τὸ δόγμα Μήδων καὶ Περσῶν οὐ παρελεύσεται.",
+    "german": "Welchen beobachtet und gesehen habend zu drei Zeiten des Tages zu Gott betend, kamen sie zu dem König, sprechend: Darius, o König, hast du nicht eine Satzung festgesetzt, daß jeder Mensch, welcher erbittet bei jedwedem Gott oder bei einem Menschen bis zu dreißig Tagen, außer bei dir, o König, werde in die Löwengrube geworfen? Dieser aber sprach: Wahr ist jenes Wort und die Satzung der Meder und Perser vergeht nicht.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 1
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.25.3",
+    "section": "3.25.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.25.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.25.3"
+    },
+    "greek": "οἱ δὲ πρὸς αὐτόν· ἰδού, Δανιήλ ὁ ἀπὸ τῶν υἱῶν τῆς αἰχμαλωσίας τῆς Ἰουδαίας οὐχ ὑπετάγη τῷ δόγματί σου, καὶ καιροὺς τρεῖς τῆς ἡμέρας αἰτεῖ παρὰ τοῦ θεοῦ αὐτοῦ τὰ αἰτήματα αὐτοῦ. τότε ὁ βασιλεὺς τὸ ῥῆμα ὡς ἤκουσεν πολὺ ἐλυπήθη ἐπ’ αὐτῷ καὶ περὶ τοῦ Δανιήλ ἠγωνίσατο τοῦ ἐξελέσθαι αὐτόν.",
+    "german": "Diese aber sprachen zu ihm: Siehe, Daniel, welcher von den Söhnen der Gefangenschaft Judas, gehorchte nicht deinem Befehl und dreimal des Tages betet er zu seinem Gott und erbittet seine Bitte. Da ward der König, als er diese Worte hörte, sehr traurig um Daniel, und er rang, ihn herauszureißen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.25.4",
+    "section": "3.25.4",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.25.4",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.25.4"
+    },
+    "greek": "ἐπιγνοὺς γὰρ τὴν τούτων μηχανήν, ὡς ἐχθραίνοντες τῷ Δανιήλ, ἅτε δὴ καὶ σοφωτέρῳ καὶ ἐνδοξοτέρῳ παρὰ πάντας αὐτοὺς ὄντι, ταύτην τὴν ἐπιβουλὴν κατ’ αὐτοῦ συνέθεντο, δόλῳ τοῦτον τοῖς θηρίοις παραδοῦναι θελήσαντες, διεκρίνετο πρὸς τοὺς σατράπας, εἰ δύναιτο ἐξαιτησάμενος τοῦτον ἀπὸ τοῦ κινδύνου διασῶσαι.",
+    "german": "Denn er sah ihre Ränke, wie sie, Feindschaft habend wider Daniel, weil er weiser war und herrlicher als sie alle, diesen Rat wider ihn geratschlagt hatten, mit List wollend ihn den Tieren geben, ..., ob er vermöchte, ihn losgebeten habend aus der Gefahr herauszureißen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.25.5",
+    "section": "3.25.5",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.25.5",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.25.5"
+    },
+    "greek": "ἀλλ’ ἵνα μὴ ὑπὸ ἀνθρώπου ῥυσθῇ καὶ βασιλέως χάρις εἶναι νομισθῇ, ἔργον δὲ μᾶλλον θεοῦ ἐπ’ αὐτὸν τελούμενον φανῇ, ἑσπέρας ἤδη οὔσης καὶ τοῦ βασιλέως πρὸς τοὺς σατράπας ὑπὲρ αὐτοῦ διαλεγομένου ἔφασαν λέγοντες· γνῶθι, βασιλεῦ, ὅτι τὸ δόγμα Μήδοις καὶ Πέρσαις τοῦ πάντα ὁρισμὸν καὶ στάσιν ἣν ἂν ὁ βασιλεὺς στήσῃ οὐ δεῖ παραλλάξαι, ἐν τούτῳ τῷ λόγῳ δυσωπῆσαι τὸν βασιλέα βουλόμενοι, ὡς εἰ μὴ τὸ ὑπ’ αὐτοῦ ὁρισθὲν δόγμα κύριον καὶ βέβαιον γενηθῇ, καὶ τὰ λοιπὰ τὰ ὑπ’ αὐτοῦ ὁριζόμενα ἄκυρα εἶναι νομισθήσεται.",
+    "german": "Aber damit er nicht durch einen Menschen errettet werde, und eine Gnade des Königs zu sein scheine, damit vielmehr aber das Werk Gottes an ihm sich vollendend erscheine, da es schon Abend geworden war und der König über ihn mit den Heerführern sprach, antworteten sie sprechend: Wisse, o König, daß die Satzungen der Meder und Perser nicht dürfen verändert werden, noch jeder Befehl ‹und› Satzung, welche der König festsetzt. Mit diesem Wort den König überreden wollend, wie wenn die durch ihn festgesetzte Satzung nicht fest werde, auch seine übrigen Kundgebungen nicht würden fest sein.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.26.1",
+    "section": "3.26.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.26.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.26.1"
+    },
+    "greek": "Διὰ ποίαν οὖν αἰτίαν μόνου τοῦ Δανιήλ οἱ σατράπαι κατηγόρησαν; πάντως γὰρ καὶ οἱ τρεῖς παῖδες ἦσαν σὺν αὐτῷ προσευχόμενοι· εἰ γὰρ τῷ τοῦ Ναβουχοδονόσορ προστάγματι οὐχ ὑπήκουσαν, πολλῷ μᾶλλον τῷ τοῦ Δαρείου δόγματι.",
+    "german": "Mit welcher Ursache nun klagten den Daniel die Heerführer an? Auch die drei Jünglinge waren daselbst mit ihm betend. Denn wenn sie dem Befehl des Nabuchodonosor nicht gehorchten, wie vielmehr dem Darius?",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.26.2",
+    "section": "3.26.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.26.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.26.2"
+    },
+    "greek": "αἰτία δὲ ἥδε· ἐπειδὴ γὰρ τότε ἐπὶ τοῖς χρόνοις Ναβουχοδονόσορ, παρόντος μὲν τοῦ Δανιήλ, οἱ Χαλδαῖοι οὐδενὸς ἑτέρου κατηγόρησαν, εἰ μὴ μόνον τῶν τριῶν παίδων· αὐτοῖς γὰρ τὸ μαρτύριον ἀπέκειτο. οὕτως νῦν ἐπὶ τοῖς καιροῖς Δαρείου τοῦ Δανιήλ μόνου κατηγόρησαν· αὐτοῦ γὰρ ἡ κλῆσις ἦν.",
+    "german": "Dies aber war die Ursache. Da dort bei jenen Zeiten des Nabuchodonosor, während Daniel daselbst war, die Chaldäer niemand verklagten als nur die drei Jünglinge — denn für jene war es die Zeit gepeinigt zu werden —, so auch jetzt bei den Zeiten des Darius verklagten sie Daniel allein. Dessen war der Ruf zur Pein.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.26.3",
+    "section": "3.26.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.26.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.26.3"
+    },
+    "greek": "κατὰ γὰρ καιροὺς θεῷ ἄνθρωπος οὐ λείπει, ἵνα δι’ αὐτῶν δοξασθῇ· ὡς ὁ προφήτης λέγει· ὁ ποιῶν τοὺς κόσμους αὐτοῦ κατὰ τὸν ἕνα ἐπ’ ὀνόματι αὐτῶν καλέσει αὐτούς.",
+    "german": "Denn zu (seinen) Zeiten mangelt Gott nicht ein Mensch, damit er durch sie verherrlicht werde; wie der Prophet spricht: Der da macht seine Maße nach einem jeden, nach ihrem Namen wird er genannt.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.27.1",
+    "section": "3.27.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.27.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.27.1"
+    },
+    "greek": "Τότε τοίνυν μὴ δυνάμενος Δαρεῖος ἐπὶ πλεῖον ἀντιλέγειν τοῖς σατράπαις εἶπεν ἀχθῆναι τὸν Δανιήλ, καὶ ἐνέβαλον αὐτὸν εἰς τὸν λάκκον τῶν λεόντων.",
+    "german": "Damals nun Darius, nicht widerstreben könnend von allem den Satrapen, sagte herbeizuführen den Daniel, und sie warfen ihn in die Löwengrube.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.27.2",
+    "section": "3.27.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.27.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.27.2"
+    },
+    "greek": "καὶ ἀποκριθεὶς ὁ βασιλεὺς εἶπεν αὐτῷ· ὁ θεός σου, ῷ σὺ λατρεύεις ἐνδελεχῶς, αὐτὸς ἐξελεῖταί σε, εὐθυμεῖν τοῦτον προτρεπόμενος· ἐπειδὴ γὰρ ἐγὼ μὲν βουληθεὶς οὐκ ἠδυνήθην καίτοι βασιλεὺς ὤν, ὁ θεὸς ᾧ σὺ λατρεύεις, αὐτὸς ἐξελεῖταί σε, ἵνα τὰ παρὰ ἀνθρώποις ἀδύνατα παρὰ τῷ θεῷ δυνατὰ εἶναι δειχθῇ.",
+    "german": "‹Und› es antwortete der König und sprach zu ihm: Dein Gott, welchem du andauernd (fleißig) dienst, derselbe wird dich erretten: ihn heißend sich zu trösten. Denn, da ich nicht konnte dir helfen, während ich (doch) König bin, wird dein Gott, welchem du andauernd (fleißig) dienst, derselbe dich erretten, damit, was den Menschen unmöglich ist, Gott möglich erscheine. —",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.27.3",
+    "section": "3.27.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.27.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.27.3"
+    },
+    "greek": "καὶ ἤνεγκαν λίθον καὶ ἐπέθηκαν ἐπὶ τὸ στόμα τοῦ λάκκου, καὶ ἐσφραγίσατο ὁ βασιλεὺς ἐν τῷ δακτυλίῳ αὐτοῦ, ὅπως μὴ ἀλλοιωθῇ πρᾶγμα ἐν τῷ Δανιήλ .",
+    "german": "Und sie brachten einen Stein und legten ihn auf die Grube und es versiegelte der König mit seinem Ring, damit nichts Ärgernis errege in betreff Daniels.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.27.4",
+    "section": "3.27.4",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.27.4",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.27.4"
+    },
+    "greek": "καὶ τοῦτο δὲ κακοηθείας ἔργον ἦν· εὐλαβούμενοι γὰρ οἱ σατράπαι, μήπως λάθρα ὁ βασιλεὺς κελεύσῃ τοῦτον ἐκ τοῦ λάκκου ἀνασπασθῆναι, ἠξίωσαν σφραγισθῆναι τὸν λίθον.",
+    "german": "Auch dies war ein Werk der Bosheit. Denn die Satrapen, fürchtend, es möchte der König ihn heimlich aus der Grube herausziehen, baten ihn, daß er die Grube versiegele.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.27.5",
+    "section": "3.27.5",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.27.5",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.27.5"
+    },
+    "greek": "ὃν τρόπον καὶ οἱ τῶν Φαρισαίων ἄρχοντες ἐποίησαν ἐπὶ τῷ σωτῆρι σφραγίσαντες τὸν λίθον μετὰ τῆς κουστωδίας.",
+    "german": "Wie die Pharisäer und die Priester bei dem Heiland taten, nachdem sie den Stein versiegelt hatten mit der Kustodie.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.28.1",
+    "section": "3.28.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.28.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.28.1"
+    },
+    "greek": "Τούτου τοίνυν γενομένου ἀπῆλθεν ὁ βασιλεὺς εἰς τὸν οἶκον αὐτοῦ καὶ ἐκοιμήθη ἄδειπνος καὶ ἐδέσματα οὐκ εἰσήνεγκαν αὐτῷ καὶ ὁ ὕπνος ἀπέστη ἀπ’ αὐτοῦ. —",
+    "german": "Nachdem dies nun geschehen war, ging der König hinweg in sein Haus und legte sich, ohne gespeist zu haben, und Schlaf ward ihm nicht. —",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.28.2",
+    "section": "3.28.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.28.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.28.2"
+    },
+    "greek": "πόσον ποιεῖ ἀνὴρ δίκαιος τὸν θεὸν φοβούμενος, ἵνα λυπηθεὶς ἐπ’ αὐτῷ ὁ βασιλεὺς μηδὲ τροφὴν προσενέγκηται.",
+    "german": "Wie Großes tut ein gerechter Mann, welcher Gott fürchtet, daß der König über ihn betrübt ohne Speise genossen zu haben sich legte.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.28.3",
+    "section": "3.28.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.28.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.28.3"
+    },
+    "greek": "καὶ οἱ μὲν σατράπαι δι’ ὅλης τῆς νυκτὸς εὐφραίνοντο, ὡς βραβεῖον κατὰ Δανιήλ λαβόντες, ὁ δὲ βασιλεὺς δι’ ὅλης τῆς νυκτὸς ἀγρυπνῶν ἐπένθει, τοιοῦτον ἄνδρα ἀδίκως ἀπολέσας, εὐλαβούμενος μήπως δι’ αὐτὸν καὶ αὐτὸς κινδυνεύσῃ.",
+    "german": "Die Heerführer nun vergnügten sich die ganze Nacht als Daniel besiegt habend, der König aber weinte die ganze Nacht, einen solchen Mann umsonst (grundlos) umgebracht habend.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.28.4",
+    "section": "3.28.4",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.28.4",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.28.4"
+    },
+    "greek": "οὐ γὰρ ἔλαθεν τοῦτον τὰ τῷ Ναβουχοδονόσορ συμβάντα καὶ τὰ ἐπὶ τοῦ Βαλτάσαρ γενόμενα, τοῦ μὲν ἐκ τῆς βασιλείας ἐκδιωχθέντος τοῦ δὲ διὰ τὰ σκεύη τὰ ἅγια αὐτῇ τῇ νυκτὶ ἀναιρεθέντος.",
+    "german": "Denn nicht war ihm verborgen, was bei dem König Nabuchodonosor sich zutrug und das bei Baltasar Geschehene, daß dieser nun (zwar) ausgetrieben worden war aus dem Reich, jener aber der heiligen Gefäße wegen in derselben Nacht getötet worden war.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.28.5",
+    "section": "3.28.5",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.28.5",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.28.5"
+    },
+    "greek": "τότε τοίνυν ἀνέστη πρωῒ ἐν φωτὶ καὶ ἐν σπουδῇ ἦλθεν εἰς τὸν λάκκον τῶν λεόντων, καὶ φωνήσας ἰσχυρᾷ φωνῇ εἶπεν· Δανιήλ, ὁ δοῦλος τοῦ θεοῦ τοῦ ζῶντος, ὁ θεός σου, ᾧ σὺ λατρεύεις ἐνδελεχῶς, εἰ ἠδυνήθη ἐξελέσθαι σε ἐκ στόματος τῶν λεόντων;",
+    "german": "Da nun stand der König früh auf im Licht und kam schnell zur Löwengrube und sprach mit lauter Stimme: Daniel, ‹Knecht› des lebendigen Gottes, dein Gott, welchem du andauernd dienst, konnte er [erkannt habend] dich aus ‹dem Rachen› der Löwen herausreißen?",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.28.6",
+    "section": "3.28.6",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.28.6",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.28.6"
+    },
+    "greek": "πόθεν οὖν κινηθεὶς τοῦτο τὸ ῥῆμα ἐφθέγξατο ὁ βασιλεύς, εἰ μὴ ὅτι ἠκηκόει τὰ ἐπὶ τῶν παίδων συμβάντα, οἳ μὴ θελήσαντες τῷ προστάγματι τοῦ βασιλέως ὑποταγῆναι ἐκ καμίνου πυρὸς διεσώθησαν; […] τὸ ὅμοιον ἐπ’ αὐτῷ συμβήσεται, ἀνθ’ ὧν τὸν μὲν θεὸν ἐφοβήθη, τὸ δὲ δόγμα Μήδων καὶ Περσῶν ἐξουδένωσεν.",
+    "german": "Wie nun ‹erkannt habend› hat der König dies Wort geredet, als vielmehr, nachdem er gehört hatte, was bei den drei Jünglingen sich zugetragen, welche sich nicht unterworfen habend dem Befehl des Königs, aus dem feurigen Ofen gerettet wurden, da sie Gott fürchteten und den Befehl des Königs nicht achteten.",
+    "editorial_greek": {
+      "gap": 1,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.29.1",
+    "section": "3.29.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.29.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.29.1"
+    },
+    "greek": "Καὶ εἶπεν Δανιήλ τῷ βασιλεῖ· ὁ θεός μου ἀπέστειλεν τὸν ἄγγελον αὐτοῦ καὶ ἐνέφραξεν τὰ στόματα τῶν λεόντων καὶ οὐκ ἐλυμήναντό με, ὅτι κατενώπιον αὐτοῦ εὐθύτης εὑρέθη μοι καὶ ἐνώπιον δὲ σοῦ, βασιλεῦ, παράπτωμα οὐκ ἐποίησα. —",
+    "german": "Und es sprach Daniel zum König: Gott sandte seinen Engel und er verschloß den Mund der Löwen und sie schadeten mir nicht, da ich vor Gott gerade erfunden worden bin und vor dir, o König, keine Sünde getan habe.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.29.2",
+    "section": "3.29.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.29.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.29.2"
+    },
+    "greek": "πόσον ποιεῖ πεποίθησιν πρὸς θεὸν ἔχειν μᾶλλον ἢ πρὸς ἀνθρώπους. ἄνθρωποι μὲν γὰρ ἀφελπίζουσιν καὶ θανάτῳ παραδιδόασιν, ὁ δὲ θεὸς τοὺς δούλους αὐτοῦ οὐκ ἐγκαταλείπει. διὰ τοῦτο ὁ ψαλμῳδὸς διδάσκει λέγων· ἀγαθὸν πεποιθέναι ἐπὶ κύριον ἢ πεποιθέναι ἐπ’ ἄνθρωπον· ἀγαθὸν ἐλπίζειν ἐπὶ κύριον ἢ ἐλπίζειν ἐπ’ ἄρχουσιν.",
+    "german": "Wie Großes tut die Hoffnung, welche vielmehr auf Gott, statt auf Menschen. Denn die Menschen verzweifeln und übergeben dem Tod, aber jener verläßt seine Knechte nicht; und deshalb lehrt der Sänger sprechend: Gut ist es, auf Gott zu hoffen, statt zu hoffen auf einen Menschen; gut ist vertrauen auf den Herrn, statt zu vertrauen auf Fürsten.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.29.3",
+    "section": "3.29.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.29.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.29.3"
+    },
+    "greek": "τότε τοίνυν τοῦ ἀγγέλου ἐν τῷ λάκκῳ φανέντος τὰ μὲν θηρία τὰ ἄγρια ἡμερώθη καὶ τούτῳ τὰς οὐρὰς σαίνοντες [οἱ λέοντες] προσέχαιρον ὡς νέῳ Ἀδὰμ ὑποτασσόμενοι· λείχοντες μὲν τοὺς τοῦ Δανιήλ ἁγίους πόδας καὶ πρὸς τὰ ἴχνη τῶν τούτου ποδῶν ἐκυλίοντο πατεῖσθαι καὶ αὐτοὶ ὑπ’ αὐτοῦ ἐπιθυμοῦντες.",
+    "german": "Denn wenn, nachdem der Engel in der Grube erschienen war, wurden die wilden Tiere besänftigt und kamen mit dem Schwanze wedelnd froh zu ihm, wie zu einem zweiten Adam, und unterwarfen sich ihm, beleckend die heiligen Füße Daniels, und auf seinen Fußstapfen wälzten sie sich, wollend, daß er auf sie trete.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 1,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.29.4",
+    "section": "3.29.4",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.29.4",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.29.4"
+    },
+    "greek": "εἰ γὰρ πιστεύομεν, ὅτι Παύλου εἰς θηρία κατακριθέντος ἀφεθεὶς ἐπ’ αὐτὸν ὁ λέων εἰς τοὺς τούτου πόδας ἀναπεσὼν περιέλειχεν αὐτόν, πῶς οὐχὶ καὶ τὰ ἐπὶ τοῦ Δανιήλ γενόμενα πιστεύσομεν, ἅπερ καὶ αὐτὸς Δαρεῖος πᾶσιν {τοῦτο} διὰ γραμμάτων ἀποστείλας διηγήσατο; καὶ ἐν ταῖς Περσῶν καὶ Μήδων βίβλοις ταῦτα ὄντως ἕως σήμερον ἀναγέγραπται, ἵνα μὴ μόνον Ἑβραῖοι, μηδὲ μόνοι Βαβυλώνιοι, ἀλλὰ καὶ Μῆδοι καὶ Πέρσαι καὶ πάντα τὰ ἔθνη τὰ ὑπὸ τὸν οὐρανὸν οἰκοῦντα ἀκούσαντες τὰ γενόμενα καὶ αὐτοὶ τὸν θεὸν φοβηθῶσιν.",
+    "german": "Denn wenn wir glauben, daß, als Paulus zu den Tieren verurteilt war, ein Löwe auf ihn losgestürzt, [und] zu seinen Füßen niedergefallen ihn leckte, wie sollen wir nicht auch dem von Daniel Gesagten glauben, ‹welches› auch Darius selbst, zu allen Schriften (oder durch Schriften) gesandt habend, erzählte, und in den Schriften der Perser und Meder bis jetzt erzählt wird, damit nicht nur die Juden und Babylonier dies wissen, sondern auch Meder und Perser und alle Nationen das Geschehene gehört habend, auch sie Gott zu fürchten anfangen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 1
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.29.5",
+    "section": "3.29.5",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.29.5",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.29.5"
+    },
+    "greek": "ὡς καὶ τότε Δαρεῖος ἀκούσας τὴν τοῦ Δανιήλ φωνὴν καταπλαγεὶς ἐθαύμασεν, καὶ ἐκέλευσεν ἀποκυλισθῆναι τὸν λίθον καὶ εἶδεν τὸν Δανιήλ ἐν μέσῳ τῶν λεόντων καθήμενον καὶ ταῖς ἰδίαις χερσὶν τὴν τούτων κόμην καταψήχοντα. καὶ δὴ συγκαλεσάμενος ἅπαντας, ἐπέδειξεν αὐτοῖς τὸ τεράστιον θέαμα, θῆρας ἀγρίους ὑπὸ ἀνδρὸς ἡμερωμένους καὶ ἐν ταῖς τούτου χερσὶν θαλπομένους.",
+    "german": "Wie auch Darius damals die Stimme Daniels gehört habend sich wunderte und befahl, den Stein abzuwälzen, und sah den Daniel inmitten der Löwen sitzend; und nachdem er alle versammelt hatte, zeigte er ihnen das Wunder, wilde Tiere durch einen Mann besänftigt.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.29.6",
+    "section": "3.29.6",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.29.6",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.29.6"
+    },
+    "greek": "ἀναχθέντος τοίνυν τοῦ Δανιήλ ἐκ τοῦ λάκκου, πᾶσα διαφθορὰ οὐχ εὑρέθη ἐν αὐτῷ, ὅτι ἐπίστευσεν ἐν τῷ θεῷ αὐτοῦ.",
+    "german": "Und nachdem Daniel herausgeführt worden war aus der Grube, ward keinerlei Verderbnis an ihm erfunden, denn er glaubte an seinen Gott.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.30.1",
+    "section": "3.30.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.30.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.30.1"
+    },
+    "greek": "Τότε εἶπεν ὁ βασιλεύς, καὶ ἤγαγον τοὺς ἄνδρας τοὺς ἐνδιαβαλόντας τὸν Δανιήλ καὶ εἰς τὸν λάκκον τῶν λεόντων ἐνεβλήθησαν αὐτοὶ καὶ οἱ υἱοὶ αὐτῶν καὶ αἱ γυναῖκες αὐτῶν, καὶ οὐκ ἔφθασαν εἰς τὸ ἔδαφος τοῦ λάκκου, ἕως οὗ ἐκυρίευσαν αὐτῶν οἱ λέοντες καὶ πάντα τὰ ὀστᾶ αὐτῶν ἐλέπτυναν.",
+    "german": "Alsdann sprach der König, und man führte die Männer, welche Daniel verklagt hatten, und warf sie in die Löwengrube, sie selbst und ihre Weiber und Kinder, und sie gelangten nicht bis zur Erde der Grube, bis daß sie die Löwen ergriffen und alle ihre Gebeine zermalmten.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.30.2",
+    "section": "3.30.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.30.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.30.2"
+    },
+    "greek": "οἱ οὖν πεποιθότες ἐπὶ ἀνθρώπῳ βασιλεῖ καὶ τῷ πλησίον βόθρον ὀρύξαντες αὐτοὶ εἰς αὐτὸν ἐμπεσοῦνται εἰς ἀπώλειαν.",
+    "german": "Die also, welche auf den irdischen König gehofft hatten und dem Nächsten eine Grube gegraben, kamen selbst hineingefallen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.30.3",
+    "section": "3.30.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.30.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.30.3"
+    },
+    "greek": "ὡς καὶ τότε ἐπὶ τοῖς τρισὶν παισὶν συνέβη· τῶν μὲν ἐν τῇ καμίνῳ ὄντων πῦρ οὐκ ἐκυρίευσεν, τοὺς δὲ ἔξω τῶν Χαλδαίων διοδεῦσαν κατέφλεξεν.",
+    "german": "Wie es auch damals bei den Jünglingen widerfuhr. Denn über die im Ofen Seienden ward das Feuer nicht Herr, aber die draußen seienden Chaldäer verbrannte es, nachdem es sie ergriffen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.30.4",
+    "section": "3.30.4",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.30.4",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.30.4"
+    },
+    "greek": "δικαίως γὰρ οἱ τοῦ θεοῦ ὀφθαλμοὶ ἀξίαν τὴν κρίσιν τοῖς ἀνθρώποις ἀπονέμουσιν.",
+    "german": "Denn rechtschaffen sind die Augen Gottes, ein würdiges Gericht den Menschen zuerteilend.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.30.5",
+    "section": "3.30.5",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.30.5",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.30.5"
+    },
+    "greek": "ὡς καὶ τῷ Ἀμὰν μεταξὺ συνέβη, βουληθέντι τὸν Μαρδοχαῖον καὶ τὸ τούτου γένος μιᾷ ἡμέρᾳ διολέσαι· πεντήκοντα πήχεων ξύλον τούτῳ ἑτοιμάσας, αὐτὸς πανοικεὶ ἐν αὐτῷ ἐκρεμάσθη.",
+    "german": "Wie auch dem Aman widerfuhr, welcher begehrt hatte, den Mardachai und sein ganzes Geschlecht auf einen Tag umzubringen; denn einen Baum von fünfzig Ellen ihm zubereitet habend, ward er selbst an demselben mit seinem ganzen Haus aufgehängt.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.30.6",
+    "section": "3.30.6",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.30.6",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.30.6"
+    },
+    "greek": "[νῦν οἱ κατηγορή]σαντες τοῦ Δανιήλ καὶ θηρίοις βρ[ῶ]μα τοῦτον παραδόντες αὐτοὶ ὑπὸ τῶν λεόντων διεφθάρησαν.",
+    "german": "Jetzt wurden die, welche den Daniel verklagt und ihn den Tieren zur Speise übergeben hatten, selbst von denselben Löwen verderbt.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 2,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.31.1",
+    "section": "3.31.1",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.31.1",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.31.1"
+    },
+    "greek": "Τότε Δαρεῖος ἐπέγραψεν [πᾶσιν τοῖς λαοῖς] φυλαῖς γλώσσαις τοῖς οἰκοῦσιν ἐν πάσῃ τῇ γῇ, εἰρήνην πᾶσιν καταγγέλλων καὶ διὰ τοῦ τότε προτεθέντος ὑπ’ αὐτοῦ {τοῦ} δόγματος τὸν θεὸν αὐτοὺς σέβειν ἀναγκάζων, καθὼς λέγει· ἐκ προσώπου [μου] ἐτέθη δόγμα ἐν πάσῃ ἀρχῇ τῆς βασιλείας μου εἶναι τρέμοντας καὶ φοβουμένους ἀπὸ προσώπου τοῦ θεοῦ Δανιήλ, ὅτι αὐτός ἐστιν θεὸς ζῶν καὶ μένων εἰς τοὺς αἰῶνας καὶ ἡ βασιλεία αὐτοῦ οὐ διαφθαρήσεται καὶ ἡ κυρεία αὐτοῦ ἕως τέλους· ἀντιλαμβάνεται καὶ ῥύεται καὶ ποιεῖ τέρατα καὶ σημεῖα ἐν τῷ οὐρανῷ καὶ ἐπὶ τῆς γῆς· ὅστις ἐξείλετο τὸν Δανιήλ ἐκ χειρὸς τῶν λεόντων.",
+    "german": "Alsdann schrieb Darius und sandte zu allen Völkern und Stämmen und Zungen auf der ganzen Erde, allen Frieden ansagend und durch einen von ihm erlassenen Befehl seinen Gott ehren heißend, wie er spricht: Ein Befehl geschah von mir in dem ganzen Gebiet meines Reiches, daß sie seien sich fürchtend und zitternd vor dem Gott Daniels, denn er ist ein lebendiger Gott und in Ewigkeit bleibend, und sein Reich vergeht nicht und seine Gewalt bis ans Ende. Er hilft und errettet und tut Wunder und Zeichen im Himmel und auf der Erde, welcher herausgerissen hat den Daniel aus den Löwen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 2,
+      "surplus": 1
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.31.2",
+    "section": "3.31.2",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.31.2",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.31.2"
+    },
+    "greek": "ἰδὲ σύ· σήμερον Βαβυλών ἐστιν ὁ κόσμος, σατράπαι δὲ τούτου αἱ ἐξουσίαι, Δαρεῖος δὲ ὁ τούτων βασιλεύς, λάκκος [ὁ Ἅιδης, λέοντες δὲ οἱ ἄγγελοι] κολ[α]σταί.",
+    "german": "Verstehe auch du heute: Babylon ist die Welt, aber (und) die Heerführer dieser Gewalten, Darius aber ihr König, die Grube der Hades, die Löwen aber die Engel der Qual.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 2,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.31.3",
+    "section": "3.31.3",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.31.3",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.31.3"
+    },
+    "greek": "[τὸν οὖν μα]κάριον Δα[ν]ι[ὴλ] μίμησαι, τοὺς σατρά[πας μὴ] φοβηθεὶς καὶ [ἀν]θ[ρ]ωπίνῳ δόγματι μὴ ὑποταγείς, ἵνα βληθεὶς εἰς τὸν λάκκον τῶν λεόντων ὑπὸ τοῦ ἀγγέλου φρουρηθῇς καὶ τοὺς θῆρας ἡμερώσῃς καὶ ὑπ’ αὐτῶν ὡς δοῦλος θεοῦ προσκυνηθῇς καὶ διαφθορὰ ἐν σοὶ μὴ εὑρεθῇ, ἀλλὰ ζῶν ἐκ τοῦ λάκκου ἀνενεχθῇς καὶ τῆς ἀναστάσεως κοινωνὸς εὑρεθῇς καὶ τῶν ἐχθρῶν σου κυριεύσῃς καὶ τῷ ἀεὶ ζῶντι θεῷ εὐχαριστήσῃς. —",
+    "german": "Ahme also Daniel nach und fürchte nicht die Satrapen und unterwirf dich nicht dem Befehl der Menschen, damit du geworfen werdest in die Löwengrube und von dem Engel bewahrt werdest und die Tiere sänftigst, und sie sich vor dir beugen (dich anbeten) wie vor einem Knecht Gottes, und Verwesung an dir nicht gefunden werde, und du lebendig herausgezogen werdest aus der Grube und als ein Teilhaber der Auferstehung erfunden werdest und über deine Feinde siegest und in Wahrheit dem lebendigen Gott Dank sagest.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 6,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  },
+  {
+    "id": "hippolytus_daniel.3.31.4",
+    "section": "3.31.4",
+    "source_urns": {
+      "grc": "urn:cts:pta:pta0037.pta001.pta-grc1:3.31.4",
+      "deu": "urn:cts:pta:pta0037.pta001.pta-deu1:3.31.4"
+    },
+    "greek": "αὐτῷ γὰρ ἡ δόξα καὶ τὸ κράτος εἰς τοὺς ἀπεράντους αἰῶνας τῶν αἰώνων. ἀμήν.",
+    "german": "Denn dessen ist die ‹Ehre› und Herrschaft von Ewigkeit zu Ewigkeit. Amen.",
+    "editorial_greek": {
+      "gap": 0,
+      "supplied": 0,
+      "surplus": 0
+    },
+    "uk": null,
+    "translation_status": "not_started",
+    "bible_refs": [],
+    "reference_status": "not_mapped"
+  }
+]

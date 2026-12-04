@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "author_uk": "Іполит Римський",
+  "author_la": "Hippolytus Romanus",
+  "title_uk": "Тлумачення на книгу пророка Даниїла",
+  "work_id": "hippolytus_daniel",
+  "cpg": 1873,
+  "language_sources": [
+    "grc",
+    "deu"
+  ],
+  "source_citation": "Georg Nathanael Bonwetsch / Marcel Richard (eds.), Hippolyt. Kommentar zu Daniel, 2nd ed., GCS N.F. 7, Berlin, 2000. Patristic Text Archive (BBAW), digital edition 2020; source commit ef861ab391ea35c5d85b41dd8d7ba2bf65530b21.",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_commit": "ef861ab391ea35c5d85b41dd8d7ba2bf65530b21",
+  "source_urls": {
+    "grc": "https://github.com/PatristicTextArchive/pta_data/blob/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0037/pta001/pta0037.pta001.pta-grc1.xml",
+    "deu": "https://github.com/PatristicTextArchive/pta_data/blob/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0037/pta001/pta0037.pta001.pta-deu1.xml"
+  },
+  "source_blob_sha": {
+    "grc": "5f3fe65d5142ee62eee0f0e08c716b2ea0e9ca9c",
+    "deu": "6ba209fee834c7078f4acbdb189783c3daae318b"
+  },
+  "counts": {
+    "grc": 860,
+    "deu": 860,
+    "sections": 861,
+    "only_grc": [
+      "4.12.6"
+    ],
+    "only_deu": [
+      "3.13.2"
+    ]
+  },
+  "translation_status": "not_started",
+  "reference_status": "not_mapped",
+  "notes": [
+    "German is a historical translation of the Church Slavonic witness, not a direct modern translation from Greek.",
+    "The PTA digital edition excludes the critical apparatus.",
+    "Greek quotations have no identified Bible references in PTA; do not infer verse mappings from section IDs.",
+    "Derived JSON: whitespace normalized; editorial supplied and surplus marked; authoritative XML preserved."
+  ]
+}
