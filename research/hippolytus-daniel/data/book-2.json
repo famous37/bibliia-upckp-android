@@ -4835,7 +4835,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, належить дослідити: хто був цей ангел, який явився в печі, зберігаючи отроків у своїх обіймах, немов власних дітей, і для тих, хто був усередині, перетворив вогонь на водяну росу, а тим, хто був зовні, призначив належний їм суд, як написано: «Якою мірою міряєте, такою й вам відміряють»?",
+    "uk": "Отже, належить дослідити: хто був цей ангел, який явився в печі, оберігаючи отроків у своїх обіймах, немов власних дітей, і для тих, хто був усередині, перетворив вогонь на водяну росу, а тим, хто був зовні, віддав належний суд, як написано: «Якою мірою міряєте, такою й вам відміряють»?",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4873,7 +4873,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Формула про міру має синоптичні паралелі. Лк. 6:38 ближчий за дієсловом ἀντιμετρηθήσεται; Мф. 7:2 і Мк. 4:24 позначено як паралелі.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ἑαυτοῦ κριτήριον — належний суд; збережено антитезу між тими, хто всередині та зовні. Євангельська формула міри потребує розрізнення паралелей під час семантичного аудиту."
   },
   {
     "id": "hippolytus_daniel.2.32.2",
@@ -4889,7 +4891,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Це був не хто інший — не помиляйся! — як Той, Хто й єгиптян судив у воді. Бо за те, що вони колись кидали в річку єврейських немовлят чоловічої статі, так само й вони загинули в морі, справедливо потонувши у воді, щоб тим, хто чинить зло, було віддано рівноцінну відплату.",
+    "uk": "Це був не хто інший — не помиляйся! — як Той, Хто й єгиптян судив у воді. Бо за те, що вони колись кидали в річку єврейських немовлят-хлопчиків, так само й вони загинули в морі, справедливо потонувши у воді, щоб тим, хто чинить зло, було віддано рівноцінну відплату.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4910,7 +4912,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Зіставлення загибелі єгиптян із вбивством немовлят — авторська інтерпретація принципу відплати."
   },
   {
     "id": "hippolytus_daniel.2.32.3",
@@ -4947,7 +4951,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ἀσέβεια — нечестя; німецький свідок конкретизує як розпусту. Збережено грецьке читання."
   },
   {
     "id": "hippolytus_daniel.2.32.4",
@@ -4977,7 +4983,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Єз. 10:2,6–7 говорить про вогонь для міста; поширення на світ та ототожнення діяча із Сином — авторське тлумачення.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Авторське христологічне прочитання видіння Єзекиїля; не ототожнювати весь параграф з прямою біблійною цитатою."
   },
   {
     "id": "hippolytus_daniel.2.32.5",
@@ -4993,7 +5001,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Побачивши Його в печі, вогонь злякався, а побачивши Його світло, що перевершує все своїм сяйвом, затремтів.",
+    "uk": "Побачивши Його в печі, вогонь злякався, а побачивши Його променисте світло, затремтів.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5006,7 +5014,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.32.6",
@@ -5036,7 +5045,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "«Ангел великої ради» — читання Іс. 9:6 за Септуагінтою, відмінне від основного тексту видання Філарета. Збережено цитату Іполита.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "μεγάλης βουλῆς ἄγγελος — Ангел великої ради, форма Іс. 9:6 за Септуагінтою."
   },
   {
     "id": "hippolytus_daniel.2.32.7",
@@ -5065,7 +5076,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ἄγγελος / ἀναγγείλας — посланець і сповіщення; назва Ангел у цьому контексті має христологічне значення."
   },
   {
     "id": "hippolytus_daniel.2.32.8",
@@ -5094,7 +5107,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.32.9",
@@ -5110,7 +5124,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Побачивши цього Ангела, вогонь пізнав свого Владику й, злякавшись, утік із печі назовні. Тому він піднявся на сорок дев’ять ліктів: вигнаний зсередини, він вирвався назовні, а середина печі стала немов тонкою росою, що віє, і всередині зовсім не було запаху вогню.",
+    "uk": "Побачивши цього Ангела, вогонь пізнав свого Владику й, злякавшись, утік із печі назовні. Тому він піднявся на сорок дев’ять ліктів: вигнаний зсередини, він вирвався назовні, а середина печі стала тонкою росою, що віє, і всередині зовсім не було запаху вогню.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5123,7 +5137,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Персоніфікація вогню та 49 ліктів — авторське тлумачення біблійної розповіді."
   },
   {
     "id": "hippolytus_daniel.2.32.10",
@@ -5139,7 +5155,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо Ангел, стоячи в печі, виганяв полум’я зсередини назовні. А полум’я, вигнане назовні, поширювалося навколо печі на сорок дев’ять ліктів.",
+    "uk": "Бо Ангел, стоячи в печі, виганяв полум’я зсередини назовні. А воно, вигнане назовні, поширювалося навколо печі на сорок дев’ять ліктів.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5152,7 +5168,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.33.1",
@@ -5168,7 +5185,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Тоді Навуходоносор, побачивши те, що сталося, здивувався, поспішно підвівся, почув, як вони оспівують Бога, й сказав своїм вельможам: «Хіба не трьох мужів ми вкинули зв’язаними посеред вогню?» Вони відповіли: «Воістину так, царю». Він же відповів: «Ось я бачу чотирьох мужів, незв’язаних, які ходять посеред вогню, і немає на них жодного ушкодження, а вигляд четвертого подібний до Сина Божого».",
+    "uk": "Тоді Навуходоносор, побачивши те, що сталося, здивувався, поспішно підвівся, почув, як вони оспівують Бога, й сказав своїм вельможам: «Хіба не трьох мужів ми вкинули зв’язаними посеред вогню?» Вони відповіли: «Воістину так, царю». Він же відповів: «Ось я бачу чотирьох мужів, звільнених від пут, які ходять посеред вогню, і немає на них жодного ушкодження, а вигляд четвертого подібний до Сина Божого».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5182,7 +5199,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Син Божий — христологічне прочитання Іполита, засвідчене наступними параграфами; не гармонізовано з регістром видання Філарета.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "υἱῷ θεοῦ без артикля; збережено христологічне прочитання Іполита, виразно розгорнуте в наступних параграфах."
   },
   {
     "id": "hippolytus_daniel.2.33.2",
@@ -5211,7 +5230,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.33.3",
@@ -5227,7 +5247,7 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "І чому Він явився лише тобі, а жодному з інших сатрапів, як не тому, що було написано: «Серце царя в руці Божій»?",
+    "uk": "І чому Він явився лише тобі, а жодному з інших сатрапів — як не тому, що було написано: «Серце царя в руці Божій»?",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5248,7 +5268,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Цитата Прип. 21:1 в однині за грецьким текстом; німецький свідок має множину царів."
   },
   {
     "id": "hippolytus_daniel.2.33.4",
@@ -5264,7 +5286,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Ця рука Божа, якою було Слово, зворушила його серце, щоб він, пізнавши Його в печі, прославив Його.",
+    "uk": "Ця рука Божа, якою було Слово, зворушила його серце, щоб він, пізнавши Слово в печі, прославив Його.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5285,7 +5307,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ὅπερ ἦν ὁ λόγος — ототожнення руки Божої зі Словом є авторським тлумаченням."
   },
   {
     "id": "hippolytus_daniel.2.33.5",
@@ -5301,7 +5325,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "І це наше розуміння не є марним. Бо оскільки сини Ізраїлеві, побачивши Сина Божого у світі, мали не повірити, Писання заздалегідь показало, що народи мають пізнати Його воплоченим — Того, Кого колись Навуходоносор, побачивши Його безплотним, пізнав у печі й визнав Сином Божим.",
+    "uk": "І це наше розуміння не є марним. Бо оскільки сини Ізраїлеві, побачивши Сина Божого у світі, мали не повірити, Писання заздалегідь показало, що народи мають пізнати Його воплоченим — Того, Кого колись Навуходоносор побачив безплотним у печі, пізнав і визнав Сином Божим.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5323,7 +5347,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Авторське типологічне тлумачення, не дослівна цитата Іоана.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ἔνσαρκον / ἄσαρκον — воплочений / безплотний; збережено історичну полеміку автора без актуалізації."
   },
   {
     "id": "hippolytus_daniel.2.34.1",
@@ -5339,7 +5365,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Тоді Навуходоносор підійшов до отвору палаючої печі й сказав: «Седраху, Мисаху й Авденаго, слуги Бога Всевишнього, вийдіть і підійдіть сюди».",
+    "uk": "Тоді Навуходоносор підійшов до дверей палаючої печі й сказав: «Седраху, Мисаху й Авденаго, слуги Бога Всевишнього, вийдіть і підійдіть сюди».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5352,7 +5378,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.34.2",
@@ -5381,7 +5408,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.34.3",
@@ -5397,7 +5425,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "І трьох він покликав на ім’я, а імені четвертого не зміг назвати, бо Ісус іще не народився від Діви.",
+    "uk": "І він покликав трьох на ім’я, а імені четвертого не зміг назвати, бо Ісус іще не народився від Діви.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5410,7 +5438,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Розрізнення дохристиянського явлення Сина та народження Ісуса від Діви — авторське христологічне пояснення."
   },
   {
     "id": "hippolytus_daniel.2.34.4",
@@ -5426,7 +5456,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "І зібралися сатрапи, воєначальники, правителі областей і вельможі царя та побачили тих мужів: вогонь не здобув влади над їхніми тілами, волосина на їхній голові не обпалилася, шаровари їхні не змінилися, і запаху вогню на них не було.",
+    "uk": "І зібралися сатрапи, воєначальники, правителі областей і вельможі царя та побачили тих мужів: вогонь не здобув влади над їхніми тілами, жодна волосина на їхніх головах не обпалилася, шаровари їхні не змінилися, і запаху вогню на них не було.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5439,7 +5469,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "σαράβαρα — робочий переклад «шаровари», узгоджений із II.27.1 та II.28.2; німецький свідок має взуття."
   },
   {
     "id": "hippolytus_daniel.2.35.1",
@@ -5459,7 +5491,8 @@
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.35.2",
@@ -5504,7 +5537,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Два перебування Даниїла в лев’ячому рові відповідають розрізненню оповідей у Дан. 6 та Дан. 14."
   },
   {
     "id": "hippolytus_daniel.2.35.3",
@@ -5533,7 +5568,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.35.4",
@@ -5553,7 +5589,9 @@
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "μαρτυρεῖν — зазнати мучеництва; образ вінця збережено."
   },
   {
     "id": "hippolytus_daniel.2.35.5",
@@ -5569,7 +5607,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо трьох отроків Він визволив, щоб виявилося, що похвальба Навуходоносора є ніщо, бажаючи показати, що неможливе для людей можливе для Бога. Адже коли Навуходоносор, загордившись, сказав: «І хто той Бог, який зможе визволити вас із вогненної печі?», Бог показав йому, що Він може визволити Своїх слуг, коли забажає.",
+    "uk": "Бо трьох отроків Він визволив, щоб виявилося, що похвальба Навуходоносора є ніщо, бажаючи показати, що неможливе для людей можливе для Бога. Адже коли Навуходоносор, загордившись, сказав: «І хто той бог, який зможе визволити вас із вогненної печі?», Бог показав йому, що Він може визволити Своїх слуг, коли забажає.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5590,7 +5628,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.35.6",
@@ -5606,7 +5645,7 @@
       "supplied": 3,
       "surplus": 0
     },
-    "uk": "Так само сталося і з Даниїлом. Бо коли Дарій сказав: «Бог, Якому ти невпинно служиш, чи зміг визволити тебе з пащі левів?», Даниїл відповів: «Бог послав Свого ангела й [загородив] пащі левів, і вони не заподіяли мені шкоди».",
+    "uk": "Так само сталося і з Даниїлом. Бо коли Дарій сказав: «Бог, Якому ти невпинно служиш, чи зміг визволити тебе з пащі левів?», Даниїл відповів: «Бог послав Свого ангела [і замкнув] пащі [левів], і вони не заподіяли мені шкоди».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5619,7 +5658,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Відновлені частини цитати збережено на рівні українських зворотів. Назва Дарій відповідає грецькому тексту."
   },
   {
     "id": "hippolytus_daniel.2.35.7",
@@ -5656,7 +5697,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ἁπλότης — щирість, простота; протиставлена підступності обвинувачів."
   },
   {
     "id": "hippolytus_daniel.2.35.8",
@@ -5685,7 +5728,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Сім мучеників — біблійний приклад із 2 Мак. 7."
   },
   {
     "id": "hippolytus_daniel.2.35.9",
@@ -5705,7 +5750,8 @@
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.36.1",
@@ -5721,7 +5767,7 @@
       "supplied": 3,
       "surplus": 0
     },
-    "uk": "[Отже], людині належить [не противитися волі Божій]. Бо якщо живемо, то для Господа живемо; якщо помираємо, то для Господа помираємо. Отже, чи живемо, чи помираємо — ми Господні.",
+    "uk": "[Отже], людині належить [не противитися задумові Божому]. Бо якщо живемо, то для Господа живемо; якщо помираємо, то для Господа помираємо. Отже, чи живемо, чи помираємо — ми Господні.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5734,7 +5780,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "βουλή — задум; збережено повну форму Рим. 14:8, завершення якої відсутнє в наведеному німецькому свідку."
   },
   {
     "id": "hippolytus_daniel.2.36.2",
@@ -5750,7 +5798,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Він визволив Іону з черева морського чудовиська, бо так забажав.",
+    "uk": "Він визволив Іону з черева великої морської істоти, бо так забажав.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5763,7 +5811,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "κῆτος — велика морська істота; узгоджено з II.29.9 без видової ідентифікації."
   },
   {
     "id": "hippolytus_daniel.2.36.3",
@@ -5792,7 +5842,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Розп’яття Петра — передання, засвідчене автором; надлишкове {καί} не відтворено."
   },
   {
     "id": "hippolytus_daniel.2.36.4",
@@ -5808,7 +5860,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Павла Він визволив із багатьох небезпек, бо так забажав, а згодом, коли забажав, прийняв і його до Себе після того, як йому відтяли голову.",
+    "uk": "Павла Він визволив із багатьох небезпек, бо так забажав, а згодом, коли забажав, прийняв до Себе й його, страченого через відсічення голови.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5821,7 +5873,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Страта Павла — передання, засвідчене Іполитом, а не розповідь книги Діянь."
   },
   {
     "id": "hippolytus_daniel.2.36.5",
@@ -5837,7 +5891,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Стефанові Він дозволив бути побитим камінням від юдеїв, але, коли той витерпів це, увінчав його.",
+    "uk": "Він дозволив, щоб Стефана юдеї побили камінням, але, коли той витерпів це, увінчав його.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5850,7 +5904,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Збережено історичне формулювання автора; згадка про юдеїв належить до конкретної біблійної оповіді."
   },
   {
     "id": "hippolytus_daniel.2.36.6",
@@ -5866,11 +5922,12 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Як би ти нині міг стати мучеником, якби ті, хто першими засвідчили віру мучеництвом, не були прославлені як блаженні?",
+    "uk": "Як би ти нині міг стати мучеником, якби ті, хто першими засвідчили віру мучеництвом, не були названі блаженними?",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.36.7",
@@ -5886,11 +5943,13 @@
       "supplied": 4,
       "surplus": 0
     },
-    "uk": "Отже, маєш у Старому Завіті [багатьох, хто зазнав мучеництва], і [багатьох], хто був визволений, щоб явилося, що один і той самий Бог був колись і є нині та має владу чинити зі Своїми слугами [те], що забажає.",
+    "uk": "Отже, маєш у Старому Завіті [багатьох, хто зазнав мучеництва], і [багатьох], хто був визволений, щоб явилося, що Бог є один і той самий колись і нині та має владу чинити зі Своїми слугами [те], що забажає.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Збережено тезу про єдність Бога Старого й Нового Завітів."
   },
   {
     "id": "hippolytus_daniel.2.36.8",
@@ -5906,7 +5965,7 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Звернімося ж і до Самого Царя слави та скажімо про Сина Божого. Хіба Бог не міг визволити Свого Христа, щоб Він не був виданий юдеям? [Так, міг.] Але Він дозволив Йому постраждати, щоб ми жили через Його хресну смерть. Тому Господь, знаючи волю Божу, говорив: «Отче, нехай буде не Моя воля, а Твоя».",
+    "uk": "Звернімося ж і до Самого Царя слави та скажімо про Сина Божого. Хіба Бог не міг визволити Свого Христа, щоб Він не був виданий юдеям? [Так, міг.] Але Він дозволив Йому постраждати, щоб ми жили через Його хресну смерть. Тому Господь, знаючи задум Божий, говорив: «Отче, нехай буде не Моя воля, а Твоя».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5919,7 +5978,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Грецький текст має «Свого Христа», німецький — «Свого Сина». Збережено форму молитви Господа за Іполитом."
   },
   {
     "id": "hippolytus_daniel.2.37.1",
@@ -5939,7 +6000,8 @@
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.37.2",
@@ -5955,11 +6017,13 @@
       "supplied": 4,
       "surplus": 0
     },
-    "uk": "Бо знаємо багатьох, які сповідували віру перед судилищем і з якоїсь причини за Божим промислом були відпущені, а потім, проживши [чимало часу, виявилися в гріхах].",
+    "uk": "Бо знаємо багатьох, які сповідували віру перед судилищем і з якоїсь причини за Божим промислом були відпущені, а потім, проживши [чимало часу, виявилися в прогрішеннях].",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "χρόνον ἱκανόν — чималий час, на відміну від німецького читання про короткий час."
   },
   {
     "id": "hippolytus_daniel.2.37.3",
@@ -5975,11 +6039,12 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Яку користь принесло їм їхнє сповідання Бога? Адже корисніше було б їм відійти з цього світу чистими, маючи небесний вінець, ніж, залишившись, нагромаджувати собі гріхи, за які вони мають дати відповідь.",
+    "uk": "Яку користь принесло їм їхнє сповідання Бога? Адже краще було б їм відійти з цього світу чистими, маючи небесний вінець, ніж, залишившись, нагромаджувати собі гріхи, за які вони мають дати звіт.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.37.4",
@@ -5995,7 +6060,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Тому нехай той, кого приводять на суд за Ім’я Господнє, молиться, щоб, засвідчивши віру мучеництвом, яким би способом це не сталося, відійти з цього світу. Бо він уже не буде суджений, а сам судитиме, маючи свою частку в першому воскресінні.",
+    "uk": "Тому нехай той, кого приводять на суд за Ім’я, молиться, щоб, засвідчивши віру мучеництвом, яким би способом це не сталося, відійти з цього світу. Бо він уже не буде суджений, а сам судитиме, маючи свою частку в першому воскресінні.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -6008,7 +6073,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Перше воскресіння — авторська есхатологічна алюзія на Одкр. 20; у німецькому свідку уточнення «перше» відсутнє. Заклик належить до історичного контексту переслідувань."
   },
   {
     "id": "hippolytus_daniel.2.37.5",
@@ -6024,7 +6091,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, будь непохитним, о людино, ніколи не вагаючись у вірі. І коли тебе покличуть до мучеництва, відгукнися з готовністю, щоб виявилася твоя віра. Можливо, Бог випробовує тебе, як Авраама, коли зажадав Ісаака. Якщо ж Він забажає визволити тебе після того, як тебе приведуть на суд, і за це прославляй Бога.",
+    "uk": "Отже, будь непохитним, о людино, не вагаючись у вірі. І коли тебе покличуть до мучеництва, відгукнися з готовністю, щоб виявилася твоя віра. Можливо, Бог випробував тебе, як Авраама, коли зажадав Ісаака. Якщо ж Він забажає визволити тебе після того, як тебе приведуть на суд, і за це прославляй Бога.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -6037,7 +6104,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ἐπείρασέν — випробував; збережено біблійну аналогію Авраама та Ісаака."
   },
   {
     "id": "hippolytus_daniel.2.37.6",
@@ -6053,7 +6122,7 @@
       "supplied": 6,
       "surplus": 0
     },
-    "uk": "Наслідуй і ти трьох отроків та [зрозумій] їхню віру. Бо вони [сказали] цареві: «[Бог може визволити] нас; якщо ж не [забажає], ми перебуваємо під владою Божою. Ми радше охоче помремо, ніж виконаємо те, що ти наказав».",
+    "uk": "Наслідуй і ти трьох отроків та [зрозумій] їхню віру. Бо вони [сказали] цареві: «[Бог може визволити] нас; якщо ж не [забажає], ми перебуваємо під владою Божою. Ми охочіше помремо, ніж виконаємо те, що ти наказав».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -6066,7 +6135,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Реконструйовані частини та форму авторського переказу слів отроків збережено."
   },
   {
     "id": "hippolytus_daniel.2.37.7",
@@ -6082,7 +6153,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Побачивши тоді, що вони вийшли з печі чистими й неушкодженими, Навуходоносор був вражений і здивувався. Бо ані волосина їхня не обпалилася, ані шаровари їхні не змінилися, і навіть запаху вогню на них не було.",
+    "uk": "Побачивши тоді, що вони вийшли з печі чистими й непорочними, Навуходоносор був вражений і здивувався. Бо ані волосина їхня не обпалилася, ані шаровари їхні не змінилися, і навіть запаху вогню на них не було.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -6095,7 +6166,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ἄμωμος — непорочний, без вади; збережено повтор термінів щодо одягу."
   },
   {
     "id": "hippolytus_daniel.2.38.1",
@@ -6124,7 +6197,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Збережено додаткову згадку начальствування над юдеями за Іполитом. Присуд царя подано як цитату, а не нормативну позицію редактора."
   },
   {
     "id": "hippolytus_daniel.2.38.2",
@@ -6144,7 +6219,8 @@
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.38.3",
@@ -6160,7 +6236,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо як вони прославили Самого Бога, віддавши себе на смерть, так і самі були прославлені не лише Богом, але й царем, та навчили чужоплемінні й варварські народи шанувати Бога.",
+    "uk": "Бо як вони прославили Самого Бога, віддавши себе на смерть, так і самі були прославлені не лише Богом, а й царем та навчили чужоплемінні й варварські народи шанувати Бога.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -6173,7 +6249,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.38.4",
@@ -6193,7 +6270,9 @@
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Реконструкції грецького тексту збережено; німецький свідок додає прославлення Бога очевидцями."
   },
   {
     "id": "hippolytus_daniel.2.38.5",
@@ -6209,7 +6288,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Увірувавши в Нього, і ми представімо себе достойними Бога, зберігаючи чистоту тіла, душі й духу, щоб і нам, одержавши вінець нетління разом із блаженними мучениками, оспівувати Бога разом із ними. Бо Йому слава на віки віків. Амінь.",
+    "uk": "Увірувавши в Нього, і ми представімо себе достойними Бога, зберігаючи цнотливість тіла, душі й духу, щоб і нам, одержавши вінець нетління разом із блаженними мучениками, оспівувати Бога разом із ними. Бо Йому слава на віки віків. Амінь.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -6230,6 +6309,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "σωφρονοῦντες — зберігаючи цнотливість, розсудливість і самовладання; грецьке славослів’я коротше від німецького. Додаткове тринітарне славослів’я не перенесено."
   }
 ]
