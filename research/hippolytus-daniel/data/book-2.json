@@ -1935,10 +1935,20 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Поглянь на трьох отроків, які стали прикладом для всіх віруючих людей. Вони не злякалися натовпу сатрапів, не виявили боягузтва, почувши слова царя, і не жахнулися, знаючи про вогонь палаючої печі. Натомість вони знехтували всіма людьми й усім світом, маючи перед очима лише страх Божий.",
+    "uk": "Поглянь на трьох отроків, які стали прикладом для всіх віруючих людей. Вони не злякалися натовпу сатрапів, не злякалися, почувши слова царя, і не жахнулися, знаючи, що в печі палає вогонь. Натомість вони знехтували всіма людьми й усім світом, маючи перед очима лише страх Божий.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 14,
+        "verse_end": 18,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.18.2",
@@ -1954,10 +1964,21 @@
       "supplied": 0,
       "surplus": 1
     },
-    "uk": "Даниїл, стоячи віддалік і мовчачи, навчав їх мужності, усміхаючись до них і сам радіючи їхньому мученицькому свідченню. Він бачив трьох отроків, які мали одержати вінець перемоги над дияволом: вони не піддалися омані музичного мистецтва, не стали рабами насолоди від звуків інструментів, не були зведені оманою вавилонян, не скорилися царській постанові й не схилили колін перед викутим золотим образом.",
+    "uk": "Даниїл, стоячи віддалік і мовчачи, навчав їх бути мужніми, усміхаючись до них і сам радіючи їхньому мученицькому свідченню. Він бачив трьох отроків, які мали одержати вінець перемоги над дияволом: вони не дали музичному мистецтву звести себе, не стали рабами насолоди від звуків інструментів, не були зведені оманою вавилонян, не скорилися царській постанові й не схилили колін перед викутим золотим образом.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 7,
+        "verse_end": 18,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "Присутність і реакції Даниїла — авторська реконструкція Іполита, а не твердження відповідного біблійного вірша.",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.18.3",
@@ -1975,8 +1996,18 @@
     },
     "uk": "Ці троє виявилися вірними мучениками у Вавилоні, щоб через них був прославлений Бог, осоромлений Навуходоносор і виявилося, що ідоли вавилонян є ніщо.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 94,
+        "verse_end": 96,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.19.1",
@@ -1992,10 +2023,21 @@
       "supplied": 10,
       "surplus": 0
     },
-    "uk": "Наважуся щось сказати й не наразитися на небезпеку цим словом. Вони, прочитавши вислів, сказаний пророком, знали, що його написано про них. Бо як інакше він сказав щодо Вавилона: «Згадаю Раав і Вавилон перед тими, хто знає Мене», якщо не передбачав у Дусі таємниці, яка мала здійснитися там за Божим промислом?",
+    "uk": "Наважуся дещо сказати, і в цих словах не буде для мене небезпеки. Вони, прочитавши вислів, сказаний пророком, знали, що його написано про них. Бо як інакше він сказав щодо Вавилона: «Згадаю Раав і Вавилон перед тими, хто знає Мене», якщо не передбачав у Дусі таємниці, яка там звершувалася за Божим домобудівництвом?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 27,
+        "chapter": 86,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "У грецькій цитаті Пс. 86:4 — Раав (Ῥαάβ), у виданні Філарета — Єгипет. Авторське читання збережено; не плутати з Раав із Єрихона.",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.19.2",
@@ -2011,10 +2053,28 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо тоді вони, побачивши, що всі люди поклоняються образові й слухаються наказу царя, твердо постановили в розумі своєму, говорячи: «Не марно це написано, браття. Можливо, нині це здійсниться на нас».",
+    "uk": "Бо тоді вони, побачивши, що всі люди поклоняються образові й слухаються наказу царя, зміцнилися духом, говорячи: «Не марно це написано, браття. Можливо, нині це здійсниться на нас».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 27,
+        "chapter": 86,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.19.3",
@@ -2030,10 +2090,20 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо ось настав цей час: увесь наш рід узято в полон і поневолено вавилонянами. Навуходоносор тиранствує над нами, немов великий диявол, і, зробивши золотий образ, примушує нас до ідолопоклонства.",
+    "uk": "Бо ось настав цей час: увесь наш рід узято в полон і поневолено вавилонянами. Навуходоносор чинить над нами тиранію, немов великий диявол, і, зробивши золотий образ, примушує нас до ідолопоклонства.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 1,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.19.4",
@@ -2051,8 +2121,35 @@
     },
     "uk": "Залишімося вірними аж до смерті, не осоромімо нашого вчителя Мойсея й не допустімо, щоб наш рід став посміховиськом. Переможімо втрьох усю могутність вавилонян. Бог визволить нас із руки царя, як визволив наших батьків із руки фараона.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 17,
+        "verse_end": 18,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 88,
+        "chapter": 2,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 1,
+        "chapter": 14,
+        "verse_start": 30,
+        "verse_end": 30,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "«Вірними аж до смерті» — можливий відгомін Одкр. 2:10, позначено як алюзію, а не дослівну цитату.",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.19.5",
@@ -2068,10 +2165,45 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Згадаймо те, що колись сталося в землі Єгипетській: як море, вдарене жезлом, злякалося; як Йордан, побачивши ковчег, повернувся назад; як Раав-блудниця, виявившись вірною в місті Єрихоні, була врятована від смерті від меча.",
+    "uk": "Згадаймо те, що колись сталося в землі Єгипетській: як море, вдарене жезлом, злякалося; як Йордан, побачивши ковчег, повернувся назад; як Раав-блудниця, виявившись вірною в місті Єрихоні, була врятована від загибелі під мечем.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 1,
+        "chapter": 14,
+        "verse_start": 16,
+        "verse_end": 22,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 27,
+        "chapter": 113,
+        "verse_start": 3,
+        "verse_end": 5,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 6,
+        "chapter": 3,
+        "verse_start": 13,
+        "verse_end": 17,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 6,
+        "chapter": 6,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "Іполит поєднує Вихід, перехід Йордану, псалом і порятунок Раав; не зводити до одного вірша.",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.19.6",
@@ -2089,8 +2221,18 @@
     },
     "uk": "І нині Бог може легко загасити вогонь печі.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 17,
+        "verse_end": 17,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.19.7",
@@ -2108,8 +2250,18 @@
     },
     "uk": "Якщо цар погрожує смертю від меча, витерпімо її; якщо погрожує віддати нас диким звірам, не жахаймося звірів. Нехай натовп вавилонян не переможе нашої віри.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 15,
+        "verse_end": 18,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.19.8",
@@ -2125,10 +2277,20 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Підбадьорюючи один одного, немов мужні подвижники, вони були проваджені Духом на місце змагання: троє юних отроків боролися проти незліченних тисяч невіруючих людей.",
+    "uk": "Підбадьорюючи один одного, немов мужні подвижники, вони, проваджені Духом, ішли на арену змагання: троє юних отроків боролися проти незліченних тисяч невіруючих людей.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 16,
+        "verse_end": 18,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.20.1",
@@ -2144,10 +2306,12 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Але хтось скаже: «Ти висловлюєш лише правдоподібні припущення».",
+    "uk": "Але хтось скаже: «Ти наводиш лише правдоподібні міркування».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped"
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "reference_notes": "Загальне авторське міркування; окреме біблійне місце не встановлено в первинній звірці."
   },
   {
     "id": "hippolytus_daniel.2.20.2",
@@ -2165,8 +2329,18 @@
     },
     "uk": "Довідайся, о людино, про те, що сталося за Антіоха.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 23,
+        "chapter": 7,
+        "verse_start": 1,
+        "verse_end": 1,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.20.3",
@@ -2184,8 +2358,18 @@
     },
     "uk": "Коли сімох братів схопили разом із матір’ю й били бичами [та ременями], один із них відповів: «Про що ти маєш намір запитувати й довідуватися? Бо ми готові радше померти, ніж переступити закони батьків».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 23,
+        "chapter": 7,
+        "verse_start": 1,
+        "verse_end": 2,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.20.4",
@@ -2201,10 +2385,29 @@
       "supplied": 2,
       "surplus": 0
     },
-    "uk": "Розлютившись через це, цар наказав негайно розжарити сковороди й казани, а тому, хто говорив від імені братів, наказав відрізати язика, зняти скальп і відтяти кінцівки на очах інших братів. І коли пара від сковороди далеко поширювалася, вони підбадьорювали один одного рідною мовою, говорячи: «Господь Бог споглядає й воістину змилосердиться над нами, як колись ясно засвідчив Мойсей у пісні, виголошеній перед народом: і над слугами Своїми Він змилосердиться».",
+    "uk": "Розлютившись через це, цар наказав негайно розжарити сковороди й казани, а тому, хто говорив від імені братів, наказав відрізати язика, здерти шкіру з голови і відтяти кінцівки на очах інших братів. І коли від сковороди здіймалися густі випари, вони підбадьорювали один одного рідною мовою, говорячи: «Господь Бог споглядає й воістину змилосердиться над нами, як колись ясно засвідчив Мойсей у пісні, виголошеній перед народом: і над слугами Своїми Він змилосердиться».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 23,
+        "chapter": 7,
+        "verse_start": 3,
+        "verse_end": 6,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 4,
+        "chapter": 32,
+        "verse_start": 36,
+        "verse_end": 36,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "Втор. 32:36 наведено через 2 Мак. 7:6; деталі німецького свідка, відсутні у грецькому тексті, не додано.",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.21.1",
@@ -2220,10 +2423,20 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Бачиш, як Дух Отця навчає мучеників вправлятися в подвизі, підбадьорюючи й утішаючи їх, щоб вони зневажали цю смерть і прагнули кращого?",
+    "uk": "Бачиш, як Дух Отця навчає мучеників вправлятися в подвизі, підбадьорюючи й утішаючи їх, щоб вони не зважали на цю смерть і прагнули кращого?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 23,
+        "chapter": 7,
+        "verse_start": 5,
+        "verse_end": 6,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.21.2",
@@ -2239,10 +2452,12 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо якщо хтось не має Святого Духа, він боягузливо вагається, зі страху ховається, боїться тимчасової смерті, жахається меча й не витримує мук. Він має перед очима цей світ, піклується про житейське, віддає перевагу дружині, любить власних дітей і шукає багатства маєтків. Такий, не маючи небесної сили, легко гине.",
+    "uk": "Бо якщо хтось не має Святого Духа, він боячись, тривожиться, зі страху ховається, боїться скороминущої смерті, жахається меча й не витримує мук. Він має перед очима цей світ, піклується про житейське, віддає перевагу дружині, любить власних дітей і прагне багатства й маєтків. Такий, не маючи небесної сили, легко гине.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped"
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "reference_notes": "Загальне авторське міркування; окреме біблійне місце не встановлено в первинній звірці."
   },
   {
     "id": "hippolytus_daniel.2.21.3",
@@ -2260,8 +2475,26 @@
     },
     "uk": "Отже, кожній людині, яка приходить до Слова, належить почути, що наказує небесний Цар і Владика: «Хто не візьме свого хреста й не піде слідом за Мною, той не достойний Мене». І: «Хто не зречеться всього, що йому належить, не може бути Моїм учеником».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 61,
+        "chapter": 10,
+        "verse_start": 38,
+        "verse_end": 38,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 59,
+        "chapter": 14,
+        "verse_start": 33,
+        "verse_end": 33,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.22.1",
@@ -2279,8 +2512,18 @@
     },
     "uk": "Так само й [тоді] троє отроків у Вавилоні, будучи учениками віри, відповіли цареві: «Немає нам потреби відповідати тобі щодо цієї справи».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 16,
+        "verse_end": 16,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.22.2",
@@ -2298,8 +2541,19 @@
     },
     "uk": "Даниїл же, почувши ці слова, схвалив їх.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 16,
+        "verse_end": 16,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "Присутність і реакції Даниїла — авторська реконструкція Іполита, а не твердження відповідного біблійного вірша.",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.22.3",
@@ -2317,8 +2571,18 @@
     },
     "uk": "Вони ж знову сказали: «Є Бог, Якому ми служимо, здатний визволити нас із палаючої вогненної печі, і з твоїх рук, царю, Він визволить нас».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 17,
+        "verse_end": 17,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.22.4",
@@ -2336,8 +2600,19 @@
     },
     "uk": "Блаженний же Даниїл, будучи пророком і передбачаючи майбутнє, схвально кивнув, засвідчуючи, що сказане ними справді здійсниться. А [отроки], щоб показати цареві неперевершеність своєї віри, додали: «А якщо й ні, нехай буде тобі відомо, царю, що твоїм богам ми не служимо й золотому образові, який ти поставив, не поклоняємося».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 18,
+        "verse_end": 18,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "Присутність і реакції Даниїла — авторська реконструкція Іполита, а не твердження відповідного біблійного вірша.",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.22.5",
@@ -2353,10 +2628,21 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Знову почувши третю їхню відповідь, блаженний Даниїл, захоплений ними, увінчав їх як добрих подвижників у вірі.",
+    "uk": "Знову почувши третю їхню відповідь, блаженний Даниїл, подивувався їм і увінчав їх вірою, як добрих подвижників.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 18,
+        "verse_end": 18,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "Присутність і реакції Даниїла — авторська реконструкція Іполита, а не твердження відповідного біблійного вірша.",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.23.1",
@@ -2372,10 +2658,20 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Погляньте на непохитність слів, промовлених єдиними устами, щоб вони не спіткнулися в жодному слові.",
+    "uk": "Погляньте на непохитність слів, промовлених єдиними устами, щоб вони не схибили в жодному слові.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 16,
+        "verse_end": 18,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.23.2",
@@ -2393,8 +2689,18 @@
     },
     "uk": "Бо коли цар погрожував їм і запитав: «Чому ви не служите моїм богам і не поклоняєтеся золотому образові, який я поставив?», вони відповіли: «Немає нам потреби відповідати тобі щодо цієї справи», — не вважаючи його навіть достойним того, щоб виправдовуватися перед ним у такій справі.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 14,
+        "verse_end": 16,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.23.3",
