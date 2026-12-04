@@ -151,7 +151,7 @@
     },
     "literary_revision": {
       "scope": "Second-pass Ukrainian literary and source comparison; not a substitute for full critical apparatus or semantic reference audit.",
-      "reviewed_sections": 212,
+      "reviewed_sections": 246,
       "total_sections": 861,
       "books": [
         {
@@ -163,8 +163,8 @@
         {
           "book": 2,
           "total": 195,
-          "reviewed": 32,
-          "next": "2.10.3"
+          "reviewed": 66,
+          "next": "2.19.2"
         },
         {
           "book": 3,
@@ -179,7 +179,7 @@
           "next": "4.1.1"
         }
       ],
-      "next_section": "2.10.3"
+      "next_section": "2.19.2"
     }
   }
 }
