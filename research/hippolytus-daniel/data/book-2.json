@@ -5566,8 +5566,17 @@
     },
     "uk": "Павла Він визволив із багатьох небезпек, бо так забажав, а згодом, коли забажав, прийняв і його до Себе після того, як йому відтяли голову.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 75,
+        "chapter": 11,
+        "verse_start": 23,
+        "verse_end": 28,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5744,8 +5753,17 @@
     },
     "uk": "Тому нехай той, кого приводять на суд за Ім’я Господнє, молиться, щоб, засвідчивши віру мучеництвом, яким би способом це не сталося, відійти з цього світу. Бо він уже не буде суджений, а сам судитиме, маючи свою частку в першому воскресінні.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 88,
+        "chapter": 20,
+        "verse_start": 4,
+        "verse_end": 6,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5764,8 +5782,17 @@
     },
     "uk": "Отже, будь непохитним, о людино, ніколи не вагаючись у вірі. І коли тебе покличуть до мучеництва, відгукнися з готовністю, щоб виявилася твоя віра. Можливо, Бог випробовує тебе, як Авраама, коли зажадав Ісаака. Якщо ж Він забажає визволити тебе після того, як тебе приведуть на суд, і за це прославляй Бога.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 0,
+        "chapter": 22,
+        "verse_start": 1,
+        "verse_end": 12,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -5940,8 +5967,25 @@
     },
     "uk": "Увірувавши в Нього, і ми представімо себе достойними Бога, зберігаючи чистоту тіла, душі й духу, щоб і нам, одержавши вінець нетління разом із блаженними мучениками, оспівувати Бога разом із ними. Бо Йому слава на віки віків. Амінь.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 80,
+        "chapter": 5,
+        "verse_start": 23,
+        "verse_end": 23,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 74,
+        "chapter": 9,
+        "verse_start": 25,
+        "verse_end": 25,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   }
 ]
