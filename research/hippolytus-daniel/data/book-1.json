@@ -15,8 +15,17 @@
     },
     "uk": "Бажаючи точно показати часи полону синів Ізраїлевих, викласти пророцтва, явлені у видіннях блаженного Даниїла, та розповісти про його виховання у Вавилоні від дитинства, приступаю й сам, щоб свідчити про святого й праведного мужа, який став пророком і свідком Христовим. Він не лише розкрив у ті часи видіння царя Навуходоносора, а й, навчивши юнаків, подібних до себе, явив світові вірних свідків.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 1,
+        "verse_start": 3,
+        "verse_end": 7,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -35,8 +44,17 @@
     },
     "uk": "Він жив у часи пророчого служіння блаженного Єремії та царювання Іоакима, сина Іосії. […] Узятого в полон разом з іншими полоненими, його відвели з ними до Вавилона.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 1,
+        "verse_start": 1,
+        "verse_end": 3,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -55,8 +73,17 @@
     },
     "uk": "Будучи ще юнаком, він викрив старців, які на старості віддалися лихій пожадливості, вказуючи цим на небесного Суддю, Який мав [у дванадцятирічному віці] викрити в храмі старців, що стали порушниками закону.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 45,
+        "verse_end": 59,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -75,8 +102,17 @@
     },
     "uk": "Отже, ця відома з читання історія сталася колись у Вавилоні через беззаконних старців-суддів. Забувши закон Божий і ставши рабами тілесної пожадливості, вони замислили зло проти цнотливої жінки, намагаючись несправедливо пролити праведну кров.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 5,
+        "verse_end": 23,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -95,8 +131,17 @@
     },
     "uk": "Тож належало, щоб усе це так сповнилося на них, аби обраний рід праведників став явним для всіх, цнотливість блаженної Сусанни була відкрито засвідчена, а праведний і святий Даниїл був явлений народові як юний пророк.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 45,
+        "verse_end": 64,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -195,8 +240,17 @@
     },
     "uk": "Проти нього виступив Навуходоносор, цар Вавилонський. Схопивши його, він відвів його у кайданах до Вавилона й забрав частину посудин дому Господнього в Єрусалимі.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 1,
+        "verse_start": 1,
+        "verse_end": 2,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -415,8 +469,17 @@
     },
     "uk": "Отже, коли весь народ було переселено, місто спустошено, а святиню зруйновано, щоб сповнилося слово Господнє, сказане устами пророка Єремії, що святиня залишатиметься спустошеною сімдесят років, ми бачимо блаженного Даниїла, який пророкує у Вавилоні й стає захисником Сусанни.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 45,
+        "verse_end": 64,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -435,8 +498,17 @@
     },
     "uk": "Бо Писання говорить: «Був чоловік, який жив у Вавилоні, на ім’я Іоаким. І взяв він собі за дружину жінку на ім’я Сусанна, дочку Хелкії, вельми вродливу, яка боялася Господа. Батьки її були праведними й навчали свою дочку згідно із законом Мойсея».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 1,
+        "verse_end": 3,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -455,8 +527,17 @@
     },
     "uk": "Отже, ця історія сталася пізніше, але була записана на початку книги, першою. Адже книжники мали звичай у Писаннях часто ставити пізніше перед ранішим.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 1,
+        "verse_end": 3,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -515,8 +596,17 @@
     },
     "uk": "Початок же книги такий: «На третьому році царювання Іоакима, царя Юдейського, прийшов Навуходоносор, цар Вавилонський, до Єрусалима й обложив його. І віддав Господь у його руки Іоакима, царя Юдейського, та частину посудин дому Божого. І відніс він їх до землі Сеннаар, у дім свого бога».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 1,
+        "verse_start": 1,
+        "verse_end": 2,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -535,8 +625,17 @@
     },
     "uk": "Так Писання розповідає про це, щоб указати на полон народу, коли було переселено Іоакима, сина Еліакима, званого також Іоакимом, і трьох юнаків, що були з ним, узятих у полон разом із Даниїлом.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 1,
+        "verse_start": 1,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -555,8 +654,17 @@
     },
     "uk": "Цей Іоаким і був чоловіком Сусанни.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 1,
+        "verse_end": 2,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -575,8 +683,17 @@
     },
     "uk": "Писання ж говорить: «І наказав цар Асфанезові, начальникові євнухів, привести з-поміж полонених синів Ізраїлевих, з царського роду та з-поміж вельмож юнаків, які не мали б жодної вади, були вродливими, тямущими в усякій мудрості, обізнаними й розсудливими та мали силу стояти в царському домі, і навчити їх письма й мови халдеїв. І призначив їм цар щоденну частку зі свого столу та вина, яке сам пив, щоб годувати їх протягом трьох років, а після цього вони мали стати перед царем. І були серед них із синів Юди Даниїл, Ананія, Мисаїл та Азарія».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 1,
+        "verse_start": 3,
+        "verse_end": 6,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -595,8 +712,17 @@
     },
     "uk": "Тим, хто прагне знань, не слід читати це побіжно, але належить зосередити розум на тому, що розглядається. Бо Божественні Писання нічого не звіщають нам марно, а все — для нашого напоумлення, для ублаження цих пророків і підтвердження всього сказаного ними.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 1,
+        "verse_start": 3,
+        "verse_end": 6,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -935,8 +1061,17 @@
     },
     "uk": "[Отже, щоб здійснилося сказане Господом] і пророк виявився правдивим, прийшов [Навуходоносор, цар Вавилонський, і забрав усі скарби, знайдені в домі] Господньому, а народ узяв у полон. [Синів] царя та найзнатніших із вельмож він узяв собі на службу. Серед них були обрані й Даниїл, [Ананія, Мисаїл] та Азарія. Про їхній рід Писання промовчало, але розповіло про їхнє благочестя, вірність і вчинки, здійснені там.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 1,
+        "verse_start": 1,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -955,8 +1090,17 @@
     },
     "uk": "Бо вони, змалку маючи страх Божий, не захотіли споживати їжу з царського столу ані пити вина, яке пив [цар], щоб [не осквернити своїх чистих уст].",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 1,
+        "verse_start": 8,
+        "verse_end": 8,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -975,8 +1119,17 @@
     },
     "uk": "О блаженні юнаки, які зберегли завіт батьків і не переступили закону, даного через Мойсея, але боялися Бога, Якого він проповідував!",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 1,
+        "verse_start": 8,
+        "verse_end": 8,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -995,8 +1148,17 @@
     },
     "uk": "Перебуваючи в полоні на чужій землі, вони не спокусилися різноманітними стравами, не стали рабами вина, що дає насолоду, й не звабилися царською славою. Узяті в полон, вони зберегли свої уста непорочними й чистими, щоб чисте слово, виходячи з чистих уст, прославляло через них небесного Отця, як написано: «Якщо виведеш дорогоцінне з недостойного, будеш [немов] Мої уста».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 1,
+        "verse_start": 8,
+        "verse_end": 8,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1035,8 +1197,17 @@
     },
     "uk": "Отже, Писання говорить: «І поклав Даниїл [у своєму серці], що [не оскверниться] [за] [царським] столом і [вином], яке пив цар». [І попросив] начальника євнухів [дати] їм [насіння, щоб] показати, [що не хлібом єдиним житиме людина].",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 1,
+        "verse_start": 8,
+        "verse_end": 8,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1055,8 +1226,17 @@
     },
     "uk": "[І] дарував Бог [Даниїлові] милість і співчуття перед начальником євнухів. [Начальник євнухів сказав] йому: «Я [боюся] мого володаря, царя, який призначив вам їжу й питво: щоб ваші обличчя не виявилися похмурішими [за обличчя ваших однолітків] і щоб ви не спричинили засудження моєї голови перед царем».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 1,
+        "verse_start": 9,
+        "verse_end": 10,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1075,8 +1255,17 @@
     },
     "uk": "Отже, сказане Мелгадом було обґрунтованим. Адже, не знаючи того, що здійснювалося через них, він боявся, щоб їхній вигляд не виявився похмурішим за вигляд юнаків, які їли з царського столу, і щоб, [виявившись винним] у цьому, він сам не був [відданий] на [смерть].",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 1,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1095,8 +1284,17 @@
     },
     "uk": "Вони ж, [бажаючи показати йому], що не земна їжа дає людям красу й силу, а благодать Божа, дарована через Слово, [сказали йому]: «Випробуй [слуг твоїх] десять днів; [нехай дають нам] [насіння], і ми будемо їсти, [і] воду [питимемо]. І [нехай буде оглянуто] наш вигляд та вигляд юнаків, які їдять із царського столу, і як побачиш, так і вчини з нами».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 1,
+        "verse_start": 12,
+        "verse_end": 13,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1115,8 +1313,17 @@
     },
     "uk": "Чи бачиш непохитну віру юнаків і незмінний страх Божий? Вони попросили десятиденного строку, щоб цим показати, що люди не можуть здобути благодаті від Бога інакше, ніж віруючи у Слово, проповідуване через Ісуса.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 1,
+        "verse_start": 12,
+        "verse_end": 12,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1135,8 +1342,17 @@
     },
     "uk": "Отже, Писання говорить: «І послухав їх начальник євнухів, і випробовував їх десять днів. [Після закінчення десяти днів їхній вигляд виявився гарним], а тілом вони були [міцнішими за юнаків, які їли з царського столу]».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 1,
+        "verse_start": 14,
+        "verse_end": 15,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1155,8 +1371,17 @@
     },
     "uk": "Отже, живлячись лише хлібом і водою, але прикрашаючись небесною мудрістю, вони здобули благодать більшу, ніж усі їхні однолітки.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 1,
+        "verse_start": 15,
+        "verse_end": 16,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1175,8 +1400,17 @@
     },
     "uk": "Бо Бог дав їм розуміння й розсудливість у [всякій] книжній науці [та] мудрості, а Даниїл розумів усі видіння і сни. Після закінчення днів начальник євнухів привів їх перед царя. Цар розмовляв із ними, і серед усіх не знайшлося подібних до Даниїла, Ананії, Мисаїла та Азарії.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 1,
+        "verse_start": 17,
+        "verse_end": 19,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1195,8 +1429,25 @@
     },
     "uk": "Отже, Слово явило їх у всякій мудрості як вірних свідків у Вавилоні, щоб через них були осоромлені святині вавилонян, щоб Навуходоносор був переможений трьома юнаками, щоб їхньою вірою було прогнано вогонь у печі, щоб блаженна Сусанна була визволена від смерті й викрита марна пожадливість беззаконних старців.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 1,
+        "verse_start": 17,
+        "verse_end": 20,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 45,
+        "verse_end": 64,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1215,8 +1466,17 @@
     },
     "uk": "Такі [перемоги] здобули [у Вавилоні] [ці] [четверо] юнаків, про яких піклувався Бог і які [страх Божий] у своєму серці [мали]. Прийди ж, блаженний Даниїле, наблизься, [ставши] захисником блаженної Сусанни, щоб показати нам і майбутнє.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 45,
+        "verse_end": 46,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1235,8 +1495,17 @@
     },
     "uk": "Бо Писання говорить: «Був чоловік, який жив у Вавилоні, на ім’я Іоаким. І взяв він собі за дружину жінку на ім’я Сусанна, дочку Хелкії, вельми вродливу, яка боялася Господа». Про цього чоловіка ми говорили раніше: оселившись як чужинець у Вавилоні, він узяв Сусанну за дружину.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 1,
+        "verse_end": 2,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1295,8 +1564,17 @@
     },
     "uk": "Отже, вони, походячи зі священницького роду, з коліна Левія, поріднилися з коліном Юди, щоб через поєднання двох праведних колін виявилося праведне потомство Христа за плоттю, а Той, Хто народився від них у Вифлеємі, явився Царем і Священником Божим.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 1,
+        "verse_end": 3,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1355,8 +1633,17 @@
     },
     "uk": "Звідси належить зрозуміти, що Матфей у родоводі назвав того, хто народився від Іоакима та Сусанни, як сина Еліакима, званого також Іоакимом, сина Іосії. Бо Матфей не міг унести до родоводу того Ієхонію, якого [Святий] Дух оголосив вигнанцем, як помилково вважають деякі. Адже той, осліплений, був відведений до Вавилона, там ув’язнений при жорнах і помер бездітним. Отже, не марно Писання навчає нас, говорячи: «Був чоловік, який жив у Вавилоні, на ім’я Іоаким. І взяв він собі за дружину жінку на ім’я Сусанна, дочку Хелкії, вельми вродливу, яка боялася Господа».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 1,
+        "verse_end": 2,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1395,8 +1682,17 @@
     },
     "uk": "«Батьки ж її, — говорить Писання, — були праведними й навчали свою дочку згідно із законом Мойсея».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 3,
+        "verse_end": 3,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1415,8 +1711,17 @@
     },
     "uk": "Бо за плодом, який вони принесли, легко пізнати й дерево. Будучи благочестивими людьми й ревнителями закону, вони явили світові дітей, гідних Бога: одного, який став пророком і свідком Христовим, та іншу, яка виявилася цнотливою й вірною у Вавилоні, чиї доброчесність і цнотливість явили блаженного Даниїла пророком.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 3,
+        "verse_end": 3,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1435,8 +1740,17 @@
     },
     "uk": "«Іоаким же, — говорить Писання, — був дуже багатий, і мав він сад поблизу свого дому. До нього збиралися юдеї, бо він був найшанованішим серед усіх. Того року двох старців із народу поставили суддями. Про них Владика сказав, що беззаконня вийшло з Вавилона від старців-суддів, які, здавалося, управляли народом. Вони постійно перебували в домі Іоакима, і до них приходили всі, хто мав судову справу».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 4,
+        "verse_end": 6,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1455,8 +1769,17 @@
     },
     "uk": "Отже, належить з’ясувати причину цього. Як вони, будучи полоненими й підневільними вавилонянам, могли збиратися разом, немов вільні люди?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 4,
+        "verse_end": 6,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1475,8 +1798,17 @@
     },
     "uk": "Тут слід розуміти, що Навуходоносор, переселивши їх, поставився до них людинолюбно й дозволив їм збиратися разом і виконувати все, що приписував закон.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 4,
+        "verse_end": 6,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1495,8 +1827,17 @@
     },
     "uk": "Одержавши таке право, вони поставили двох начальників народу, які, здавалося, управляли народом. Вони постійно перебували в домі Іоакима, бо він був найшанованішим і найбагатшим серед усіх, оскільки походив із царського роду.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 4,
+        "verse_end": 6,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1515,8 +1856,17 @@
     },
     "uk": "Він мав сад поблизу [свого] дому. [І бувало, коли народ розходився опівдні, Сусанна входила й прогулювалася в саду свого чоловіка]. Двоє старців щодня спостерігали за нею й запалилися пожадливістю до неї.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 4,
+        "verse_end": 8,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1535,8 +1885,17 @@
     },
     "uk": "Нині начальники юдеїв бажають вилучити це з книги, стверджуючи, що такого у Вавилоні не сталося, бо соромляться вчиненого старцями в ті часи й не розуміють домобудівництва Духа.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 5,
+        "verse_end": 8,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1575,8 +1934,17 @@
     },
     "uk": "Бо те, що тоді вчинили старці щодо Сусанни, так само й нині чинять начальники теперішнього Вавилона.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 5,
+        "verse_end": 8,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1595,8 +1963,17 @@
     },
     "uk": "Адже Сусанна була прообразом Церкви, а Іоаким, її чоловік, — Христа. Сад же означав покликання святих, які, немов плодоносні дерева, насаджені в Церкві. Вавилон же — це світ.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 1,
+        "verse_end": 4,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1615,8 +1992,17 @@
     },
     "uk": "Двоє старців є прообразом двох народів, які замишляють зло проти Церкви: один — з обрізаних, а другий — з язичників. Адже слова «були поставлені начальниками й суддями народу» [означають], що в цьому віці вони мають владу й панують, несправедливо судячи праведників.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 5,
+        "verse_end": 5,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1635,8 +2021,17 @@
     },
     "uk": "[А те, що] вони ревно [спостерігали] за Сусанною, [щодня прогулюючись] у саду, означає, що й досі язичники та юдеї з обрізаних пильно спостерігають і вивідують те, що відбувається в Церкві, бажаючи висунути проти нас неправдиві свідчення, як говорить апостол: «А через таємно введених лжебратів, які проникли, щоб вивідати нашу свободу, яку ми маємо у Христі Ісусі».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 8,
+        "verse_end": 12,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1655,8 +2050,17 @@
     },
     "uk": "Так і ті, говорить Писання, щодня ревно чатували, щоб побачити її, і спотворили свій розум та відвернули свої очі, щоб не дивитися на небо й не пам’ятати про [праведні суди].",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 9,
+        "verse_end": 12,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1675,8 +2079,17 @@
     },
     "uk": "Бо як ті, що стали зловмисниками й руйнівниками Церкви, можуть судити справедливо або з чистим серцем підводити погляд до неба, якщо стали рабами князя цього віку?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 9,
+        "verse_end": 9,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1695,8 +2108,17 @@
     },
     "uk": "І обоє були охоплені пожадливістю до неї, але не відкривали один одному своєї муки, бо соромилися зізнатися у своїй пожадливості, у тому, що бажали зійтися з нею. І справді можна зрозуміти сказане: обидва народи, повсякчас підбурювані сатаною, який діє в них, замишляють підняти гоніння й утиски проти Церкви, ревно прагнучи знищити її, хоча самі між собою не згодні.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 10,
+        "verse_end": 11,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1715,8 +2137,17 @@
     },
     "uk": "І сказав один другому: «Ходімо додому, бо настав час трапези». Вийшовши, вони розійшлися, але, повернувшись, знову прийшли в те саме місце. Те, що вони розійшлися в час трапези [й повернулися] в те саме місце, означає, що в споживанні земної їжі юдеї не згодні з язичниками, але в поглядах і в кожній мирській справі сходяться з ними та мають із ними спільність.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 13,
+        "verse_end": 14,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1735,8 +2166,17 @@
     },
     "uk": "Отже, Писання говорить: «І, розпитавши [один одного] про причину, вони зізналися у своїй пожадливості». Цим вони самі собі пророкували, що, будучи допитувані ангелами, дадуть Богові звіт за кожен учинений ними гріх, як говорить Соломон: «Розслідування ж погубить нечестивих». Бо їх викривають через розслідування їхнього зла.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 14,
+        "verse_end": 14,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1755,8 +2195,17 @@
     },
     "uk": "І сталося, коли вони чатували, вичікуючи слушного дня, що вона одного разу увійшла, як і вчора та позавчора, лише з двома дівчатами й захотіла скупатися в саду, бо була спека.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 15,
+        "verse_end": 15,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1775,8 +2224,17 @@
     },
     "uk": "Отже, сталося це, коли вони вичікували слушного дня. Який же день [Писання] називає слушним, якщо не день Пасхи, коли в саду готується купіль для тих, хто страждає від спеки, а [Церква, немов] Сусанна, омившись, постає перед Богом чистою нареченою?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 15,
+        "verse_end": 15,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1795,8 +2253,17 @@
     },
     "uk": "Отже, слова Писання: «Вона увійшла, як і вчора та позавчора, [лише з двома дівчатами й захотіла скупатися в саду]», означають, [що], коли Церква бажає прийняти духовну купіль за встановленим звичаєм, її неодмінно повинні супроводжувати дві служниці. Бо через віру в Христа та любов до Бога Церква, сповідуючи, приймає купіль. […]",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 15,
+        "verse_end": 15,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1815,8 +2282,17 @@
     },
     "uk": "[…] І дві служниці, [які її супроводжують], — віра та любов — готують олію й засоби для обмивання тим, хто приймає купіль.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 17,
+        "verse_end": 17,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1835,8 +2311,17 @@
     },
     "uk": "Чим же були засоби для обмивання, якщо не заповідями Слова? А олія — чим іншим, як не [силою] Святого Духа? Ними віруючі після купелі помазуються, немов миром.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 17,
+        "verse_end": 17,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1855,8 +2340,17 @@
     },
     "uk": "Це було здавна явлено в прообразі блаженної Сусанни заради нас, щоб ми, які нині віруємо в Бога, не вважали чужим те, що тепер відбувається в Церкві, але вірили, що все це було здавна явлено в прообразах через патріархів, як і апостол говорить: «Це ставалося з ними як прообрази, а написано для нашого напоумлення, для нас, яких досягло завершення віків».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 15,
+        "verse_end": 18,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2135,8 +2629,17 @@
     },
     "uk": "Бо [коли] Писання говорить, що [Сусанна] входила й прогулювалася в саду свого чоловіка, це означає, що всі [царі] та знатні люди насаджують собі сади для [насолоди в містах] і країнах, як зробив й Іоаким у Вавилоні.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 4,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2155,8 +2658,25 @@
     },
     "uk": "Адже поблизу його дому був сад, до якого входила Сусанна й прогулювалася в ньому, невпинно молячись та співаючи Богові гімни й пісні. Вона послала двох служниць принести те, що наказала, щоб скупатися.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 17,
+        "verse_end": 17,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2175,8 +2695,17 @@
     },
     "uk": "Вони ж зачинили двері саду, а самі вийшли через бічні двері, цим провіщаючи майбутнє: той, хто бажає причаститися води, що в раю, повинен відректися від широких дверей і ввійти через вузькі й тісні.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 18,
+        "verse_end": 18,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2195,8 +2724,17 @@
     },
     "uk": "І вони не побачили старців, бо ті сховалися. Як колись у раю диявол сховався в змієві, так і тепер, сховавшись у старцях, він вселив у них власну пожадливість, щоб знову, вдруге, погубити Єву.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 18,
+        "verse_end": 18,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2215,8 +2753,17 @@
     },
     "uk": "І сталося, коли дівчата вийшли, що двоє старців підвелися, кинулися до неї й сказали: «Ось двері саду зачинені, і ніхто нас не бачить, а ми палаємо пожадливістю до тебе. Тож погодься з нами й зійдися з нами. Якщо ж ні, то засвідчимо проти тебе, що з тобою був юнак і що саме тому ти відіслала від себе дівчат».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 19,
+        "verse_end": 21,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2235,8 +2782,17 @@
     },
     "uk": "О беззаконні начальники й [правителі], сповнені диявольської дії!",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 19,
+        "verse_end": 21,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2255,8 +2811,17 @@
     },
     "uk": "Хіба це передав вам Мойсей? Хіба так ви, читаючи закон, навчаєте інших? Ти, що кажеш не чинити перелюбу, [сам] чиниш перелюб? Ти, що проповідуєш не вбивати, сам убиваєш? Ти, що кажеш не пожадати, сам бажаєш осквернити дружину ближнього?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 20,
+        "verse_end": 21,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2275,8 +2840,17 @@
     },
     "uk": "[Скажіть же мені, начальники] Ізраїлю, хіба Бог, Який створив усе, [не бачить] цього? Хіба день [і] сонце не бачать вашого вчинку? Хіба земля, яку ви оскверняєте, не заволає?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 19,
+        "verse_end": 21,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2295,8 +2869,17 @@
     },
     "uk": "Навіщо ви, беззаконні, схиляєте цнотливу й непорочну душу неправдивими словами, щоб задовольнити свою пожадливість?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 20,
+        "verse_end": 21,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2355,8 +2938,17 @@
     },
     "uk": "Бо справді був із нею Юнак із небес, але не для тілесного єднання з нею, а щоб наблизитися [до неї].",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 21,
+        "verse_end": 21,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2375,8 +2967,17 @@
     },
     "uk": "Почувши ці слова, блаженна Сусанна відчула біль у серці й захистила своє тіло, [бо] не бажала бути оскверненою беззаконними старцями.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 22,
+        "verse_end": 23,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2395,8 +2996,17 @@
     },
     "uk": "Можна також збагнути істинний зміст того, що сталося із Сусанною. Адже й нині можна побачити, як це здійснюється на Церкві.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 22,
+        "verse_end": 23,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2415,8 +3025,17 @@
     },
     "uk": "Бо коли обидва народи змовляються погубити душі святих, вони вичікують слушного дня й, увійшовши до дому Божого, коли там усі моляться та прославляють Бога, хапають декого, силоміць відводять і тримають, говорячи: «Ходіть, погодьтеся з нами й шануйте наших богів. Якщо ж ні, ми засвідчимо проти вас». А тих, хто не бажає цього робити, приводять до [вікаріїв] та звинувачують у діях, що суперечать постанові кесаря, і їх засуджують на смерть.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 20,
+        "verse_end": 21,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2435,8 +3054,17 @@
     },
     "uk": "[Тоді, зітхнувши, Сусанна сказала]: «Тісно мені [з усіх боків]. Бо якщо я тепер зроблю це, то мені смерть; а якщо не зроблю, то не уникну ваших рук. [Але краще] мені, не вчинивши цього, потрапити до ваших рук, [ніж] згрішити перед Господом».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 22,
+        "verse_end": 23,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2455,8 +3083,17 @@
     },
     "uk": "Погляньте на слова цнотливої жінки, про яку піклується Бог: «Тісно мені, — говорить вона, — з усіх боків». Бо Церква зазнає утисків і тісноти не лише від юдеїв, а й від язичників та від так званих неправдиво названих християн: постійно бачачи її цнотливість і непохитність, вони силкуються погубити її.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 22,
+        "verse_end": 22,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2475,8 +3112,17 @@
     },
     "uk": "«Якщо ж, — говорить вона, — я зроблю це, то мені смерть». Бо непослух Богові й послух людям призводять до смерті та вічного покарання.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 22,
+        "verse_end": 22,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2495,8 +3141,17 @@
     },
     "uk": "«А якщо не зроблю, то не [уникну] ваших [рук]». І це вона сказала правдиво. Бо ті, кого приводять на суд за ім’я Христове, якщо виконають наказ людей, померли для Бога, але живуть для світу; якщо ж не виконають, то не уникнуть рук суддів, [але], засуджені ними, [помирають].",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 22,
+        "verse_end": 22,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2515,8 +3170,17 @@
     },
     "uk": "[Бо краще] нам, не вчинивши цього, потрапити до їхніх рук, ніж згрішити перед Господом. Адже краще несправедливо померти від рук людей, щоб жити з Богом, ніж погодитися з ними, бути ними відпущеними й потрапити до рук Божих.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 23,
+        "verse_end": 23,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2555,8 +3219,17 @@
     },
     "uk": "Цього здавна навчала нас блаженна Сусанна, в усьому являючи в собі прообрази таїнств Церкви. Її вірність, благочестя [і тілесна цнотливість проголошуються по всій землі донині].",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 22,
+        "verse_end": 23,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2575,8 +3248,17 @@
     },
     "uk": "[Отже, благаю всіх, хто читає це Писання: жінок і дів, малих] і [великих], маючи [перед очима суд] Божий, візьміть її за приклад і наслідуйте її. Тоді й ви, [як Сусанна], [зможете] одержати захист від Бога й бути визволеними від другої смерті Словом, Яке жило [в] Даниїлі.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 22,
+        "verse_end": 23,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2595,8 +3277,17 @@
     },
     "uk": "Ви, чоловіки, прагніть доброчесності Іосифа, а ви, жінки, — чистоти й вірності Сусанни. Не давайте приводу для ганебного наклепу проти вас, щоб не підтвердити як правдиве те, що сказали старці.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 22,
+        "verse_end": 23,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2615,8 +3306,17 @@
     },
     "uk": "Бо проникло багато неправдомовців та ошуканців, які зводять непорочні душі святих: одні розбещують жінок переконливими словами й [схиляють] їх до власних пожадань, а інші [гублять чоловіків єретичними словами, щоб виконати власну волю].",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 20,
+        "verse_end": 21,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2655,8 +3355,17 @@
     },
     "uk": "Отямтеся, [усі] святі, благаю вас! Полюбіть істину й пізнайте чистоту Сусанни, яка не стала рабою плоті через пожадливість насолоди й не піддалася впливові старців, але від [усього] серця боялася Бога, обравши тимчасову смерть, щоб уникнути другої смерті у вогні.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 22,
+        "verse_end": 23,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2675,8 +3384,17 @@
     },
     "uk": "Коли ж це відбувалося, говорить Писання, «Сусанна закричала гучним голосом, але й двоє старців закричали проти неї».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2695,8 +3413,17 @@
     },
     "uk": "До кого ж волала Сусанна, як не до Бога? Як і Ісая говорить: «Тоді ти взиватимеш, і Бог почує тебе; ще коли ти говоритимеш, Він скаже: ось Я тут».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2715,8 +3442,17 @@
     },
     "uk": "Але й двоє старців закричали проти неї. Бо беззаконні не перестають кричати проти нас, говорячи: «Геть із землі такого, бо не належить їм жити».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2735,8 +3471,17 @@
     },
     "uk": "І один із них побіг та відчинив двері саду, показуючи широкий і просторий шлях, яким ідуть до загибелі ті, хто слухається їх.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 25,
+        "verse_end": 25,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2755,8 +3500,17 @@
     },
     "uk": "Дівчата ж показали нам вузькі бічні двері, через які й самі вийшли.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 18,
+        "verse_end": 18,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2775,8 +3529,17 @@
     },
     "uk": "Слуги, почувши голос Сусанни, увійшли. Старці ж учинили протилежне: відчинивши [широкі] двері, вони підступно шукали приводу, щоб заподіяти їй смерть.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 26,
+        "verse_end": 26,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2795,8 +3558,17 @@
     },
     "uk": "Коли ж старці висловили свої слова, слуги дуже засоромилися, бо ніколи раніше не було сказано про Сусанну [лихого] слова.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 27,
+        "verse_end": 27,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2815,8 +3587,25 @@
     },
     "uk": "Як же, улюблені, цнотливе життя від дитинства приносить людині похвалу аж до смерті! Те саме [сталося із Сусанною, яка, ретельно] вивчаючи з раннього дитинства закон Мойсеїв і живучи доброчесно [та] цнотливо, зробила неправдоподібним звинувачення, висловлене проти неї старцями.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 3,
+        "verse_end": 3,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 27,
+        "verse_end": 27,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2875,8 +3664,17 @@
     },
     "uk": "І сталося наступного дня, коли народ зібрався до її чоловіка Іоакима, що прийшли й двоє старців, сповнені беззаконного задуму проти Сусанни, щоб умертвити її. Перед народом вони сказали: «Пошліть за Сусанною, дочкою Хелкії, яка є дружиною Іоакима». За нею послали, і прийшла вона сама, її батьки, [і діти її] та всі її [родичі].",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 28,
+        "verse_end": 30,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2895,8 +3693,17 @@
     },
     "uk": "Таке бачимо [й] нині: коли когось зі святих схоплюють і приводять до судилища, усі збігаються туди, щоб побачити, чим це для нього закінчиться.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 28,
+        "verse_end": 30,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2915,8 +3722,17 @@
     },
     "uk": "Сусанна ж була ніжною на вигляд і вельми вродливою. Адже вона була наділена красою — не розпусною тілесною красою, якою була наділена Ієзавель, і не обличчям, розмальованим різними барвами, але мала красу віри, цнотливості та освячення.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 31,
+        "verse_end": 31,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2935,8 +3751,17 @@
     },
     "uk": "Беззаконні ж наказали зняти з неї покривало, бо вона була покрита, щоб насититися її красою. Зрозуміймо, улюблені, чиєю є ця лиха дія. Адже тоді як апостол сказав: «Жінка повинна мати покривало на голові заради ангелів», вони вчинили протилежне: наказали зняти з неї покривало [перед народом і цього не соромилися].",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 32,
+        "verse_end": 32,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2955,8 +3780,17 @@
     },
     "uk": "[Підвівшись же] посеред народу, вони поклали руки на її голову, щоб і дотиком до неї задовольнити власну пожадливість.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 34,
+        "verse_end": 34,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2975,8 +3809,17 @@
     },
     "uk": "Вона ж, плачучи, підвела очі до неба, бо серце її уповало на Господа. Адже своїми сльозами вона прикликала Слово з небес, Яке мало через сльози воскресити померлого Лазаря.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 35,
+        "verse_end": 35,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2995,8 +3838,17 @@
     },
     "uk": "Старці ж сказали: «Коли ми самі прогулювалися в саду, вона ввійшла з двома служницями, зачинила двері саду й відіслала служниць. І прийшов до неї юнак, який ховався там, і ліг із нею. Ми ж, перебуваючи в кутку саду, побачили беззаконня й кинулися до них. [І побачивши їх у тілесному єднанні], ми не змогли [затримати] того юнака, бо він був [сильніший за] нас і, [відчинивши двері, вискочив назовні]. Її ж, [схопивши, ми запитували], хто був той юнак, але вона не захотіла [сказати нам]. Це ми засвідчуємо». І повірили їм як старцям [народу] та [суддям] і засудили її на смерть.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 36,
+        "verse_end": 41,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3015,8 +3867,17 @@
     },
     "uk": "Отже, нам належить бути непохитними в кожній справі, не дослухатися до неправдивих слів і не піддаватися легко авторитетові начальників, знаючи, що маємо дати звіт Богові. Натомість, осягнувши істину й прагнучи точності віри, належить бути угодними Богові.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 41,
+        "verse_end": 41,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3035,8 +3896,17 @@
     },
     "uk": "Бо сини Ізраїлеві колись легко повірили начальникам і, не дослідивши істини, стали винними у вбивстві, несправедливо засудивши Сусанну.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 41,
+        "verse_end": 41,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3055,8 +3925,17 @@
     },
     "uk": "Вона ж, прикликаючи небесного Захисника, вигукнула, [говорячи: «Боже вічний, Який знаєш таємне], Який [знаєш усе ще до його виникнення, Ти знаєш, що вони дали проти мене неправдиве свідчення]. І ось я [помираю], не вчинивши [нічого] з того, що вони [злобно вчинили] проти мене». І [почув] Бог її голос.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 42,
+        "verse_end": 44,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3075,8 +3954,17 @@
     },
     "uk": "Бо всіх, хто взиває до Нього від чистого серця, Бог вислуховує; від тих же, хто робить це з підступністю й лицемірством, Він відвертає Своє лице.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 44,
+        "verse_end": 44,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3095,8 +3983,17 @@
     },
     "uk": "«І коли її, — говорить Писання, — вели на смерть, Бог збудив святий дух у юнакові на ім’я Даниїл. І він вигукнув гучним голосом: я чистий від крові цієї жінки».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 45,
+        "verse_end": 46,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3115,8 +4012,17 @@
     },
     "uk": "Що ж сталося, улюблені? Звернімо увагу: чому це відвідання Господнє відбулося не до її засудження, а саме тоді, коли її вели на загибель? Щоб [явилися] велич і [сила] Божі.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 45,
+        "verse_end": 45,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3135,8 +4041,17 @@
     },
     "uk": "Як же саме? Коли Він бажає [визволити когось зі Своїх слуг], то [може] визволити й спасти його, [коли забажає і як забажає. Коли ж бажає] прийняти його до Себе, то [дозволяє] йому загинути, щоб, [після того як він витерпить муки], увінчати його, немов [мужнього подвижника], і [прославити].",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 45,
+        "verse_end": 45,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3155,8 +4070,25 @@
     },
     "uk": "Бо коли Сусанна [помолилася] й була почута, був посланий ангел Господній, який став [її] оборонцем і помічником, щоб погубити тих, хто замишляв проти неї зло.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 44,
+        "verse_end": 45,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 55,
+        "verse_end": 55,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3175,8 +4107,17 @@
     },
     "uk": "Побачивши його порив, блаженний Даниїл, будучи пророком і маючи Духа Божого, вигукнув: «Я невинний у крові цієї жінки», щоб і самому не стати винним у вбивстві, подібно до того, як учинив Пилат щодо Христа, омивши руки водою і сказавши: «Я невинний у цій крові».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 46,
+        "verse_end": 46,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3195,8 +4136,17 @@
     },
     "uk": "Але, можливо, хтось скаже, що це не написано в Писанні й [неможливо знати, чи Даниїл, побачивши ангела, вигукнув: «Я невинний у крові цієї жінки»].",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 46,
+        "verse_end": 46,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3235,8 +4185,17 @@
     },
     "uk": "Бо коли народ [почув] його голос [і здивувався], він відповів їм: «Невже ви такі нерозумні, сини Ізраїлеві? Не розслідувавши справи й не пізнавши [істини], ви засудили дочку Ізраїлеву? А тепер поверніться до судилища, бо ці люди дали проти неї неправдиве свідчення». І народ поспішно повернувся. Беззаконні ж, глузуючи з Даниїла й зневажаючи його як зовсім юного отрока, не бачачи в ньому сили Слова, сказали: «Іди сюди, сядь посеред нас і скажи нам, бо Бог дав тобі гідність старійшини».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 47,
+        "verse_end": 50,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3255,8 +4214,17 @@
     },
     "uk": "Він же сказав: «Відведіть їх далеко один від одного, і я допитаю їх». Коли ж їх розділили, він, [покликавши] одного, сказав [йому]: «Ти, що зістарився в лихих днях! Тепер спіткали тебе гріхи твої, які ти чинив раніше, виносячи несправедливі вироки, засуджуючи невинних і виправдовуючи винних, хоча Господь сказав: невинного й праведного не вбивай. Отже, якщо ти справді бачив її, скажи [мені, під яким] деревом ти бачив, як вони були разом?» Той відповів: «Під мастиковим деревом». Даниїл же сказав: «Справді, ти збрехав на власну голову, бо вже вийшов ангел Божий, одержавши від Бога вирок розсікти тебе навпіл».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 51,
+        "verse_end": 55,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3275,8 +4243,25 @@
     },
     "uk": "Отже, Даниїл розв’язав питання, яке ми досліджували. Адже слова «вже вийшов ангел Божий, одержавши від Бога вирок розсікти тебе навпіл» свідчать про те, що саме тоді, коли Сусанна помолилася Богові й була почута, був посланий ангел допомогти їй.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 44,
+        "verse_end": 45,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 55,
+        "verse_end": 55,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3315,8 +4300,17 @@
     },
     "uk": "[Так] отже, Писання заздалегідь звістило через пророка [Амоса], говорячи [до дому Ізраїлевого]: «Чи [чинить] Господь Бог щось, не [відкривши] спочатку цього Своїм [слугам], пророкам?» [Даниїлові] було явлено видіння, і в ньому збудився святий дух, щоб після проведеного ним розслідування ангел покарав їх як лихих неправдивих свідків.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 45,
+        "verse_end": 45,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3335,8 +4329,17 @@
     },
     "uk": "Але оскільки ми вже на початку розповіли, що двоє старців є прообразом двох народів — обрізаних та язичників, які постійно замишляють зло проти Церкви, — погляньмо на слова самого Даниїла й переконаймося, що Писання ні в чому не вводить нас в оману.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 5,
+        "verse_end": 5,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3355,8 +4358,17 @@
     },
     "uk": "Бо, говорячи першому: «Ти, що зістарився в лихих днях! Тепер спіткали тебе гріхи твої, які ти [чинив] раніше, виносячи [несправедливі вироки], [засуджуючи невинних] і виправдовуючи [винних], хоча [Господь сказав]: невинного й [праведного не вбивай]», — він звертався до нього як до знавця закону й того, хто [любить] закон.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 52,
+        "verse_end": 53,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3375,8 +4387,17 @@
     },
     "uk": "До другого ж він звернувся [не] так, але сказав йому: «Потомство Ханаана, [а не Юди]!» [Назвавши його хананеянином, він показав його як язичника, звертаючись до нього як до необрізаного: «Невже так пожадливість звела тебе, а краса спотворила твоє серце?»] Так ви чинили з дочками Ізраїлевими, і вони зі страху сходилися з вами, але дочка Юдина не стерпіла вашої безсоромності. Отже, якщо ти справді бачив її, скажи: під яким деревом ти бачив, як вони були разом?» Той відповів: «Під кам’яним дубом». Даниїл же сказав: «Справді, і ти збрехав на власну голову, бо ангел Божий має розпиляти тебе навпіл, щоб знищити вас».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 56,
+        "verse_end": 59,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3415,8 +4436,33 @@
     },
     "uk": "Бо коли старці [тоді бажали лихими словами задовольнити власну пожадливість і безсоромно] сказали: «Ми бачили їх у тілесному єднанні», блаженний Даниїл надав благопристойної форми тому, що вони висловили ганебно й нечисто, [запитавши їх]: «Під яким деревом ти бачив, як вони були разом?» Адже один зміст має спілкування, а інший — тілесне єднання.",
     "translation_status": "draft_grc",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 39,
+        "verse_end": 39,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 54,
+        "verse_end": 54,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 58,
+        "verse_end": 58,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_reviewed"
   },
   {
@@ -3435,8 +4481,17 @@
     },
     "uk": "Коли ж це сталося, говорить Писання, «усе зібрання вигукнуло гучним голосом і воздало хвалу Богові, бо Даниїл їхніми власними словами викрив їх як неправдивих свідків».",
     "translation_status": "draft_grc",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 60,
+        "verse_end": 61,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_reviewed"
   },
   {
@@ -3455,8 +4510,17 @@
     },
     "uk": "Що ж скажемо? Саме в тому, що один назвав мастикове дерево, а другий — кам’яний дуб, і полягав доказ.",
     "translation_status": "draft_grc",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 54,
+        "verse_end": 59,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_reviewed"
   },
   {
@@ -3475,8 +4539,17 @@
     },
     "uk": "Бо що вони могли б сказати? «Прагнучи схопити юнака, ми не роздивилися достеменно, яке то було дерево».",
     "translation_status": "draft_grc",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 54,
+        "verse_end": 59,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_reviewed"
   },
   {
@@ -3495,8 +4568,17 @@
     },
     "uk": "Але оскільки Божественне Писання в усьому навчає нас мудрості, провадячи до істини, тут належить [зрозуміти], що Дух змушував їх назвати [такі] дерева, яких не було насаджено в саду, щоб [власними] устами вони самі себе [звинуватили]. Бо [якби] вони [назвали] якесь із насаджених там дерев, то, можливо, [цими словами] [переконали б] народ. Проте сталося не так: вони назвали те, чого там не було.",
     "translation_status": "draft_grc",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 54,
+        "verse_end": 59,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_reviewed"
   },
   {
@@ -3515,8 +4597,17 @@
     },
     "uk": "Бо коли Даниїл своїми словами викрив помисли їхніх сердець, висловив їхню страшну пожадливість, яку вони ще мали у своїх очах, і виявив їхні таємні провини від початку, які вони чинили щодо дочок Ізраїлевих, то вони самі, викриті Святим Духом і затьмарені розумом, назвали дерева, яких там не було, щоб власними словами самі себе зв’язати.",
     "translation_status": "draft_grc",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 52,
+        "verse_end": 59,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_reviewed"
   },
   {
@@ -3535,8 +4626,17 @@
     },
     "uk": "Тому весь народ і всі її родичі, почувши це, вигукнули: «Вони збрехали, [бо] ані [мастикове дерево], ані кам’яний дуб [у саду] не [насаджені]».",
     "translation_status": "draft_grc",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 54,
+        "verse_end": 59,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_reviewed"
   },
   {
@@ -3555,8 +4655,17 @@
     },
     "uk": "Після цього все зібрання, [підвівшись], воздало [хвалу] Богові, Який [спасає] тих, хто уповає на Нього. І повстали вони проти двох старців та вчинили з ними так, як ті зловмисно задумали вчинити з ближнім, і умертвили їх, бо Даниїл їхніми власними словами викрив їх як неправдивих свідків. Так здійснилося сказане: «Хто копає яму ближньому, сам упаде в неї». І була врятована невинна кров того дня.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 60,
+        "verse_end": 62,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3575,8 +4684,17 @@
     },
     "uk": "Хелкія ж і його дружина разом з Іоакимом, її чоловіком, та всіма родичами прославили Бога за свою дочку, бо в ній не знайшлося нічого ганебного. А Даниїл від того дня й надалі став великим перед народом.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 63,
+        "verse_end": 64,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3595,8 +4713,17 @@
     },
     "uk": "Отже, улюблені, нам належить бути уважними в усьому, остерігаючись, щоб хтось, захоплений якимось гріхом, [сам через себе] не став винним щодо [власної] душі. Знаймо, що Бог є відплатником за все, бо Він увесь — око, і ніщо з того, що чиниться у світі, не приховане від Нього. Тому, повсякчас пильнуючи серцем і живучи цнотливо, наслідуйте Сусанну, насолоджуйтеся раєм, користуйтеся невичерпною водою, змийте всяку нечистоту й освятіться небесною олією, щоб представити Богові чисте тіло. Запаліть світильники й очікуйте Жениха, щоб, коли Він постукає, прийняти Його та прославити Бога через Христа, Якому слава навіки. Амінь.",
     "translation_status": "draft_grc",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 13,
+        "verse_start": 22,
+        "verse_end": 23,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_reviewed"
   }
 ]
