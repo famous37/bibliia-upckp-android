@@ -33,14 +33,19 @@ def parse_usfm(source):
         if v is None:continue
         # Section headings, references and metadata belong to presentation,
         # not the preceding verse. Remove only their marked lines.
-        token=re.sub(r'(?m)^[ \t]*\\(?:s\d*|ms\d*|mr|r|sr|d|sp|cl|cp|rem|h\d*|toc\d*|mt\d*|mte\d*|b|pb)\b[^\n]*',' ',token)
-        token=re.sub(r'\\(?:p|m|q\d*|qm\d*|pi\d*|mi|pc|pr|cls|pmo|pm|pmc|pmr|li\d*|lim\d*|nb|po|ph\d*|b)\b[ \t]*',' ',token)
+        token=re.sub(r'(?m)^[ \t]*\\(?:s\d*|ms\d*|mr|r|sr|d|sp|cl|cp|rem|h\d*|toc\d*|mt\d*|mte\d*|qc|b|pb)\b[^\n]*',' ',token)
+        token=re.sub(r'\\(?:p|m|q\d*|qm\d*|qr|qa|qd|pi\d*|mi|pc|pr|cls|pmo|pm|pmc|pmr|li\d*|lim\d*|nb|po|ph\d*|b)\b[ \t]*',' ',token)
         parts.append(token)
     flush()
     if not chapters:return code,[]
+    for chapter,rows in chapters.items():
+        labels=[str(v) for v,t in rows]
+        assert len(labels)==len(set(labels)),(code,chapter,'duplicate verse label')
+        assert all(t.strip() for v,t in rows),(code,chapter,'empty verse')
     assert set(chapters)==set(range(1,max(chapters)+1)),(code,list(chapters))
     return code,[{'n':i,'mark':'','rows':chapters[i]} for i in range(1,max(chapters)+1)]
 def fetch(key):
+    required={code for _,code,_ in NT} | {'2ES'} if key=='ASVBT' else {code for _,code,_ in OT if code!='2ES'}
     filename=SOURCES[key]+'_usfm.zip'
     url='https://raw.githubusercontent.com/basil/bible/master/sources/'+filename
     req=urllib.request.Request(url,headers={'User-Agent':'Bibliia-Android-build/1.0'})
@@ -53,11 +58,13 @@ def fetch(key):
             if not name.lower().endswith(('.usfm','.sfm')):continue
             source=z.read(name).decode('utf-8-sig')
             if not re.search(r'^\\id\s+',source,re.M) or not re.search(r'\\v\s+\d',source):continue
+            code=re.search(r'^\\id\s+(\S+)',source,re.M).group(1).upper()
+            if code not in required:continue
             code,data=parse_usfm(source)
             if data:
                 assert code not in books,(key,code,'duplicate')
                 books[code]=data
-    assert books,(key,'No books parsed')
+    assert set(books)==required,(key,'missing',sorted(required-set(books)))
     print(key,sorted(books),digest,flush=True)
     return books,{'url':url,'original':'https://ebible.org/Scriptures/'+filename,'sha256':digest,'license':'Public Domain'}
 # Keep distinct Greek source divisions rather than inventing a Ukrainian verse mapping.
@@ -90,7 +97,7 @@ def main():
             write(ROOT/f'{ident}.json',data)
     assert len(NT)==27 and total>30000,(len(NT),total)
     assert 'beginning' in json.loads((ROOT/'0.json').read_text())[0]['rows'][0][1].lower()
-    assert any('God so loved' in t for v,t in json.loads((ROOT/'60.json').read_text())[2]['rows'])
+    assert any('god so loved' in t.lower() for v,t in json.loads((ROOT/'60.json').read_text())[2]['rows'])
     write(ROOT/'catalog.json',catalog)
     write(ROOT/'provenance.json',{'sources':provenance,'books':len(catalog),'rows':total,'versification':'source-native; no cross-edition verse mapping'})
     print('English books:',len(catalog),'verse rows:',total)

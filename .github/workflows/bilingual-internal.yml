@@ -17,6 +17,11 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
+      - name: Validate English corpus before Android build
+        run: |
+          python3 tools/test_import_english_bible.py
+          python3 tools/import_english_bible.py
+          node --check app/src/main/assets/reader/reader.js
       - uses: actions/download-artifact@v4
         with:
           name: bibliia-chrysostom-rc5-test
@@ -30,8 +35,6 @@ jobs:
           python3 tools/prepare_ukrainian_exegesis.py --previous previous/dist/Bibliia-UPCKP-3.0.0-rc.5.apk --out app/src/main/assets/reader/data/offline-commentaries.json --report corpus-audit.json
           python3 tools/import_theophylact.py --data app/src/main/assets/reader/data --report theophylact-audit.json
           python3 tools/import_church_appendices.py --data app/src/main/assets/reader/data --report appendices-audit.json
-          python3 tools/import_english_bible.py
-          node --check app/src/main/assets/reader/reader.js
           git diff --exit-code -- app/src/main/assets/reader/data/catalog.json
       - name: Install Android SDK
         run: |
