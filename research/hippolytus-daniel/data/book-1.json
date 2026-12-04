@@ -52,6 +52,14 @@
         "verse_end": 3,
         "relation": "allusion",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 35,
+        "chapter": 1,
+        "verse_start": 1,
+        "verse_end": 3,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -200,8 +208,17 @@
     },
     "uk": "Після смерті свого батька Іоахаз був помазаний народом на царство у віці двадцяти трьох років.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 12,
+        "chapter": 23,
+        "verse_start": 31,
+        "verse_end": 31,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -220,8 +237,25 @@
     },
     "uk": "На третьому місяці його царювання проти нього виступив фараон Нехао. Схопивши його, він відвів його у кайданах до Єгипту й наклав на землю данину: сто талантів срібла та десять талантів золота. Замість нього поставив царем над землею його брата Еліакима, якого перейменував на Іоакима. Той царював одинадцять років.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 14,
+        "chapter": 36,
+        "verse_start": 2,
+        "verse_end": 5,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 12,
+        "chapter": 23,
+        "verse_start": 31,
+        "verse_end": 36,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -248,6 +282,14 @@
         "verse_end": 2,
         "relation": "allusion",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 14,
+        "chapter": 36,
+        "verse_start": 6,
+        "verse_end": 7,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -269,8 +311,25 @@
     },
     "uk": "Ув’язнений як приятель фараона, який поставив його на царство, він на тридцятому році був виведений із в’язниці Евіл-Меродахом, царем Вавилонським. Той обстриг йому голову; він був його радником і їв з ним за одним столом до дня смерті.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 12,
+        "chapter": 25,
+        "verse_start": 27,
+        "verse_end": 30,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 35,
+        "chapter": 52,
+        "verse_start": 31,
+        "verse_end": 34,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -289,8 +348,17 @@
     },
     "uk": "Отже, після того, як його відвели, його син Іоаким царював три роки.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 12,
+        "chapter": 24,
+        "verse_start": 8,
+        "verse_end": 8,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -309,8 +377,17 @@
     },
     "uk": "Проти нього виступив Навуходоносор і переселив до Вавилона його самого та десять тисяч мужів з народу. Замість нього він поставив Ієхонію, брата його батька, якого перейменував на Седекію. Уклавши з ним угоди та скріпивши їх клятвами, він повернувся до Вавилона.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 12,
+        "chapter": 24,
+        "verse_start": 10,
+        "verse_end": 17,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -329,8 +406,17 @@
     },
     "uk": "Той, процарювавши одинадцять років, відступив від нього й піддався фараонові, царю Єгипетському.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 12,
+        "chapter": 24,
+        "verse_start": 18,
+        "verse_end": 20,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -349,8 +435,17 @@
     },
     "uk": "На дванадцятому році проти нього прийшов Навуходоносор з усім військом халдеїв. Вони оточили місто облоговими укріпленнями, облягли його зусібіч і стиснули з усіх боків. Через це більшість його мешканців загинула від голоду, інші полягли від меча, а декого взяли в полон. Місто спалили вогнем, а храм і міський мур зруйнували.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 12,
+        "chapter": 25,
+        "verse_start": 1,
+        "verse_end": 10,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -369,8 +464,25 @@
     },
     "uk": "Військо халдеїв забрало всі скарби, знайдені в домі Господньому, а Навузардан, начальник кухарів, порубав усі посудини — золоті й срібні — та всю мідь і відвіз їх до Вавилона. Самого ж Седекію, він же Ієхонія, який уночі тікав із сімомастами мужами, війська халдеїв переслідували, наздогнали в Єрихоні й привели до царя Вавилонського в Девлафу.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 12,
+        "chapter": 25,
+        "verse_start": 4,
+        "verse_end": 6,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 12,
+        "chapter": 25,
+        "verse_start": 13,
+        "verse_end": 17,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -409,8 +521,25 @@
     },
     "uk": "Схопивши його синів, цар заколов їх перед його очима, а Седекію, він же Ієхонія, осліпив і закував у залізні кайдани. Його відвели до Вавилона, де він молов на жорнах до дня своєї смерті.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 12,
+        "chapter": 25,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 35,
+        "chapter": 52,
+        "verse_start": 10,
+        "verse_end": 11,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -449,8 +578,17 @@
     },
     "uk": "На ньому здійснилося пророцтво пророка Єремії, який говорить: «Живий Я, говорить Господь: навіть коли б Ієхонія, син Іосії, цар Юдейський, був печаткою на Моїй правій руці, і звідти Я зірву тебе й віддам тебе в руки тих, хто шукає твоєї душі, перед чиїм обличчям ти тремтиш, у руки халдеїв. І викину тебе та матір твою, яка народила тебе, у землю, в якій ти не народився, і там ви помрете. А до землі, до якої прагнуть їхні душі, вони не повернуться. Зневажений Ієхонія, немов непридатна посудина, в якій немає потреби, бо його викинуто й вигнано в землю, якої він не знав. Земле, земле, слухай слово Господнє! Запиши цього мужа як вигнанця, бо не постане з його потомства той, хто сидів би на престолі Давида й надалі володарював у Юдеї».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 35,
+        "chapter": 22,
+        "verse_start": 24,
+        "verse_end": 30,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -475,6 +613,22 @@
         "chapter": 13,
         "verse_start": 45,
         "verse_end": 64,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 35,
+        "chapter": 25,
+        "verse_start": 11,
+        "verse_end": 12,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 14,
+        "chapter": 36,
+        "verse_start": 20,
+        "verse_end": 21,
         "relation": "allusion",
         "numbering": "filaret_app"
       }
@@ -741,8 +895,17 @@
     },
     "uk": "Бо коли Єзекія, цар Юдейський, захворів смертельною хворобою, до нього прийшов пророк Ісая й сказав йому: «Розпорядися щодо синів твоїх, дочок твоїх і дому батька твого, бо ти помреш і не житимеш».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 34,
+        "chapter": 38,
+        "verse_start": 1,
+        "verse_end": 1,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -761,8 +924,17 @@
     },
     "uk": "Засмутившись від цих слів, Єзекія повернув своє обличчя до стіни й помолився Господу, говорячи: «Господи, згадай мене, як я ходив перед Тобою в істині й вірності, з усією повнотою серця, і чинив те, що було угодне Тобі». І заплакав Єзекія великим плачем.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 34,
+        "chapter": 38,
+        "verse_start": 2,
+        "verse_end": 3,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -781,8 +953,17 @@
     },
     "uk": "Коли ж це сталося, Ісая був посланий до нього вдруге й говорить йому: «Так говорить Господь, Бог Давида, батька твого: Я почув молитву твою і побачив сльози твої. Ось Я додаю до днів твоїх п’ятнадцять років життя і визволю тебе з руки царя Ассирійського. І ось тобі знамення від Господа, що Господь виконає це слово, яке Він сказав: ось Я повертаю назад тінь на сходинках дому батька твого, якими спустилося сонце, на десять сходинок, якими спустилася тінь», — так що той день тривав тридцять дві години.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 34,
+        "chapter": 38,
+        "verse_start": 4,
+        "verse_end": 8,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -801,8 +982,17 @@
     },
     "uk": "Бо коли сонце пройшло свій шлях і досягло десятої години, а тінь спустилася на десять сходинок храмового дому, сонце за словом Господнім повернулося назад на десять сходинок, і стало двадцять годин. Потім сонце, знову пройшовши своїм шляхом у встановленому для нього порядку, пішло до заходу. Отже, стало тридцять дві години.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 34,
+        "chapter": 38,
+        "verse_start": 8,
+        "verse_end": 8,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -821,8 +1011,17 @@
     },
     "uk": "Але, можливо, хтось скаже: неможливо, щоб це сталося. О людино, що неможливе для Бога? Чи не Він від початку створив усе творіння з небуття й установив у ньому стихії для освітлення дня й ночі? Йому все підкоряється й служить, і все, слухаючи Його голосу, тремтить. Отже, неможливе для людей можливе для Бога.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 0,
+        "chapter": 1,
+        "verse_start": 14,
+        "verse_end": 18,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -881,8 +1080,17 @@
     },
     "uk": "Отже, Той, Хто від початку визначив межі небесним стихіям і Своєю владою встановив для них шляхи невпинного руху, хіба не може переміщувати їх, повертати й змінювати, коли забажає?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 0,
+        "chapter": 1,
+        "verse_start": 14,
+        "verse_end": 18,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -901,8 +1109,25 @@
     },
     "uk": "Бо за Ісуса сонце стало над Гаваоном, а місяць — над долиною Аїалонською на цілий день. За Єзекії ж разом із сонцем повертався назад і місяць, щоб не сталося зіткнення двох стихій, якби вони безладно рухалися назустріч одна одній. Коли ж страждав Господь, здригнулися не лише стихії, а й сам день та весь світ.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 34,
+        "chapter": 38,
+        "verse_start": 8,
+        "verse_end": 8,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 27,
+        "verse_start": 45,
+        "verse_end": 51,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -921,8 +1146,17 @@
     },
     "uk": "Так само й тоді, за Єзекії, халдей Мародах, цар Вавилонії, був вражений тим, що сталося. Оскільки він займався мистецтвом спостереження за зорями й точно вимірював рух світил, то, довідавшись про причину цього явища, послав Єзекії листи й дари.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 34,
+        "chapter": 39,
+        "verse_start": 1,
+        "verse_end": 1,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -941,8 +1175,17 @@
     },
     "uk": "Так само вчинили й волхви, які прийшли зі сходу. Бо коли Господь народився у Вифлеємі й на небі, згідно з пророцтвом, з’явилася зоря, волхви, здивовані цим знаменням, прийшли до Єрусалима, говорячи: «Де Той, Хто народився Царем Юдейським? Бо ми бачили зорю Його на сході й прийшли поклонитися Йому».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 61,
+        "chapter": 2,
+        "verse_start": 1,
+        "verse_end": 2,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -961,8 +1204,17 @@
     },
     "uk": "Так само й халдеї тоді, не виявивши звичного руху сонця, вшанували Єзекію дарами й листами як мужа богобоязливого і праведного, здивувавшись знаменню, яке було дане йому Богом.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 34,
+        "chapter": 39,
+        "verse_start": 1,
+        "verse_end": 1,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -981,8 +1233,17 @@
     },
     "uk": "[Єзекія зрадів цьому й показав їм] усі скарби, що були в домі Господньому, а потім усе своє багатство [і] славу.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 34,
+        "chapter": 39,
+        "verse_start": 2,
+        "verse_end": 2,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1001,8 +1262,17 @@
     },
     "uk": "[Потім], коли пророк Ісая запитав: «Хто ці мужі і звідки вони прийшли до тебе?», Єзекія відповів: «З далекої землі прийшли до мене, із землі Вавилонської».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 34,
+        "chapter": 39,
+        "verse_start": 3,
+        "verse_end": 3,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1021,8 +1291,17 @@
     },
     "uk": "[Ісая] запитав його: «Що вони бачили у твоєму домі?» Єзекія відповів: «Усе, що є в моєму домі, вони бачили, і немає нічого, чого б я не показав їм, навіть [того], що є в моїх скарбницях».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 34,
+        "chapter": 39,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1041,8 +1320,17 @@
     },
     "uk": "І сказав Ісая Єзекії: «Слухай слово Господа Вседержителя Саваофа. Ось надходять дні, говорить Господь, коли буде забрано все, що є у твоєму домі, і все, що нагромадили твої батьки до цього дня; усе буде віднесено до Вавилона, [і нічого не залишать, говорить Господь. І з дітей твоїх], {[які вийдуть] із [тебе]}, яких ти породив, візьмуть декого, і [будуть вони євнухами] в домі царя».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 34,
+        "chapter": 39,
+        "verse_start": 5,
+        "verse_end": 7,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1066,6 +1354,14 @@
         "book_id": 40,
         "chapter": 1,
         "verse_start": 1,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 34,
+        "chapter": 39,
+        "verse_start": 6,
         "verse_end": 7,
         "relation": "commentary",
         "numbering": "filaret_app"
@@ -1156,6 +1452,14 @@
         "verse_end": 8,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 35,
+        "chapter": 15,
+        "verse_start": 19,
+        "verse_end": 19,
+        "relation": "quotation",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -1177,8 +1481,17 @@
     },
     "uk": "Зрозумій же, о людино, сказане. Отчі уста вивели із Себе дорогоцінне Слово, щоб Слово знову, вдруге, явилося, народжуючись від святих: Воно завжди народжує святих і Саме знову народжується від святих.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 35,
+        "chapter": 15,
+        "verse_start": 19,
+        "verse_end": 19,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1204,6 +1517,14 @@
         "verse_start": 8,
         "verse_end": 8,
         "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 4,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "allusion",
         "numbering": "filaret_app"
       }
     ],
@@ -1524,8 +1845,17 @@
     },
     "uk": "Вона ж була дочкою священника Хелкії, який знайшов книгу закону в домі Господньому, коли цар Іосія наказав йому очистити Святе Святих.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 12,
+        "chapter": 22,
+        "verse_start": 8,
+        "verse_end": 8,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1544,8 +1874,17 @@
     },
     "uk": "Її братом був пророк Єремія, якого після вавилонського полону народу разом із тими, хто залишився, відвели до Єгипту. Він оселився в Тафнах і, пророкуючи там, був побитий ними камінням до смерті.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 35,
+        "chapter": 43,
+        "verse_start": 5,
+        "verse_end": 7,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1593,8 +1932,17 @@
     },
     "uk": "Бо й Матфей, бажаючи простежити чистий і непорочний рід Христа за плоттю аж до Іосифа, дійшовши до Іосії, пропустив п’ятьох його синів і назвав Ієхонію, народженого у Вавилоні від Сусанни, переходячи від праведного потомства до праведного. Бо говорить: «Іосія породив Ієхонію та братів його під час переселення до Вавилона».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 61,
+        "chapter": 1,
+        "verse_start": 11,
+        "verse_end": 11,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1613,8 +1961,17 @@
     },
     "uk": "Як же це довести? Адже Іосія, процарювавши в землі Юдейській тридцять один рік, там і помер. Як же він, померши там, міг породити Ієхонію у Вавилоні?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 12,
+        "chapter": 22,
+        "verse_start": 1,
+        "verse_end": 1,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1641,6 +1998,22 @@
         "verse_end": 2,
         "relation": "quotation",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 35,
+        "chapter": 22,
+        "verse_start": 30,
+        "verse_end": 30,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 1,
+        "verse_start": 11,
+        "verse_end": 11,
+        "relation": "commentary",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -1662,8 +2035,17 @@
     },
     "uk": "Отже, від неї народився Ієхонія, Ієхонія породив Салафіїля, а Салафіїль породив Зоровавеля. Той разом із книжником Ездрою та Ісусом, сином Іоседека, піднявся до Єрусалима за наказом Кира Перського. Так рід батьків залишався чистим аж до народження Ісуса Христа.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 61,
+        "chapter": 1,
+        "verse_start": 12,
+        "verse_end": 12,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1718,6 +2100,14 @@
         "verse_start": 3,
         "verse_end": 3,
         "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 7,
+        "verse_start": 16,
+        "verse_end": 20,
+        "relation": "allusion",
         "numbering": "filaret_app"
       }
     ],
@@ -2369,8 +2759,17 @@
     },
     "uk": "А те, що рай, насаджений Богом в Едемі, став прообразом і образом Церкви, ті, хто прагне знань, можуть цілком ясно зрозуміти.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 0,
+        "chapter": 2,
+        "verse_start": 8,
+        "verse_end": 9,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2429,8 +2828,17 @@
     },
     "uk": "[Едемом] же [названо] місце насолоди, [тобто] рай. Він був насаджений на сході, прикрашений прекрасними деревами й різноманітними плодами. Тому можна зрозуміти, що зібрання праведників є святим місцем, у якому насаджена Церква.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 0,
+        "chapter": 2,
+        "verse_start": 8,
+        "verse_end": 9,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2489,8 +2897,17 @@
     },
     "uk": "Отже, однодумність і спільний шлях святих — ось що становить Церкву, духовний дім Божий, насаджений на Христі, немов на сході. Тим, хто [входить] до нього, [являються] різноманітні й квітучі [дерева]: рід отців, [від початку] відокремлений, [діяння пророків, які] здійснилися [після закону, сонм апостолів], що [стали] мудрими через Слово, усі мученики, [спасенні] кров’ю [Христа], покликання дів, освячених водою, сонм учителів і чин єпископів, священників та левітів.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 0,
+        "chapter": 2,
+        "verse_start": 8,
+        "verse_end": 9,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2509,8 +2926,17 @@
     },
     "uk": "І [все це], прикрашене всіляким розмаїттям, [квітне] у Церкві, не підлягаючи тлінню. Причащаючись їхніх плодів, ми радіємо, споживаючи духовну й небесну поживу, яка від них походить.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 0,
+        "chapter": 2,
+        "verse_start": 9,
+        "verse_end": 9,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2529,8 +2955,17 @@
     },
     "uk": "Бо самі блаженні патріархи послужили нам, передавши слова Божі, немов квітучі дерева, насаджені в раю, які повсякчас носять на собі плід, щоб ми [пізнавали й донині] Христа — солодкий плід, що походить від них, плід життя, даний нам.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 0,
+        "chapter": 2,
+        "verse_start": 9,
+        "verse_end": 9,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2549,8 +2984,17 @@
     },
     "uk": "У цьому [Едемі] витікає ріка невичерпних [вод], і чотири ріки, що [виходять із неї], напоюють [усю] землю [людей], [як] це видно й у Церкві. Бо Христос, будучи рікою, [через] чотиричастинне спасительне Євангеліє [все] оберігає і в [усьому] присутній. Він зрошує й напоює всіх, хто вірує в Нього, [як говорить] пророк: «Ріки потечуть із нутра його».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 0,
+        "chapter": 2,
+        "verse_start": 10,
+        "verse_end": 14,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2569,8 +3013,17 @@
     },
     "uk": "Отже, в раю були явлені дерево пізнання і дерево життя, як нині в Церкві закон і Слово являються немов два насаджені дерева. Бо через закон приходить пізнання гріха, а через Слово даруються життя і відпущення гріховних провин.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 0,
+        "chapter": 2,
+        "verse_start": 9,
+        "verse_end": 9,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2589,8 +3042,17 @@
     },
     "uk": "Бо й тоді Адам, не послухавшись Бога та скуштувавши від дерева пізнання, був вигнаний із раю: узятий із землі, він знову розпався на землю.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 0,
+        "chapter": 3,
+        "verse_start": 17,
+        "verse_end": 24,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2609,8 +3071,17 @@
     },
     "uk": "Так само й [той, хто увірував], але не [зберіг] заповідей, позбавляється Святого Духа. Вигнаний із Церкви й більше не одержуючи Його, він, ставши [землею], мусить повернутися до своєї ветхої людини.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 0,
+        "chapter": 3,
+        "verse_start": 23,
+        "verse_end": 24,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2703,6 +3174,14 @@
         "verse_end": 18,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 7,
+        "verse_start": 13,
+        "verse_end": 14,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -2731,6 +3210,14 @@
         "verse_start": 18,
         "verse_end": 18,
         "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 0,
+        "chapter": 3,
+        "verse_start": 1,
+        "verse_end": 6,
+        "relation": "allusion",
         "numbering": "filaret_app"
       }
     ],
@@ -3285,6 +3772,14 @@
         "verse_end": 23,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 0,
+        "chapter": 39,
+        "verse_start": 7,
+        "verse_end": 12,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -3421,6 +3916,14 @@
         "verse_end": 24,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 34,
+        "chapter": 58,
+        "verse_start": 9,
+        "verse_end": 9,
+        "relation": "quotation",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -3479,6 +3982,14 @@
         "verse_end": 25,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 7,
+        "verse_start": 13,
+        "verse_end": 13,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -3507,6 +4018,14 @@
         "verse_start": 18,
         "verse_end": 18,
         "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 7,
+        "verse_start": 14,
+        "verse_end": 14,
+        "relation": "allusion",
         "numbering": "filaret_app"
       }
     ],
@@ -3729,6 +4248,14 @@
         "verse_start": 31,
         "verse_end": 31,
         "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 12,
+        "chapter": 9,
+        "verse_start": 30,
+        "verse_end": 30,
+        "relation": "allusion",
         "numbering": "filaret_app"
       }
     ],
@@ -4113,6 +4640,14 @@
         "chapter": 13,
         "verse_start": 46,
         "verse_end": 46,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 27,
+        "verse_start": 24,
+        "verse_end": 24,
         "relation": "quotation",
         "numbering": "filaret_app"
       }
@@ -4720,6 +5255,14 @@
         "verse_start": 22,
         "verse_end": 23,
         "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 25,
+        "verse_start": 1,
+        "verse_end": 13,
+        "relation": "allusion",
         "numbering": "filaret_app"
       }
     ],
