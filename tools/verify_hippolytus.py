@@ -1,17 +1,22 @@
 """Verify the provisional Hippolytus pack against the exact bundled Filaret verse IDs."""
-import json,collections
+import json,collections,re,unicodedata
 from pathlib import Path
 root=Path('app/src/main/assets/reader/data')
 p=json.loads((root/'hippolytus-daniel.json').read_text())
 assert p['editorialStatus']=='draft'
 assert p['sourceCommit']=='50f7965f870925cf82d36550623951fb00ef4c0d'
 counts=collections.Counter();seen=set();refs=0;mapped=0;cache={}
+assert p['license']=='CC BY 4.0' and p['licenseUrl']=='https://creativecommons.org/licenses/by/4.0/'
+assert len({e['id'] for e in p['entries']})==len(p['entries'])
 for e in p['entries']:
     assert e['authorId']=='hippolytus' and e['editorialStatus']=='draft'
     assert len(e['paragraphs'])==len(e['sections'])
     for t,s in zip(e['paragraphs'],e['sections']):
         ident=s['section'];b,c,n=map(int,ident.split('.'))
         assert ident not in seen and t.startswith(ident+' ') and t[len(ident)+1:].strip()
+        assert unicodedata.normalize('NFC',t)==t,('non-NFC',ident)
+        assert not re.search(r'[\ufffd\u200b\ufeff]',t),('invalid encoding',ident)
+        assert not re.search(r'[а-яіїєґ][А-ЯІЇЄҐ]|[.!?;][А-ЯІЇЄҐа-яіїєґ]',t),('editorial spacing',ident)
         seen.add(ident);counts[b]+=1
         mapped+=bool(s['refs'])
         for r in s['refs']:

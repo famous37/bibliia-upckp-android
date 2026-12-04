@@ -22,6 +22,8 @@ try{
  const after=await p.evaluate(()=>current.ch.rows[currentPosition().r]?.[0]);
  console.log('Target visible verse:',after);
  assert.equal(after,16);
+ assert.match(await p.locator('[data-turn="-1"]').getAttribute('aria-label'),/^Previous: /);
+ assert.match(await p.locator('[data-turn="1"]').getAttribute('aria-label'),/^Next: /);
  assert.equal(await p.locator('[data-tab="fathers"]').count(),0);
  assert.equal(await p.locator('#copy-selection').count(),0);
  await p.evaluate(()=>{const words=document.querySelectorAll('.passage .words');const r=document.createRange();r.setStart(words[1].firstChild,0);r.setEnd(words[3].firstChild,5);const s=getSelection();s.removeAllRanges();s.addRange(r);});
@@ -42,6 +44,8 @@ try{
  await p.click('#language-switch');
  await p.waitForFunction(()=>language==='uk'&&current?.b.id===60&&current?.ch.n===3&&!freezing);
  assert.equal(await p.locator('[data-tab="fathers"]').count(),1);
+ assert.match(await p.locator('[data-turn="-1"]').getAttribute('aria-label'),/^Назад: /);
+ assert.match(await p.locator('[data-turn="1"]').getAttribute('aria-label'),/^Далі: /);
  await p.click('[data-tab="fathers"]');
  await p.waitForSelector('.father-author-list');
  const authorRows=p.locator('.father-author-list .father-group');

@@ -585,7 +585,7 @@ function turns(){
     const label=p?ref(byId.get(p[0]),p[1],0):'';
     return '<button class="btn turn-button" data-turn="'+d+'" '+(p?'aria-label="'+esc(name+': '+label)+'"':'disabled')+'>'+(d<0?icon(ico):'')+'<span class="turn-copy"><span>'+name+'</span>'+(p?'<small>'+esc(label)+'</small>':'')+'</span>'+(d>0?icon(ico):'')+'</button>';
   }
-  return '<div class="buttons chapter-turns">'+button(-1,'Назад','prev')+button(1,'Далі','next')+'</div>';
+  return '<div class="buttons chapter-turns">'+button(-1,tr('Назад','Previous'),'prev')+button(1,tr('Далі','Next'),'next')+'</div>';
 }
 async function openChapter(id,n,r=null,opts={}){
   if(opts.push)pushHistory();else if(!opts.seamless)savePlace();
