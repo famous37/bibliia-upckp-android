@@ -3014,7 +3014,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Тієї самої ночі був убитий Валтасар, цар халдейський, і Дарій Мідянин одержав царство, маючи шістдесят два роки.",
+    "uk": "Тієї самої ночі було вбито Валтасара, царя халдейського, і Дарій Мідянин одержав царство, маючи шістдесят два роки.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3027,7 +3027,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Вік Дарія 62 роки збережено як біблійну цитату за Іполитом."
   },
   {
     "id": "hippolytus_daniel.3.18.3",
@@ -3043,7 +3045,7 @@
       "supplied": 2,
       "surplus": 1
     },
-    "uk": "Коли ж Даниїл роз’яснив значення напису, як оповідає Писання, тієї самої ночі [і слово здійснилося, і царство вавилонян перейшло] до мідян, як сказано Даниїлом: «Він поставляє царів і усуває їх, знаючи те, що в темряві, і світло перебуває з Ним».",
+    "uk": "Коли ж Даниїл роз’яснив значення напису, як оповідає Писання, [тієї] самої ночі [і слово здійснилося, і царство вавилонян перейшло] до мідян, як сказано Даниїлом: «Він поставляє царів і усуває їх, знаючи те, що в темряві, і світло перебуває з Ним».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3064,7 +3066,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Збережено реконструйовану частину про перехід царства та поєднання висловів Дан. 2:21–22. Надлишкове {ἄν} не відтворено."
   },
   {
     "id": "hippolytus_daniel.3.19.1",
@@ -3093,7 +3097,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Дарій, прозваний Ассуїром, — авторське іменування; не виправлено за сучасними історичними реконструкціями. πνεῦμα περισσόν — надзвичайний дух; німецький свідок додає «Божий»."
   },
   {
     "id": "hippolytus_daniel.3.19.2",
@@ -3122,7 +3128,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Порівняння з Іосифом і фараоном — авторська біблійна аналогія."
   },
   {
     "id": "hippolytus_daniel.3.19.3",
@@ -3138,7 +3146,7 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Коли ж це сталося, начальники й сатрапи, спонукані заздрістю, шукали приводу проти Даниїла, щоб, знайшовши якусь нагоду звинуватити його, умертвити його. Щоб здійснилося сказане нами трохи раніше: коли хтось є благочестивим і боїться Бога, маючи від Бога благодать і мудрість, його ненавидять інші люди, бо самі вони не удостоїлися тієї самої благодаті.",
+    "uk": "Коли ж це сталося, начальники й сатрапи, спонукані заздрістю, шукали приводу проти Даниїла, щоб, скориставшись якоюсь нагодою, звинуватити й умертвити його. Так мало здійснитися сказане нами трохи раніше: коли хтось благочестивий, боїться Бога й має від Бога благодать і мудрість, інші люди ненавидять його, бо самі не удостоїлися тієї самої благодаті.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3151,7 +3159,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Посилання на попередній виклад про заздрість у III.16.4 збережено; реконструйований сполучник не має окремого відповідника."
   },
   {
     "id": "hippolytus_daniel.3.19.4",
@@ -3180,7 +3190,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "πιστικώτερος — надійніший, гідніший довіри; не звужено до релігійної віри."
   },
   {
     "id": "hippolytus_daniel.3.19.5",
@@ -3209,7 +3221,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Збережено три терміни πρόφασις, παράπτωμα, ἀμπλάκημα — привід, провина, переступ."
   },
   {
     "id": "hippolytus_daniel.3.19.6",
@@ -3225,7 +3239,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо він не лише зберігав заповіді Божі відповідно до закону, але й царськими справами управляв із великою старанністю й точністю, не бажаючи осквернити своє чисте сумління жодною нечистою справою заради малої вигоди.",
+    "uk": "Бо він не лише зберігав заповіді Божі відповідно до закону, а й провадив царські справи з великою старанністю й точністю, не бажаючи заради малої вигоди осквернити своє чисте сумління жодною нечистою справою.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3238,7 +3252,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ἐπιμέλεια / ἀκρίβεια — старанність і точність; автор розрізняє виконання Божих заповідей та сумлінне провадження державних справ."
   },
   {
     "id": "hippolytus_daniel.3.20.1",
@@ -3254,7 +3270,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо скільки тоді було таких, хто вдавав із себе друзів Даниїла, а в серці зловмисно ненавидів його! Вони потай посилали йому дари через інших людей і обіцяли дати значні кошти, бажаючи випробувати його простосердість, щоб, одержавши нарешті привід проти нього, звернутися до царя зі звинуваченням, ніби він роздає царське майно, і щоб таким чином його умертвили як змовника.",
+    "uk": "Бо скільки тоді було таких, хто вдавав із себе друзів Даниїла, а в серці зловмисно ненавидів його! Вони потай посилали йому дари через інших людей і обіцяли дати значні кошти, бажаючи випробувати його простосердість, щоб, одержавши нарешті привід проти нього, звернутися до царя зі звинуваченням, ніби він дарує іншим царське майно, і щоб таким чином його умертвили як змовника.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3267,7 +3283,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Опис спроб підкупу — авторське розгортання оповіді, не пряма біблійна цитата. χαρίζεσθαι — дарувати, роздавати."
   },
   {
     "id": "hippolytus_daniel.3.20.2",
@@ -3283,7 +3301,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, вони повсякчас різноманітними хитрощами шукали приводу проти нього. А не знаходячи, згодом порадилися між собою, говорячи: «Не знайдемо ми приводу проти Даниїла, хіба що в постановах закону його Бога».",
+    "uk": "Отже, вони повсякчас різноманітними хитрощами шукали приводу проти нього. А не знаходячи його, згодом порадилися між собою, говорячи: «Не знайдемо ми приводу проти Даниїла, хіба що в постановах закону його Бога».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3296,7 +3314,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.20.3",
@@ -3312,7 +3331,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Тоді, дійшовши одностайної згоди, вони прийшли до царя й сказали: «Царю Дарію, живи навіки! Воєначальники й сатрапи твого царства, найвищі сановники та правителі областей порадилися, щоб установити царську постанову й затвердити такий наказ: хто протягом тридцяти днів звернеться з будь-яким проханням до якогось бога чи людини, окрім тебе, царю, того буде вкинуто до лев’ячого рову. Отже, нині, царю, затвердь цей наказ і видай письмову постанову, щоб не було змінено закону персів і мідян».",
+    "uk": "Тоді, дійшовши одностайної згоди, вони прийшли до царя й сказали: «Царю Дарію, живи навіки! Воєначальники й сатрапи твого царства, консули та правителі областей порадилися, щоб установити царську постанову й затвердити такий наказ: хто протягом тридцяти днів звернеться з будь-яким проханням до якогось бога чи людини, окрім тебе, царю, того буде вкинуто до лев’ячого рову. Отже, нині, царю, затвердь цей наказ і видай письмову постанову, щоб не було змінено постанови персів і мідян».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3325,7 +3344,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ὕπατοι — консули; узгоджено з III.8.4. Збережено історичну термінологію грецького тексту, не припускаючи наявності римських посад у Персії."
   },
   {
     "id": "hippolytus_daniel.3.20.4",
@@ -3354,7 +3375,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.20.5",
@@ -3370,7 +3392,7 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Бо й [згодом] Аман, бажаючи умертвити Мардохея та його рід, прийшов до царя Артаксеркса й дав подібну пораду, щоб за царською постановою чотирнадцятого дня дванадцятого місяця, в один день, були умертвлені всі юдеї.",
+    "uk": "Бо й [згодом] Аман, бажаючи умертвити Мардохея та його рід, прийшов до царя Артаксеркса й дав подібну пораду, щоб за царською постановою чотирнадцятого дня дванадцятого місяця, за один день, були умертвлені всі юдеї.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3384,7 +3406,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed",
-    "reference_note": "У тексті Іполита — чотирнадцятий день Адара; у біблійному тексті Есф. 3:13 — тринадцятий. Авторське читання збережено."
+    "reference_note": "У тексті Іполита — чотирнадцятий день Адара; у біблійному тексті Есф. 3:13 — тринадцятий. Авторське читання збережено.",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Чотирнадцятий день дванадцятого місяця збережено за автором; не гармонізовано з іншими версіями книги Есфирі."
   },
   {
     "id": "hippolytus_daniel.3.21.1",
@@ -3400,7 +3424,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, Даниїл, довідавшись про написане й зрозумівши змову, влаштовану проти нього, не злякався й не виявив боягузтва, будучи готовим радше бути відданим на поживу звірам, ніж підкоритися наказові царя. Підбадьорювало його й те, що сталося з трьома отроками: не побажавши поклонитися царському образові, вони були врятовані з вогненної печі.",
+    "uk": "Отже, Даниїл, довідавшись про написане й зрозумівши, що проти нього влаштовано змову, не злякався й не виявив малодушності, будучи готовим радше бути відданим на поживу звірам, ніж підкоритися наказові царя. Підбадьорювало його й те, що сталося з трьома отроками: не побажавши поклонитися царському образові, вони були врятовані з вогненної печі.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3421,7 +3445,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "προκέντημα — спонука, підбадьорення; приклад трьох отроків є авторською аналогією."
   },
   {
     "id": "hippolytus_daniel.3.21.2",
@@ -3450,7 +3476,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ὑπερῷα — верхні покої; ἐξομολογεῖσθαι — воздавати хвалу/сповідувати. Збережено триразову молитву."
   },
   {
     "id": "hippolytus_daniel.3.22.1",
@@ -3466,7 +3494,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, належить бачити благочестя блаженного Даниїла: хоча він, здавалося, і був зайнятий царськими справами, проте щодня невпинно перебував у молитві, віддаючи кесареве кесареві, а Боже — Богові.",
+    "uk": "Отже, належить бачити благочестя блаженного Даниїла: хоча він, здавалося, і був зайнятий царськими справами, проте щодня невідступно перебував у молитві, віддаючи кесареве кесареві, а Боже — Богові.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3487,7 +3515,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Збережено євангельську формулу про кесареве й Боже; автор застосовує її до Даниїла."
   },
   {
     "id": "hippolytus_daniel.3.22.2",
@@ -3503,7 +3533,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Але, можливо, хтось скаже: «Що ж? Хіба він не міг удень молитися Богові у своєму серці, а вночі, скільки бажав, потай віддаватися молитві у своєму домі, щоб не наразитися на небезпеку?» Міг, але не захотів.",
+    "uk": "Але, можливо, хтось скаже: «Що ж? Хіба він не міг удень молитися Богові у своєму серці, а вночі потай віддаватися молитві у своєму домі, як бажав, щоб не наразитися на небезпеку?» Міг, але не захотів.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3516,7 +3546,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.22.3",
@@ -3545,7 +3576,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Міркування про можливе приховування молитви є відповіддю Іполита на уявне заперечення; не універсальним правилом щодо приватної молитви."
   },
   {
     "id": "hippolytus_daniel.3.22.4",
@@ -3561,7 +3594,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Тому він не дав супротивникам приводу для обмови. Бо кому людина підкоряється, тому й поневолена.",
+    "uk": "Тому він не дав супротивникам приводу для обмови. Бо кому людина підкорилася, тому вона й поневолена.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3582,7 +3615,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "δεδούλωται — перебуває в рабській залежності; формулу підкорення збережено."
   },
   {
     "id": "hippolytus_daniel.3.23.1",
@@ -3598,7 +3633,7 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Бо тим, хто вірує в Бога, не належить ані лицемірити, ані боятися поставлених при владі, якщо вони не чинять нічого злого. Якщо ж через віру в Бога [їх] примушують чинити інакше, їм належить радше охоче прийняти смерть, ніж виконати наказане тими.",
+    "uk": "Бо тим, хто вірує в Бога, не належить ані лицемірити, ані боятися поставлених при владі, хіба що самі вчинять якесь зло. Якщо ж через віру в Бога [їх] примушують чинити інакше, їм належить радше охоче прийняти смерть, ніж виконати наказане тими.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3611,7 +3646,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Збережено авторську умову щодо вчинення зла та контекст насильницького примусу до відступництва."
   },
   {
     "id": "hippolytus_daniel.3.23.2",
@@ -3640,7 +3677,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Автор роз’яснює Рим. 13:1 у контексті меж послуху владі; не замінено канонічним текстом."
   },
   {
     "id": "hippolytus_daniel.3.23.3",
@@ -3669,7 +3708,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Комбінована цитата Рим. 13:3–4 у порядку Іполита; чоловічий рід ὁ ἔκδικος у першому вислові та подальша згадка влади збережені."
   },
   {
     "id": "hippolytus_daniel.3.23.4",
@@ -3685,7 +3726,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, апостоли, яким начальники й книжники забороняли звіщати слово, не припиняли цього, слухаючись Бога більше, ніж людей. Тому ті, обурившись, ув’язнили їх у громадській в’язниці. Але ангел, вивівши їх уночі, сказав: «Ідіть і звіщайте слова цього життя».",
+    "uk": "Отже, апостоли, яким начальники й книжники забороняли звіщати слово, не припиняли цього, слухаючись Бога більше, ніж людей. Тому ті, обурившись, ув’язнили їх у державній в’язниці. Але ангел, вивівши їх уночі, сказав: «Ідіть і звіщайте слова цього життя».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3706,7 +3747,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Збережено авторське поєднання оповіді Діян. 4–5, формули Діян. 5:29 та слів ангела Діян. 5:20. τηρήσει δημοσίᾳ — публічна/державна в’язниця."
   },
   {
     "id": "hippolytus_daniel.3.24.1",
@@ -3735,7 +3778,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.24.2",
@@ -3755,7 +3799,9 @@
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Міркування про вічне життя належить до історичного контексту мучеництва за віру."
   },
   {
     "id": "hippolytus_daniel.3.24.3",
@@ -3784,7 +3830,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Збережено реконструйовані фрагменти; грецьке формулювання не містить окремого «для Бога» на початку, на відміну від німецького свідка."
   },
   {
     "id": "hippolytus_daniel.3.24.4",
@@ -3813,7 +3861,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Рим. 8:35 у формі Іполита: любов Божа, без згадки наготи в переліку; не гармонізовано з канонічним текстом."
   },
   {
     "id": "hippolytus_daniel.3.24.5",
@@ -3842,7 +3892,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.24.6",
@@ -3858,7 +3909,7 @@
       "supplied": 3,
       "surplus": 0
     },
-    "uk": "Бо якби він, злякавшись постанови, утримувався від молитви протягом тридцяти днів, його віра в Бога вже [не була б чистою]. Адже ніхто не може служити двом господарям.",
+    "uk": "Бо якби він, злякавшись постанови, мовчав протягом тридцяти днів, його віра в Бога вже [не була б чистою]. Адже ніхто не може служити двом господарям.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3887,7 +3938,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ἡσύχασεν — мовчав; відновлені слова збережено, цитата про двох господарів потребує розрізнення синоптичних паралелей."
   },
   {
     "id": "hippolytus_daniel.3.24.7",
@@ -3903,7 +3956,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо таким завжди було підступне діло диявола: переслідувати, утискати й виснажувати святих, щоб вони, молячись, не підносили до Бога святих рук, оскільки він знає, що молитва святих приносить світові мир, а лукавому — покарання.",
+    "uk": "Бо таким завжди був підступ диявола: переслідувати, утискати й виснажувати святих, щоб вони, молячись, не підносили до Бога святих рук, оскільки він знає, що молитва святих приносить світові мир, а лукавому — покарання.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3916,7 +3969,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Збережено авторську алюзію на піднесення святих рук (1 Тим. 2:8) та вчення про молитву."
   },
   {
     "id": "hippolytus_daniel.3.24.8",
@@ -3932,7 +3987,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Так і в пустелі, коли Мойсей підносив руки, перемагав Ізраїль, а коли опускав їх, перемагав Амалик.",
+    "uk": "Так і в пустелі, коли Мойсей підносив руки, брав гору Ізраїль, а коли опускав їх, брав гору Амалик.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3945,7 +4000,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ὑπερίσχυσεν повторено однаково, щоб зберегти антитезу у біблійному прикладі Вих. 17:11."
   },
   {
     "id": "hippolytus_daniel.3.24.9",
@@ -3974,7 +4031,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "κατήργηται — стала недієвою, позбавлена сили; збережено зв’язок із попереднім параграфом."
   },
   {
     "id": "hippolytus_daniel.3.25.1",
@@ -4003,7 +4062,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Займенник відсилає до лукавого з попереднього параграфа; збережено реконструкції."
   },
   {
     "id": "hippolytus_daniel.3.25.2",
@@ -4032,7 +4093,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Надлишкове {καί} не відтворено; порядок мідян і персів збережено за цитатою Іполита."
   },
   {
     "id": "hippolytus_daniel.3.25.3",
