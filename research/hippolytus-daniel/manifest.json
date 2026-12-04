@@ -32,7 +32,7 @@
       "3.13.2"
     ]
   },
-  "translation_status": "in_progress",
+  "translation_status": "draft_complete",
   "reference_status": "not_mapped",
   "notes": [
     "German is a historical translation of the Church Slavonic witness, not a direct modern translation from Greek.",
@@ -41,37 +41,37 @@
     "Derived JSON: whitespace normalized; editorial supplied and surplus marked; authoritative XML preserved."
   ],
   "progress": {
-    "translated_sections": 836,
+    "translated_sections": 861,
     "total_sections": 861,
-    "remaining_sections": 25,
+    "remaining_sections": 0,
     "books": [
       {
         "book": 1,
-        "translated": 180,
         "total": 180,
+        "translated": 180,
         "next": null
       },
       {
         "book": 2,
-        "translated": 195,
         "total": 195,
+        "translated": 195,
         "next": null
       },
       {
         "book": 3,
-        "translated": 163,
         "total": 163,
+        "translated": 163,
         "next": null
       },
       {
         "book": 4,
-        "translated": 298,
         "total": 323,
-        "next": "4.55.3"
+        "translated": 323,
+        "next": null
       }
     ],
-    "next_section": "4.55.3",
-    "phase": "initial_translation",
+    "next_section": null,
+    "phase": "philological_revision_pending",
     "philological_revision": "not_completed",
     "reference_mapping": "not_mapped"
   }
