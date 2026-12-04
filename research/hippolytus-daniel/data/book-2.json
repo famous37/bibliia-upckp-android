@@ -3234,7 +3234,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо у земних справах переважав цар, а у вірі в Бога перемагали троє отроків.",
+    "uk": "Бо в земних справах переважав цар, а у вірі в Бога переважали троє отроків.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3247,7 +3247,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Повтор ὑπερίσχυσεν / ὑπερίσχυσαν відтворено однаковим дієсловом для збереження антитези."
   },
   {
     "id": "hippolytus_daniel.2.25.4",
@@ -3263,7 +3265,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Але хтось скаже: «Хіба Даниїл, будучи другом царя, не міг заступитися за них і випросити звільнення трьох отроків?» Міг. Але щоб явилися великі діла Божі й вавилоняни навчилися боятися Бога, він мовчав, щоб виявилася їхня віра й Бог був прославлений у них.",
+    "uk": "Але хтось скаже: «Хіба Даниїл, будучи другом царя, не міг заступитися за них і випросити звільнення трьох отроків?» Міг. Але щоб явилися великі діла Божі й вавилоняни навчилися боятися Бога, він мовчав, аби виявилася їхня віра й Бог був прославлений у них.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3276,7 +3278,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Мовчання Даниїла та можливість заступництва — авторська гіпотеза, а не пряме біблійне свідчення."
   },
   {
     "id": "hippolytus_daniel.2.25.5",
@@ -3305,7 +3309,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.26.1",
@@ -3321,7 +3326,7 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Чому ж цар, знаючи, що Даниїл був юдеєм, не був зворушений і не сказав йому: «Чому ти не поклоняєшся образові?» Адже той неодмінно відповів би цареві: «Бо я не шаную діл людських рук, а шаную живого Бога, Який створив небо й землю та має владу над усякою плоттю», — як він відповів Киру щодо Віла. Захоплений, [цар сказав йому] […]",
+    "uk": "Чому ж узагалі цар, знаючи, що Даниїл був юдеєм, не зворушився й не сказав йому: «Чому ти не поклоняєшся образові?» Адже той неодмінно відповів би цареві: «Бо я не шаную діл людських рук, а шаную живого Бога, Який створив небо й землю та має владу над усякою плоттю», — як він відповів Киру щодо Віла. Захоплений, [цар сказав йому] […]",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3343,7 +3348,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Грецький текст називає Кира, німецький переклад слов’янського свідка — Дарія. Дан. 14:1, 4–5 у виданні Філарета відповідає Киру. Кінцева лакуна не реконструйована.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Грецький текст називає Кира, німецький — Дарія; збережено грецьке читання. Кінцева лакуна не заповнена."
   },
   {
     "id": "hippolytus_daniel.2.26.2",
@@ -3373,7 +3380,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Німецький свідок відсутній. Уривчастий грецький текст поєднує Віла та постанову з Дан. 6:7; не заповнювати лакуну.",
-    "revision_status": "first_pass_grc_reviewed"
+    "revision_status": "first_pass_grc_reviewed",
+    "literary_revision_status": "second_pass_grc_reviewed",
+    "literary_revision_note": "Німецький свідок відсутній; початкову лакуну збережено. Поєднання історій Віла та лев’ячого рову потребує текстологічної перевірки."
   },
   {
     "id": "hippolytus_daniel.2.26.3",
@@ -3389,7 +3398,7 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Але оскільки у вогненній печі мали прославитися лише троє отроків, а у справі Віла, за царювання Кира, до лев’ячого рову мав бути вкинутий [лише] Даниїл, кожен із них був збережений для власного призначення й належного йому часу. Так Навуходоносор, цар вавилонян, побачивши, що вогонь нітрохи не пошкодив трьох отроків, мав прославити Бога; а Кир Перський, побачивши, що леви не пожерли Даниїла, мав пізнати, що Бог небесний є єдиним Богом.",
+    "uk": "Але оскільки у вогненній печі мали прославитися лише троє отроків, а у справі Віла, за царювання Кира, до лев’ячого рову мав бути вкинутий [лише] Даниїл, кожен із них був збережений для свого призначення й належного йому часу. Так Навуходоносор, цар вавилонян, побачивши, що вогонь нітрохи не пошкодив трьох отроків, мав прославити Бога; а Кир Перський, побачивши, що леви не пожерли Даниїла, мав пізнати, що Бог небесний є єдиним Богом.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3419,7 +3428,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Кир Перський у грецькому тексті, Дарій Мідійський у слов’янському свідку. Збережено розбіжність; Дан. 14 не ототожнювати беззастережно з Дан. 6.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Імена Кира Перського та Дарія Мідійського відрізняються між свідками; не гармонізувати з біблійною хронологією."
   },
   {
     "id": "hippolytus_daniel.2.26.4",
@@ -3435,12 +3446,14 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Так Бог, у визначені часи спрямовуючи перебіг подій через Своїх слуг, пророків, спонукає всіх людей прийти до пізнання Його.",
+    "uk": "Так Бог, у визначені часи влаштовуючи перебіг подій через Своїх слуг, пророків, спонукає всіх людей прийти до пізнання Його.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed",
-    "reference_notes": "Загальне авторське міркування; окреме біблійне місце не встановлено в первинній звірці."
+    "reference_notes": "Загальне авторське міркування; окреме біблійне місце не встановлено в первинній звірці.",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "οἰκονομῶν — влаштовуючи, керуючи перебігом подій; контекст Божого промислу."
   },
   {
     "id": "hippolytus_daniel.2.27.1",
@@ -3456,7 +3469,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Тоді отроки, зв’язані разом зі своїм одягом і головними уборами, були вкинуті в палаючу вогненну піч за наказом царя.",
+    "uk": "Тоді отроки, зв’язані разом зі своїм одягом і шароварами, були вкинуті в палаючу вогненну піч за наказом царя.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3470,7 +3483,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "σαραβάροις — предмет перського одягу; переклад «головні убори» умовний, потребує остаточної лексикографічної звірки.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "σαράβαρα — імовірно широкі штани, шаровари; німецький свідок тут має тюрбани, у II.28.2 — взуття або штани. Робочий переклад узгоджено з II.28.2 і II.28.6; II.25.1 потребує окремої уніфікації спорідненої форми σαβάροι."
   },
   {
     "id": "hippolytus_daniel.2.27.2",
@@ -3486,7 +3501,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Скажи мені, Навуходоносоре, з якої причини ти наказуєш укинути їх у вогонь зв’язаними? Чи щоб вони не втекли? Чи щоб, бувши незв’язаними, не загасили вогонь ногами? Але не ти чиниш це, а хтось інший, хто діє в тобі.",
+    "uk": "Скажи мені, Навуходоносоре, з якої причини ти наказуєш укинути їх у вогонь зв’язаними? Чи щоб вони не втекли? Чи щоб, коли б їх розв’язали, вони не загасили вогонь ногами? Але не ти чиниш це, а інший, хто діє в тобі.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3499,7 +3514,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.27.3",
@@ -3528,7 +3544,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.27.4",
@@ -3544,7 +3561,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Тому справедливо Писання заздалегідь проголосило: «Я — Бог і не змінився», щоб показати, що Бог непереложний і незмінний. Вигляд же царя змінився, щоб легко було зрозуміти, що він — людина, і розпізнати того ошуканця, який діє в ньому, постійно наслідуючи діла Божі та бажаючи різними способами обманути людину.",
+    "uk": "Тому справедливо Писання заздалегідь проголосило: «Я — Бог і не змінився», щоб показати, що Бог непереложний і незмінний. Вигляд же царя змінився, щоб легко було зрозуміти, що він — людина, і розпізнати того ошуканця, який діє в ньому, постійно наслідуючи діла Божі й бажаючи різними способами обманути людину.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3566,7 +3583,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Мал. 3:6 у цитаті Іполита відрізняється від видання Філарета. ἄτρεπτος / ἀναλλοίωτος — богословські терміни незмінності.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ἄτρεπτος / ἀναλλοίωτος — непереложний і незмінний; збережено обидва терміни й форму цитати Мал. 3:6."
   },
   {
     "id": "hippolytus_daniel.2.27.5",
@@ -3596,7 +3615,8 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Вісімнадцятий рік збережено за джерелом, хоча у Дан. 3:1 видання Філарета він відсутній.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.27.6",
@@ -3634,7 +3654,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Авторська типологія числа 18; Бут. 1:26–27 — алюзія на образ Божий, не пряма цитата.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Число 18 у христологічному прочитанні є авторською символікою; не додано пояснення, якого немає в тексті."
   },
   {
     "id": "hippolytus_daniel.2.27.7",
@@ -3650,7 +3672,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Висотою в шістдесят ліктів він наслідував шістдесят патріархів, через яких за плоттю був відтворений і сформований образ Божий — Слово, Яке було звеличене понад усіх патріархів.",
+    "uk": "Висотою в шістдесят ліктів він наслідував шістдесят патріархів, через яких за плоттю був відтворений і сформований образ Божий — Слово, Яке було піднесене понад усіх патріархів.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3664,7 +3686,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Число 60 і патріархи — авторська типологія, не пряма біблійна цитата.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "60 патріархів — авторська числова типологія, збережена без виправлення."
   },
   {
     "id": "hippolytus_daniel.2.27.8",
@@ -3680,7 +3704,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "А шириною в шість ліктів він позначив шестиденне творіння, бо шостого дня була створена людина з пороху земного.",
+    "uk": "А шириною в шість ліктів він позначив шестиденне творіння, бо шостого дня людина була сформована з пороху земного.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3710,7 +3734,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Шість ліктів — авторська типологія шести днів творіння, не буквальний зміст Дан. 3:1.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ἑξαήμερος — шестиденне творіння; χοῦς — порох земний."
   },
   {
     "id": "hippolytus_daniel.2.27.9",
@@ -3726,7 +3752,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, Навуходоносор, надавши золоту форми й зробивши образ-наслідування, поставив його на рівнині Деїра в землі Вавилонській, означаючи рівниною світ, а Вавилоном — велике місто.",
+    "uk": "Отже, Навуходоносор, надавши золоту форми й виготовивши образ на подобу іншого, поставив його на рівнині Деїра в землі Вавилонській, означаючи рівниною світ, а Вавилоном — велике місто.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3740,7 +3766,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Німецький свідок у цьому параграфі обривається; повний український текст ґрунтується на грецькому.",
-    "revision_status": "first_pass_grc_reviewed"
+    "revision_status": "first_pass_grc_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Німецький свідок фрагментарний; повний зміст перекладено за грецьким текстом."
   },
   {
     "id": "hippolytus_daniel.2.27.10",
@@ -3756,7 +3784,7 @@
       "supplied": 0,
       "surplus": 1
     },
-    "uk": "І тоді Навуходоносор зробив один образ, а нині спокусник винайшов у світі багато інших образів, щоб через численні видовища звести всіх людей, спрямовуючи одного сюди, іншого туди. Одні поклоняються золотому образові, інші — срібному, ще інші — мідному, деякі — зробленому зі слонової кістки, а багато хто шанує глиняні й кам’яні образи. Усі ж вони, залишивши небесного Бога, підкорилися порожнім, бездушним і марним ідолам, не бажаючи поглянути вгору й споглянути красу неба, щоб вони не спромоглися спастися, пізнавши Бога, Якому належить небо.",
+    "uk": "Тоді Навуходоносор зробив один образ, а нині спокусник винайшов у світі багато образів, щоб через численні видовища спрямовувати всіх людей, одного сюди, іншого туди. Одні поклоняються золотому образові, інші — срібному, ще інші — мідному, деякі — зробленому зі слонової кістки, а багато хто шанує глиняні й кам’яні образи. Усі ж вони, залишивши небесного Бога, підкорилися порожнім, бездушним і марним ідолам, не бажаючи поглянути вгору й споглянути красу неба, щоб, пізнавши Бога неба, не спромоглися спастися.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3778,7 +3806,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Німецький текст фрагментарний; надлишкове μὴ у фігурних дужках не відтворено окремим запереченням.",
-    "revision_status": "first_pass_grc_reviewed"
+    "revision_status": "first_pass_grc_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Надлишкове {μή} не відтворено; заперечення мети збережено через ἵνα μή. Німецький свідок починається уривком."
   },
   {
     "id": "hippolytus_daniel.2.27.11",
@@ -3794,7 +3824,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Такі хитрощі диявола. Не лише колись у Вавилоні він діяв, але й нині чинить подібне й наважується чинити ще гірше проти слуг Божих. Він приготував собі вогненну піч, щоб нею залякати людину, не знаючи про вічне покарання вогнем, приготоване йому Богом.",
+    "uk": "Такі хитрощі диявола. Він діяв не лише колись у Вавилоні, а й нині чинить подібне та наважується на ще гірше проти слуг Божих. Він приготував собі вогненну піч, щоб нею залякати людину, не знаючи про вічне покарання вогнем, приготоване йому Богом.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3815,7 +3845,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.28.1",
@@ -3844,7 +3875,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.28.2",
@@ -3874,7 +3906,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "σαράβαρα — перський одяг; «шаровари» попередній відповідник. Потребує уніфікації з 2.25.1 та 2.27.1.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "σαράβαρα — шаровари; збережено робоче читання грецького терміна."
   },
   {
     "id": "hippolytus_daniel.2.28.3",
@@ -3903,7 +3937,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "μαρτυρία — мученицьке свідчення; збережено реконструйоване завершення."
   },
   {
     "id": "hippolytus_daniel.2.28.4",
@@ -3933,7 +3969,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Аргумент Іполита про воскресіння плоті, а не буквальна цитата з Даниїла.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Автор аргументує воскресіння плоті через образ одягу, збереженого у вогні. Не перетворювати аналогію на буквальне біблійне твердження."
   },
   {
     "id": "hippolytus_daniel.2.28.5",
@@ -3949,7 +3987,7 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Бо якщо те, що є тлінним за природою, не зазнало тління, то як же те, що не було створене тлінним за природою, але було умертвлене через непослух, знову оживотворене силою Божою, [не] воскресне?",
+    "uk": "Бо якщо те, що є тлінним за природою, не зазнало тління, то як же те, що не стало тлінним за природою, але було умертвлене через непослух, знову оживотворене силою Божою, [не] воскресне?",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3962,7 +4000,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "μὴ γενάμενον φύσει φθαρτόν — не стало тлінним за природою; контекст авторського вчення про непослух і воскресіння."
   },
   {
     "id": "hippolytus_daniel.2.28.6",
@@ -3992,7 +4032,8 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "σαράβαρα — попередній відповідник «шаровари», див. 2.28.2.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.28.7",
@@ -4021,7 +4062,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.29.1",
@@ -4037,7 +4079,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Тоді Азарія став разом з іншими, і вони піснеспівом та молитвою прославляли Бога посеред печі.",
+    "uk": "Тоді Азарія став разом з іншими, і вони піснеспівом та молитвою воздавали хвалу Богові посеред печі.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4050,7 +4092,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ἐξωμολογοῦντο — у контексті піснеспіву й молитви воздавали хвалу."
   },
   {
     "id": "hippolytus_daniel.2.29.2",
@@ -4066,7 +4110,7 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "І спочатку вони відкрито сповідували власні гріхи та гріхи своїх батьків, віддаючи славу Богові й визнаючи, що заслужено і справедливо терплять це на чужій землі, будучи полоненими й відданими беззаконному та найзлому [на всій землі] цареві за те, що їхні батьки не зберегли закону Господа, Бога свого.",
+    "uk": "І спочатку вони відкрито сповідували власні гріхи та гріхи своїх батьків, віддаючи славу Богові й визнаючи, що заслужено і справедливо терплять це на чужій землі, будучи полоненими й відданими беззаконному та найлукавішому [на всій землі] цареві за те, що їхні батьки не зберегли закону Господа, Бога свого.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4079,7 +4123,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.29.3",
@@ -4108,7 +4153,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Збережено форму славослів’я за грецьким текстом; німецький свідок додає згадку імені."
   },
   {
     "id": "hippolytus_daniel.2.29.4",
@@ -4137,7 +4184,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.29.5",
@@ -4167,7 +4215,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Сім небес і узагальнена формула про стихії — авторський виклад; не дослівна цитата окремого вірша.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Сім небес — авторська космологічна деталь, відсутня у наведеному німецькому свідку."
   },
   {
     "id": "hippolytus_daniel.2.29.6",
@@ -4183,7 +4233,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Потім вони перейшли до змін повітря та повітряних течій, що існують посеред творіння: до вітрів, дощів і снігопадів, холоду й спеки, світла й темряви, днів і ночей та всього подібного до них. Далі вони перейшли до основи землі.",
+    "uk": "Потім вони перейшли до змін повітря й повітряних течій, що існують посеред творіння: до вітрів, дощів і снігопадів, холоду й спеки, світла й темряви, днів і ночей та всього подібного до них. Далі вони перейшли до основи землі.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4196,7 +4246,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "νιφετοί — снігопади; німецький свідок має росу. ἕδρασμα — основа, підвалина."
   },
   {
     "id": "hippolytus_daniel.2.29.7",
@@ -4212,7 +4264,7 @@
       "supplied": 9,
       "surplus": 0
     },
-    "uk": "Отже, спочатку вони почали із самої слави Божої [і прославляли]; [потім] — те, що [понад небом], так зване надсвітове; далі назвали небесну твердь [разом] зі світилами, а потім — те, що перебуває посеред тверді.",
+    "uk": "Отже, вони почали із самої слави Божої [і прославляли]; [потім] — те, що [понад небом], так зване надсвітове; далі назвали небесну твердь [разом] зі світилами, а потім — те, що перебуває посеред тверді.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4225,7 +4277,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ὑπερκόσμια — надсвітове; збережено реконструйовані слова та незавершений перелік."
   },
   {
     "id": "hippolytus_daniel.2.29.8",
