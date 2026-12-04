@@ -1,55 +1,65 @@
-"""Download public-domain eBible USFX editions and preserve source verse labels."""
+"""Import checksum-verified public-domain eBible USFM editions and preserve source verse labels."""
 import collections, hashlib, io, json, re, urllib.request, zipfile
 from pathlib import Path
-from xml.etree import ElementTree as ET
 ROOT=Path('app/src/main/assets/reader/data/en')
 ROOT.mkdir(parents=True,exist_ok=True)
 SOURCES={'LXX':'englxxup','ASVBT':'engasvbt'}
 NAMES={'LXX':'Updated Brenton English Septuagint','ASVBT':'American Standard Version Byzantine Text'}
-def tag(e): return e.tag.rsplit('}',1)[-1]
+# Archived, unchanged eBible USFM packages; verify the published SHA-256
+# rather than relying on a live download from the server returning HTTP 403.
+HASHES={'LXX':'2bca3a239561a69ec001c3ca75a3d48dda0c1c715bb5b5dbe6dded117607441e','ASVBT':'cb85ed5119f70ced33d950590220b3dafaf89d4a86304531101aab14025afde1'}
+def parse_usfm(source):
+    source=re.sub(r'\\(?:f|fe|ef|x|ex|fig|va|vp|ca)\s.*?\\(?:f|fe|ef|x|ex|fig|va|vp|ca)\*','',source,flags=re.S)
+    code=re.search(r'^\\id\s+(\S+)',source,re.M).group(1).upper()
+    chapters=collections.defaultdict(list)
+    c=None;v=None;parts=[]
+    def flush():
+        nonlocal v,parts
+        if v is not None:
+            t=' '.join(' '.join(parts).split())
+            # Remove inline word attributes, preserving the displayed word.
+            t=re.sub(r'\\\+?w\s+([^\\|]+)(?:\|[^\\]*?)?\\\+?w\*',r'\1',t)
+            t=re.sub(r'\\\+?(?:add|nd|wj|it|bd|bdit|em|sc|sup|qt|tl|no|ord|pn|k|sls|sig|bk|dc|rq|qs|qac|lik|liv|rb)\*? ?', '',t)
+            t=t.strip()
+            assert '\\' not in t,(code,c,v,t[:150])
+            if t:chapters[c].append([int(v) if v.isdigit() else v,t])
+        v=None;parts=[]
+    tokens=re.split(r'(\\(?:c|v)\s+\d+[a-z]?(?:[-–]\d+[a-z]?)?)(?=\s|$)',source)
+    for token in tokens:
+        if re.fullmatch(r'\\c\s+\d+',token):
+            flush();c=int(token.split()[1]);continue
+        if re.fullmatch(r'\\v\s+\d+[a-z]?(?:[-–]\d+[a-z]?)?',token):
+            flush();v=token.split()[1];continue
+        if v is None:continue
+        # Section headings, references and metadata belong to presentation,
+        # not the preceding verse. Remove only their marked lines.
+        token=re.sub(r'(?m)^[ \t]*\\(?:s\d*|ms\d*|mr|r|sr|d|sp|cl|cp|rem|h\d*|toc\d*|mt\d*|mte\d*|b|pb)\b[^\n]*',' ',token)
+        token=re.sub(r'\\(?:p|m|q\d*|qm\d*|pi\d*|mi|pc|pr|cls|pmo|pm|pmc|pmr|li\d*|lim\d*|nb|po|ph\d*|b)\b[ \t]*',' ',token)
+        parts.append(token)
+    flush()
+    if not chapters:return code,[]
+    assert set(chapters)==set(range(1,max(chapters)+1)),(code,list(chapters))
+    return code,[{'n':i,'mark':'','rows':chapters[i]} for i in range(1,max(chapters)+1)]
 def fetch(key):
-    url='https://ebible.org/Scriptures/'+SOURCES[key]+'_usfx.zip'
-    raw=urllib.request.urlopen(url,timeout=120).read()
-    with zipfile.ZipFile(io.BytesIO(raw)) as z:
-        files=[n for n in z.namelist() if n.lower().endswith('.xml')]
-        assert files, 'No USFX XML'
-        doc=ET.fromstring(z.read(max(files,key=lambda n:z.getinfo(n).file_size)))
+    filename=SOURCES[key]+'_usfm.zip'
+    url='https://raw.githubusercontent.com/basil/bible/master/sources/'+filename
+    req=urllib.request.Request(url,headers={'User-Agent':'Bibliia-Android-build/1.0'})
+    raw=urllib.request.urlopen(req,timeout=120).read()
+    digest=hashlib.sha256(raw).hexdigest()
+    assert digest==HASHES[key],(filename,'SHA-256 mismatch',digest)
     books={}
-    for b in doc.iter():
-        if tag(b)!='book': continue
-        code=b.get('id','').upper()
-        chapters=collections.defaultdict(list)
-        c=None; v=None; parts=[]
-        def flush():
-            nonlocal v,parts
-            if c and v is not None:
-                t=' '.join(''.join(parts).split())
-                if t:
-                    chapters[c].append([int(v) if v.isdigit() else v,t])
-            v=None;parts=[]
-        def walk(e):
-            nonlocal c,v
-            k=tag(e)
-            if k=='c':
-                flush();c=int(e.get('id','0'));return
-            if k=='v':
-                flush();v=e.get('id','')
-                if not re.fullmatch(r'\d+[a-z]?(?:[-–]\d+[a-z]?)?',v):raise ValueError((code,c,v))
-                return
-            if k=='ve':flush();return
-            if k in {'f','x','fe','ef','ex','note','ref','rem','id','ide','h','h1','h2','toc','toc1','toc2','toc3','mt','mt1','mt2','s','s1','s2','s3','r','cl','cp','ca','va','vp','fig','periph','ms','mr','d','sp','sr','ip','is','io','imt','imt1','im','ipq','iq','ili','ib','ie','iex','table'}:return
-            if v is not None and e.text:parts.append(e.text)
-            for child in e:
-                walk(child)
-                if v is not None and child.tail:parts.append(child.tail)
-            if k in {'p','q','m','q1','q2','q3','li','li1','li2'} and v is not None:parts.append(' ')
-        walk(b);flush()
-        if chapters:
-            assert set(chapters)==set(range(1,max(chapters)+1)),(key,code,list(chapters))
-            books[code]=[{'n':i,'mark':'','rows':chapters[i]} for i in range(1,max(chapters)+1)]
+    with zipfile.ZipFile(io.BytesIO(raw)) as z:
+        for name in z.namelist():
+            if not name.lower().endswith(('.usfm','.sfm')):continue
+            source=z.read(name).decode('utf-8-sig')
+            if not re.search(r'^\\id\s+',source,re.M) or not re.search(r'\\v\s+\d',source):continue
+            code,data=parse_usfm(source)
+            if data:
+                assert code not in books,(key,code,'duplicate')
+                books[code]=data
     assert books,(key,'No books parsed')
-    print(key,sorted(books),hashlib.sha256(raw).hexdigest())
-    return books,{'url':url,'sha256':hashlib.sha256(raw).hexdigest(),'license':'Public Domain'}
+    print(key,sorted(books),digest,flush=True)
+    return books,{'url':url,'original':'https://ebible.org/Scriptures/'+filename,'sha256':digest,'license':'Public Domain'}
 # Keep distinct Greek source divisions rather than inventing a Ukrainian verse mapping.
 OT=[
 (0,'GEN','Genesis'),(1,'EXO','Exodus'),(2,'LEV','Leviticus'),(3,'NUM','Numbers'),(4,'DEU','Deuteronomy'),
