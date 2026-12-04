@@ -130,8 +130,17 @@
     },
     "uk": "Як і апостол, пишучи до коринф’ян, говорить: «І я прийшов до вас не зі словами, навченими людською мудрістю, звіщаючи вам таємницю Христову, але зі словами, навченими Духом, зіставляючи духовне з духовним».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 74,
+        "chapter": 2,
+        "verse_start": 13,
+        "verse_end": 13,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -361,8 +370,17 @@
     },
     "uk": "Бо й Антіох, прозваний Епіфаном, ставши царем Сирії, катував слуг Божих різноманітними муками й наважився на найтяжчі злодіяння. Згодом і сам він зазнав заслуженої відплати від Бога, уражений Божою карою, так що не міг витримати навіть власного смороду, а з очей цього нечестивця, ще за його життя, виповзали черви. Тому, звертаючись до Бога з численними благаннями та сповіданнями, він усе ж не одержав від Нього спасіння.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 23,
+        "chapter": 9,
+        "verse_start": 5,
+        "verse_end": 12,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -381,8 +399,17 @@
     },
     "uk": "Зневірившись у власному порятунку й нарешті усвідомивши людську неміч, він перед смертю сказав: «Справедливо підкорятися Богові й, будучи смертним, не мислити про себе як про рівного Богові».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 23,
+        "chapter": 9,
+        "verse_start": 12,
+        "verse_end": 12,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -421,8 +448,17 @@
     },
     "uk": "Так і Сеннахирим, похвалившись власною великою могутністю та зневаживши Бога неправдивими словами, був уражений ангелом, утративши за одну ніч сто вісімдесят п’ять тисяч. Згодом і сам він був убитий своїми синами у власній землі, за словом Господа, яке Він промовив через пророка Ісаю, щоб усі люди пізнали небесну владу.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 34,
+        "chapter": 37,
+        "verse_start": 36,
+        "verse_end": 38,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -645,8 +681,17 @@
     },
     "uk": "Отже, уникай таких осіб, о людино, щоб через них не наразитися на небезпеку. Бо всяка плоть — трава, і всяка слава людська — немов цвіт трави: трава засохла, і цвіт опав.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 34,
+        "chapter": 40,
+        "verse_start": 6,
+        "verse_end": 8,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3179,6 +3224,14 @@
         "verse_end": 10,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 22,
+        "verse_start": 21,
+        "verse_end": 21,
+        "relation": "quotation",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -3518,6 +3571,14 @@
         "verse_start": 10,
         "verse_end": 10,
         "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 6,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "quotation",
         "numbering": "filaret_app"
       }
     ],
@@ -3947,8 +4008,17 @@
     },
     "uk": "Так само й начальники фарисеїв учинили щодо Спасителя, запечатавши камінь при сторожі.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 61,
+        "chapter": 27,
+        "verse_start": 66,
+        "verse_end": 66,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
