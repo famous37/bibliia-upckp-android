@@ -476,3 +476,9 @@ main{overflow-anchor:none;scroll-behavior:auto}
 .father-author-list .sub,.father-group[data-action^="commentary-author:"] .sub,.father-century{font:400 .78rem/1.4 var(--ui);color:var(--muted);margin:0}
 .father-author-list .count{font-size:.8rem;font-weight:400}
 .father-century{margin:-8px 0 12px}
+
+/* Hippolytus: quiet paragraph numbering, shared reading typography. */
+.hippolytus-text .hippolytus-number{font:500 .74em/1 var(--ui);font-variant-numeric:tabular-nums;color:var(--muted);margin-inline-end:.35em;white-space:nowrap}
+.hippolytus-text p{margin:0 0 .88em;text-align:start;white-space:normal;overflow-wrap:break-word}
+.hippolytus-parallel{padding-block:12px;border-bottom:1px solid var(--line)}
+.hippolytus-parallel .commentary-text{padding-top:3px}
