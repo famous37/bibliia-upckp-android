@@ -710,8 +710,25 @@
     },
     "uk": "Послухай сказане апостолом Павлом, як він напоумлює Тимофія, пишучи: «Багатим нинішнього віку наказуй не бути гордовитими й не покладатися на непевність багатства, але уповати на живого Бога, Який є Спасителем усіх людей, особливо вірних».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 82,
+        "chapter": 6,
+        "verse_start": 17,
+        "verse_end": 17,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 82,
+        "chapter": 4,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -890,6 +907,14 @@
         "verse_start": 16,
         "verse_end": 16,
         "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 1,
+        "chapter": 34,
+        "verse_start": 29,
+        "verse_end": 35,
+        "relation": "allusion",
         "numbering": "filaret_app"
       }
     ],
@@ -1574,8 +1599,17 @@
     },
     "uk": "Бо всі народи доручені ангелам, як говорить Іоан в Одкровенні: «І почув я одного, який говорив: звільни чотирьох ангелів, що сидять при великій річці Євфраті». Вони ж були ангелами [персів], мідян, ассирійців і вавилонян.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 88,
+        "chapter": 9,
+        "verse_start": 14,
+        "verse_end": 14,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3319,6 +3353,14 @@
         "verse_end": 10,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 67,
+        "chapter": 2,
+        "verse_start": 19,
+        "verse_end": 19,
+        "relation": "quotation",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -3369,8 +3411,17 @@
     },
     "uk": "Бо коли апостол говорить про підкорення всім вищим властям, він говорить не про те, щоб ми, зрікшись нашої віри й того, що наказано Богом, виконували те, що наказують люди, але щоб, боячись властей, не чинили нічого злого й не були покарані ними як злочинці.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 73,
+        "chapter": 13,
+        "verse_start": 1,
+        "verse_end": 4,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3389,8 +3440,17 @@
     },
     "uk": "Тому він і говорить: «Він — Божий слуга, месник тим, хто чинить зло». Що ж? «Хочеш не боятися влади? Роби добро, і матимеш похвалу від неї. Якщо ж чиниш зло, бійся, бо недаремно вона носить меч». Отже, він сказав підкорятися в тому розумінні, щоб свято й благочестиво жити в нинішньому житті, маючи перед очима небезпеку меча.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 73,
+        "chapter": 13,
+        "verse_start": 3,
+        "verse_end": 4,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3409,8 +3469,25 @@
     },
     "uk": "Отже, апостоли, яким начальники й книжники забороняли звіщати слово, не припиняли цього, слухаючись Бога більше, ніж людей. Тому ті, обурившись, ув’язнили їх у громадській в’язниці. Але ангел, вивівши їх уночі, сказав: «Ідіть і звіщайте слова цього життя».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 87,
+        "chapter": 5,
+        "verse_start": 17,
+        "verse_end": 20,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 87,
+        "chapter": 5,
+        "verse_start": 29,
+        "verse_end": 29,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3507,8 +3584,17 @@
     },
     "uk": "Якщо ж дехто примушує нас не шанувати Бога й нічого в Нього не просити, погрожуючи нам смертю, то відрадніше прийняти смерть, ніж виконувати їхні накази. Бо хто відлучить нас від любові Божої? Скорбота чи утиск, чи гоніння, чи голод, чи небезпека, чи меч?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 73,
+        "chapter": 8,
+        "verse_start": 35,
+        "verse_end": 35,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3601,8 +3687,17 @@
     },
     "uk": "Бо таким завжди було підступне діло диявола: переслідувати, утискати й виснажувати святих, щоб вони, молячись, не підносили до Бога святих рук, оскільки він знає, що молитва святих приносить світові мир, а лукавому — покарання.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 82,
+        "chapter": 2,
+        "verse_start": 8,
+        "verse_end": 8,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3621,8 +3716,17 @@
     },
     "uk": "Так і в пустелі, коли Мойсей підносив руки, перемагав Ізраїль, а коли опускав їх, перемагав Амалик.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 1,
+        "chapter": 17,
+        "verse_start": 11,
+        "verse_end": 11,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3641,8 +3745,17 @@
     },
     "uk": "Таке відбувається й донині та здійснюється на нас. Бо коли ми припиняємо молитися, супротивник бере гору над нами, а коли невідступно перебуваємо в молитві, сила й влада лукавого стають недієвими.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 1,
+        "chapter": 17,
+        "verse_start": 11,
+        "verse_end": 11,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
