@@ -1037,6 +1037,14 @@
         "verse_end": 18,
         "relation": "allusion",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 59,
+        "chapter": 18,
+        "verse_start": 27,
+        "verse_end": 27,
+        "relation": "quotation",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -2454,6 +2462,14 @@
         "verse_end": 12,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 76,
+        "chapter": 2,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "quotation",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -2597,6 +2613,14 @@
         "chapter": 13,
         "verse_start": 14,
         "verse_end": 14,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 31,
+        "chapter": 1,
+        "verse_start": 9,
+        "verse_end": 9,
         "relation": "quotation",
         "numbering": "filaret_app"
       }
@@ -3045,6 +3069,14 @@
         "verse_end": 14,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 60,
+        "chapter": 7,
+        "verse_start": 38,
+        "verse_end": 38,
+        "relation": "quotation",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -3073,6 +3105,14 @@
         "verse_start": 9,
         "verse_end": 9,
         "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 73,
+        "chapter": 3,
+        "verse_start": 20,
+        "verse_end": 20,
+        "relation": "allusion",
         "numbering": "filaret_app"
       }
     ],
@@ -3475,8 +3515,17 @@
     },
     "uk": "Такі ваші страшні зухвальства від початку — через обманщика, який від початку оселився у вас.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 60,
+        "chapter": 8,
+        "verse_start": 44,
+        "verse_end": 44,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3756,8 +3805,17 @@
     },
     "uk": "Бо для того й Господь наш Ісус Христос жив, помер і воскрес, щоб володарювати над живими й мертвими.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 73,
+        "chapter": 14,
+        "verse_start": 9,
+        "verse_end": 9,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3900,8 +3958,17 @@
     },
     "uk": "Тому [апостол, передбачаючи майбутнє, сказав: «Боюся, щоб, як змій звів] Єву своєю хитрістю, так і ваші помисли не були зіпсовані й відвернені від пізнання Христа».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 75,
+        "chapter": 11,
+        "verse_start": 3,
+        "verse_end": 3,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
