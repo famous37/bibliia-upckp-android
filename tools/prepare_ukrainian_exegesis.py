@@ -64,6 +64,9 @@ def main():
             ordinal=e["title"].rstrip(".").lower().replace("'", "’").split()[-1]
             assert ordinal in {"перше":1,"друге":2,"третє":3,"четверте":4,"п’яте":5,"шосте":6,"сьоме":7},(e["id"],e["title"])
             e["number"]={"перше":1,"друге":2,"третє":3,"четверте":4,"п’яте":5,"шосте":6,"сьоме":7}[ordinal]
+        # Legacy Chrysostom records may omit authorId; the enclosing pack is authoritative.
+        assert e.get('authorId') in (None,'chrysostom'),e['id']
+        e['authorId']='chrysostom'
         kept.append(e)
     assert sum(e["reason"]=="machine" for e in removed)==406
     assert all(e.get("translation")!="machine" and e["language"]=="Українська" and e["source"] in SOURCES for e in kept)
@@ -73,6 +76,8 @@ def main():
     assert sorted(lazarus)==list(range(1,8)),lazarus
     tables=chapter_tables()
     expanded=expand(kept,tables)
+    assert all(e['authorId']=='chrysostom' for e in kept)
+    assert any(e['seriesBook']==0 and any(r['book']==0 and r['chapter']==1 and r['first']<=22<=r['last'] for r in e['verseRanges']) for e in kept if e.get('seriesBook')==0), 'Genesis 1:22 missing from generated pack'
     report=audit(kept,tables)
     report['expanded_index']=expanded
     print('Expanded scripture index:',expanded)

@@ -44,7 +44,9 @@ try{
  assert.match(await authorRows.filter({hasText:'Іполит'}).textContent(),/II–III ст\./);
  assert.equal(await p.evaluate(()=>commentaryEntries.filter(e=>e.authorId==='hippolytus').reduce((n,e)=>n+e.paragraphs.length,0)),861);
  assert.ok(await p.evaluate(()=>commentaryMatches(40,1,3).some(e=>e.authorId==='hippolytus')));
- assert.ok(await p.evaluate(()=>commentaryMatches(0,1,22).some(e=>e.authorId==='chrysostom'&&directCommentary(e,0,1,22))));
+ const genesis22=await p.evaluate(()=>commentaryMatches(0,1,22).filter(e=>e.authorId==='chrysostom'&&directCommentary(e,0,1,22)).map(e=>({id:e.id,title:e.title,authorId:e.authorId})));
+ console.log('Genesis 1:22 direct matches:',JSON.stringify(genesis22));
+ assert.ok(genesis22.length>0,'Genesis 1:22 must have a direct Chrysostom match');
  assert.ok(await p.evaluate(()=>commentaryEntries.filter(e=>e.authorId==='chrysostom').some(e=>e.biblicalParallels?.length)));
  const indexed=await p.evaluate(()=>commentaryMatches(0,2).filter(e=>e.authorId==='hippolytus').flatMap(e=>hippolytusSections(e,0,2).map(x=>x.p.section)));
  assert.deepEqual(indexed,['1.18.1','1.18.4','1.18.7','1.18.8','1.18.9','1.18.10','1.18.11','2.27.8','4.23.4']);
