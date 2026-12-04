@@ -929,6 +929,14 @@
         "verse_end": 8,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 0,
+        "chapter": 19,
+        "verse_start": 24,
+        "verse_end": 25,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -1724,6 +1732,14 @@
         "verse_start": 14,
         "verse_end": 14,
         "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 79,
+        "chapter": 1,
+        "verse_start": 15,
+        "verse_end": 18,
+        "relation": "allusion",
         "numbering": "filaret_app"
       }
     ],
@@ -3013,8 +3029,17 @@
     },
     "uk": "Отже, оскільки слова Господні є правдивими, а всяка людина — неправдомовець, як написано, погляньмо, чи й апостол Павло згодний зі словами Господа.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 27,
+        "chapter": 115,
+        "verse_start": 2,
+        "verse_end": 2,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3332,8 +3357,17 @@
     },
     "uk": "Отже, необхідно, щоб сповнилися шість тисяч років, аби настала субота — спокій, святий день, у який Бог спочив від усіх Своїх діл, які почав творити.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 0,
+        "chapter": 2,
+        "verse_start": 2,
+        "verse_end": 3,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3358,6 +3392,22 @@
         "chapter": 20,
         "verse_start": 4,
         "verse_end": 6,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 67,
+        "chapter": 3,
+        "verse_start": 8,
+        "verse_end": 8,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 27,
+        "chapter": 89,
+        "verse_start": 5,
+        "verse_end": 5,
         "relation": "allusion",
         "numbering": "filaret_app"
       }
@@ -3388,6 +3438,14 @@
         "verse_start": 10,
         "verse_end": 10,
         "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 0,
+        "chapter": 1,
+        "verse_start": 31,
+        "verse_end": 31,
+        "relation": "allusion",
         "numbering": "filaret_app"
       }
     ],
@@ -3430,8 +3488,17 @@
     },
     "uk": "Навчися ж, о людино, адже це легко зрозуміти. Бо те, що колись було вчинене Мойсеєм у пустелі щодо скинії, звершувалося як прообрази й подоби духовних таємниць, щоб, коли в останні часи прийшла істина у Христі, ти міг зрозуміти, що все це здійснилося.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 1,
+        "chapter": 25,
+        "verse_start": 8,
+        "verse_end": 9,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3450,8 +3517,17 @@
     },
     "uk": "Бо Він говорить йому: «І зробиш ковчег із нетлінного дерева, і покриєш його чистим золотом зсередини й зовні; довжину його зробиш два з половиною лікті, ширину його — півтора ліктя, а висоту його — півтора ліктя». Ці розміри, складені разом, становлять п’ять із половиною ліктів, щоб означити п’ять тисяч п’ятсот років — час, коли Спаситель, прийшовши від Діви, приніс у світ ковчег, тобто Своє власне тіло, позолочене чистим золотом: зсередини — Словом, а зовні — Святим Духом. Отже, істина була засвідчена, і ковчег явився.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 1,
+        "chapter": 25,
+        "verse_start": 10,
+        "verse_end": 11,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3497,6 +3573,14 @@
         "verse_start": 14,
         "verse_end": 14,
         "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 67,
+        "chapter": 3,
+        "verse_start": 8,
+        "verse_end": 8,
+        "relation": "allusion",
         "numbering": "filaret_app"
       }
     ],
@@ -4382,6 +4466,14 @@
         "verse_end": 25,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 1,
+        "chapter": 30,
+        "verse_start": 22,
+        "verse_end": 30,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -4541,6 +4633,14 @@
         "chapter": 2,
         "verse_start": 14,
         "verse_end": 15,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 79,
+        "chapter": 2,
+        "verse_start": 14,
+        "verse_end": 14,
         "relation": "quotation",
         "numbering": "filaret_app"
       }
@@ -5422,6 +5522,14 @@
         "verse_end": 5,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 1,
+        "chapter": 28,
+        "verse_start": 4,
+        "verse_end": 6,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -5566,6 +5674,14 @@
         "verse_start": 6,
         "verse_end": 6,
         "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 27,
+        "chapter": 44,
+        "verse_start": 17,
+        "verse_end": 17,
+        "relation": "allusion",
         "numbering": "filaret_app"
       }
     ],
@@ -5881,6 +5997,14 @@
         "verse_end": 14,
         "relation": "allusion",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 76,
+        "chapter": 4,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "quotation",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -6055,6 +6179,14 @@
         "verse_end": 21,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 1,
+        "chapter": 33,
+        "verse_start": 2,
+        "verse_end": 3,
+        "relation": "quotation",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -6076,8 +6208,17 @@
     },
     "uk": "Він виступив проти Мойсея в місці ночівлі, коли той вів необрізане дитя до Єгипту. Бо не належало Мойсеєві, який ставав заступником і посередником закону та сповіщав завіт отців, вести із собою необрізане дитя, щоб народ не вважав його лжепророком і обманщиком.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 1,
+        "chapter": 4,
+        "verse_start": 24,
+        "verse_end": 26,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -8411,6 +8552,22 @@
         "verse_start": 14,
         "verse_end": 14,
         "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 0,
+        "chapter": 36,
+        "verse_start": 8,
+        "verse_end": 9,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 0,
+        "chapter": 19,
+        "verse_start": 36,
+        "verse_end": 38,
+        "relation": "allusion",
         "numbering": "filaret_app"
       }
     ],
