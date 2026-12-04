@@ -1,47 +1,108 @@
 # Біблія | Bible
 
-Українська Біблія в перекладі Патріарха Київського і всієї Руси-України Філарета та англійське видання (Updated Brenton English Septuagint, American Standard Version Byzantine Text). Розробник застосунку — Василь Шлемко.
+**Українська та англійська Біблія для Android і браузера зі святоотцівськими тлумаченнями.**  
+**Ukrainian and English Bible for Android and web with patristic commentaries.**
 
-[Останній реліз / Latest release](https://github.com/famous37/bibliia-upckp-android/releases/latest) · [Відгуки / Feedback](https://github.com/famous37/bibliia-upckp-android/issues) · [Політика конфіденційності / Privacy policy](https://famous37.github.io/kalendar-upckp-android/privacy-bibliia.html)
+[![Android release](https://img.shields.io/badge/Android-3.1.0-315448)](https://github.com/famous37/bibliia-upckp-android/releases/latest) [![Web edition](https://img.shields.io/badge/Web-3.1.0-315448)](https://famous37.github.io/bibliia-upckp-android/)
 
-**English:** Ukrainian-language Orthodox Bible in the translation of Patriarch Filaret, with all 77 books, including Psalm 151, notes, cross-references and appendices. Offline reading, scripture search, bookmarks, copying and sharing, adjustable typography and reading themes. Signed Android APK and Google Play AAB are available in the latest release.
+**[Відкрити Біблію / Read online](https://famous37.github.io/bibliia-upckp-android/)** · **[Завантажити Android / Download APK](https://github.com/famous37/bibliia-upckp-android/releases/latest)** · [Відгуки / Feedback](https://github.com/famous37/bibliia-upckp-android/issues)
 
-## Видання
+## Українська
 
-50 книг Старого Завіту та 27 книг Нового Завіту, включно з Псалмом 151. Збережено примітки, паралельні місця, чотири текстові додатки й шість сторінок покажчика старозавітних читань на церковних службах. Текст, пошук і додатки працюють офлайн.
+Біблія в перекладі Святійшого Патріарха Київського і всієї Руси-України Філарета, видання Української Православної Церкви Київського Патріархату, та англійське біблійне видання. Застосунок призначений для читання Святого Письма, вивчення біблійних текстів і святоотцівської спадщини.
 
-## Читання
+### Біблійні видання
 
-- У вкладці **Книги** оберіть Завіт, книгу та главу. Книгу також можна знайти за короткою назвою.
-- **Пошук** приймає слово, фразу або посилання, наприклад `Ін 3:16`, `Пс 50` чи `Мф 5:9`.
-- Торкніться номера глави над текстом для переходу до іншої глави чи вірша.
-- Торкніться вірша, щоб зберегти його, скопіювати або надіслати. Останнє місце читання відновлюється під час запуску.
-- Кнопка **Аа** змінює тему, шрифт, кегль і міжрядковий інтервал.
+- Українське: 77 книг — 50 книг Старого Завіту і 27 книг Нового Завіту, включно з Псалмом 151 у Псалтирі.
+- Англійське: 79 книг у структурі джерельного видання — Updated Brenton English Septuagint та American Standard Version Byzantine Text; 3 Ездри (2 Esdras) — з архіву ASV.
+- Збережено нумерацію першоджерел, примітки та паралельні місця.
+- Церковні додатки, богослужбові покажчики, біблійний календар і двомовна стаття «Православна Біблія: текст і канон».
 
-## Вебверсія / Web edition
+### Святоотцівські тлумачення
 
-[Відкрити Біблію в браузері](https://famous37.github.io/bibliia-upckp-android/) — адаптивне читання на телефоні, планшеті й комп’ютері; пошук, закладки, теми, посилання на уривки й офлайн-режим після першого повного завантаження. Вебверсія використовує точні ресурси опублікованого APK 3.1.0 (SHA-256 перевіряється): 77 книг українського видання, 79 книг англійського видання, перемикання мови, українські тлумачення Іполита Римського (4 книги), Іоана Золотоустого та Феофілакта Болгарського. Посилання на уривки зберігають мову видання.
+| Автор | Твори |
+|---|---|
+| Священномученик Іполит Римський (II–III ст.) | Тлумачення на книгу пророка Даниїла — 4 книги, 861 параграф |
+| Святитель Іоан Золотоустий (IV–V ст.) | 299 текстових одиниць біблійних тлумачень |
+| Блаженний Феофілакт Болгарський (XI–XII ст.) | 259 текстових одиниць, тлумачення на 26 книг Нового Завіту |
 
-Локальний запуск: `python -m pip install Pillow==11.3.0`, `python tools/build_bible_web.py /path/to/Bibliia-UPCKP-3.1.0.apk`, `python -m http.server --directory dist-web 8765`.
+Українська бібліотека доступна у вкладці «Отці» та через біблійні глави й вірші, для яких є відповідники. Прямі тлумачення відокремлено від цитат, парафраз і алюзій.
 
-## Android
+### Можливості
 
-Актуальний реліз — 3.1.0. Підписані APK та AAB доступні на сторінці останнього релізу. Мінімальна версія Android 8.0 (API 26). Цільова версія Android 17 (API 37). Пакет `ua.shlemko.bibliia` встановлюється поряд зі старим застосунком. Закладки попереднього видання зберігаються в ньому.
+- Український та англійський інтерфейси, перемикання мови зі збереженням місця читання.
+- Пошук за словом, фразою, назвою книги та біблійним посиланням.
+- Закладки, копіювання й поширення уривків із зазначенням джерела.
+- Налаштування шрифту, розміру тексту та міжрядкового інтервалу.
+- Системна, світла, темна й AMOLED-теми, повноекранне читання.
+- Адаптивний інтерфейс для смартфонів, планшетів і комп’ютерів.
+- Офлайн-читання на Android і в браузері після повного завантаження ресурсів.
+- Безкоштовно, без реклами, реєстрації та вбудованої аналітики.
 
-## Збирання
+## English
 
-Відкрийте проєкт у Android Studio з JDK 17, платформою Android SDK 37.0 та Build Tools 36.0.0. Для локальної збірки:
+A bilingual Bible reader for Android and web, designed for Scripture reading and the study of early Christian and Orthodox patristic writings.
+
+### Bible editions
+
+- Ukrainian: Patriarch Filaret's translation, published by the Ukrainian Orthodox Church of the Kyiv Patriarchate; 77 books (50 Old Testament and 27 New Testament), including Psalm 151 in the Psalter.
+- English: 79 books in the source editions' arrangement — Updated Brenton English Septuagint and American Standard Version Byzantine Text; 2 Esdras is supplied by the ASV archive.
+- Source versification, notes, cross-references, church appendices and the bilingual article *The Orthodox Bible: Text and Canon*.
+
+### Patristic library
+
+| Author | Collection |
+|---|---|
+| St Hippolytus of Rome (2nd–3rd century) | Commentary on Daniel — four books, 861 paragraphs |
+| St John Chrysostom (4th–5th century) | 299 exegetical text units |
+| Blessed Theophylact of Ohrid (11th–12th century) | 259 text units, commentaries on 26 New Testament books |
+
+The commentary library is available in Ukrainian, through the Fathers tab and related Scripture chapters and verses. Direct commentary is distinguished from biblical quotations, paraphrases and allusions.
+
+### Features
+
+- Ukrainian and English interface and Bible editions, with reading-position preservation.
+- Scripture text and reference search, bookmarks, copying and sharing with citations.
+- Adjustable fonts, text size, line spacing and fullscreen reading.
+- System, light, dark and AMOLED themes.
+- Responsive layout for phones, tablets and desktop browsers.
+- Offline reading on Android and in the browser after the initial complete download.
+- Free of charge, with no advertising, registration or built-in analytics.
+
+## Android & Web
+
+| | |
+|---|---|
+| Android | **3.1.0** (versionCode 40), Android 8.0+ (API 26) |
+| Package | `ua.shlemko.bibliia` |
+| Web | [famous37.github.io/bibliia-upckp-android](https://famous37.github.io/bibliia-upckp-android/) |
+| Downloads | [Signed APK and Google Play AAB](https://github.com/famous37/bibliia-upckp-android/releases/latest) |
+
+Android updates retain the project signing key. The web edition is built from the exact published APK reader resources, with SHA-256 integrity checks, responsive browser tests and offline caching. Bookmarks and preferences remain local to each installation or browser.
+
+## Джерела / Sources
+
+- Українська Біблія — переклад Патріарха Філарета, УПЦ КП.
+- [Updated Brenton English Septuagint](https://ebible.org/englxxup/) and [American Standard Version Byzantine Text](https://ebible.org/engasvbt/) — public domain.
+- [Наша Парафія](https://parafia.org.ua/biblioteka/svyatoottsivski-tvory/ioan-zolotoustyj-povne-zibrannya-tvorin-u-12-tomah/) — Іоан Золотоустий.
+- [Благовіст](https://blagovist.info/) — Іоан Золотоустий, Феофілакт Болгарський.
+- Hippolytus, *Commentary on Daniel* (CPG 1873), G. N. Bonwetsch / M. Richard (eds.), GCS N.F. 7, 2000; [Patristic Text Archive (BBAW)](https://github.com/PatristicTextArchive/pta_data/tree/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0037/pta001), 2020, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Ukrainian translation and biblical index are adaptations; full scholarly verification is not yet complete.
+
+## Збірка / Build
+
+- [Android 3.1.0 source and release](https://github.com/famous37/bibliia-upckp-android/tree/v3.1.0) — the release workflow prepares the complete bilingual corpus and curated commentary packs, verifies the signature, and tests upgrades on Android.
+- [Web deployment workflow](https://github.com/famous37/bibliia-upckp-android/actions/workflows/deploy-bible-pages.yml) — builds from the signed 3.1.0 APK, tests multiple screen sizes and offline reading, deploys and verifies the live website.
+
+To build the web edition locally from the published APK:
 
 ```sh
-python3 tools/check_edition.py
-./gradlew :app:assembleDebug
+python -m pip install Pillow==11.3.0
+python tools/build_bible_web.py /path/to/Bibliia-UPCKP-3.1.0.apk
+python -m http.server --directory dist-web 8765
 ```
 
-Пакет для тестування з’явиться в `app/build/outputs/apk/debug/`. Для релізу виконайте `./gradlew :app:lintRelease :app:assembleRelease` і використовуйте постійний ключ підпису проєкту.
+## Контакти / Contact
 
-Тексти й ілюстрації вже включені. Повторний імпорт з початкового APK:
+[Політика конфіденційності / Privacy policy](https://famous37.github.io/kalendar-upckp-android/privacy-bibliia.html) · [Повідомити про помилку / Report an issue](https://github.com/famous37/bibliia-upckp-android/issues)
 
-```sh
-python3 tools/import_edition.py 'Bible(UOC-KP).apk' app/src/main/assets/reader
-python3 tools/check_edition.py
-```
+**Розробник / Developer: Василь Шлемко · Vasyl Shlemko**
