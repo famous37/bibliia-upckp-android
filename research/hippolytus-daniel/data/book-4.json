@@ -5097,7 +5097,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.32.7",
@@ -5113,7 +5114,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо в тих, хто до кінця залишався непокірним Йому, гріхи довершилися й були запечатані, зберігаючись до суду. А в тих, хто мав увірувати в Нього й сповідатися перед Ним як перед Тим, Хто може відпускати гріхи, гріхи стиралися.",
+    "uk": "Бо в тих, хто до кінця залишався непокірним Йому, гріхи довершилися й були запечатані, щоб зберігатися до суду. А в тих, хто мав увірувати в Нього й сповідатися перед Ним як перед Тим, Хто може відпускати гріхи, гріхи стиралися.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5126,7 +5127,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.33.1",
@@ -5155,7 +5157,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.33.2",
@@ -5171,7 +5174,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо оскільки Він Сам прийшов як сповнення закону й пророків — адже закон і пророки до Іоана, — належало, щоб сказане ними було запечатане, аби під час пришестя Господа все, будучи розв’язаним, було просвічене, щоб запечатане й недоступне для пізнання легко стало зрозумілим, а те, що здавна було зв’язане, нині було Ним розв’язане.",
+    "uk": "Бо оскільки Він Сам прийшов як сповнення закону й пророків — адже закон і пророки до Іоана, — належало, щоб сказане ними було запечатане, аби при пришесті Господа все було розв’язане й осяяне світлом, щоб запечатане й недоступне для пізнання легко стало зрозумілим, а те, що здавна було зв’язане, нині було Ним розв’язане.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5192,7 +5195,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.33.3",
@@ -5208,7 +5212,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Як і Сам Господь сказав начальникам народу, які, побачивши, що Він чинить чудеса в день суботній і зціляє всяку хворобу й усяку неміч, обурювалися. Він же сказав їм: «Лицеміри! Кожен із вас відв’язує вола й осла від ясел і, відвівши, напуває. А цю дочку Авраамову, яку сатана зв’язав на вісімнадцять років, хіба не належало звільнити в день суботній?»",
+    "uk": "Як і Сам Господь сказав начальникам народу, які, побачивши, що Він чинить чудеса в день суботній і зціляє всяку хворобу й усяку неміч, обурювалися. Він же сказав їм: «Лицеміри! Кожен із вас відв’язує свого вола й осла від ясел і веде їх напувати. А цю дочку Авраамову, яку сатана зв’язав на вісімнадцять років, хіба не належало звільнити в день суботній?»",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5229,7 +5233,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.33.4",
@@ -5245,7 +5250,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, усіх, кого сатана, уловивши в тенета, зв’язав, Господь, прийшовши, визволив із пут смерті, зв’язавши самого сильного супротивника нашого й звільнивши людство. Як і Ісая говорить: «Тоді скаже тим, хто в путах: виходьте, а тим, хто в темряві: просвітіться».",
+    "uk": "Отже, усіх, кого сатана, спіймавши в тенета, зв’язав, Господь, прийшовши, визволив із пут смерті, зв’язавши самого сильного супротивника нашого й звільнивши людство. Як і Ісая говорить: «Тоді скаже тим, хто в путах: виходьте, а тим, хто в темряві: просвітіться».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5274,7 +5279,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.33.5",
@@ -5290,7 +5296,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "А що все сказане здавна через закон і пророків було запечатане й залишалося невідомим людям, говорить Ісая: «І дадуть запечатану книгу людині, яка знає письмена, і скажуть їй: прочитай це. А вона скаже: не можу прочитати, бо книга запечатана».",
+    "uk": "А що все сказане здавна через закон і пророків було запечатане й залишалося невідомим людям, говорить Ісая: «І дадуть запечатану книгу людині, яка знає грамоту, і скажуть їй: прочитай це. А вона скаже: не можу прочитати, бо книга запечатана».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5311,7 +5317,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.33.6",
@@ -5340,7 +5347,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.34.1",
@@ -5377,7 +5385,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.34.2",
@@ -5393,7 +5402,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Як і Іоан говорить: «І побачив я в правиці Того, Хто сидів на престолі, книгу, написану зсередини й зовні, запечатану сімома печатями. І побачив я ангела, який гучним голосом проголошував: хто достойний відкрити книгу й зняти її печаті? І ніхто не міг ані на небі, ані на землі, ані під землею відкрити книгу чи навіть поглянути на неї. І багато хто плакав, бо не знайшлося нікого достойного відкрити книгу чи поглянути на неї. І один зі старців говорить мені: не плач, ось переміг лев із коліна Юдиного, корінь і рід Давидів, щоб відкрити книгу й зняти сім її печатей. І побачив я посеред престолу й посеред старців Агнця, що стояв, бувши заколеним, маючи сім рогів і сім очей, які є сімома духами Божими, посланими по всій землі. І Він прийшов та взяв книгу з правиці Того, Хто сидів на престолі. І коли Він узяв книгу, чотири живі істоти й двадцять чотири старці впали перед Агнцем, маючи кожен гуслі й золоті чаші, наповнені пахощами, які є молитвами святих. І співають вони нову пісню, говорячи: достойний Ти взяти книгу й відкрити її печаті, бо Ти був заколений і викупив нас для Бога Своєю кров’ю з усякого племені, мови, народу й народності та утворив для Бога нашого царство й священників, і вони царюватимуть на землі».",
+    "uk": "Як і Іоан говорить: «І побачив я в правиці Того, Хто сидів на престолі, книгу, написану зсередини й зовні, запечатану сімома печатями. І побачив я ангела, який гучним голосом проголошував: хто достойний відкрити книгу й зняти її печаті? І ніхто не міг ані на небі, ані на землі, ані під землею відкрити книгу чи навіть поглянути на неї. І багато хто плакав, бо не знайшлося нікого достойного відкрити книгу чи поглянути на неї. І один зі старців говорить мені: не плач, ось переміг лев із коліна Юдиного, корінь і рід Давидів, щоб відкрити книгу й зняти сім її печатей. І побачив я посеред престолу й посеред старців заколеного Агнця, Який стояв і мав сім рогів і сім очей, які є сімома духами Божими, посланими по всій землі. І Він прийшов та взяв книгу з правиці Того, Хто сидів на престолі. І коли Він узяв книгу, чотири живі істоти й двадцять чотири старці впали перед Агнцем, маючи кожен гуслі й золоті чаші, наповнені пахощами, які є молитвами святих. І співають вони нову пісню, говорячи: достойний Ти взяти книгу й відкрити її печаті, бо Ти був заколений і викупив нас для Бога Своєю кров’ю з усякого племені, мови, народу й народності та утворив для Бога нашого царство й священників, і вони царюватимуть на землі».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5406,7 +5415,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.34.3",
@@ -5443,7 +5453,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.34.4",
@@ -5480,7 +5491,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.35.1",
@@ -5509,7 +5521,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.35.2",
@@ -5538,7 +5551,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.35.3",
@@ -5554,7 +5568,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо після сповнення шістдесяти двох седмин, пришестя Христа й проповідування Євангелія в кожному місці, коли вичерпаються часи, залишиться одна, остання седмина, протягом якої прийдуть Ілля та Єнох. А посеред неї явиться мерзота запустіння — антихрист, провіщаючи світові спустошення. Коли він прийде, буде усунено жертву й узливання, які нині повсюди приносяться Богові народами.",
+    "uk": "Бо після сповнення шістдесяти двох седмин, пришестя Христа й проповідування Євангелія повсюди, коли вичерпаються часи, залишиться одна, остання седмина, протягом якої прийдуть Ілля та Єнох. А посеред неї явиться мерзота запустіння — антихрист, провіщаючи світові спустошення. Коли він прийде, буде усунено жертву й узливання, які нині повсюди приносяться Богові народами.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5575,7 +5589,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.36.1",
@@ -5591,7 +5606,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Після того, як це було сказано, пророк знову розповідає нам про інше видіння. Бо блаженний Даниїл ні про що інше не дбав, як лише про те, щоб, в усьому точно навчившись того, що має статися, і самому навчати нас.",
+    "uk": "Після того, як це було сказано, пророк знову розповідає нам про інше видіння. Бо блаженний Даниїл ні про що інше не дбав, як лише про те, щоб, докладно пізнавши все майбутнє, самому навчати нас.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5604,7 +5619,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.36.2",
@@ -5633,7 +5649,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.36.3",
@@ -5662,7 +5679,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.36.4",
@@ -5678,7 +5696,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "І ось Отець, почувши його, послав Своє Слово, показуючи те, що мало здійснитися через Нього. І ось сталося це біля великої ріки. Бо належало там явити Сина, де Він мав і відпускати гріхи.",
+    "uk": "І ось Отець, почувши його, послав Своє Слово, показуючи те, що мало здійснитися через Нього. І ось сталося це біля великої ріки. Бо належало явити Сина там, де Він мав відпускати гріхи.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5691,7 +5709,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.36.5",
@@ -5707,7 +5726,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "«І підвів я, — говорить, — очі мої та побачив: ось один муж, одягнений у баддін». Отже, у першому видінні говорить: «Ось ангел Гавриїл, що летить», а тут не так, але бачить Самого Господа, ще не цілковито як людину, а як Того, Хто являється в людському образі, як і говорить: «І ось один муж, одягнений у баддін».",
+    "uk": "«І підвів я, — говорить, — очі мої та побачив: ось один муж, одягнений у баддін». Отже, у першому видінні говорить: «Ось ангел Гавриїл, що летить», а тут не так, але бачить Самого Господа, ще не як цілковиту людину, а як Того, Хто являється в людському образі, як і говорить: «І ось один муж, одягнений у баддін».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5728,7 +5747,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.36.6",
@@ -5744,7 +5764,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо Христос, зодягнений у розмаїття покликання й дарувань, являв різнобарвний хітон таємниць. Адже священницький хітон був виготовлений із різних кольорів на означення розмаїтих народів, які очікують пришестя Христа, щоб ми могли бути довершені різноманітними даруваннями.",
+    "uk": "Бо Христос, зодягнений у розмаїття покликання й дарувань, являв різнобарвний хітон таємниць. Адже священницький хітон був виготовлений із різних кольорів на позначення розмаїтих народів, які очікують пришестя Христа, щоб ми могли бути довершені різноманітними даруваннями.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5765,7 +5785,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.37.1",
@@ -5781,7 +5802,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "«І поперек Його був підперезаний золотом Уфаз». А Уфаз у перекладі з єврейської мови на грецьку означає чисте золото.",
+    "uk": "«І стан Його був підперезаний золотом Уфаз». А Уфаз у перекладі з єврейської мови на грецьку означає чисте золото.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5794,7 +5815,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.37.2",
@@ -5810,7 +5832,7 @@
       "supplied": 0,
       "surplus": 1
     },
-    "uk": "Отже, Він був підперезаний чистим поясом навколо Свого попереку. Бо Слово мало носити всіх нас навколо Свого тіла, міцно з’єднавши нас Своєю любов’ю, немов поясом. Адже досконалим тілом був Він Сам, а ми — Його члени, з’єднані в досконалому тілі й несені Самим Словом.",
+    "uk": "Отже, Він був підперезаний чистим поясом навколо стану. Бо Слово мало носити всіх нас навколо Свого тіла, міцно з’єднавши нас Своєю любов’ю, немов поясом. Адже досконалим тілом був Він Сам, а ми — Його члени, з’єднані в досконалому тілі й несені Самим Словом.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5823,7 +5845,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.37.3",
@@ -5839,7 +5862,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "«І тіло Його — немов Фарсис». Фарсис же тлумачиться як «ефіопи». Бо пророк уже наперед сповістив, що Його буде важко пізнати, оскільки Слово, явившись у світі у плоті, залишатиметься важким для пізнання багатьма.",
+    "uk": "«І тіло Його — немов Фарсис». Фарсис же тлумачиться як «ефіопи». Бо пророк уже наперед сповістив, що Його буде важко пізнати, оскільки Слово, явившись у світі у плоті, буде важким для пізнання багатьом.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5852,7 +5875,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.37.4",
@@ -5881,7 +5905,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.37.5",
@@ -5897,7 +5922,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "І додав, говорячи: «І руки Його та ноги подібні до блискучої міді», щоб означити подібність першого покликання отців і другого — з-поміж народів. Бо останнє буде, як перше: «Поставлю, — говорить, — начальників твоїх, як від початку, і володарів твоїх, як раніше».",
+    "uk": "І додав, говорячи: «І руки Його та ноги подібні до блискучої міді», щоб показати подібність першого покликання отців і другого покликання — з-поміж народів. Бо останнє буде, як перше: «Поставлю, — говорить, — начальників твоїх, як від початку, і володарів твоїх, як раніше».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -5918,7 +5943,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.37.6",
@@ -5947,7 +5973,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.38.1",
@@ -5976,7 +6003,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.38.2",
@@ -5992,7 +6020,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо якщо хтось і нині, як здається, живе в Церкві, але не має страху Божого, то перебування разом зі святими не приносить йому жодної користі, оскільки він не має в собі сили Духа.",
+    "uk": "Бо якщо хтось і нині, здається, провадить життя в Церкві, але не має страху Божого, то перебування разом зі святими не приносить йому жодної користі, оскільки він не має в собі сили Духа.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -6005,7 +6033,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.38.3",
@@ -6034,7 +6063,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.38.4",
@@ -6063,7 +6093,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.39.1",
@@ -6092,7 +6123,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.39.2",
@@ -6121,7 +6153,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.39.3",
@@ -6158,7 +6191,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.39.4",
@@ -6174,7 +6208,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо говорить так: «І побачив я, і ось хтось, подібний на вигляд до сина людського, доторкнувся до мене». Отже, спершу сказав: «Немов людська рука», а нині говорить: «Немов вигляд сина людського», щоб спочатку явити Його частково, а вдруге — означити повне вочоловічення.",
+    "uk": "Бо говорить так: «І побачив я, і ось хтось, подібний на вигляд до сина людського, доторкнувся до мене». Отже, спершу сказав: «Немов людська рука», а нині говорить: «Немов вигляд сина людського», щоб спочатку явити Його частково, а вдруге — показати повне вочоловічення.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -6195,7 +6229,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.39.5",
@@ -6240,7 +6275,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.39.6",
@@ -6269,7 +6305,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.39.7",
@@ -6285,7 +6322,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "«І знову, — говорить, — доторкнувся до мене хтось, подібний на вигляд до людини, зміцнив мене й сказав мені: не бійся, муже бажань, мир тобі, будь мужнім і міцним». Бо коли вся сила й слава нашого земного життя ослабнуть, тоді ми зміцнюємося Христом, Який простягає руку й піднімає нас, немов оживлених із мертвих і немов з аду до воскресіння життя.",
+    "uk": "«І знову, — говорить, — доторкнувся до мене хтось, подібний на вигляд до людини, зміцнив мене й сказав мені: не бійся, муже бажань, мир тобі, будь мужнім і міцним». Бо коли уся сила й слава нашого земного життя ослабнуть, тоді ми зміцнюємося Христом, Який простягає руку й піднімає нас, немов оживлених із мертвих і немов з аду до воскресіння життя.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -6298,7 +6335,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.40.1",
@@ -6327,7 +6365,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.40.2",
@@ -6343,7 +6382,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо коли Слово сповнило нас доброю надією щодо майбутнього, ми можемо легко слухати і Його голос.",
+    "uk": "Бо коли Слово сповнило нас доброю надією щодо майбутнього, ми можемо легко почути і Його голос.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -6356,7 +6395,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.40.3",
@@ -6372,7 +6412,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, говорить йому: «Чи знаєш, чому Я прийшов до тебе? І нині повернуся, щоб воювати з князем персів. Але сповіщу тобі те, що записано в Писанні істини, і немає нікого, хто підтримував би Мене в цьому, окрім Михаїла, князя вашого, якого Я й залишив там. Бо від того дня, коли ти звернув своє лице, щоб упокорити себе перед Господом, Богом твоїм, було почуте твоє благання, і Я був посланий воювати з князем персів». Адже виник задум не відпускати народ. «Тому, щоб твоє прохання швидко здійснилося, Я виступив проти нього й залишив там Михаїла, князя вашого».",
+    "uk": "Отже, говорить йому: «Чи знаєш, чому Я прийшов до тебе? І нині повернуся, щоб воювати з князем персів. Але сповіщу тобі те, що записано в Писанні істини, і немає нікого, хто підтримував би Мене в цьому, окрім Михаїла, князя вашого, якого Я й залишив там. Бо від того дня, коли ти звернув своє лице, щоб упокорити себе перед Господом, Богом твоїм, було почуте твоє благання, і Я був посланий воювати з князем персів». Адже виник задум не відпускати народ. «Тому, щоб твоє прохання було швидко виконане, Я виступив проти нього й залишив там Михаїла, князя вашого».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -6385,7 +6425,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.40.4",
@@ -6422,7 +6463,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.40.5",
@@ -6438,7 +6480,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Він виступив проти Мойсея в місці ночівлі, коли той вів необрізане дитя до Єгипту. Бо не належало Мойсеєві, який ставав заступником і посередником закону та сповіщав завіт отців, вести із собою необрізане дитя, щоб народ не вважав його лжепророком і обманщиком.",
+    "uk": "Він виступив проти Мойсея на місці ночівлі, коли той вів необрізане дитя до Єгипту. Бо не належало Мойсеєві, якому належало стати заступником і посередником закону та сповіщав завіт отців, вести із собою необрізане дитя, щоб народ не вважав його лжепророком і ошуканцем.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -6451,7 +6493,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.41.1",
@@ -6467,7 +6510,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "«І нині, — говорить, — сповіщу тобі істину». Хіба могла Істина сповістити щось інше, крім істини? Істиною був Той, Хто явився Даниїлові, й істину Він сповістив. І знову Сам Він, Істина, явившись у світі, навчав істини. О блаженні ученики, яких Христос навчав істини!",
+    "uk": "«І нині, — говорить, — сповіщу тобі істину». Хіба могла Істина сповістити щось інше, крім істини? Той, Хто явився Даниїлові, був Істиною й сповістив істину. І знову Сам Він, Істина, явившись у світі, навчав істини. О блаженні ученики, яких Христос навчав істини!",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -6488,7 +6531,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.4.41.2",
