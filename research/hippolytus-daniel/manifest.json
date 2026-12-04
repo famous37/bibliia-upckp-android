@@ -41,9 +41,9 @@
     "Derived JSON: whitespace normalized; editorial supplied and surplus marked; authoritative XML preserved."
   ],
   "progress": {
-    "translated_sections": 568,
+    "translated_sections": 598,
     "total_sections": 861,
-    "remaining_sections": 293,
+    "remaining_sections": 263,
     "books": [
       {
         "book": 1,
@@ -65,12 +65,12 @@
       },
       {
         "book": 4,
-        "translated": 30,
+        "translated": 60,
         "total": 323,
-        "next": "4.6.2"
+        "next": "4.12.1"
       }
     ],
-    "next_section": "4.6.2",
+    "next_section": "4.12.1",
     "phase": "initial_translation",
     "philological_revision": "not_completed",
     "reference_mapping": "not_mapped"
