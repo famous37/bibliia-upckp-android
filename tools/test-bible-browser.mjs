@@ -40,8 +40,20 @@ try{
   await p.locator('#sheet [data-action="close"]').click();
   await p.getByRole('button',{name:'Пошук',exact:true}).click();
   await p.locator('#query').fill('Ін 3:16');await p.locator('[data-open="60"]').first().click();
-  await p.locator('.verse').first().waitFor();
-  await p.locator('.verse').filter({has:p.locator('.num',{hasText:/^16$/})}).first().click();
+  await p.waitForFunction(()=>current?.b.id===60&&current?.ch.n===3&&!freezing);
+  // The reader intentionally suppresses verse taps briefly after selection changes.
+  // Wait for the chapter transition and selection guard rather than bypassing them.
+  await p.evaluate(async()=>{await Promise.all(page.getAnimations({subtree:true}).filter(a=>a.effect?.getTiming().iterations!==Infinity).map(a=>a.finished.catch(()=>{})));});
+  await p.waitForFunction(()=>!window.getSelection()?.toString().trim()&&performance.now()-lastSelectionChange>350);
+  const verse16=p.locator('.verse').filter({has:p.locator('.num',{hasText:/^16$/})}).first();
+  await verse16.locator('.num').click();
+  // A click can itself clear an earlier text selection; allow a real second tap.
+  if(!await p.locator('#sheet [data-action="mark"]').isVisible()){
+    await p.waitForFunction(()=>!window.getSelection()?.toString().trim()&&performance.now()-lastSelectionChange>350);
+    await verse16.locator('.num').click();
+  }
+  await p.locator('#sheet [data-action="mark"]').waitFor({state:'visible'});
+  assert.match(await p.locator('#sheet-title').textContent(),/3:16/);
   await p.getByRole('button',{name:'Додати до закладок'}).click();
   await p.getByRole('button',{name:'Закладки',exact:true}).click();
   assert.equal(await p.locator('[data-open="60"]').count(),1);
