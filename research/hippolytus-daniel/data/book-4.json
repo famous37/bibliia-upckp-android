@@ -1403,8 +1403,17 @@
     },
     "uk": "Бо Господь народився на сорок другому році за Августа кесаря, від якого розквітло царство римлян; і через апостолів Господь покликав усі народи й усі мови та утворив народ вірних християн, які носять у серці Господнє й нове ім’я. Так само, наслідуючи це, учинило й нинішнє царство, яке панує за дією сатани: воно також збирає з усіх народів наймужніших і готує їх до війни, називаючи їх римлянами.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 59,
+        "chapter": 2,
+        "verse_start": 1,
+        "verse_end": 7,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1423,8 +1432,17 @@
     },
     "uk": "Тому й перший перепис відбувся за Августа, коли Господь народився у Вифлеємі, щоб люди цього світу, записуючись до земного царя, називалися римлянами, а ті, хто вірує в небесного Царя, називалися християнами, носячи на чолі знамення перемоги над смертю.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 59,
+        "chapter": 2,
+        "verse_start": 1,
+        "verse_end": 7,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1517,6 +1535,14 @@
         "verse_end": 27,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 3,
+        "verse_start": 12,
+        "verse_end": 12,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -1538,8 +1564,17 @@
     },
     "uk": "Бо хоча Він нині й зволікає, не бажаючи передчасно навести суд на світ, виконуючи веління Свого Отця, проте неодмінно прийде зі Своїми [воїнствами] й віддасть кожному за його ділами.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 61,
+        "chapter": 16,
+        "verse_start": 27,
+        "verse_end": 27,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1723,8 +1758,17 @@
     },
     "uk": "Бо хоча нині, за нашого життя, цього не відбувається, оскільки часи ще не сповнилися, проте належить молитися, щоб і нам не опинитися в ті часи, коли це станеться, аби хтось, ослабнувши від великої скорботи, що прийде на світ, не відпав від вічного життя.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 21,
+        "verse_end": 21,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1830,8 +1874,25 @@
     },
     "uk": "Як і Єзекиїль говорить про нього: «За те, що звеличилося серце твоє й ти сказав: я — Бог». І знову: «Невже скажеш ти тим, хто вбиває тебе: я — Бог? Ти ж людина, а не Бог».",
     "translation_status": "draft_grc",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 39,
+        "chapter": 28,
+        "verse_start": 2,
+        "verse_end": 2,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 39,
+        "chapter": 28,
+        "verse_start": 9,
+        "verse_end": 9,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -1850,8 +1911,17 @@
     },
     "uk": "Так само й Ісая: «А ти сказав у своєму помислі: зійду на небо, над хмарами небесними поставлю престол мій, сяду на святій горі, буду подібним до Всевишнього».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 34,
+        "chapter": 14,
+        "verse_start": 13,
+        "verse_end": 14,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2132,8 +2202,17 @@
     },
     "uk": "Так само й ученики бажали довідатися про це від Господа, але Він приховав від них той день, щоб і їх, і всіх інших зробити пильними щодо майбутнього, щоб вони завжди дбали про це й щодня очікували небесного Жениха, аби через тривале очікування люди не знехтували тим, що Він наказав, і, задрімавши через Його зволікання, не відпали від небесного життя.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 36,
+        "verse_end": 36,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2152,8 +2231,25 @@
     },
     "uk": "Бо Він говорить: «Пильнуйте, бо не знаєте, в який день чи в яку годину прийде Господь ваш: чи ввечері, чи опівночі, чи вранці».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 42,
+        "verse_end": 42,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 62,
+        "chapter": 13,
+        "verse_start": 35,
+        "verse_end": 35,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2172,8 +2268,25 @@
     },
     "uk": "Тому Він говорить: «Блаженний той раб, якого господар його, прийшовши, знайде пильним. Істинно говорю вам, що над усім своїм майном поставить його. Якщо ж злий раб скаже у своєму серці: зволікає господар мій прийти, — і почне бити слуг та служниць, їсти й пити з п’яницями, то прийде господар його в день, якого він не очікує, і в годину, якої не знає, і розітне його надвоє, і визначить йому частку з невірними. Бо там буде плач і скрегіт зубів. Тому говорю вам: пильнуйте».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 45,
+        "verse_end": 51,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 59,
+        "chapter": 12,
+        "verse_start": 42,
+        "verse_end": 46,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2272,8 +2385,17 @@
     },
     "uk": "Бо як Він сказав про місто Єрусалим: «Коли ж побачите Єрусалим, оточений військами, тоді знайте, що наблизилося його спустошення», — і спіткало його сказане, так належить очікувати й того, про що йдеться нині.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 59,
+        "chapter": 21,
+        "verse_start": 20,
+        "verse_end": 20,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2292,8 +2414,17 @@
     },
     "uk": "Бо Він говорить: «Коли побачите мерзоту запустіння, що стоїть на святому місці, — хто читає, нехай розуміє, — тоді ті, хто в Юдеї, нехай тікають у гори, і хто на покрівлі, нехай не сходить узяти щось зі свого дому, а хто в полі, нехай не повертається назад узяти свій одяг. Горе ж вагітним і тим, хто годує грудьми, у ті дні! Бо тоді буде велика скорбота, якої не було від початку світу й не буде. І якби не були скорочені ті дні, не спаслася б жодна плоть».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 15,
+        "verse_end": 18,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2332,8 +2463,25 @@
     },
     "uk": "І знову говорить: «Коли побачите мерзоту запустіння, що стоїть на святому місці», і: «Коли побачите смоковницю, що випускає своє листя, знаєте, що близько літо; так і ви, коли побачите, що все це відбувається, знайте, що близько, при дверях».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 15,
+        "verse_end": 15,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 32,
+        "verse_end": 33,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2381,8 +2529,25 @@
     },
     "uk": "Але хтось скаже: «Написано: коли побачите війни й заворушення, тоді знайте, що близько». Так, написано. Бо Він говорить: «Повстане народ на народ і царство на царство, і будуть землетруси місцями, голод і моровиці», — що вже відбувалося й ще відбуватиметься.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 59,
+        "chapter": 21,
+        "verse_start": 9,
+        "verse_end": 11,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 6,
+        "verse_end": 7,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2401,8 +2566,25 @@
     },
     "uk": "Але все це, говорить Він, — початок родових мук, і в них іще не кінець. Бо спершу належить проповідувати Євангеліє Господнє по всьому світу на свідчення всім народам, і тоді прийде кінець, коли сповниться весь час.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 8,
+        "verse_end": 8,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 14,
+        "verse_end": 14,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2461,8 +2643,17 @@
     },
     "uk": "Адже Господь сказав: «Постануть численні лжехристи й лжепророки та дадуть знамення й чудеса, щоб, коли можливо, ввести в оману й обраних. Тоді, якщо хтось скаже вам: ось тут Христос або там, — не вірте; ось Він у пустелі — не виходьте; ось Він у внутрішніх покоях — не входьте». Не зрозумівши цього, той чоловік переконав багатьох братів разом із дружинами й дітьми вийти в пустелю назустріч Христові. І вони блукали в горах та безцільно поневірялися дорогами, так що їх мало не схопив правитель, щоб умертвити всіх як розбійників. Але сталося так, що його дружина була віруючою, і на її прохання він припинив цю справу, щоб через них не почалося переслідування всіх.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 23,
+        "verse_end": 26,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2501,8 +2692,17 @@
     },
     "uk": "Отже, хоча Господь сказав: «Як блискавка виходить зі сходу й видима аж до заходу, так буде і пришестя Сина Людського», — цим означаючи, що Сам Він явно й відкрито має прийти з небес із силою та славою Отця, — вони шукали Його в горах і в пустелі.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 27,
+        "verse_end": 27,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2721,8 +2921,25 @@
     },
     "uk": "Бо подібне сталося і з синами Ізраїлевими: зневажаючи закон Божий, вони нехтували ним, а переданням старійшин, догоджаючи їм, підкорялися.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 62,
+        "chapter": 7,
+        "verse_start": 8,
+        "verse_end": 13,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 15,
+        "verse_start": 3,
+        "verse_end": 6,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -2879,8 +3096,17 @@
     },
     "uk": "Навіщо ж тобі допитливо досліджувати часи й шукати дня Господнього, коли Спаситель приховав його від нас? Скажи мені, чи знаєш ти день власного відходу, що так наполегливо досліджуєш завершення всього світу?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 36,
+        "verse_end": 36,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4308,6 +4534,22 @@
         "verse_end": 24,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 59,
+        "chapter": 4,
+        "verse_start": 18,
+        "verse_end": 19,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 34,
+        "chapter": 61,
+        "verse_start": 1,
+        "verse_end": 2,
+        "relation": "quotation",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -4453,6 +4695,14 @@
         "verse_end": 24,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 59,
+        "chapter": 16,
+        "verse_start": 16,
+        "verse_end": 16,
+        "relation": "quotation",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -4481,6 +4731,14 @@
         "verse_start": 24,
         "verse_end": 24,
         "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 59,
+        "chapter": 13,
+        "verse_start": 15,
+        "verse_end": 16,
+        "relation": "quotation",
         "numbering": "filaret_app"
       }
     ],
@@ -4511,6 +4769,22 @@
         "verse_end": 24,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 34,
+        "chapter": 49,
+        "verse_start": 9,
+        "verse_end": 9,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 12,
+        "verse_start": 29,
+        "verse_end": 29,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -4539,6 +4813,14 @@
         "verse_start": 24,
         "verse_end": 24,
         "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 34,
+        "chapter": 29,
+        "verse_start": 11,
+        "verse_end": 11,
+        "relation": "quotation",
         "numbering": "filaret_app"
       }
     ],
@@ -6992,6 +7274,14 @@
         "verse_end": 27,
         "relation": "allusion",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 15,
+        "verse_end": 15,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -7160,8 +7450,17 @@
     },
     "uk": "Бо тоді буде велика скорбота, якої не було від створення світу: одних посилатимуть сюди, інших туди, по всіх містах і країнах, щоб умертвляти вірних. Юдеї радітимуть їхній погибелі, язичники зловтішатимуться, а невіруючі допомагатимуть їм. Святі ж ітимуть із заходу на схід, інших переслідуватимуть зі сходу на південь, а ще інші ховатимуться в горах і печерах. Мерзота повсюди вестиме проти них війну, і на морі, і на суші за своїм наказом умертвлятиме їх та всіляко витіснятиме зі світу. Вони не зможуть ані продати щось зі свого майна, ані купити щось у інших, якщо хто не носитиме на руці ім’я звіра або на чолі його накреслення.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 21,
+        "verse_end": 21,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -7320,8 +7619,17 @@
     },
     "uk": "Тому Господь, наперед знаючи це, говорить: «Моліться, щоб утеча ваша не сталася взимку чи в суботу», — щоб ви ані не залишалися бездіяльними в ділах праведності, ані не були зайняті житейськими справами, немов узимку, аби той день не спіткав вас раптово, немов пастка.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 20,
+        "verse_end": 20,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -7340,8 +7648,17 @@
     },
     "uk": "Бо, говорить Він, якби ті дні не були скорочені, не спаслася б жодна плоть; але заради обраних будуть скорочені ті дні.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 22,
+        "verse_end": 22,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -7360,8 +7677,17 @@
     },
     "uk": "А після скорботи тих днів сонце потьмяніє, місяць не дасть свого світла, зірки палатимуть, падаючи з неба, і сили небесні захитаються. І тоді побачать Сина Людського, Який приходить із силою та великою славою.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 29,
+        "verse_end": 30,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -7474,6 +7800,14 @@
         "verse_end": 41,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 34,
+        "chapter": 11,
+        "verse_start": 14,
+        "verse_end": 14,
+        "relation": "quotation",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -7583,8 +7917,17 @@
     },
     "uk": "Тому й Ісая говорить: «Нехай буде усунений нечестивий, щоб не побачив слави Господньої».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 34,
+        "chapter": 26,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -7682,8 +8025,17 @@
     },
     "uk": "Адже й Господь у Євангелії сказав подібне: «Тоді праведники засяють, як сонце сяє у своїй славі».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 61,
+        "chapter": 13,
+        "verse_start": 43,
+        "verse_end": 43,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -7772,8 +8124,17 @@
     },
     "uk": "Про нього пророкує Ісая, кажучи: «Як одяг, просякнутий кров’ю, не буде чистим, так і ти не будеш чистим, бо ти спустошив Мою землю й убив Мій народ. Не залишишся повік, зле сім’я! Приготуй дітей своїх на заколення за гріхи батька твого, щоб вони не повстали й не успадкували Моєї землі».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 34,
+        "chapter": 14,
+        "verse_start": 19,
+        "verse_end": 21,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -7858,6 +8219,14 @@
         "verse_start": 6,
         "verse_end": 6,
         "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 3,
+        "verse_start": 13,
+        "verse_end": 17,
+        "relation": "allusion",
         "numbering": "filaret_app"
       }
     ],
@@ -8332,6 +8701,22 @@
         "verse_start": 4,
         "verse_end": 4,
         "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 10,
+        "verse_start": 27,
+        "verse_end": 27,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 25,
+        "verse_start": 1,
+        "verse_end": 13,
+        "relation": "allusion",
         "numbering": "filaret_app"
       }
     ],
