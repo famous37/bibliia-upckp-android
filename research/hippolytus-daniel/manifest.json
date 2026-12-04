@@ -33,7 +33,7 @@
     ]
   },
   "translation_status": "draft_complete",
-  "reference_status": "not_mapped",
+  "reference_status": "in_progress",
   "notes": [
     "German is a historical translation of the Church Slavonic witness, not a direct modern translation from Greek.",
     "The PTA digital edition excludes the critical apparatus.",
@@ -73,23 +73,23 @@
     "next_section": null,
     "phase": "philological_revision",
     "philological_revision": "in_progress",
-    "reference_mapping": "not_mapped",
+    "reference_mapping": "in_progress",
     "revision": {
       "scope": "First-pass section-by-section comparison with preserved Greek and German witness; critical apparatus and final literary review pending.",
-      "reviewed_sections": 180,
+      "reviewed_sections": 184,
       "total_sections": 861,
       "books": [
         {
           "book": 1,
           "total": 180,
-          "reviewed": 180,
-          "next": null
+          "reviewed": 171,
+          "next": "1.31.1"
         },
         {
           "book": 2,
           "total": 195,
-          "reviewed": 0,
-          "next": "2.1.1"
+          "reviewed": 13,
+          "next": "2.6.1"
         },
         {
           "book": 3,
@@ -104,11 +104,43 @@
           "next": "4.1.1"
         }
       ],
-      "next_section": "2.1.1",
+      "next_section": "1.31.1",
       "notes": [
         "Retain authorial chronology and historical discrepancies rather than silently harmonizing with biblical text.",
         "Retain lacunae and mark reconstructed text; editorial surplus policy requires final consistency review."
       ]
+    },
+    "reference_index": {
+      "numbering": "filaret_app",
+      "mapped_sections": 13,
+      "total_sections": 861,
+      "books": [
+        {
+          "book": 1,
+          "total": 180,
+          "mapped": 0,
+          "next": "1.1.1"
+        },
+        {
+          "book": 2,
+          "total": 195,
+          "mapped": 13,
+          "next": "2.6.1"
+        },
+        {
+          "book": 3,
+          "total": 163,
+          "mapped": 0,
+          "next": "3.1.1"
+        },
+        {
+          "book": 4,
+          "total": 323,
+          "mapped": 0,
+          "next": "4.1.1"
+        }
+      ],
+      "scope": "First-pass alignment against the Bible application chapter/verse rows; distinguish quotations, paraphrases, commentary, and allusions. Unmapped sections are not yet assessed."
     }
   }
 }
