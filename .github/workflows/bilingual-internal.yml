@@ -17,6 +17,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
       - name: Validate English corpus before Android build
         run: |
           python3 tools/test_import_english_bible.py
@@ -58,8 +59,17 @@ jobs:
         env:
           BIBLIIA_KEYSTORE_PASSWORD: ${{ secrets.BIBLIIA_KEYSTORE_PASSWORD }}
         run: |
-          ./gradlew --console=plain :app:lintRelease :app:assembleRelease
-          ./gradlew --console=plain -PplayDistribution=true :app:bundleRelease
+          set -o pipefail
+          retry_gradle() {
+            for attempt in 1 2 3; do
+              if ./gradlew --console=plain "$@" 2>&1 | tee "$RUNNER_TEMP/gradle-build.log"; then return 0; fi
+              if ! grep -Eqi '429|Too Many Requests|Connection reset|Read timed out|502 Bad Gateway|503 Service Unavailable' "$RUNNER_TEMP/gradle-build.log"; then return 1; fi
+              if [ "$attempt" = 3 ]; then return 1; fi
+              sleep "$((attempt*30))"
+            done
+          }
+          retry_gradle :app:lintRelease :app:assembleRelease
+          retry_gradle -PplayDistribution=true :app:bundleRelease
           mkdir -p dist
           cp app/build/outputs/apk/release/app-release.apk dist/Bibliia-3.1.0-beta.2-internal.apk
           cp app/build/outputs/bundle/release/app-release.aab dist/Bibliia-3.1.0-beta.2-internal.aab

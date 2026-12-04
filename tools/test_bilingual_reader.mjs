@@ -13,11 +13,15 @@ try{
  await p.waitForFunction(()=>current?.b.id===60&&current?.ch.n===3&&!freezing);
  await p.evaluate(()=>{const i=current.ch.rows.findIndex(([v])=>v===16);return openChapter(60,3,i);});
  await p.waitForFunction(()=>!freezing);
+ await p.evaluate(async()=>{await Promise.all(document.getElementById('page').getAnimations().map(a=>a.finished.catch(()=>{})));});
  const before=await p.evaluate(()=>current.ch.rows[currentPosition().r]?.[0]);
+ console.log('Source visible verse:',before);
  assert.equal(before,16);
  await p.click('#language-switch');
  await p.waitForFunction(()=>language==='en'&&current?.b.id===60&&current?.ch.n===3&&!freezing);
- assert.equal(await p.evaluate(()=>current.ch.rows[currentPosition().r]?.[0]),16);
+ const after=await p.evaluate(()=>current.ch.rows[currentPosition().r]?.[0]);
+ console.log('Target visible verse:',after);
+ assert.equal(after,16);
  assert.equal(await p.locator('[data-tab="fathers"]').count(),0);
  assert.equal(await p.locator('#copy-selection').count(),0);
  await p.evaluate(()=>{const words=document.querySelectorAll('.passage .words');const r=document.createRange();r.setStart(words[1].firstChild,0);r.setEnd(words[3].firstChild,5);const s=getSelection();s.removeAllRanges();s.addRange(r);});

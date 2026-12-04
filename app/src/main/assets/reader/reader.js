@@ -380,7 +380,7 @@ function animateReading(element,kind='page'){
   for(const a of element.getAnimations())a.cancel();
   if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   const sheetMotion=kind==='sheet',chrome=kind==='chrome';
-  const distance=sheetMotion?12:chrome?0:4;
+  const distance=sheetMotion?12:0; // Reading transitions must never move the verse anchor.
   element.animate([{opacity:sheetMotion?.88:.96,transform:'translateY('+distance+'px)'},{opacity:1,transform:'translateY(0)'}],{duration:sheetMotion?220:chrome?140:160,easing:'cubic-bezier(.2,.75,.25,1)',fill:'none'});
 }
 function activeTab(){return view==='scans'||view==='article'?'books':view;}
@@ -396,7 +396,7 @@ function markNav(){
 function currentPosition(){
   if(!current||freezing)return null;
   const top=readingTop();
-  const row=main.scrollTop<=2?null:Array.from(page.querySelectorAll('[data-row]')).find(e=>e.offsetHeight&&e.getBoundingClientRect().bottom>top+1);
+  const row=main.scrollTop<=2?null:Array.from(page.querySelectorAll('[data-row]')).find(e=>e.offsetHeight&&e.getBoundingClientRect().bottom>top+2);
   return {b:current.b.id,c:current.ch.n,r:row?Number(row.dataset.row):null,y:row?Math.round(row.getBoundingClientRect().top-top):0};
 }
 function savePlace(){
@@ -519,7 +519,7 @@ async function openChapter(id,n,r=null,opts={}){
     requestAnimationFrame(()=>{
       if(token!==version)return;
       if(row){
-        main.scrollTop+=row.getBoundingClientRect().top-readingTop()-(Number(opts.y)||0);
+        main.scrollTop+=row.getBoundingClientRect().top-readingTop()-(Number(opts.y)||0)+2;
         if(opts.flash){row.classList.add('flash');setTimeout(()=>row.classList.remove('flash'),1700);}
       }else main.scrollTop=0;
       freezing=false;savePlace();if(!opts.seamless)animateReading(page);
@@ -910,6 +910,7 @@ async function switchLanguage(){
   if(switchingLanguage||!catalog.length||freezing)return;
   switchingLanguage=true;const toggle=$('language-switch');toggle.disabled=true;
   const next=language==='en'?'uk':'en',oldView=view,oldSection=section,oldQuery=query,oldFilter=filter;
+  for(const animation of page.getAnimations())animation.cancel();
   const anchor=current&&view==='reader'?currentPosition():place;
   const verse=anchor?.r!=null&&current?.b.id===anchor.b?current.ch.rows[anchor.r]?.[0]:null;
   try{

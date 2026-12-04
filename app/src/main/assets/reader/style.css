@@ -458,3 +458,6 @@ button:not(:disabled):active{background:transparent;transform:scale(.985)}
 ::selection{background:#b8d6ca;color:#13251e}
 :root[data-dark="1"] ::selection{background:#426f62;color:#fff}
 @media(max-width:355px){.tools .icon-button,.tools .type{width:44px;min-width:44px;height:44px;min-height:44px}}
+
+/* Explicit scroll restoration owns the reading position, not browser scroll anchoring. */
+main{overflow-anchor:none;scroll-behavior:auto}
