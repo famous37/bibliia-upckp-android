@@ -2998,8 +2998,17 @@
     },
     "uk": "Бо, пишучи до солунян і напоумлюючи їх завжди пильнувати й невідступно перебувати в молитвах, але ще не очікувати дня суду, оскільки час іще не сповнився, він сказав так {до них}: «Благаємо ж вас, браття, щодо пришестя Господа, щоб ви не бентежилися ані від слова, ані від послання, нібито від нас, ніби вже настав день Господній. Нехай ніхто не зведе вас жодним способом, бо спочатку має прийти відступництво й відкритися людина гріха, син погибелі, який противиться й звеличується понад усе, що називається Богом або предметом поклоніння, так що він сяде в храмі Божому, показуючи себе Богом. Хіба не пам’ятаєте, що, ще перебуваючи з вами, я говорив вам це? І нині ви знаєте те, що утримує його, щоб він відкрився у свій час. Бо таємниця беззаконня вже діє; тільки є той, хто нині утримує, доки він не буде усунений. І тоді відкриється беззаконник, якого Господь Ісус умертвить духом уст Своїх і знищить явленням Свого пришестя; його ж пришестя — за дією сатани».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 81,
+        "chapter": 2,
+        "verse_start": 1,
+        "verse_end": 9,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3024,6 +3033,14 @@
         "chapter": 7,
         "verse_start": 7,
         "verse_end": 8,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 81,
+        "chapter": 2,
+        "verse_start": 6,
+        "verse_end": 7,
         "relation": "commentary",
         "numbering": "filaret_app"
       }
@@ -3052,6 +3069,14 @@
         "book_id": 40,
         "chapter": 7,
         "verse_start": 7,
+        "verse_end": 7,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 81,
+        "chapter": 2,
+        "verse_start": 6,
         "verse_end": 7,
         "relation": "commentary",
         "numbering": "filaret_app"
@@ -3145,8 +3170,17 @@
     },
     "uk": "Прочитай сказане {також} Іоаном в Одкровенні: «І побачив я під жертовником душі тих, кому відтяли голови за ім’я Ісуса. І вони вигукнули до Бога й сказали: доки, Господи, Боже наш, не судиш і не відплачуєш за нашу кров тим, хто живе на землі? І були дані їм білі одежі, і сказано їм почекати ще трохи часу, щоб і співслуги їхні, яких мають умертвити, як і їх, довершили своє мученицьке свідчення».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 88,
+        "chapter": 6,
+        "verse_start": 9,
+        "verse_end": 11,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3165,8 +3199,17 @@
     },
     "uk": "Отже, якщо мученикам, які пролили власну кров за Христа, було наказано довготерпеливо чекати, чому ж і ти не виявляєш довготерпіння, щоб і інші спаслися та сповнилося число покликаних і святих?",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 88,
+        "chapter": 6,
+        "verse_start": 11,
+        "verse_end": 11,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3265,8 +3308,17 @@
     },
     "uk": "Субота є прообразом і подобою майбутнього царства святих, коли вони царюватимуть разом із Христом після Його пришестя з небес, як {і} Іоан розповідає у своєму Одкровенні. Бо день Господній — як тисяча років.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 88,
+        "chapter": 20,
+        "verse_start": 4,
+        "verse_end": 6,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3285,8 +3337,17 @@
     },
     "uk": "Отже, оскільки Бог створив усе за шість днів, мають сповнитися шість тисяч років. Бо вони ще не сповнилися, як говорить Іоан: «П’ять упали, {а} один є», тобто шостий, «інший ще не прийшов». Називаючи іншого, він говорить про сьомого, у якому настане спокій.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 88,
+        "chapter": 17,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -3385,8 +3446,17 @@
     },
     "uk": "А що Спаситель прийшов у світ після п’яти з половиною таких періодів, несучи нетлінний ковчег, тобто Своє власне тіло, на це вказує Іоан, говорячи: «Була ж година шоста», щоб показати половину дня. А день Господній — тисяча років, отже, половина цього часу становить п’ятсот років.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 60,
+        "chapter": 19,
+        "verse_start": 14,
+        "verse_end": 14,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4331,6 +4401,14 @@
         "verse_end": 25,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 60,
+        "chapter": 1,
+        "verse_start": 29,
+        "verse_end": 29,
+        "relation": "quotation",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -4388,6 +4466,14 @@
         "verse_start": 24,
         "verse_end": 24,
         "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 77,
+        "chapter": 2,
+        "verse_start": 14,
+        "verse_end": 15,
+        "relation": "quotation",
         "numbering": "filaret_app"
       }
     ],
@@ -4880,6 +4966,14 @@
         "verse_end": 24,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 88,
+        "chapter": 3,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "quotation",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -4901,8 +4995,17 @@
     },
     "uk": "Як і Іоан говорить: «І побачив я в правиці Того, Хто сидів на престолі, книгу, написану зсередини й зовні, запечатану сімома печатями. І побачив я ангела, який гучним голосом проголошував: хто достойний відкрити книгу й зняти її печаті? І ніхто не міг ані на небі, ані на землі, ані під землею відкрити книгу чи навіть поглянути на неї. І багато хто плакав, бо не знайшлося нікого достойного відкрити книгу чи поглянути на неї. І один зі старців говорить мені: не плач, ось переміг лев із коліна Юдиного, корінь і рід Давидів, щоб відкрити книгу й зняти сім її печатей. І побачив я посеред престолу й посеред старців Агнця, що стояв, бувши заколеним, маючи сім рогів і сім очей, які є сімома духами Божими, посланими по всій землі. І Він прийшов та взяв книгу з правиці Того, Хто сидів на престолі. І коли Він узяв книгу, чотири живі істоти й двадцять чотири старці впали перед Агнцем, маючи кожен гуслі й золоті чаші, наповнені пахощами, які є молитвами святих. І співають вони нову пісню, говорячи: достойний Ти взяти книгу й відкрити її печаті, бо Ти був заколений і викупив нас для Бога Своєю кров’ю з усякого племені, мови, народу й народності та утворив для Бога нашого царство й священників, і вони царюватимуть на землі».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 88,
+        "chapter": 5,
+        "verse_start": 1,
+        "verse_end": 10,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -4927,6 +5030,14 @@
         "chapter": 9,
         "verse_start": 24,
         "verse_end": 24,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 88,
+        "chapter": 5,
+        "verse_start": 7,
+        "verse_end": 10,
         "relation": "commentary",
         "numbering": "filaret_app"
       }
@@ -5052,6 +5163,14 @@
         "verse_start": 26,
         "verse_end": 27,
         "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 88,
+        "chapter": 11,
+        "verse_start": 3,
+        "verse_end": 7,
+        "relation": "allusion",
         "numbering": "filaret_app"
       }
     ],
@@ -5686,6 +5805,14 @@
         "verse_end": 16,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 60,
+        "chapter": 1,
+        "verse_start": 14,
+        "verse_end": 14,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -5908,6 +6035,14 @@
         "verse_start": 2,
         "verse_end": 2,
         "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 60,
+        "chapter": 14,
+        "verse_start": 6,
+        "verse_end": 6,
+        "relation": "allusion",
         "numbering": "filaret_app"
       }
     ],
@@ -7282,6 +7417,14 @@
         "verse_end": 15,
         "relation": "allusion",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 81,
+        "chapter": 2,
+        "verse_start": 9,
+        "verse_end": 9,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -7381,8 +7524,17 @@
     },
     "uk": "Тому апостол, знаючи про оману народу й майбутню дію сатани серед них, сказав: «Коли говоритимуть: мир і безпека, тоді раптово спіткає їх погибель, немов родові муки ту, що народжує, і вони не уникнуть її».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 80,
+        "chapter": 5,
+        "verse_start": 3,
+        "verse_end": 3,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -7401,8 +7553,25 @@
     },
     "uk": "Він умертвить двох свідків і предтеч Христових, які проповідуватимуть Його славне пришестя з небес, як Він говорить через пророка: «І дам двом Моїм свідкам, і вони пророкуватимуть тисячу двісті шістдесят днів, зодягнені у вретища».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 88,
+        "chapter": 11,
+        "verse_start": 3,
+        "verse_end": 3,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 88,
+        "chapter": 11,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -7706,8 +7875,17 @@
     },
     "uk": "Бо якщо диявол на короткий час одержав владу збурити землю, як написано: «Бог дав йому владу випробувати тих, хто живе на землі», то наскільки більше Син Божий, Який одержав усю владу над небесним, земним і підземним, збурить увесь світ і його стихії, щоб заступитися за святих, приходячи з ангельською силою і славою Отця, коли прийде прославитися в усіх Своїх святих і явити Себе дивним у всіх, хто прикликає Його, щоб відплатити скорботою тим, хто завдає нам скорботи, а нам, гнобленим, — дати спокій.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 81,
+        "chapter": 1,
+        "verse_start": 6,
+        "verse_end": 10,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -7946,8 +8124,17 @@
     },
     "uk": "І Павло в посланні до солунян говорить: «Його Господь Ісус умертвить духом уст Своїх і знищить явленням Свого пришестя», а царство мають успадкувати святі разом із Христом.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 81,
+        "chapter": 2,
+        "verse_start": 8,
+        "verse_end": 8,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -8003,6 +8190,22 @@
         "verse_end": 3,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 74,
+        "chapter": 3,
+        "verse_start": 15,
+        "verse_end": 15,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 60,
+        "chapter": 5,
+        "verse_start": 29,
+        "verse_end": 29,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -8054,8 +8257,17 @@
     },
     "uk": "І Ісая говорить: «Прокинься, ти, що спиш, і воскресни з мертвих, і осяє тебе Христос».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 77,
+        "chapter": 5,
+        "verse_start": 14,
+        "verse_end": 14,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed",
     "revision_note": "Автор приписує вислів Ісаї; пор. Еф. 5:14. Атрибуцію автора збережено."
   },
@@ -8075,8 +8287,25 @@
     },
     "uk": "І знову Господь: «Істинно кажу вам: надходить година, і вже настала, коли мертві почують голос Сина Божого; і воскреснуть ті, що чинили добро, до воскресіння життя, а ті, що чинили зло, — до воскресіння суду».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 60,
+        "chapter": 5,
+        "verse_start": 25,
+        "verse_end": 25,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 60,
+        "chapter": 5,
+        "verse_start": 28,
+        "verse_end": 29,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
     "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
@@ -8102,6 +8331,14 @@
         "verse_start": 2,
         "verse_end": 2,
         "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 88,
+        "chapter": 20,
+        "verse_start": 12,
+        "verse_end": 15,
+        "relation": "allusion",
         "numbering": "filaret_app"
       }
     ],
@@ -8535,6 +8772,14 @@
         "verse_end": 10,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 74,
+        "chapter": 2,
+        "verse_start": 9,
+        "verse_end": 9,
+        "relation": "quotation",
+        "numbering": "filaret_app"
       }
     ],
     "reference_status": "filaret_app_first_pass",
@@ -8716,6 +8961,14 @@
         "chapter": 25,
         "verse_start": 1,
         "verse_end": 13,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 60,
+        "chapter": 19,
+        "verse_start": 19,
+        "verse_end": 20,
         "relation": "allusion",
         "numbering": "filaret_app"
       }
