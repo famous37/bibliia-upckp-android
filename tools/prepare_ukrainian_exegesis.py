@@ -59,11 +59,17 @@ def main():
             removed.append({"id":e["id"],"title":e["title"],"reason":reason})
             continue
         e["cycleTitle"]=cycle
+        if cycle=="Сім слів про багача і Лазаря":
+            ordinal=e["title"].rstrip(".").lower().replace("'", "’").split()[-1]
+            assert ordinal in {"перше":1,"друге":2,"третє":3,"четверте":4,"п’яте":5,"шосте":6,"сьоме":7},(e["id"],e["title"])
+            e["number"]={"перше":1,"друге":2,"третє":3,"четверте":4,"п’яте":5,"шосте":6,"сьоме":7}[ordinal]
         kept.append(e)
     assert sum(e["reason"]=="machine" for e in removed)==406
     assert all(e.get("translation")!="machine" and e["language"]=="Українська" and e["source"] in SOURCES for e in kept)
     assert len(kept)+len(removed)==867
     assert len({e["sha256"] for e in kept})==len(kept)
+    lazarus=[e["number"] for e in kept if e["cycleTitle"]=="Сім слів про багача і Лазаря"]
+    assert sorted(lazarus)==list(range(1,8)),lazarus
     report=audit(kept,chapter_tables())
     report.update(policy="published-ukrainian-exegesis-only",removed_counts=dict(Counter(e["reason"] for e in removed)),retained_cycles=dict(Counter(e["cycleTitle"] for e in kept)),removed=removed)
     pack["entries"]=kept

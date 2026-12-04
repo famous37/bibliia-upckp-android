@@ -3,6 +3,7 @@ from pathlib import Path
 from zipfile import ZipFile
 import xml.etree.ElementTree as ET
 import re, hashlib, json, sys
+from normalize_uk_unicode import repair
 
 # Short contents labels, traditional reference abbreviations and spelling variants.
 LABELS = """
@@ -92,7 +93,7 @@ SCANS = ['99EE53D6','2EB05D0D','49CBC6B4','1B71AB62','A57BF35D','6A9A4D56']
 THREES = {0:{9},9:{3},11:{5,17},12:{16},13:{16,27},14:{12,16,28,33,35},15:{6},
           34:{22},35:{34,44,45},36:{5},39:{14,25,26,28},49:{2},56:{3,4}}
 def compact(s):
-    return ' '.join(s.split())
+    return repair(' '.join(s.split()))
 def dump(path, data):
     path.write_text(json.dumps(data,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
 def parse_verses(text, book, chapter):

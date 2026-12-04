@@ -46,6 +46,13 @@ try{
  await authorRows.filter({hasText:'Золотоустий'}).click();
  await p.waitForSelector('.father-century');
  assert.equal(await p.locator('.father-century').textContent(),'IV–V ст.');
+
+ // Actual packaged works: seven homilies must follow their published sequence.
+ await p.evaluate(()=>{fatherGo('I');fatherGo('Сім слів про багача і Лазаря');});
+ await p.waitForSelector('.work-row');
+ assert.deepEqual(await p.locator('.work-row .row-title').allTextContents(),['Слово перше','Слово друге','Слово третє','Слово четверте','Слово п’яте','Слово шосте','Слово сьоме']);
+ assert.deepEqual(await p.evaluate(()=>['Слово сьоме','Слово перше','Бесіда дев’яносто перша','Бесіда двадцять третя','Бесіда 10','Глава 2'].map(title=>titleOrder({title}))),[7,1,91,23,10,2]);
+ await p.evaluate(()=>{fatherBack();fatherBack();});
  await p.click('[data-action="father-back"]');
  await p.waitForSelector('.father-author-list');
  await p.click('[data-tab="books"]');

@@ -166,9 +166,56 @@ function workCitation(e,context=null){
   return parts.filter(Boolean).join(' · ');
 }
 function workTitle(e){return (e.title||'').trim().replace(/\.$/,'');}
+// Published sequence, not lexical ordering of Ukrainian ordinal words.
+const ORDINAL_FORMS=[
+  ['перший','перша','перше'],['другий','друга','друге'],['третій','третя','третє'],['четвертий','четверта','четверте'],
+  ['пятий','пята','пяте'],['шостий','шоста','шосте'],['сьомий','сьома','сьоме'],['восьмий','восьма','восьме'],
+  ['девятий','девята','девяте'],['десятий','десята','десяте'],['одинадцятий','одинадцята','одинадцяте'],['дванадцятий','дванадцята','дванадцяте'],
+  ['тринадцятий','тринадцята','тринадцяте'],['чотирнадцятий','чотирнадцята','чотирнадцяте'],['пятнадцятий','пятнадцята','пятнадцяте'],
+  ['шістнадцятий','шістнадцята','шістнадцяте'],['сімнадцятий','сімнадцята','сімнадцяте'],['вісімнадцятий','вісімнадцята','вісімнадцяте'],
+  ['девятнадцятий','девятнадцята','девятнадцяте'],['двадцятий','двадцята','двадцяте']
+];
+const ORDINAL_LOOKUP=new Map(ORDINAL_FORMS.flatMap((forms,i)=>forms.map(w=>[w,i+1])));
+const TENS_ORDER=new Map([['двадцять',20],['тридцять',30],['сорок',40],['пятдесят',50],['шістдесят',60],['сімдесят',70],['вісімдесят',80],['девяносто',90]]);
+for(const [word,n] of [['тридцят',30],['сороков',40],['пятдесят',50],['шістдесят',60],['сімдесят',70],['вісімдесят',80],['девяност',90]]){
+  for(const suffix of ['ий','а','е'])ORDINAL_LOOKUP.set(word+suffix,n);
+}
+function titleOrder(e){
+  const title=workTitle(e).toLocaleLowerCase('uk').replace(/['’ʼ‘]/g,'');
+  if(/^(?:передмова|вступ|введення)\b/u.test(title)||/^(?:передмова|вступ|введення)(?:\s|$|[.:])/u.test(title))return 0;
+  let m=title.match(/^(?:бесіда|слово|глава|розділ|тлумачення)\s+(\d+)(?!\d)/u);
+  if(!m&&workCycle(e)==='Тлумачення псалмів')m=title.match(/(?:^|[\s-])псалом\s+(\d+)(?!\d)/u);
+  if(m)return Number(m[1]);
+  m=title.match(/^(?:бесіда|слово|глава|розділ)\s+([а-яіїєґ]+)(?:\s+([а-яіїєґ]+))?/u);
+  if(m){
+    const tens=TENS_ORDER.get(m[1]),units=ORDINAL_LOOKUP.get(m[2]);
+    if(tens&&units>=1&&units<=9)return tens+units;
+    if(ORDINAL_LOOKUP.has(m[1]))return ORDINAL_LOOKUP.get(m[1]);
+  }
+  return Number.isInteger(e.number)&&e.number>=0?e.number:Number.MAX_SAFE_INTEGER;
+}
 function naturalWorks(a,b){
-  if(Number.isInteger(a.number)&&Number.isInteger(b.number))return a.number-b.number||workTitle(a).localeCompare(workTitle(b),'uk');
-  return workTitle(a).localeCompare(workTitle(b),'uk',{numeric:true,sensitivity:'base'});
+  // Group before comparing ordinal values to avoid inconsistent pairwise sorting.
+  const author=(a.authorId||'chrysostom').localeCompare(b.authorId||'chrysostom');
+  const vol=volumeRank(a)-volumeRank(b);
+  const cycle=workCycle(a).localeCompare(workCycle(b),'uk',{numeric:true});
+  return author||vol||cycle||titleOrder(a)-titleOrder(b)||workTitle(a).localeCompare(workTitle(b),'uk',{numeric:true,sensitivity:'base'})||String(a.id).localeCompare(String(b.id));
+}
+function volumeRank(e){
+  const i=VOLUME_ORDER.indexOf(volumeGroup(e));
+  return i<0?99:i;
+}
+function canonicalBookRank(id){
+  const i=[...byId.values()].filter(b=>b.section!=='app').findIndex(b=>b.id===id);
+  return i<0?999:i;
+}
+function groupOrder(a,b,groups){
+  if(a==='Інші твори')return b===a?0:1;
+  if(b==='Інші твори')return -1;
+  const aa=groups.get(a),bb=groups.get(b);
+  if(fatherPath[0]==='theophylact')return Math.min(...aa.map(e=>canonicalBookRank(e.seriesBook)))-Math.min(...bb.map(e=>canonicalBookRank(e.seriesBook)))||a.localeCompare(b,'uk');
+  const part=es=>Math.min(...es.map(e=>Number(workVolume(e).match(/книга\s+(\d+)/i)?.[1]||0)));
+  return part(aa)-part(bb)||a.localeCompare(b,'uk',{numeric:true});
 }
 function workRow(e,withCycle=false,context=null){
   const citation=[withCycle&&!context?workCycle(e):'',workCitation(e,context)].filter(Boolean).join(' · ');
@@ -224,7 +271,7 @@ function listFathers(){
     const key=fatherPath[0]==='theophylact'?workCycle(e):fatherPath.length===1?volumeGroup(e):workCycle(e);
     if(!groups.has(key))groups.set(key,[]);groups.get(key).push(e);
   }
-  const order=[...groups.keys()].sort((a,b)=>fatherPath.length===1&&fatherPath[0]!=='theophylact'?(a==='other'?99:VOLUME_ORDER.indexOf(a))-(b==='other'?99:VOLUME_ORDER.indexOf(b)):(a==='Інші твори'?1:b==='Інші твори'?-1:a.localeCompare(b,'uk')));
+  const order=[...groups.keys()].sort((a,b)=>fatherPath.length===1&&fatherPath[0]!=='theophylact'?(a==='other'?99:VOLUME_ORDER.indexOf(a))-(b==='other'?99:VOLUME_ORDER.indexOf(b)):groupOrder(a,b,groups));
   out.innerHTML=order.map(key=>{
     const works=groups.get(key),volume=fatherPath.length===1&&fatherPath[0]!=='theophylact';
     const names=volume?[...new Set(works.map(workCycle))].filter(n=>n!=='Інші твори').join(' · '):'';
@@ -250,7 +297,7 @@ function commentaryAuthors(entries){
     if(!groups.has(key))groups.set(key,{key,name,entries:[]});
     groups.get(key).entries.push(e);
   }
-  return [...groups.values()].sort((a,b)=>a.name.localeCompare(b.name,'uk'));
+  return [...groups.values()].sort((a,b)=>(a.key==='chrysostom'?0:1)-(b.key==='chrysostom'?0:1)||a.name.localeCompare(b.name,'uk'));
 }
 function showCommentaries(verse=false,author=null,openSingle=false){
   if(!current)return;
