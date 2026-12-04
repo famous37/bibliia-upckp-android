@@ -25,7 +25,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -55,7 +55,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -80,12 +80,20 @@
         "book_id": 40,
         "chapter": 7,
         "verse_start": 2,
-        "verse_end": 14,
+        "verse_end": 12,
         "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 19,
+        "verse_end": 19,
+        "relation": "allusion",
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -115,7 +123,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -145,7 +153,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -175,7 +183,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -205,7 +213,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -235,7 +243,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -265,7 +273,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -303,7 +311,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -333,7 +341,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -371,7 +379,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -396,12 +404,12 @@
         "book_id": 40,
         "chapter": 4,
         "verse_start": 31,
-        "verse_end": 34,
+        "verse_end": 32,
         "relation": "quotation",
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -439,7 +447,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -469,7 +477,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -499,7 +507,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -529,7 +537,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -559,7 +567,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -589,7 +597,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -619,7 +627,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -657,7 +665,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -687,7 +695,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -712,12 +720,20 @@
         "book_id": 40,
         "chapter": 7,
         "verse_start": 7,
-        "verse_end": 8,
+        "verse_end": 12,
         "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 19,
+        "verse_end": 19,
+        "relation": "allusion",
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -747,7 +763,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -777,7 +793,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -807,7 +823,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -828,7 +844,7 @@
     "uk": "Тому нам не належить випереджати задум Божий, а слід терпеливо чекати й молитися, щоб не потрапити в такі часи; так само не слід сумніватися в тому, що це станеться.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -849,7 +865,7 @@
     "uk": "Бо якщо те, що раніше провістили пророки, не здійснилося, то не очікуй і цього. Якщо ж те здійснилося у свої визначені часи, як було наперед сказано, то неодмінно здійсниться і це.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -870,7 +886,7 @@
     "uk": "Бо питати: «І коли це станеться?» — властиво невіруючим людям, які не мають віри. А наперед знати майбутнє й вірувати, що саме так станеться, властиво блаженному мужеві, який знає й мовчить, щоб, багато говорячи, не наразитися на небезпеку.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -891,7 +907,7 @@
     "uk": "А що все це правдиве й стало очевидним для слуг Божих, покажемо також іншим способом.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -912,7 +928,7 @@
     "uk": "Бо Писання зовсім ні в чому не говорить неправди, і Святий Дух не вводить в оману Своїх слуг, пророків, через яких Він благоволив сповістити людям задум Божий, щоб ми, бачачи здійснення цих подій, не помилялися й не бентежилися, сприймаючи їх як щось незвичайне.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -933,7 +949,7 @@
     "uk": "Бо кінець цього світу не може настати інакше.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -971,7 +987,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -992,7 +1008,7 @@
     "uk": "Отже, оскільки ми вже в іншому творі виклали вчення про це й не промовчали ані про пришестя антихриста та його рід, ані про те, звідки і як прийде цей ошуканець, ані про його діяння, то й нині коротко згадаю про це, щоб людина, в усьому непохитно стоячи й ні в чому не вагаючись розумом, могла від усього серця вірувати в Бога.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1022,7 +1038,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1060,7 +1076,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1098,7 +1114,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1134,9 +1150,17 @@
         "verse_end": 7,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "commentary",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1166,7 +1190,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1196,7 +1220,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1224,9 +1248,17 @@
         "verse_end": 7,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 19,
+        "verse_end": 19,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1247,7 +1279,7 @@
     "uk": "Зрозумій, о людино, і прослав Господа.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1277,7 +1309,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1307,7 +1339,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1337,7 +1369,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1367,7 +1399,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1397,7 +1429,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1427,7 +1459,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1448,7 +1480,7 @@
     "uk": "Але оскільки в серці виникла певна думка, не залишимо її невисловленою, бо вона може принести користь душі.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1476,9 +1508,25 @@
         "verse_end": 7,
         "relation": "allusion",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 28,
+        "verse_start": 19,
+        "verse_end": 19,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 88,
+        "chapter": 3,
+        "verse_start": 12,
+        "verse_end": 12,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1508,7 +1556,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1538,7 +1586,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1566,9 +1614,33 @@
         "verse_end": 18,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 1,
+        "chapter": 19,
+        "verse_start": 9,
+        "verse_end": 9,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 1,
+        "chapter": 19,
+        "verse_start": 16,
+        "verse_end": 18,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 1,
+        "chapter": 24,
+        "verse_start": 15,
+        "verse_end": 16,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1612,9 +1684,25 @@
         "verse_end": 12,
         "relation": "allusion",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 60,
+        "chapter": 5,
+        "verse_start": 22,
+        "verse_end": 22,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 60,
+        "chapter": 5,
+        "verse_start": 27,
+        "verse_end": 27,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1644,7 +1732,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1669,12 +1757,12 @@
         "book_id": 40,
         "chapter": 7,
         "verse_start": 13,
-        "verse_end": 13,
+        "verse_end": 14,
         "relation": "quotation",
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1700,11 +1788,11 @@
         "chapter": 7,
         "verse_start": 9,
         "verse_end": 10,
-        "relation": "commentary",
+        "relation": "quotation",
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1734,7 +1822,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1764,7 +1852,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1800,9 +1888,33 @@
         "verse_end": 18,
         "relation": "allusion",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 78,
+        "chapter": 2,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 59,
+        "chapter": 2,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 74,
+        "chapter": 15,
+        "verse_start": 20,
+        "verse_end": 20,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1823,7 +1935,7 @@
     "uk": "Отже, оскільки про Нього свідчать усі пророки й апостоли, а беззаконні, не корячись, хулять Його, зневажають сказане, переслідують і мучать Його слуг та не очікують цих подій, ніби вони не мають статися, погляньмо ми, які віруємо слову істини, яких Саме Слово веде до вічного життя, яких навчають пророки й просвічує Дух, щоб, умудрені Його благодаттю, ми пізнали те, що було сповіщене здавна, що здійснилося у визначені часи й що ще здійсниться. І, маючи перед очима суд Божий, бережімо себе від усякого зла, щоб уникнути вічного вогню й нескінченного покарання.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1853,7 +1965,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1883,7 +1995,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1911,9 +2023,17 @@
         "verse_end": 20,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 43,
+        "verse_end": 43,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1941,9 +2061,17 @@
         "verse_end": 21,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 81,
+        "chapter": 2,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1981,7 +2109,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_reviewed"
   },
@@ -2011,7 +2139,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2032,7 +2160,7 @@
     "uk": "Отже, якщо хтось бажає докладно прочитати про нього, то в іншій книзі це викладено ясніше, щоб нам не доводилося вдруге вести про нього ту саму мову.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2053,7 +2181,7 @@
     "uk": "Нині ж, повертаючись до предмета нашого розгляду, говоритимемо про звіра, який існує тепер.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2078,12 +2206,12 @@
         "book_id": 40,
         "chapter": 7,
         "verse_start": 23,
-        "verse_end": 27,
+        "verse_end": 28,
         "relation": "quotation",
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2111,9 +2239,25 @@
         "verse_end": 20,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 21,
+        "verse_end": 21,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 24,
+        "verse_end": 25,
+        "relation": "commentary",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2149,9 +2293,17 @@
         "verse_end": 11,
         "relation": "allusion",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 22,
+        "verse_end": 22,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2179,9 +2331,25 @@
         "verse_end": 27,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 88,
+        "chapter": 19,
+        "verse_start": 16,
+        "verse_end": 16,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 74,
+        "chapter": 15,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2211,7 +2379,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2241,7 +2409,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2271,7 +2439,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2292,7 +2460,7 @@
     "uk": "Але хтось скаже: «І коли це станеться? У яку пору чи в який час має явитися ошуканець? І який день явлення Господа?»",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2320,9 +2488,17 @@
         "verse_end": 36,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 25,
+        "verse_start": 1,
+        "verse_end": 13,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2360,7 +2536,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2384,7 +2560,7 @@
       {
         "book_id": 61,
         "chapter": 24,
-        "verse_start": 45,
+        "verse_start": 46,
         "verse_end": 51,
         "relation": "quotation",
         "numbering": "filaret_app"
@@ -2392,13 +2568,13 @@
       {
         "book_id": 59,
         "chapter": 12,
-        "verse_start": 42,
+        "verse_start": 43,
         "verse_end": 46,
         "relation": "quotation",
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2428,7 +2604,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2458,7 +2634,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2488,7 +2664,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2509,7 +2685,7 @@
     "uk": "Бо це має статися, навіть якщо ми того не бажаємо, адже істина ніколи не говорить неправди.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2539,7 +2715,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2564,12 +2740,20 @@
         "book_id": 61,
         "chapter": 24,
         "verse_start": 15,
-        "verse_end": 18,
+        "verse_end": 19,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 21,
+        "verse_end": 22,
         "relation": "quotation",
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2590,7 +2774,7 @@
     "uk": "Отже, цим Він зробив сказане очевидним для нас, щоб ми більше ні в чому не сумнівалися.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2628,7 +2812,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2658,7 +2842,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2696,7 +2880,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2732,9 +2916,17 @@
         "verse_end": 14,
         "relation": "quotation",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 6,
+        "verse_end": 6,
+        "relation": "quotation",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2755,7 +2947,7 @@
     "uk": "Розповім також про те, що не так давно сталося в Сирії.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2776,7 +2968,7 @@
     "uk": "Бо один предстоятель тамтешньої Церкви, не досліджуючи старанно Божественних Писань і не дотримуючись слова Господнього, сам упав в оману й увів в оману інших.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2806,7 +2998,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2836,7 +3028,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2866,7 +3058,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2896,7 +3088,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2926,7 +3118,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2947,7 +3139,7 @@
     "uk": "Подібно й у Понті [був] інший чоловік, також предстоятель Церкви, муж благочестивий і смиренномудрий, але він не приділяв належної уваги Писанням, натомість більше довіряв видінням, які сам бачив.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2968,7 +3160,7 @@
     "uk": "Бо, побачивши один, другий і третій сон, він почав провіщати братам, немов пророк: «Ось це я бачив, і ось це має статися».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2989,7 +3181,7 @@
     "uk": "І одного разу, впавши в оману, сказав: «Знайте, браття, що через рік має відбутися суд».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3010,7 +3202,7 @@
     "uk": "Вони ж, почувши його провіщення, ніби вже настав день Господній, із плачем і риданнями благали Господа вдень і вночі, маючи перед очима прийдешній день суду.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3031,7 +3223,7 @@
     "uk": "І він довів братів до такого страху й боязкості, що вони залишили свої землі й поля пусткою, а більшість із них розпродала свої маєтки.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3052,7 +3244,7 @@
     "uk": "Він же сказав їм: «Якщо не станеться так, як я сказав, то більше не вірте навіть Писанням, а нехай кожен із вас чинить, що бажає».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3073,7 +3265,7 @@
     "uk": "Вони очікували того, що мало статися, але коли минув рік і нічого зі сказаного ним не відбулося, сам він був осоромлений як той, хто сказав неправду, а Писання виявилися правдивими. Браття ж зазнали спокуси, так що їхні діви згодом вийшли заміж, а чоловіки повернулися до землеробства. Ті ж, хто марно продав власне майно, згодом мусили жебракувати.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3103,7 +3295,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3141,7 +3333,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3171,7 +3363,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3199,9 +3391,17 @@
         "verse_end": 2,
         "relation": "quotation",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 73,
+        "chapter": 3,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3231,7 +3431,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3269,7 +3469,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3307,7 +3507,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3337,7 +3537,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3367,7 +3567,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3397,7 +3597,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3427,7 +3627,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3457,7 +3657,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3478,7 +3678,7 @@
     "uk": "А щоб і в цьому не залишити предмет нашого розгляду недоведеним через надмірну допитливість людини, ми, будучи змушеними, не з власної волі говоримо те, чого не дозволено говорити.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3499,7 +3699,7 @@
     "uk": "Бо часи, обчислювані від створення світу й від Адама, ясно показують нам те, що ми досліджуємо.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3520,7 +3720,7 @@
     "uk": "Бо перше пришестя Господа нашого у плоті, коли Він народився у Вифлеємі, відбулося за чотири дні до [нон] квітня {за вісім днів до січневих календ}, у середу, на сорок другому році царювання Августа, а від Адама — у п’ять тисяч п’ятисотому році. Постраждав же Він на тридцять {третьому} році, за вісім днів до квітневих календ, у п’ятницю, на [п’ят]надцятому році Тиберія кесаря, за консульства Руфа й Рубелліона {а також Гая кесаря вчетверте [і] Гая Цестія Сатурніна}.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3550,7 +3750,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3596,7 +3796,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3634,7 +3834,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3655,7 +3855,7 @@
     "uk": "Але неодмінно хтось скаже: «Як ти доведеш мені, що Спаситель народився в п’ять тисяч п’ятисотому році?»",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3685,7 +3885,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3715,7 +3915,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3736,7 +3936,7 @@
     "uk": "Отже, від народження Христа належить відрахувати решту п’ятсот років до сповнення шести тисяч років, і тоді буде кінець.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3774,7 +3974,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3794,8 +3994,17 @@
     },
     "uk": "Бо Він не міг прийти раніше, оскільки ще існував тягар закону, ані [знову ж] після сповнення шостого дня, бо тоді закривається купіль, але після п’яти з половиною днів, щоб протягом решти половини цього часу Євангеліє було проповідане по всьому світу й після сповнення шостого дня Він припинив нинішнє життя.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 14,
+        "verse_end": 14,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3823,9 +4032,25 @@
         "verse_end": 7,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 8,
+        "verse_end": 8,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "commentary",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3853,9 +4078,25 @@
         "verse_end": 22,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 25,
+        "verse_end": 25,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 88,
+        "chapter": 19,
+        "verse_start": 16,
+        "verse_end": 16,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3876,7 +4117,7 @@
     "uk": "Бо все, чому Бог наперед визначив статися й що було наперед сповіщене пророками, саме так здійсниться у свій час.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3906,7 +4147,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3936,7 +4177,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3966,7 +4207,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3994,9 +4235,17 @@
         "verse_end": 4,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 8,
+        "verse_start": 20,
+        "verse_end": 20,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4024,9 +4273,17 @@
         "verse_end": 5,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 8,
+        "verse_start": 21,
+        "verse_end": 21,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4056,7 +4313,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4086,7 +4343,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4122,9 +4379,17 @@
         "verse_end": 10,
         "relation": "allusion",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 8,
+        "verse_start": 9,
+        "verse_end": 10,
+        "relation": "commentary",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4160,9 +4425,33 @@
         "verse_end": 50,
         "relation": "allusion",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 8,
+        "verse_start": 11,
+        "verse_end": 14,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 22,
+        "chapter": 1,
+        "verse_start": 20,
+        "verse_end": 24,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 22,
+        "chapter": 1,
+        "verse_start": 54,
+        "verse_end": 59,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4198,9 +4487,25 @@
         "verse_end": 59,
         "relation": "allusion",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 22,
+        "chapter": 2,
+        "verse_start": 69,
+        "verse_end": 70,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 22,
+        "chapter": 3,
+        "verse_start": 1,
+        "verse_end": 3,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4230,7 +4535,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4255,12 +4560,12 @@
         "book_id": 40,
         "chapter": 8,
         "verse_start": 15,
-        "verse_end": 26,
+        "verse_end": 27,
         "relation": "quotation",
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4290,7 +4595,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4318,9 +4623,25 @@
         "verse_end": 3,
         "relation": "paraphrase",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 35,
+        "chapter": 25,
+        "verse_start": 11,
+        "verse_end": 12,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 35,
+        "chapter": 29,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4345,12 +4666,12 @@
         "book_id": 40,
         "chapter": 9,
         "verse_start": 1,
-        "verse_end": 19,
+        "verse_end": 7,
         "relation": "quotation",
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4375,12 +4696,12 @@
         "book_id": 40,
         "chapter": 9,
         "verse_start": 4,
-        "verse_end": 19,
+        "verse_end": 7,
         "relation": "commentary",
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4410,7 +4731,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4435,12 +4756,12 @@
         "book_id": 40,
         "chapter": 9,
         "verse_start": 20,
-        "verse_end": 27,
+        "verse_end": 23,
         "relation": "quotation",
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4468,9 +4789,17 @@
         "verse_end": 21,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 29,
+        "chapter": 10,
+        "verse_start": 20,
+        "verse_end": 20,
+        "relation": "quotation",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4494,13 +4823,21 @@
       {
         "book_id": 40,
         "chapter": 9,
-        "verse_start": 24,
-        "verse_end": 25,
-        "relation": "commentary",
+        "verse_start": 23,
+        "verse_end": 23,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 12,
+        "verse_end": 12,
+        "relation": "paraphrase",
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4524,13 +4861,13 @@
       {
         "book_id": 40,
         "chapter": 9,
-        "verse_start": 25,
+        "verse_start": 24,
         "verse_end": 25,
-        "relation": "commentary",
+        "relation": "quotation",
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4558,9 +4895,17 @@
         "verse_end": 25,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "commentary",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4590,7 +4935,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4626,9 +4971,25 @@
         "verse_end": 25,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 35,
+        "chapter": 25,
+        "verse_start": 11,
+        "verse_end": 12,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 35,
+        "chapter": 29,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4656,9 +5017,25 @@
         "verse_end": 25,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 15,
+        "chapter": 3,
+        "verse_start": 2,
+        "verse_end": 6,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 54,
+        "chapter": 1,
+        "verse_start": 1,
+        "verse_end": 1,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4696,7 +5073,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4724,9 +5101,17 @@
         "verse_end": 25,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 9,
+        "chapter": 2,
+        "verse_start": 35,
+        "verse_end": 35,
+        "relation": "quotation",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4756,7 +5141,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4792,9 +5177,25 @@
         "verse_end": 29,
         "relation": "quotation",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 15,
+        "chapter": 2,
+        "verse_start": 2,
+        "verse_end": 2,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 15,
+        "chapter": 3,
+        "verse_start": 2,
+        "verse_end": 2,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4824,7 +5225,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4870,7 +5271,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4900,7 +5301,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4930,7 +5331,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4960,7 +5361,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4990,7 +5391,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5032,11 +5433,11 @@
         "chapter": 61,
         "verse_start": 1,
         "verse_end": 2,
-        "relation": "quotation",
+        "relation": "allusion",
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5066,7 +5467,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5096,7 +5497,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5126,7 +5527,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5156,7 +5557,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5192,9 +5593,17 @@
         "verse_end": 16,
         "relation": "quotation",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 5,
+        "verse_start": 17,
+        "verse_end": 17,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5232,7 +5641,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5278,7 +5687,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5316,7 +5725,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5346,7 +5755,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5382,9 +5791,17 @@
         "verse_end": 7,
         "relation": "quotation",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 34,
+        "chapter": 22,
+        "verse_start": 22,
+        "verse_end": 22,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5414,7 +5831,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5450,9 +5867,17 @@
         "verse_end": 10,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 10,
+        "verse_start": 27,
+        "verse_end": 27,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5475,22 +5900,38 @@
     "bible_refs": [
       {
         "book_id": 40,
-        "chapter": 8,
-        "verse_start": 26,
-        "verse_end": 26,
+        "chapter": 12,
+        "verse_start": 4,
+        "verse_end": 4,
         "relation": "quotation",
         "numbering": "filaret_app"
       },
       {
         "book_id": 40,
-        "chapter": 12,
-        "verse_start": 4,
-        "verse_end": 4,
+        "chapter": 8,
+        "verse_start": 17,
+        "verse_end": 17,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 8,
+        "verse_start": 19,
+        "verse_end": 19,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 8,
+        "verse_start": 26,
+        "verse_end": 26,
         "relation": "allusion",
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5520,7 +5961,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5550,7 +5991,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5586,9 +6027,17 @@
         "verse_end": 7,
         "relation": "allusion",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 14,
+        "verse_end": 15,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5618,7 +6067,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5643,12 +6092,12 @@
         "book_id": 40,
         "chapter": 10,
         "verse_start": 1,
-        "verse_end": 6,
+        "verse_end": 4,
         "relation": "quotation",
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5678,7 +6127,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5708,7 +6157,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5746,7 +6195,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5784,7 +6233,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5814,7 +6263,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5842,9 +6291,33 @@
         "verse_end": 5,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 74,
+        "chapter": 12,
+        "verse_start": 12,
+        "verse_end": 12,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 74,
+        "chapter": 12,
+        "verse_start": 27,
+        "verse_end": 27,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 77,
+        "chapter": 4,
+        "verse_start": 15,
+        "verse_end": 16,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5874,7 +6347,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5904,7 +6377,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5934,15 +6407,15 @@
         "numbering": "filaret_app"
       },
       {
-        "book_id": 27,
-        "chapter": 44,
-        "verse_start": 17,
-        "verse_end": 17,
-        "relation": "allusion",
+        "book_id": 34,
+        "chapter": 1,
+        "verse_start": 26,
+        "verse_end": 26,
+        "relation": "quotation",
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5972,7 +6445,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6002,7 +6475,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6032,7 +6505,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6062,7 +6535,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6092,7 +6565,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6117,12 +6590,12 @@
         "book_id": 40,
         "chapter": 10,
         "verse_start": 10,
-        "verse_end": 14,
+        "verse_end": 12,
         "relation": "quotation",
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6152,7 +6625,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6190,7 +6663,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6228,7 +6701,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6274,7 +6747,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6304,7 +6777,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6334,7 +6807,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6364,7 +6837,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6394,7 +6867,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6422,9 +6895,17 @@
         "verse_end": 21,
         "relation": "quotation",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 10,
+        "verse_start": 12,
+        "verse_end": 13,
+        "relation": "quotation",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6462,7 +6943,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6492,7 +6973,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6530,7 +7011,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6560,7 +7041,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6588,9 +7069,17 @@
         "verse_end": 4,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 3,
+        "verse_end": 7,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6620,7 +7109,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6650,7 +7139,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6680,7 +7169,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6710,7 +7199,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6740,7 +7229,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6770,7 +7259,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6800,7 +7289,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6830,7 +7319,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6868,7 +7357,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6898,7 +7387,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6928,7 +7417,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6958,7 +7447,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -6996,7 +7485,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7026,7 +7515,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7056,7 +7545,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7086,7 +7575,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7111,12 +7600,28 @@
         "book_id": 40,
         "chapter": 11,
         "verse_start": 28,
-        "verse_end": 35,
+        "verse_end": 28,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 30,
+        "verse_end": 30,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 33,
+        "verse_end": 33,
         "relation": "quotation",
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7146,7 +7651,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7176,7 +7681,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7206,7 +7711,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7242,9 +7747,17 @@
         "verse_end": 9,
         "relation": "allusion",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 22,
+        "chapter": 2,
+        "verse_start": 42,
+        "verse_end": 48,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7274,7 +7787,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7304,7 +7817,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7334,7 +7847,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7364,7 +7877,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7394,7 +7907,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7424,7 +7937,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7445,7 +7958,7 @@
     "uk": "Після цього Антіох виступає вдруге, розпочинаючи проти нього війну, й перемагає Птолемея.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7473,9 +7986,17 @@
         "verse_end": 41,
         "relation": "allusion",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 22,
+        "chapter": 3,
+        "verse_start": 1,
+        "verse_end": 1,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7503,9 +8024,17 @@
         "verse_end": 31,
         "relation": "allusion",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 22,
+        "chapter": 4,
+        "verse_start": 1,
+        "verse_end": 25,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7533,9 +8062,17 @@
         "verse_end": 31,
         "relation": "allusion",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 22,
+        "chapter": 3,
+        "verse_start": 37,
+        "verse_end": 37,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7565,7 +8102,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7593,9 +8130,17 @@
         "verse_end": 29,
         "relation": "allusion",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 22,
+        "chapter": 3,
+        "verse_start": 33,
+        "verse_end": 36,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7625,7 +8170,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7655,7 +8200,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7685,7 +8230,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7705,8 +8250,25 @@
     },
     "uk": "Той же, прибувши до Антіохії та ввійшовши в місто, привласнив собі царство, бо більша частина військ була з ним.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped",
+    "bible_refs": [
+      {
+        "book_id": 22,
+        "chapter": 6,
+        "verse_start": 55,
+        "verse_end": 56,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 22,
+        "chapter": 6,
+        "verse_start": 63,
+        "verse_end": 63,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7736,7 +8298,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7766,7 +8328,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7804,7 +8366,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7834,7 +8396,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7864,7 +8426,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7894,7 +8456,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7932,7 +8494,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -7970,7 +8532,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8008,7 +8570,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8046,7 +8608,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8084,7 +8646,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8120,9 +8682,17 @@
         "verse_end": 12,
         "relation": "paraphrase",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 27,
+        "verse_end": 27,
+        "relation": "quotation",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8150,9 +8720,17 @@
         "verse_end": 18,
         "relation": "paraphrase",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 21,
+        "verse_end": 21,
+        "relation": "quotation",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8173,7 +8751,7 @@
     "uk": "Отже, розповівши про події, які вже сталися й здійснилися у свій час, пророк сповіщає нам іншу таємницю, вказуючи на останні часи.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8198,12 +8776,28 @@
         "book_id": 40,
         "chapter": 11,
         "verse_start": 36,
+        "verse_end": 39,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 41,
+        "verse_end": 43,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 45,
         "verse_end": 45,
         "relation": "quotation",
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8231,9 +8825,25 @@
         "verse_end": 36,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 11,
+        "verse_start": 38,
+        "verse_end": 39,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 81,
+        "chapter": 2,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8261,9 +8871,17 @@
         "verse_end": 45,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 88,
+        "chapter": 13,
+        "verse_start": 18,
+        "verse_end": 18,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8309,7 +8927,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8339,7 +8957,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8367,9 +8985,25 @@
         "verse_end": 36,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 81,
+        "chapter": 2,
+        "verse_start": 4,
+        "verse_end": 4,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 60,
+        "chapter": 5,
+        "verse_start": 43,
+        "verse_end": 43,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8397,9 +9031,17 @@
         "verse_end": 11,
         "relation": "quotation",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 81,
+        "chapter": 2,
+        "verse_start": 10,
+        "verse_end": 11,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8429,7 +9071,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8467,7 +9109,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8495,9 +9137,41 @@
         "verse_end": 27,
         "relation": "quotation",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 11,
+        "verse_end": 12,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 88,
+        "chapter": 11,
+        "verse_start": 3,
+        "verse_end": 3,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 88,
+        "chapter": 11,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 88,
+        "chapter": 13,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8525,9 +9199,33 @@
         "verse_end": 21,
         "relation": "allusion",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 88,
+        "chapter": 13,
+        "verse_start": 16,
+        "verse_end": 17,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 88,
+        "chapter": 13,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 16,
+        "verse_end": 16,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8557,7 +9255,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8578,7 +9276,7 @@
     "uk": "Отже, належить уважно розглянути майбутню скорботу й страждання святих, бо з того, що вже відбувається частково, нам належить зрозуміти майбутнє. Таке сум’яття й заворушення охоплять увесь світ: повсюди умертвлятимуть вірних, по всіх містах і країнах убиватимуть їх, проливатиметься кров праведних, людей спалюватимуть живцем, інших віддаватимуть звірам, малих дітей убиватимуть у відхожих місцях, усіх кидатимуть непохованими, і їх пожиратимуть пси. Дів і жінок відкрито осквернятимуть і ганебно глумитимуться над ними, чинитимуть грабунки, розкопуватимуть гробниці святих, викопуватимуть останки й розкидатимуть їх по полю, і лунатимуть богохульства.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8599,7 +9297,7 @@
     "uk": "Тоді буде сум’яття в містах, бо звідти виганятимуть святих; буде сум’яття на дорогах і в пустелях, бо всі бажатимуть там сховатися; буде сум’яття на морі, бо всі намагатимуться врятуватися втечею через море; буде сум’яття на островах, бо й там усіх розшукуватимуть.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8620,7 +9318,7 @@
     "uk": "І земля тоді буде безплідною для святих, кожне місто — безлюдним, море — непрохідним для плавання, а весь світ — спустошеним. Одні гинутимуть від голоду, інші знемагатимуть від спраги, а ще інші помиратимуть від страху й великої скорботи.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8641,7 +9339,7 @@
     "uk": "Де {ж} тоді сховається людина? Кому доручить власних дітей? Куди віднесе своє майно, щоб зберегти його, коли не зможе врятувати навіть власного життя?",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8662,7 +9360,7 @@
     "uk": "Тоді лунатимуть численні стогони малих дітей, ридання батьків і матерів, голосіння жінок і дів, плач братів і родичів.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8683,7 +9381,7 @@
     "uk": "Хто кого тоді оплакуватиме? Не брат брата, бо й сам чекає смерті; не мати дочку, бо й сама бачить перед собою смерть; не батько сина, бо боїться, щоб і його самого не умертвили.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8711,9 +9409,17 @@
         "verse_end": 20,
         "relation": "quotation",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 59,
+        "chapter": 21,
+        "verse_start": 34,
+        "verse_end": 35,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8743,7 +9449,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8773,7 +9479,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8801,9 +9507,49 @@
         "verse_end": 10,
         "relation": "quotation",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 88,
+        "chapter": 3,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 88,
+        "chapter": 13,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 78,
+        "chapter": 2,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 28,
+        "verse_start": 18,
+        "verse_end": 18,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 16,
+        "verse_start": 27,
+        "verse_end": 27,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8849,7 +9595,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8879,7 +9625,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8933,7 +9679,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8963,7 +9709,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -8993,7 +9739,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -9023,7 +9769,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "revision_note": "Грецький текст стверджувальний; німецький має заперечення nicht. Переклад відповідає грецькому.",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
@@ -9054,7 +9800,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -9082,9 +9828,33 @@
         "verse_end": 8,
         "relation": "quotation",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 18,
+        "verse_end": 18,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "verse_start": 27,
+        "verse_end": 27,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 73,
+        "chapter": 8,
+        "verse_start": 17,
+        "verse_end": 17,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -9114,7 +9884,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -9160,7 +9930,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "revision_note": "Німецький відповідник неповний; збережено повний грецький текст.",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
@@ -9191,7 +9961,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -9221,7 +9991,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "revision_note": "Автор приписує вислів Ісаї; пор. Еф. 5:14. Атрибуцію автора збережено.",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
@@ -9260,7 +10030,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -9298,7 +10068,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -9328,7 +10098,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -9358,7 +10128,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "revision_note": "βαδδίν: лляне вбрання; німецький відповідник має Purpur.",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
@@ -9389,7 +10159,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -9425,9 +10195,33 @@
         "verse_end": 17,
         "relation": "allusion",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 39,
+        "chapter": 9,
+        "verse_start": 2,
+        "verse_end": 3,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 39,
+        "chapter": 9,
+        "verse_start": 11,
+        "verse_end": 11,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 60,
+        "chapter": 1,
+        "verse_start": 29,
+        "verse_end": 34,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "revision_note": "κάστυ τοῦ γραμματέως: приладдя писаря (пор. Єз. 9); німецький відповідник має пояс священника.",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
@@ -9458,7 +10252,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -9488,7 +10282,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -9518,7 +10312,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -9548,7 +10342,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -9586,7 +10380,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -9616,7 +10410,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -9646,7 +10440,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -9674,9 +10468,57 @@
         "verse_end": 7,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 14,
+        "verse_end": 15,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 88,
+        "chapter": 11,
+        "verse_start": 3,
+        "verse_end": 3,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 88,
+        "chapter": 11,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 12,
+        "verse_start": 2,
+        "verse_end": 2,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 25,
+        "verse_start": 34,
+        "verse_end": 34,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 25,
+        "verse_start": 41,
+        "verse_end": 41,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -9714,7 +10556,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -9750,9 +10592,17 @@
         "verse_end": 9,
         "relation": "quotation",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 66,
+        "chapter": 1,
+        "verse_start": 12,
+        "verse_end": 12,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -9782,7 +10632,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -9810,9 +10660,25 @@
         "verse_end": 10,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 25,
+        "verse_start": 10,
+        "verse_end": 10,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 88,
+        "chapter": 7,
+        "verse_start": 14,
+        "verse_end": 14,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -9840,9 +10706,25 @@
         "verse_end": 10,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 84,
+        "chapter": 3,
+        "verse_start": 5,
+        "verse_end": 5,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 66,
+        "chapter": 4,
+        "verse_start": 12,
+        "verse_end": 12,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "revision_note": "Німецький відповідник відсутній (S fehlt); звірено за грецьким.",
     "literary_revision_status": "second_pass_grc_reviewed"
@@ -9873,7 +10755,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "revision_note": "Німецький відповідник відсутній (S fehlt); звірено за грецьким.",
     "literary_revision_status": "second_pass_grc_reviewed"
@@ -9895,7 +10777,7 @@
     "uk": "Отже, коли Господь розповідав учням про майбутнє Царство святих, яким славним і дивним воно буде, Юда, вражений сказаним, промовив: «Хто ж побачить це?» А Господь сказав: «Це побачать ті, що стануть гідними».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -9947,9 +10829,33 @@
         "verse_end": 20,
         "relation": "allusion",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 59,
+        "chapter": 21,
+        "verse_start": 34,
+        "verse_end": 34,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 88,
+        "chapter": 20,
+        "verse_start": 12,
+        "verse_end": 12,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 61,
+        "chapter": 24,
+        "verse_start": 14,
+        "verse_end": 14,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -9970,7 +10876,7 @@
     "uk": "Бог же може зробити всіх нас пильними {щодо майбутнього}, утвердити, помилувати, спасти, охоронити й зберегти від усякої спокуси та скорботи, щоб ми, уникнувши прийдешнього суду через вогонь, досягли явлення {і з радістю зустріли} Його улюбленого Сина Ісуса Христа, Господа нашого, прославляючи Його, бо Йому слава {нині, і повсякчас, і} на віки віків. Амінь.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "revision_note": "Фрагменти в фігурних дужках грецького джерела не включено до основного перекладу.",
     "literary_revision_status": "second_pass_grc_deu_reviewed"

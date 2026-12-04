@@ -33,7 +33,7 @@
     ]
   },
   "translation_status": "draft_complete",
-  "reference_status": "first_pass_index_pending_semantic_audit",
+  "reference_status": "semantic_review_applied_provisional",
   "notes": [
     "German is a historical translation of the Church Slavonic witness, not a direct modern translation from Greek.",
     "The PTA digital edition excludes the critical apparatus.",
@@ -71,9 +71,9 @@
       }
     ],
     "next_section": null,
-    "phase": "final_editorial_and_semantic_audit",
+    "phase": "critical_apparatus_and_publication_review_pending",
     "philological_revision": "first_pass_complete",
-    "reference_mapping": "first_pass_index_pending_semantic_audit",
+    "reference_mapping": "semantic_review_applied_provisional",
     "revision": {
       "scope": "First-pass section-by-section comparison with preserved Greek and German witness; critical apparatus and final literary review pending.",
       "reviewed_sections": 861,
@@ -112,7 +112,7 @@
     },
     "reference_index": {
       "numbering": "filaret_app",
-      "mapped_sections": 782,
+      "mapped_sections": 785,
       "total_sections": 861,
       "books": [
         {
@@ -125,8 +125,8 @@
         {
           "book": 2,
           "total": 195,
-          "mapped": 180,
-          "unmapped": 15,
+          "mapped": 181,
+          "unmapped": 14,
           "next": null
         },
         {
@@ -139,15 +139,17 @@
         {
           "book": 4,
           "total": 323,
-          "mapped": 281,
-          "unmapped": 42,
+          "mapped": 283,
+          "unmapped": 40,
           "next": null
         }
       ],
-      "scope": "First-pass verse index; all unlinked sections classified in data/verse-index.json. Semantic audit and final verification of Filaret numbering pending.",
-      "assessed_without_specific_reference": 79,
-      "unique_indexed_verses": 1219,
-      "reference_ranges": 985
+      "scope": "Conservative consolidated patch from audits 001–008 applied; all resulting verse addresses exist in the pinned Filaret reader dataset; semantic and literary publication clearance remains provisional.",
+      "assessed_without_specific_reference": 76,
+      "unique_indexed_verses": 1373,
+      "reference_ranges": 1185,
+      "expanded_unique_triples": 2909,
+      "reader_commit": "1d01a4b4ceb988c30ad8dd0f9b0baa6f48966f40"
     },
     "literary_revision": {
       "scope": "Second-pass Ukrainian literary and source comparison; not a substitute for full critical apparatus or semantic reference audit.",
@@ -180,6 +182,23 @@
         }
       ],
       "next_section": null
+    },
+    "semantic_audit": {
+      "reviewed_sections": 861,
+      "total_sections": 861,
+      "changed_sections": 157,
+      "added_ranges": 244,
+      "removed_ranges": 44,
+      "audit_batches": 8,
+      "patch": "audit/reference-patch-001.txt",
+      "address_validation": {
+        "reader_commit": "1d01a4b4ceb988c30ad8dd0f9b0baa6f48966f40",
+        "book_ids_checked": 48,
+        "union_old_and_added_addresses_checked": 1396,
+        "invalid": 0,
+        "duplicates": 0
+      },
+      "publication_status": "not_cleared"
     }
   }
 }

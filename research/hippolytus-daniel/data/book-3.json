@@ -33,7 +33,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Збережено формулювання царського послання за Іполитом, у тому числі додаток «що живуть по всій землі», відсутній у наведеному німецькому свідку. Відновлений артикль не вимагає окремого українського відповідника. γαζαρηνοί — віщуни, як у II.6.3."
@@ -64,7 +64,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -94,7 +94,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Надлишковий артикль {τῇ} не відтворено окремо; ἐπίγειος μάθησις — земна наука."
@@ -125,7 +125,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "ἧς — відносний займенник жіночого роду, що відсилає до благодаті/дару; надлишкове {ἦν} не включено до перекладу."
@@ -154,9 +154,17 @@
         "verse_end": 13,
         "relation": "quotation",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 74,
+        "chapter": 2,
+        "verse_start": 1,
+        "verse_end": 1,
+        "relation": "quotation",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Авторська комбінована цитата з 1 Кор. 2; збережено перехід від першої особи однини до множини та формулу «таємницю Христову». Точні межі біблійних паралелей потребують семантичного аудиту."
@@ -185,9 +193,17 @@
         "verse_end": 6,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 74,
+        "chapter": 3,
+        "verse_start": 19,
+        "verse_end": 19,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Збережено реконструйовані слова та мотив земної мудрості, що стала безумством."
@@ -218,7 +234,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Меннутім (Μεννουθίμ) та пояснення менну/тім — етимологія, наведена самим Іполитом, а не перевірений сучасний єгиптологічний висновок. Німецький свідок має Menuphim."
@@ -249,7 +265,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "εἴρ — транслітерація арамейської назви сторожа; німецький свідок має істотно відмінне читання про веселку. Збережено сім часів, не замінено роками. κοιτασθήσεται — перебуватиме на ложі, ночуватиме; не виправлено авторську форму цитати."
@@ -288,7 +304,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "ἐπιτιμία — кара, напоумлення через покарання; узгоджено з III.4.4."
@@ -319,7 +335,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Повтор цитати Дан. 2 збережено за автором і з редакційними позначками."
@@ -350,7 +366,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -380,7 +396,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "ὑπόδειγμα / ὑπογραμμός — приклад і взірець/пересторога у контексті покарання царя."
@@ -411,7 +427,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "σωτηρία у контексті хвороби Антіоха — порятунок; опис збережено за Іполитом, не перетворено на медичний діагноз чи гармонізований біблійний переказ."
@@ -442,7 +458,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Збережено форму цитати 2 Мак. 9:12; ἰσόθεα φρονεῖν — мислити про себе як про рівного Богові."
@@ -464,7 +480,7 @@
     "uk": "Отже, ті царі, які жили благочестиво й боголюбно, були вшановані Богом; а ті, які через власну пиху звеличилися понад належну міру, одержали від Бога заслужену й справедливу відплату.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -492,9 +508,25 @@
         "verse_end": 38,
         "relation": "paraphrase",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 12,
+        "chapter": 19,
+        "verse_start": 35,
+        "verse_end": 37,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 34,
+        "chapter": 37,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Біблійна оповідь про Сеннахирима та авторське тлумачення збережені без історичної гармонізації."
@@ -533,7 +565,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Вісімнадцятий рік і дванадцять місяців — авторська хронологічна побудова; збережено посилання на попередню книгу."
@@ -564,7 +596,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Збережено відмінні читання Дан. 4 за Іполитом, зокрема волосся як у левів, а не птахів. εἴρ — Сторож; αὐλισθήσεται — ночуватиме. ναός у цьому контексті передано як царський палац. Довга цитата потребує окремої звірки реконструкцій за критичним апаратом."
@@ -595,7 +627,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -625,7 +657,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Збережено формулу «марна надія на людину», відсутню в наведеному німецькому свідку; надлишкове {ὄντας} не відтворено."
@@ -656,7 +688,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -677,7 +709,7 @@
     "uk": "Він може в нинішньому житті дати тобі багато великих дарів, але й вони, будучи земними, є тимчасовими.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Надлишкове {ἐστίν} не відтворено окремо."
@@ -699,7 +731,7 @@
     "uk": "Багато хто, одержавши від царя честь і дари та бувши поставленим на певні владні посади, згодом сам через себе наражався на небезпеку: одних викривали як змовників, інших убивали сторонні люди за те, що вони були друзями царя.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "ἐκινδύνευσαν — наражалися на небезпеку; німецький свідок говорить про загибель."
@@ -721,7 +753,7 @@
     "uk": "Яку користь принесла їм дружба з царем, коли вони й не наситилися одержаними дарами, а до того ж погубили власну душу?",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -749,9 +781,17 @@
         "verse_end": 8,
         "relation": "quotation",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 66,
+        "chapter": 1,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Форму біблійної цитати про траву й людську славу збережено; паралелі Іс. 40 та 1 Пет. 1 потребують розрізнення при індексації."
@@ -790,7 +830,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Автор поєднує формули 1 Тим. 6:17 і 4:10; не підмінено одним канонічним віршем."
@@ -816,12 +856,20 @@
         "book_id": 40,
         "chapter": 4,
         "verse_start": 27,
-        "verse_end": 30,
+        "verse_end": 27,
         "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 28,
+        "verse_end": 30,
+        "relation": "commentary",
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -859,7 +907,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -889,7 +937,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "λύτρωσαι — викупи, звільнися від; образ лікаря, що зцілює рани, та термін милостиня збережено."
@@ -920,7 +968,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "φιλοστοργία — сердечна прихильність; κατανυγῇ — зворушився, був уражений у серці."
@@ -951,7 +999,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Опис зміни обличчя Даниїла є авторським розгортанням біблійного епізоду; не гармонізовано з Дан. 4. Збережено реконструйований сполучник."
@@ -988,9 +1036,17 @@
         "verse_end": 35,
         "relation": "allusion",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 75,
+        "chapter": 3,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Порівняння з обличчям Мойсея є біблійною алюзією; надлишкове {καί} не відтворено окремо."
@@ -1021,7 +1077,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "ἕξις — стан, усталений спосіб буття; не йдеться про втрату людської природи."
@@ -1052,7 +1108,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "εὐέλπιδα — сповнений доброї надії; κατήρτιζεν — зміцнював, приводив до належного стану."
@@ -1083,7 +1139,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "εἴρ — Сторож; збережено відмінний порядок дій із листям і гілками порівняно з III.3.1 та німецьким свідком."
@@ -1114,7 +1170,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1144,7 +1200,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1182,7 +1238,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1212,7 +1268,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Увесь грецький параграф позначено редакторськими фігурними дужками; переклад збережено в тих самих межах. Німецький свідок містить відповідний текст."
@@ -1243,7 +1299,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1273,7 +1329,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Параграф у фігурних дужках збережено як текстологічно позначений матеріал, не вилучено."
@@ -1304,7 +1360,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "κύτος — обшир, ширина; збережено редакторське позначення цілого параграфа."
@@ -1335,7 +1391,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "ὀψώνια — платня, утримання; збережено відмінність від доходів і данини у III.8.6."
@@ -1366,7 +1422,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Ототожнення звірів із військами — авторська алегореза, а не буквальний зміст біблійного вірша."
@@ -1397,7 +1453,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1427,7 +1483,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "ἐπιβουλή — змова, підступ; тлумачення про сатрапів належить Іполитові."
@@ -1466,7 +1522,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Надлишковий зворот у фігурних дужках збережено окремо; регістр θεός у репліці царя узгоджено з II.16.1 та II.35.5."
@@ -1497,7 +1553,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1535,7 +1591,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Збережено волосся як у левів та сім часів; не перетворено авторський опис на медичний діагноз."
@@ -1566,7 +1622,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "σύγκριμα тут означає вирок, рішення, а не тлумачення сну."
@@ -1597,7 +1653,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "βουλή — задум Отця; θέλημα — воля Отця; збережено термінологічне розрізнення."
@@ -1628,7 +1684,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "ἁγίων τὸ ἐπερώτημα — запитання святих; авторське прочитання формули Дан. 4, що відрізняється від попередньої цитати III.3.1."
@@ -1659,7 +1715,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1689,7 +1745,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Грецький текст прямо говорить про дію ангелів на війська; німецький свідок описує повстання війська."
@@ -1718,9 +1774,17 @@
         "verse_end": 14,
         "relation": "quotation",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 4,
+        "chapter": 32,
+        "verse_start": 8,
+        "verse_end": 8,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Перелік персів, мідян, ассирійців і вавилонян — авторське ототожнення ангелів з Одкр. 9:14; [персів] — реконструкція."
@@ -1749,9 +1813,17 @@
         "verse_end": 22,
         "relation": "quotation",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 4,
+        "verse_start": 12,
+        "verse_end": 13,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1789,7 +1861,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Збережено обидва авторські варіанти тлумачення семи часів: сім років або сім тримісячних сезонів. Не обрано один із них за читача."
@@ -1828,7 +1900,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -1858,7 +1930,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Німецький свідок додає риторичне запитання царя; не перенесено його до грецького тексту."
@@ -1880,7 +1952,7 @@
     "uk": "Отже, знаходимо в історичних записах, що Навуходоносор царював двадцять п’ять років.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "25 років царювання — авторська хронологія з посиланням на записи; не подано як підтверджений сучасною історіографією факт."
@@ -1911,7 +1983,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Збережено авторську хронологію 18 років і дванадцяти місяців."
@@ -1942,7 +2014,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Сім років після повернення до влади — авторське хронологічне твердження."
@@ -1973,7 +2045,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Повтор цитати Дан. 4 зі збереженням власної форми Іполита; реконструкція [Його] збережена."
@@ -2012,7 +2084,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Збережено авторське поєднання формул про коріння дерева та пізнання влади Всевишнього."
@@ -2043,7 +2115,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Збережено програмне посилання на подальше зіставлення видінь; реконструйовані частини позначено."
@@ -2082,7 +2154,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "ποικίλη εἰκών — різнорідний образ, складений із різних матеріалів; зв’язок із II книгою."
@@ -2113,7 +2185,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Збережено розрізнення здійсненого, теперішнього та майбутнього; автор зіставляє Дан. 2, 4 і 7."
@@ -2135,7 +2207,7 @@
     "uk": "Бо якщо ми віримо в правдивість того, що вже здійснилося, то як же не буде правдивим і все майбутнє, про яке блаженні пророки наперед сповістили, що воно станеться? За задумом [Божим], поступово розгортаючись у [свої] часи, усе здійсниться.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "βουλή — задум; προκόπτοντα — поступово розгортаючись. Реконструкції залишено."
@@ -2166,7 +2238,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Грецька розгорнута цитата Дан. 5; німецький запис цього параграфа містить лише вступ, а повна паралель міститься в III.13.2. ἀστράγαλοι — суглоби/кісточки кисті; μανιάκης — шийна прикраса, не обов’язково ланцюг. παλλακαί / παράκοιτοι — наложниці / співложниці; збережено два терміни. Потрібна окрема звірка реконструкцій за апаратом."
@@ -2193,7 +2265,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_deu_reviewed",
     "literary_revision_status": "second_pass_deu_reviewed",
     "literary_revision_note": "Грецький текст відсутній; переклад за німецьким свідком окремо від III.13.1. Збережено його відмінності: тисячоначальники, один палець, відсутність дерев’яних богів, третій після царя. Не вважати другим самостійним епізодом."
@@ -2232,7 +2304,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "reference_note": "Іполит каже, що Писання не згадує Евіл-Меродаха; однак його ім’я засвідчено у 4 Цар. 25:27–30 та Єр. 52:31–34. Посилання наведені для зіставлення, а не як цитати.",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
@@ -2264,7 +2336,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Дванадцять років царювання та братерство Валтасара — авторська хронологія й генеалогія, не сучасна історична реконструкція."
@@ -2295,7 +2367,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Грецький текст має тисячу вельмож, німецький — тисячоначальників."
@@ -2326,7 +2398,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "σπένδω — здійснювати жертовне узливання; ἀκίνητα — нерухомі, а не нерозумні, як у німецькому свідку."
@@ -2357,7 +2429,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "κονίαμα — тиньк, штукатурка; узгоджено з III.13.1."
@@ -2396,7 +2468,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "σωματοποιεῖσθαι — прийняти тіло; σαρκικῶς — у плоті. Збережено христологічний характер авторського тлумачення."
@@ -2425,9 +2497,25 @@
         "verse_end": 5,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 1,
+        "chapter": 31,
+        "verse_start": 18,
+        "verse_end": 18,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 1,
+        "chapter": 32,
+        "verse_start": 16,
+        "verse_end": 16,
+        "relation": "quotation",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Авторська комбінована цитата Вих. 31:18 та 32:16; збережено повтор слова γραφή та власну форму Іполита."
@@ -2458,7 +2546,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Явлення руки лише цареві — авторський екзегетичний висновок."
@@ -2489,7 +2577,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "ἀντιλάμψαν / ἤμβλυνεν — засяяло навпроти та пригасило; збережено образ двох джерел світла."
@@ -2520,7 +2608,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "θεῖα γράμματα — Божественні письмена, у цьому контексті знання Писання; збережено словесний зв’язок із письмом на стіні."
@@ -2551,7 +2639,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "μανιάκης — шийна прикраса; уніфіковано з III.13.1."
@@ -2580,9 +2668,25 @@
         "verse_end": 8,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 74,
+        "chapter": 3,
+        "verse_start": 20,
+        "verse_end": 20,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 27,
+        "chapter": 93,
+        "verse_start": 11,
+        "verse_end": 11,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Наведено форму 1 Кор. 3:20 про помисли мудрих; німецький свідок має помисли людей. Збережено грецьку форму."
@@ -2613,7 +2717,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2643,7 +2747,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "γρηγόρησις — пильність; λύων συνδέσμους — розв’язування вузлів. Збережено формулювання Іполита."
@@ -2674,7 +2778,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Риторичні питання збережено; розрізнено суб’єктів дій Даниїла й Навуходоносора."
@@ -2705,7 +2809,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Заздрість мудреців — авторське пояснення їхньої поведінки, а не пряма біблійна цитата."
@@ -2727,7 +2831,7 @@
     "uk": "І це сталося не лише тоді з Даниїлом, але й донині трапляється з багатьма.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2748,7 +2852,7 @@
     "uk": "Бо щойно хтось, ставши достойним, одержує благодать від Бога й виявляється мудрішим за інших, усі відразу, заздрісно поглядаючи на нього, ненавидять його, переслідують, ображають, безчестять, обмовляють і зневажають, щоб самим здаватися чимось, будучи нічим.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Збережено всі шість дієслів, що описують переслідування, та заключне протиставлення."
@@ -2779,7 +2883,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Збережено реконструкції й авторську паралель із пророками, Господом та апостолами."
@@ -2810,7 +2914,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "κρίματα συγκρῖναι — тлумачити вироки; μανιάκης узгоджено з попередніми параграфами."
@@ -2841,7 +2945,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Збережено реконструйовану відмову від дару та формулу прочитання напису."
@@ -2872,7 +2976,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -2902,7 +3006,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Збережено паралельні формули царської влади, частина яких відсутня в німецькому свідку; реконструкції не замінено канонічним текстом."
@@ -2933,7 +3037,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "πρόσωπον μὴ λαμβάνειν — не зважати на особу, не виявляти упередженості через становище."
@@ -2964,7 +3068,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Збережено три слова μανή, θεκέλ, φαρές (Мане, Текел, Фарес) та їхні авторські тлумачення, без додавання повторного Мане. παλλακαί / παράκοιτοι узгоджено з III.13.1."
@@ -2995,7 +3099,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Грецький текст згадує смуток царя; німецький додатково має здивування, якого не перенесено."
@@ -3026,7 +3130,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Вік Дарія 62 роки збережено як біблійну цитату за Іполитом."
@@ -3065,7 +3169,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Збережено реконструйовану частину про перехід царства та поєднання висловів Дан. 2:21–22. Надлишкове {ἄν} не відтворено."
@@ -3094,9 +3198,17 @@
         "verse_end": 3,
         "relation": "paraphrase",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 9,
+        "verse_start": 1,
+        "verse_end": 1,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Дарій, прозваний Ассуїром, — авторське іменування; не виправлено за сучасними історичними реконструкціями. πνεῦμα περισσόν — надзвичайний дух; німецький свідок додає «Божий»."
@@ -3125,9 +3237,17 @@
         "verse_end": 3,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 0,
+        "chapter": 41,
+        "verse_start": 40,
+        "verse_end": 43,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Порівняння з Іосифом і фараоном — авторська біблійна аналогія."
@@ -3158,7 +3278,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Посилання на попередній виклад про заздрість у III.16.4 збережено; реконструйований сполучник не має окремого відповідника."
@@ -3189,7 +3309,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "πιστικώτερος — надійніший, гідніший довіри; не звужено до релігійної віри."
@@ -3220,7 +3340,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Збережено три терміни πρόφασις, παράπτωμα, ἀμπλάκημα — привід, провина, переступ."
@@ -3251,7 +3371,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "ἐπιμέλεια / ἀκρίβεια — старанність і точність; автор розрізняє виконання Божих заповідей та сумлінне провадження державних справ."
@@ -3282,7 +3402,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Опис спроб підкупу — авторське розгортання оповіді, не пряма біблійна цитата. χαρίζεσθαι — дарувати, роздавати."
@@ -3313,7 +3433,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3343,7 +3463,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "ὕπατοι — консули; узгоджено з III.8.4. Збережено історичну термінологію грецького тексту, не припускаючи наявності римських посад у Персії."
@@ -3374,7 +3494,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3404,7 +3524,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "reference_note": "У тексті Іполита — чотирнадцятий день Адара; у біблійному тексті Есф. 3:13 — тринадцятий. Авторське читання збережено.",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
@@ -3444,7 +3564,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "προκέντημα — спонука, підбадьорення; приклад трьох отроків є авторською аналогією."
@@ -3475,7 +3595,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "ὑπερῷα — верхні покої; ἐξομολογεῖσθαι — воздавати хвалу/сповідувати. Збережено триразову молитву."
@@ -3514,7 +3634,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Збережено євангельську формулу про кесареве й Боже; автор застосовує її до Даниїла."
@@ -3545,7 +3665,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3575,7 +3695,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Міркування про можливе приховування молитви є відповіддю Іполита на уявне заперечення; не універсальним правилом щодо приватної молитви."
@@ -3614,7 +3734,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "δεδούλωται — перебуває в рабській залежності; формулу підкорення збережено."
@@ -3645,7 +3765,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Збережено авторську умову щодо вчинення зла та контекст насильницького примусу до відступництва."
@@ -3676,7 +3796,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Автор роз’яснює Рим. 13:1 у контексті меж послуху владі; не замінено канонічним текстом."
@@ -3707,7 +3827,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Комбінована цитата Рим. 13:3–4 у порядку Іполита; чоловічий рід ὁ ἔκδικος у першому вислові та подальша згадка влади збережені."
@@ -3732,21 +3852,29 @@
       {
         "book_id": 87,
         "chapter": 5,
+        "verse_start": 29,
+        "verse_end": 29,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 87,
+        "chapter": 5,
         "verse_start": 17,
-        "verse_end": 20,
+        "verse_end": 19,
         "relation": "allusion",
         "numbering": "filaret_app"
       },
       {
         "book_id": 87,
         "chapter": 5,
-        "verse_start": 29,
-        "verse_end": 29,
+        "verse_start": 20,
+        "verse_end": 20,
         "relation": "quotation",
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Збережено авторське поєднання оповіді Діян. 4–5, формули Діян. 5:29 та слів ангела Діян. 5:20. τηρήσει δημοσίᾳ — публічна/державна в’язниця."
@@ -3777,7 +3905,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3798,7 +3926,7 @@
     "uk": "Бо якщо хтось помирає заради Бога, йому належить радіти цьому, знайшовши вічне життя.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Міркування про вічне життя належить до історичного контексту мучеництва за віру."
@@ -3827,9 +3955,17 @@
         "verse_end": 4,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 75,
+        "chapter": 11,
+        "verse_start": 12,
+        "verse_end": 12,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Збережено реконструйовані фрагменти; грецьке формулювання не містить окремого «для Бога» на початку, на відміну від німецького свідка."
@@ -3860,7 +3996,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Рим. 8:35 у формі Іполита: любов Божа, без згадки наготи в переліку; не гармонізовано з канонічним текстом."
@@ -3891,7 +4027,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -3937,7 +4073,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "ἡσύχασεν — мовчав; відновлені слова збережено, цитата про двох господарів потребує розрізнення синоптичних паралелей."
@@ -3968,7 +4104,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Збережено авторську алюзію на піднесення святих рук (1 Тим. 2:8) та вчення про молитву."
@@ -3999,7 +4135,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "ὑπερίσχυσεν повторено однаково, щоб зберегти антитезу у біблійному прикладі Вих. 17:11."
@@ -4030,7 +4166,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "κατήργηται — стала недієвою, позбавлена сили; збережено зв’язок із попереднім параграфом."
@@ -4061,7 +4197,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Займенник відсилає до лукавого з попереднього параграфа; збережено реконструкції."
@@ -4092,7 +4228,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed",
     "literary_revision_note": "Надлишкове {καί} не відтворено; порядок мідян і персів збережено за цитатою Іполита."
@@ -4123,7 +4259,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4153,7 +4289,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4178,12 +4314,20 @@
         "book_id": 40,
         "chapter": 6,
         "verse_start": 14,
-        "verse_end": 15,
+        "verse_end": 14,
         "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 15,
+        "verse_end": 15,
+        "relation": "quotation",
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4213,7 +4357,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4251,7 +4395,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4281,7 +4425,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4311,7 +4455,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4339,9 +4483,17 @@
         "verse_end": 16,
         "relation": "quotation",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 59,
+        "chapter": 18,
+        "verse_start": 27,
+        "verse_end": 27,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4371,7 +4523,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4401,7 +4553,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4431,7 +4583,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4461,7 +4613,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4491,7 +4643,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4521,7 +4673,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4559,7 +4711,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4589,7 +4741,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4627,7 +4779,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4657,7 +4809,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4685,9 +4837,17 @@
         "verse_end": 22,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 27,
+        "chapter": 117,
+        "verse_start": 8,
+        "verse_end": 9,
+        "relation": "quotation",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4717,7 +4877,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4747,7 +4907,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4777,7 +4937,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4807,7 +4967,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4837,7 +4997,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4865,9 +5025,25 @@
         "verse_end": 24,
         "relation": "commentary",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 32,
+        "chapter": 27,
+        "verse_start": 29,
+        "verse_end": 29,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 28,
+        "chapter": 26,
+        "verse_start": 27,
+        "verse_end": 27,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4903,9 +5079,17 @@
         "verse_end": 94,
         "relation": "allusion",
         "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 48,
+        "verse_end": 48,
+        "relation": "allusion",
+        "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4935,7 +5119,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -4981,7 +5165,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "reference_note": "Есф. 7:9–10 і 9:13–14 розрізняють повішення Амана та його десятьох синів; Іполит стисло об’єднує ці події.",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
@@ -5012,7 +5196,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5042,7 +5226,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5072,7 +5256,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5102,7 +5286,7 @@
         "numbering": "filaret_app"
       }
     ],
-    "reference_status": "filaret_app_first_pass",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
@@ -5123,7 +5307,7 @@
     "uk": "Бо Йому слава й могутність на нескінченні віки віків. Амінь.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped",
+    "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "literary_revision_status": "second_pass_grc_deu_reviewed"
   }
