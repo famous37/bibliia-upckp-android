@@ -61,13 +61,17 @@ try{
  assert.ok(!(await p.locator('main').textContent()).includes('остаточна наукова редакція'));
  await p.click('[data-action="father-back"]');
  await p.click('[data-action="father-back"]');
- await p.locator('[data-action="hippolytus-edition"]').click();
- await p.waitForSelector('#sheet-title');
- assert.equal(await p.locator('#sheet-title').textContent(),'Про видання');
- assert.match(await p.locator('#sheet').textContent(),/CC BY 4.0/);
- await p.click('[data-action="close"]');
+ assert.equal(await p.locator('[data-action="hippolytus-edition"]').count(),0);
  await p.click('[data-action="father-back"]');
  await p.waitForSelector('.father-author-list');
+ await p.click('#about');
+ await p.click('[data-action="sources"]');
+ assert.equal(await p.locator('#sheet-title').textContent(),'Джерела');
+ assert.match(await p.locator('#sheet').textContent(),/Patristic Text Archive.*CC BY 4.0/s);
+ assert.doesNotMatch(await p.locator('#sheet').textContent(),/попередн[яь]|верифікац|критичний апарат|Ліцензія цифрового джерела/i);
+ assert.equal(await p.locator('[data-action="hippolytus-source"]').count(),1);
+ assert.equal(await p.locator('[data-action="hippolytus-license"]').count(),1);
+ await p.click('[data-action="close"]');
  await authorRows.filter({hasText:'Золотоустий'}).click();
  await p.waitForSelector('.father-century');
  assert.equal(await p.locator('.father-century').textContent(),'IV–V ст.');
@@ -86,6 +90,7 @@ try{
  assert.equal(await p.locator('.chapter-commentary').count(),1);
  assert.equal(await p.locator('[data-action="hippolytus-chapter"]').count(),0);
  await p.click('[data-action="chapter-commentary"]');
+ assert.equal(await p.locator('[data-action="commentary-author:hippolytus"] .sub').textContent(),'II–III ст.');
  await p.locator('[data-action="commentary-author:hippolytus"]').click();
  assert.deepEqual(await p.locator('#sheet .work-row .row-title').allTextContents(),['Глава 18','Глава 27','Глава 23']);
  await p.locator('#sheet .work-row').first().click();
@@ -98,6 +103,7 @@ try{
  assert.equal(await p.locator('[data-action="hippolytus-verse"]').count(),0);
  assert.equal(await p.locator('[data-action="verse-commentary"]').count(),1);
  await p.click('[data-action="verse-commentary"]');
+ assert.equal(await p.locator('[data-action="commentary-author:hippolytus"] .sub').textContent(),'II–III ст.');
  await p.locator('[data-action="commentary-author:hippolytus"]').click();
  assert.deepEqual(await p.locator('#sheet .hippolytus-number').allTextContents(),['4.23.4']);
  assert.match(await p.locator('#sheet .hippolytus-parallel').textContent(),/Алюзія/);

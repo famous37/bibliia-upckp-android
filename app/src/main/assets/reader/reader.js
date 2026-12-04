@@ -254,7 +254,7 @@ function showFathers(){
     syncFullscreenControl();return;
   }
   const title=depth===0?'Святі отці':depth===1?fatherName(fatherPath[0]):depth===2?(fatherPath[0]==='theophylact'?fatherPath[1]:fatherPath[0]==='hippolytus'?'Книга '+fatherPath[1]:fatherPath[1]==='other'?'Інші видання':'Том '+fatherPath[1]):fatherPath[2];
-  page.innerHTML=back+heading(title)+(depth===0?'<div class="father-author-list">'+commentaryAuthors(all).map(g=>fatherGroupRow('father-select:'+encodeURIComponent(g.key),g.name,fatherCentury(g.key),g.entries.length)).join('')+'</div>':(depth===1&&fatherCentury(fatherPath[0])?'<p class="sub father-century">'+esc(fatherCentury(fatherPath[0]))+'</p>':'')+(depth===1&&fatherPath[0]==='hippolytus'?'<p class="ref">'+esc(HIPPOLYTUS_TITLE)+'</p>':'')+field('father-query','Знайти твір',fatherQuery)+'<div id="father-list"></div>'+(depth===1&&fatherPath[0]==='hippolytus'?actButton('hippolytus-edition','Про видання','action','books'):''));
+  page.innerHTML=back+heading(title)+(depth===0?'<div class="father-author-list">'+commentaryAuthors(all).map(g=>fatherGroupRow('father-select:'+encodeURIComponent(g.key),g.name,fatherCentury(g.key),g.entries.length)).join('')+'</div>':(depth===1&&fatherCentury(fatherPath[0])?'<p class="sub father-century">'+esc(fatherCentury(fatherPath[0]))+'</p>':'')+(depth===1&&fatherPath[0]==='hippolytus'?'<p class="ref">'+esc(HIPPOLYTUS_TITLE)+'</p>':'')+field('father-query','Знайти твір',fatherQuery)+'<div id="father-list"></div>');
   if(depth)listFathers();
   syncFullscreenControl();
 }
@@ -322,30 +322,13 @@ function showCommentaries(verse=false,author=null,openSingle=false){
   if(selected){
     html+=actButton('commentary-authors','До отців','action','prev')+selected.entries.map(e=>workRow(e,false,context)).join('');
   }else{
-    html+=groups.map(g=>fatherGroupRow('commentary-author:'+encodeURIComponent(g.key),g.name,[fatherCentury(g.key),g.key==='hippolytus'?'Попередня редакція · '+hippolytusRelations(g.entries.flatMap(e=>hippolytusSections(e,b.id,ch.n,v).flatMap(x=>x.refs))):''].filter(Boolean).join(' · '),g.entries.length)).join('')||'<p class="sub">Немає точних офлайн-тлумачень.</p>';
+    html+=groups.map(g=>fatherGroupRow('commentary-author:'+encodeURIComponent(g.key),g.name,fatherCentury(g.key),g.entries.length)).join('')||'<p class="sub">Немає точних офлайн-тлумачень.</p>';
 
     if(verse)html+=actButton('commentary-back','До вірша','action','prev');
   }
   sheetOpen(selected?selected.name:commentaryHeading(entries,b.id,ch.n,v),html);
 }
 const HIPPOLYTUS_TITLE='Тлумачення на книгу пророка Даниїла';
-function hippolytusEdition(){
-  const uk=language==='uk';
-  const notes=uk?[
-    'Іполит Римський. Тлумачення на книгу пророка Даниїла. Чотири книги, CPG 1873.',
-    'Українська читацька редакція на основі цифрового видання Patristic Text Archive (BBAW), 2020; Georg Nathanael Bonwetsch / Marcel Richard (ред.), Hippolyt. Kommentar zu Daniel, 2-е вид., GCS N.F. 7, Berlin, 2000.',
-    'Ліцензія цифрового джерела: CC BY 4.0. Український переклад і біблійний покажчик є похідною редакцією.',
-    'Грецький текст звірено в межах попередньої редакції. Німецький переклад відображає слов’янський свідок; III.13.2 подано за ним. Повний критичний апарат у цифровому виданні відсутній. Остаточна академічна верифікація перекладу та відповідників не завершена.',
-    '[…] — лакуна; [ ] — редакційне доповнення; { } — надлишкове читання. Нумерація біблійних паралелей відповідає українському виданню Філарета.'
-  ]:[
-    'Hippolytus of Rome. Commentary on Daniel. Four books, CPG 1873.',
-    'Ukrainian reading edition based on Patristic Text Archive (BBAW), 2020; Georg Nathanael Bonwetsch / Marcel Richard (eds.), Hippolyt. Kommentar zu Daniel, 2nd ed., GCS N.F. 7, Berlin, 2000.',
-    'Digital source licensed CC BY 4.0; the Ukrainian translation and scriptural index are adaptations.',
-    'The German text represents the Slavonic witness; III.13.2 is based on it. Full critical apparatus is absent from the digital edition. Academic verification of translation and references remains incomplete.',
-    '[…] marks a lacuna; [ ] supplied text; { } surplus reading. Biblical parallels use the Filaret numbering.'
-  ];
-  sheetOpen(uk?'Про видання':'Edition information',notes.map(t=>'<p>'+esc(t)+'</p>').join('')+actButton('hippolytus-source',uk?'Грецький текст · PTA':'Greek text · PTA','action','next')+actButton('hippolytus-slavonic',uk?'Німецький переклад слов’янського свідка':'German translation of the Slavonic witness','action','next')+actButton('hippolytus-license','CC BY 4.0','action','next'));
-}
 function hippolytusParagraph(e,i,fullNumber=false){
   const section=e.sections[i].section;
   const number=fullNumber?section:section.split('.').at(-1);
@@ -680,7 +663,7 @@ function settings(){
 }
 function tr(uk,en){return language==='en'?en:uk;}
 function about(){
-  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.1.0-beta.9';
+  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.1.0-beta.10';
   const automatic=bridge?.automaticUpdates?.()??false;
   const label=(uk,en)=>'<p class="label">'+esc(tr(uk,en))+'</p>';
   const paragraph=(uk,en)=>'<p>'+esc(tr(uk,en))+'</p>';
@@ -718,8 +701,9 @@ function showSources(){
     ['American Standard Version Byzantine Text — eBible.org (суспільне надбання)','American Standard Version Byzantine Text — eBible.org (public domain)'],
     ['Бібліотека Української Православної Церкви Київського Патріархату','Library of the Ukrainian Orthodox Church of the Kyiv Patriarchate'],
     ['Наша Парафія — творіння святителя Іоана Золотоустого','Nasha Parafiia — works of St John Chrysostom'],
-    ['Благовіст — творіння Іоана Золотоустого та Феофілакта Болгарського','Blagovist — works of John Chrysostom and Theophylact of Ohrid']];
-  sheetOpen(tr('Джерела','Sources'),names.map(([uk,en])=>'<p class="source-name">'+esc(tr(uk,en))+'</p>').join('')+actButton('hippolytus-edition',tr('Іполит Римський · Про видання','Hippolytus of Rome · Edition information'),'action','books')+actButton('about-back',tr('Назад','Back'),'action','prev'));
+    ['Благовіст — творіння Іоана Золотоустого та Феофілакта Болгарського','Blagovist — works of John Chrysostom and Theophylact of Ohrid'],
+    ['Іполит Римський. Тлумачення на книгу пророка Даниїла (CPG 1873). GCS N.F. 7, 2000; Patristic Text Archive (BBAW), 2020. Український переклад і біблійний покажчик — адаптація.','Hippolytus of Rome. Commentary on Daniel (CPG 1873). GCS N.F. 7, 2000; Patristic Text Archive (BBAW), 2020. Adapted Ukrainian translation and biblical index.']];
+  sheetOpen(tr('Джерела','Sources'),names.map(([uk,en])=>'<p class="source-name">'+esc(tr(uk,en))+'</p>').join('')+actButton('hippolytus-source',tr('Іполит Римський · Грецький текст','Hippolytus of Rome · Greek text'),'action','next')+actButton('hippolytus-slavonic',tr('Слов’янська традиція · Німецький переклад','Slavonic tradition · German translation'),'action','next')+actButton('hippolytus-license','CC BY 4.0','action','next')+actButton('about-back',tr('Назад','Back'),'action','prev'));
 }
 function openSourceUrl(url){
   if(window.BibleAndroid&&typeof BibleAndroid.openCommentarySource==='function')BibleAndroid.openCommentarySource(url);
@@ -864,7 +848,6 @@ function act(a){
   if(a.startsWith('father-volume:')||a.startsWith('father-cycle:')){fatherGo(decodeURIComponent(a.slice(a.indexOf(':')+1)));return;}
   if(a.startsWith('theophylact-book:')){const url=THEOPHYLACT_LINKS.get(Number(a.slice('theophylact-book:'.length)));if(url)openSourceUrl(url);return;}
   switch(a){
-    case 'hippolytus-edition':hippolytusEdition();break;
     case 'hippolytus-source':openSourceUrl('https://github.com/PatristicTextArchive/pta_data/blob/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0037/pta001/pta0037.pta001.pta-grc1.xml');break;
     case 'hippolytus-slavonic':openSourceUrl('https://github.com/PatristicTextArchive/pta_data/blob/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0037/pta001/pta0037.pta001.pta-deu1.xml');break;
     case 'hippolytus-license':openSourceUrl('https://creativecommons.org/licenses/by/4.0/');break;
