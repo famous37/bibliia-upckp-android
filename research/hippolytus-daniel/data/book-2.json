@@ -430,10 +430,20 @@
       "supplied": 5,
       "surplus": 0
     },
-    "uk": "Коли ж це сталося, Даниїл підвівся, прийшов до Аріоха й сказав йому: «Не губи мудреців Вавилона, але введи мене перед царя, і я розповім цареві сон та його тлумачення».",
+    "uk": "Коли ж це сталося, Даниїл підвівся [й] прийшов до Аріоха й сказав йому: «Не губи мудреців Вавилона, але введи мене перед царя, і я розповім цареві сон та його тлумачення».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 24,
+        "verse_end": 24,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.6.2",
@@ -451,8 +461,18 @@
     },
     "uk": "Почувши це, той поспішно ввів Даниїла й сказав: «Я знайшов мужа [з] полонених синів [Юдеї], який звістить цареві тлумачення».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 25,
+        "verse_end": 25,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.6.3",
@@ -470,8 +490,18 @@
     },
     "uk": "Цар, здивувавшись, сказав Даниїлові: «Чи можеш ти розповісти мені сон, який я бачив, та його тлумачення?» Даниїл же відповів: «Таємницю, про яку запитує цар, не можуть відкрити цареві волхви, заклиначі й віщуни. Але є Бог на небі, Який відкриває таємниці. Він сповістив цареві Навуходоносорові те, що має статися в останні дні».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 26,
+        "verse_end": 28,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.6.4",
@@ -487,10 +517,20 @@
       "supplied": 4,
       "surplus": 0
     },
-    "uk": "[Поглянь], як цими словами він визволяє халдеїв від небезпеки бути вбитими, а царя навчає не шукати в земних людей небесних таємниць, які мали здійснитися від Бога у визначені часи.",
+    "uk": "[Поглянь], як цими словами він визволяє халдеїв від небезпеки бути вбитими, а царя навчає не шукати в земних людей небесних таємниць, які Бог мав здійснити у належні часи.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 27,
+        "verse_end": 28,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.6.5",
@@ -508,8 +548,26 @@
     },
     "uk": "Тому, підносячи думку царя до Бога, він говорив: «Є Бог на небі, Який відкриває таємниці». Від Нього людині належить одержувати просиме, благаючи милосердя й підносячи молитви.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 28,
+        "verse_end": 28,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 18,
+        "verse_end": 18,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.6.6",
@@ -525,10 +583,20 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Так і сам він, смиренно мислячи про себе, принижуючи себе й не хвалячись тим, що виявився мудрішим за всіх вавилонян, говорив: «І мені ця таємниця відкрита не через мудрість, якої в мені було б більше, ніж у всіх, хто живе на землі, але для того, щоб сповістити цареві тлумачення, щоб ти пізнав помисли свого серця».",
+    "uk": "Так і сам він, смиренно мислячи про себе, вважаючи себе малим й не хвалячись тим, що виявився мудрішим за всіх вавилонян, говорив: «І мені ця таємниця відкрита не через мудрість, якої в мені було б більше, ніж у всіх, хто живе на землі, але для того, щоб сповістити цареві тлумачення, щоб ти пізнав помисли свого серця».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 30,
+        "verse_end": 30,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.6.7",
@@ -546,8 +614,18 @@
     },
     "uk": "Бо цар, підкоривши Єгипет, заволодівши землею Юдейською й переселивши народ, лежачи на своєму ложі, розмірковував, що ж станеться після цього.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 29,
+        "verse_end": 29,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.6.8",
@@ -565,8 +643,18 @@
     },
     "uk": "Той же, Хто знає таємне всіх людей і досліджує помисли сердець, відкрив йому через образ майбутнє, але приховав від нього видіння, щоб задуми Божі не могли бути витлумачені мудрецями Вавилона, а те, що було приховане від усіх, було явлене через блаженного Даниїла як пророка Божого.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 28,
+        "verse_end": 30,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.7.1",
@@ -582,10 +670,20 @@
       "supplied": 15,
       "surplus": 0
     },
-    "uk": "Отже, він говорить: «Ти, царю, дивився, і ось один велетенський образ, і вигляд його був страшний. Голова цього образу була з чистого золота, кисті рук, груди й руки — зі срібла, живіт і стегна — з міді, гомілки — із заліза, а стопи — частково із заліза, частково [з випаленої глини]. Ти дивився, доки без допомоги рук не відділився камінь, який ударив образ по залізних і глиняних стопах та цілковито розтрощив його. Тоді разом були розтрощені глина, залізо, мідь, срібло й золото, і стали вони немов порох із літнього току. І понесла їх сила вітру, [і не знайшлося їм місця]. А камінь, який ударив образ, став великою горою й наповнив усю землю. Ось цей сон, а його тлумачення ми викладемо перед царем. Ти, царю, — цар царюючих, якому Бог небесний дав царство сильне, могутнє й славне; в кожному місці, де живуть сини людські, Він віддав у твою руку звірів польових і птахів небесних та поставив тебе володарем над усіма. Ти є золота голова. Після тебе постане інше царство, менше за твоє, і третє царство, [яке] є міддю, що пануватиме над усією землею. А четверте царство буде міцне, [немов] залізо: як залізо дробить і підкорює все, [так і воно все розтрощить і підкорить]. А те, що ти бачив стопи та пальці частково залізні, частково глиняні, означає, що царство буде розділеним, і в ньому залишиться щось від залізного кореня, як ти бачив залізо, змішане з глиною. І як пальці на ногах були частково залізні, частково глиняні, так одна частина царства буде міцною, а інша — крихкою. А те, що ти бачив залізо, змішане з глиною, означає, що вони змішаються через людське потомство, але не з’єднаються міцно одне з одним, як залізо не змішується з глиною. У дні тих царів [Бог небесний поставить царство, яке навіки] не буде зруйноване, [і царство Його не буде залишене іншому народові]. Воно розтрощить і розвіє всі царства, а саме постане навіки, як ти бачив, що від гори без допомоги рук відсікся камінь і розтрощив глину, залізо, [мідь], срібло й [золото]. Великий Бог відкрив цареві те, що має статися після цього. І правдивий цей сон, і достовірне його тлумачення».",
+    "uk": "Отже, він говорить: «Ти, царю, дивився, і ось один велетенський образ, і вигляд його був страшний. Голова цього образу була з чистого золота, кисті рук, груди й рамена — зі срібла, живіт і стегна — з міді, гомілки — із заліза, а стопи — частково із заліза, частково [з випаленої глини]. Ти дивився, доки без допомоги рук не відділився камінь, який ударив образ по залізних і глиняних стопах та цілковито розтрощив його. Тоді разом були розтрощені глина, залізо, мідь, срібло й золото, і стали вони немов порох з літнього току. І підхопив їх могутній вітер, [і не знайшлося їм місця]. А камінь, який ударив образ, став великою горою й наповнив усю землю. Ось цей сон, а його тлумачення ми викладемо перед царем. Ти, царю, — цар царюючих, якому Бог небесний дав царство сильне, могутнє й славне; в кожному місці, де живуть сини людські, Він віддав у твою руку звірів польових і птахів небесних та поставив тебе володарем над усіма. Ти є золота голова. Після тебе постане інше царство, менше за твоє, і третє царство, [яке] є міддю, що пануватиме над усією землею. А четверте царство буде міцне, [немов] залізо: як залізо дробить і підкорює все, [так і воно все розтрощить і підкорить]. А те, що ти бачив стопи та пальці частково залізні, частково глиняні, означає, що царство буде розділеним, і в ньому залишиться щось від залізного кореня, як ти бачив залізо, змішане з глиною. І як пальці на ногах були частково залізні, частково глиняні, так одна частина царства буде міцною, а частина його буде розтрощена. А те, що ти бачив залізо, змішане з глиною, означає, що вони змішаються у людському сімені, але не пристануть одне до одного, як залізо не змішується з глиною. У дні тих царів [Бог небесний поставить царство, яке навіки] не буде зруйноване, [і царство Його не буде залишене іншому народові]. Воно розтрощить і розвіє всі царства, а саме постане навіки, [як] ти бачив, що від гори без допомоги рук відсікся камінь і розтрощив глину, залізо, [мідь], срібло й [золото]. Великий Бог відкрив цареві те, що має статися після цього. І правдивий цей сон, і достовірне його тлумачення».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 31,
+        "verse_end": 45,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.8.1",
@@ -603,8 +701,18 @@
     },
     "uk": "Почувши це, Навуходоносор згадав сон і зрозумів, що й сказане Даниїлом буде правдивим. І, упавши ниць, поклонився Даниїлові та наказав принести йому жертовні дари й пахощі.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 46,
+        "verse_end": 46,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.8.2",
@@ -620,10 +728,28 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Якою великою є сила благодаті Божої, улюблені! Тому, кого незадовго перед тим мали умертвити разом з іншими мудрецями Вавилона, цар, упавши ниць, поклоняється вже не як людині, а як Богові. І наказав приносити йому жертовні дари й пахощі.",
+    "uk": "Якою великою є сила благодаті Божої, улюблені! Тому, кого незадовго перед тим мали умертвити разом з іншими мудрецями Вавилона, цар, упавши ниць, поклоняється вже не як людині, а як богові. І наказав приносити йому жертовні дари й пахощі.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 46,
+        "verse_end": 46,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 13,
+        "verse_end": 13,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.8.3",
@@ -639,10 +765,20 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо й колись Мойсеєві Господь обіцяв подібне, говорячи: «Ось Я поставив тебе богом для фараона», щоб через знамення, які він чинив у Єгипті, Мойсея вважали вже не просто людиною, а щоб єгиптяни поклонялися йому як богові.",
+    "uk": "Бо й колись Мойсеєві Господь обіцяв подібне, говорячи: «Ось Я поставив тебе богом для фараона», щоб через знамення, які він чинив у Єгипті, Мойсея вже не вважали людиною, а щоб єгиптяни поклонялися йому як богові.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 1,
+        "chapter": 7,
+        "verse_start": 1,
+        "verse_end": 1,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.9.1",
@@ -660,8 +796,18 @@
     },
     "uk": "Отже, Навуходоносор, вражений сказаним Даниїлом, промовив: «Воістину Бог ваш [є] Бог богів і Господь володарів, Який відкриває таємниці, бо ти зміг відкрити цю таємницю». І звеличив цар Даниїла, дав йому багато великих дарів, поставив його над усією землею Вавилонською, начальником сатрапів і над усіма мудрецями Вавилона.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 47,
+        "verse_end": 48,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.9.2",
@@ -679,8 +825,26 @@
     },
     "uk": "Бо оскільки він сам смирив себе й визнав себе найменшим серед усіх людей, цар звеличив його й поставив начальником над усією землею Вавилонською.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 30,
+        "verse_end": 30,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 48,
+        "verse_end": 48,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.9.3",
@@ -698,8 +862,18 @@
     },
     "uk": "Так само вчинив і фараон з Іосифом, поставивши його тоді начальником над усією землею Єгипетською.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 0,
+        "chapter": 41,
+        "verse_start": 41,
+        "verse_end": 43,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.9.4",
@@ -715,10 +889,36 @@
       "supplied": 7,
       "surplus": 0
     },
-    "uk": "[Бо в усьому Єгипті не знайшлося жодної людини, здатної] розповісти фараонові значення видінь, окрім одного Іосифа; і у Вавилоні ніхто з мудреців не зміг розкрити цареві видіння, окрім одного Даниїла.",
+    "uk": "[Бо в усьому Єгипті не знайшлося жодної людини, здатної] звістити фараонові видіння, окрім одного Іосифа; і у Вавилоні ніхто з мудреців не зміг розкрити цареві видіння, окрім одного Даниїла.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 0,
+        "chapter": 41,
+        "verse_start": 8,
+        "verse_end": 8,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 0,
+        "chapter": 41,
+        "verse_start": 15,
+        "verse_end": 16,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 27,
+        "verse_end": 28,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.9.5",
@@ -737,7 +937,9 @@
     "uk": "Бо з роду в рід Бог наближає до Себе святих людей, бажаючи бути прославленим у всьому світі.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped"
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "reference_notes": "Загальне авторське міркування; окреме біблійне місце не встановлено в первинній звірці."
   },
   {
     "id": "hippolytus_daniel.2.10.1",
@@ -755,8 +957,18 @@
     },
     "uk": "І попросив Даниїл царя, і той поставив над справами землі Вавилонської Седраха, Мисаха й Авденаго.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 49,
+        "verse_end": 49,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.10.2",
@@ -772,10 +984,28 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "І цей учинок Даниїла гідний довіри й похвали. Адже, оскільки вони підтримали Даниїла своєю молитвою до Бога, щоб йому відкрилося видіння, то й сам Даниїл, одержавши від царя гідність і честь, згадав про них, повідомивши цареві про вчинене ними, щоб і вони були удостоєні певної честі як співучасники таємниці й богобоязливі мужі.",
+    "uk": "І цей учинок Даниїла гідний віри й похвали. Адже, оскільки вони підтримали Даниїла своєю молитвою до Бога, щоб йому відкрилося видіння, то й сам Даниїл, одержавши від царя сан і честь, згадав про них, повідомивши цареві про вчинене ними, щоб і вони були удостоєні певної честі як співучасники таємниці й богобоязливі мужі.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 17,
+        "verse_end": 18,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 49,
+        "verse_end": 49,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.10.3",
@@ -793,8 +1023,26 @@
     },
     "uk": "Бо, попросивши в Господа небесного, вони одержали від царя й земне.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 18,
+        "verse_end": 18,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 49,
+        "verse_end": 49,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.11.1",
@@ -812,8 +1060,18 @@
     },
     "uk": "Отже, оскільки блаженний Даниїл розповів цареві видіння й не промовчав про його тлумачення, він залишив дослідження тим, хто має правильне розуміння, щоб сказане Даниїлом було, своєю чергою, витлумачене іншими.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 31,
+        "verse_end": 45,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.11.2",
@@ -829,10 +1087,12 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Тим, хто любить істину, необхідно [ретельно] досліджувати сказане, а не лише побіжно читати й гадати, що слова пророків були висловлені без ясного змісту.",
+    "uk": "Тим, хто любить істину, необхідно [ретельно] досліджувати сказане, а не лише побіжно читати й гадати, що слова пророків були висловлені неясно.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped"
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "reference_notes": "Загальне авторське міркування; окреме біблійне місце не встановлено в первинній звірці."
   },
   {
     "id": "hippolytus_daniel.2.11.3",
@@ -848,10 +1108,20 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Бо він бачить великий образ і засвідчує, що голова його була з чистого золота. Далі розповідає, що плечі й груди були зі срібла, потім живіт і стегна — з міді, далі гомілки — із заліза, [а пальці ніг — із глини й заліза], змішаних разом. Потім бачить камінь, який відсікається від гори без допомоги рук, ударяє образ і розтрощує його. І сам камінь став великою горою та наповнив усю землю.",
+    "uk": "Бо він бачить великий образ і засвідчує, що голова його була з чистого золота. Далі розповідає, що плечі й груди були зі срібла, потім живіт і стегна — з міді, далі гомілки — із заліза, [а також пальці ніг — із глини й заліза], змішаних докупи. Потім бачить камінь, який відсікається від гори без допомоги рук, ударяє образ і розтрощує його. І сам камінь став великою горою та наповнив усю землю.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 31,
+        "verse_end": 35,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.11.4",
@@ -869,8 +1139,18 @@
     },
     "uk": "Сказавши це про образ, він далі розділяє його за зовнішнім виглядом і, відносячи його частини до царств, пояснює кожну з них окремо. Золотом він називає самого царя Навуходоносора, розповідаючи, що той є золотою головою образу.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 2,
+        "verse_start": 37,
+        "verse_end": 38,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.11.5",
