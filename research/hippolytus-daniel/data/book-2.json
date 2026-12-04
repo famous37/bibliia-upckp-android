@@ -2716,10 +2716,20 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Потім, коли цар сказав: «Ви будете вкинуті в палаючу вогненну піч, і хто той Бог, який зможе визволити вас із моїх рук?», вони заперечили сказане царем і промовили: «Є Бог, Якому ми служимо, здатний визволити нас із палаючої вогненної печі, і з твоїх рук, царю, Він визволить нас».",
+    "uk": "Потім, коли цар сказав: «Ви будете вкинуті в палаючу вогненну піч, і хто той Бог, який зможе визволити вас із моїх рук?», вони протиставили свою відповідь словам царя і промовили: «Є Бог, Якому ми служимо, здатний визволити нас із палаючої вогненної печі, і з твоїх рук, царю, Він визволить нас».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 15,
+        "verse_end": 17,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.23.4",
@@ -2735,10 +2745,28 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Коли ж цар знову сказав: «Отже, якщо ви тепер готові, то, щойно почуєте звук сурми, сопілки, кіфари, самвіки, псалтиря та всіляких музичних інструментів, упадіть ниць і поклоніться золотому образові», — вони відповіли йому: «Нехай буде тобі відомо, царю, що твоїм богам ми не служимо й золотому образові, який ти поставив, не поклоняємося».",
+    "uk": "Коли ж цар знову сказав: «Отже, якщо ви тепер готові, то, щойно почуєте звук сурми, сопілки, кіфари, самбики, псалтиря та всіляких музичних інструментів, упадіть ниць і поклоніться золотому образові», — вони відповіли йому: «Нехай буде тобі відомо, царю, що твоїм богам ми не служимо й золотому образові, який ти поставив, не поклоняємося».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 15,
+        "verse_end": 15,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 18,
+        "verse_end": 18,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.24.1",
@@ -2754,10 +2782,20 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо цар в одній промові висунув перед ними три вимоги, немов перед тими, хто змагається за три нагороди, щоб бодай одним словом заманити їх у пастку й підставити їм підніжку.",
+    "uk": "Бо цар в одній промові висунув перед ними три вимоги, немов перед тими, хто змагається за три нагороди, щоб бодай одним словом зловити їх у пастку й підставити їм підніжку.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 14,
+        "verse_end": 18,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.24.2",
@@ -2775,8 +2813,18 @@
     },
     "uk": "Вони ж мужньо відповіли на всі три, не бажаючи зазнати поразки в жодному з них.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 16,
+        "verse_end": 18,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.24.3",
@@ -2792,10 +2840,20 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "По-перше, вони знехтували словами царя, показуючи, що ідол, якому він поклоняється, не вартий навіть жодного слова.",
+    "uk": "По-перше, вони знехтували словами царя, показуючи, що ідол, якому він поклоняється, не вартий навіть згадки.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 16,
+        "verse_end": 16,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.24.4",
@@ -2813,8 +2871,18 @@
     },
     "uk": "По-друге, вони навчили царя, Кого належить боятися й Кому поклонятися, говорячи: «Є Бог, Якому ми служимо, здатний визволити нас із палаючої вогненної печі».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 17,
+        "verse_end": 17,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.24.5",
@@ -2832,8 +2900,18 @@
     },
     "uk": "Потім, по-третє, бажаючи засвідчити власну віру, вони сказали: «А якщо й ні, нехай буде тобі відомо, царю, що твоїм богам ми не служимо й золотому образові, який ти поставив, не поклоняємося».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 18,
+        "verse_end": 18,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.24.6",
@@ -2849,10 +2927,21 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо саме цими словами вони убезпечили себе, щоб, коли б їх укинули в піч і вони згоріли, халдеї не почали хвалитися й обманювати царя, говорячи: «Не журися, царю, ти переміг і здобув над ними перемогу. Бо, згораючи у вогні, вони кричали: благаємо тебе, владико царю, ми виконуємо те, що ти наказуєш, і поклоняємося образові».",
+    "uk": "Бо саме цими словами вони убезпечили себе, щоб, коли б їх укинули в піч і вони згоріли, халдеї не почали хвалитися й обманювати царя, говорячи: «Не журися, царю, ти переміг і здобув нагороду за перемогу над ними. Бо, згораючи у вогні, вони кричали: благаємо тебе, владико царю, ми виконуємо те, що ти наказуєш, і поклоняємося образові».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 18,
+        "verse_end": 18,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "Уявна неправдива промова халдеїв у міркуванні автора; не біблійна цитата.",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.24.7",
@@ -2868,10 +2957,20 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, щоб і після смерті називатися вірними мучениками, вони всіляко убезпечили себе, не бажаючи давати дияволові жодного приводу.",
+    "uk": "Отже, щоб і після смерті називатися вірними мучениками, вони всіляко убезпечили себе, не бажаючи давати дияволові нагоду.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 18,
+        "verse_end": 18,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.24.8",
@@ -2887,10 +2986,20 @@
       "supplied": 2,
       "surplus": 0
     },
-    "uk": "Бо всю владу й славу вони віддали Богові, віруючи: «Він може визволити нас; [якщо ж не забажає, ми радше охоче помремо, ніж виконаємо те, що ти наказав]».",
+    "uk": "Бо всю владу й славу вони віддали Богові, віруючи: «Він може визволити нас; [якщо ж не забажає, ми охочіше помремо, ніж виконаємо те, що ти наказав]».",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 17,
+        "verse_end": 18,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.25.1",
@@ -2906,10 +3015,21 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Тоді Навуходоносор сповнився гніву, і вигляд його обличчя змінився щодо Седраха, Мисаха й Авденаго. І він сказав: «Розпаліть піч усемеро сильніше, доки вона не розжариться до краю». І наказав могутнім силою мужам зв’язати їх та вкинути в [палаючу] вогненну піч. [Тоді ті мужі були зв’язані разом зі своїм одягом і головними уборами […] та вкинуті в палаючу вогненну піч] за словом царя.",
+    "uk": "Тоді Навуходоносор сповнився гніву, і вираз його обличчя змінився стосовно Седраха, Мисаха й Авденаго. І він сказав: «Розпаліть піч усемеро сильніше, доки вона не розжариться до краю». І наказав мужам великої сили зв’язати їх та вкинути у вогненну піч, [що палала. Тоді ті мужі були зв’язані разом зі своїм одягом і головними уборами […] та вкинуті в палаючу вогненну піч] за словом царя.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 19,
+        "verse_end": 21,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "Реконструйований фрагмент і лакуну збережено; σαβάροις — предмет перського одягу, переклад умовний.",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.25.2",
@@ -2925,10 +3045,20 @@
       "supplied": 2,
       "surplus": 0
     },
-    "uk": "Отже, якщо належить сказати правду, перемагали [отроки. […] Бо наскільки переважало слово отроків, настільки гнівався цар. І сказав він: піч] розпаліть усемеро сильніше, — безперечно, тому, що вже був ними переможений.",
+    "uk": "Отже, якщо належить сказати правду, перемагали [отроки. […] Бо чим більше переважало слово отроків, тим більше гнівався цар.] [І сказав він: піч] розпаліть усемеро сильніше, — безперечно, тому, що вже був ними переможений.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 19,
+        "verse_end": 19,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.25.3",
@@ -2944,10 +3074,20 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо в земному переважав цар, а у вірі в Бога перемагали троє отроків.",
+    "uk": "Бо у земних справах переважав цар, а у вірі в Бога перемагали троє отроків.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 16,
+        "verse_end": 19,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.25.4",
@@ -2963,10 +3103,20 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Але хтось скаже: «Хіба Даниїл, будучи другом царя, не міг заступитися за них і випросити звільнення трьох отроків?» Міг. Але щоб явилися великі діла Божі й вавилоняни навчилися боятися Бога, він залишався мовчазним, щоб виявилася їхня віра й Бог був прославлений у них.",
+    "uk": "Але хтось скаже: «Хіба Даниїл, будучи другом царя, не міг заступитися за них і випросити звільнення трьох отроків?» Міг. Але щоб явилися великі діла Божі й вавилоняни навчилися боятися Бога, він мовчав, щоб виявилася їхня віра й Бог був прославлений у них.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 19,
+        "verse_end": 23,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.25.5",
@@ -2984,8 +3134,18 @@
     },
     "uk": "Бо якби це сталося, вавилоняни сказали б: «Якби Даниїл не заступився за них перед царем, вони сьогодні загинули б у вогні». І тоді вважали б це радше людською милістю, а не силою Божою.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 19,
+        "verse_end": 23,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.26.1",
@@ -3001,10 +3161,29 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Чому ж цар, знаючи, що Даниїл був юдеєм, зовсім не стривожився й не запитав його: «Чому ти не поклоняєшся образові?» Адже той неодмінно відповів би цареві: «Бо я не шаную рукотворних виробів, а шаную живого Бога, Який створив небо й землю та має владу над усякою плоттю», — як він відповів Киру щодо Віла. Захоплений цим, [цар сказав йому] […]",
+    "uk": "Чому ж цар, знаючи, що Даниїл був юдеєм, не був зворушений і не сказав йому: «Чому ти не поклоняєшся образові?» Адже той неодмінно відповів би цареві: «Бо я не шаную діл людських рук, а шаную живого Бога, Який створив небо й землю та має владу над усякою плоттю», — як він відповів Киру щодо Віла. Захоплений, [цар сказав йому] […]",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 5,
+        "verse_end": 6,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 14,
+        "verse_start": 4,
+        "verse_end": 5,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "Грецький текст називає Кира, німецький переклад слов’янського свідка — Дарія. Дан. 14:1, 4–5 у виданні Філарета відповідає Киру. Кінцева лакуна не реконструйована.",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.26.2",
@@ -3020,10 +3199,21 @@
       "supplied": 4,
       "surplus": 0
     },
-    "uk": "[…] Віла, хіба що за рішенням сатрапів: якщо протягом тридцяти днів хтось попросить чогось у будь-якого бога чи [людини], окрім царя, того буде вкинуто до лев’ячого рову.",
+    "uk": "[…] Віла, хіба що за рішенням сатрапів: якщо протягом тридцяти днів хтось попросить чогось у будь-якого бога чи [людини], [крім] царя, того буде вкинуто до лев’ячого рову.",
     "translation_status": "draft_grc",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 6,
+        "verse_start": 7,
+        "verse_end": 7,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "Німецький свідок відсутній. Уривчастий грецький текст поєднує Віла та постанову з Дан. 6:7; не заповнювати лакуну.",
+    "revision_status": "first_pass_grc_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.26.3",
@@ -3039,10 +3229,37 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Але оскільки у вогненній печі мали прославитися лише троє отроків, а у справі Віла, за царювання Кира, до лев’ячого рову мав бути вкинутий [лише] Даниїл, кожен із них був збережений відповідно до визначеного йому призначення та часу. Так Навуходоносор, цар вавилонян, побачивши, що вогонь нітрохи не пошкодив трьох отроків, мав прославити Бога; а Кир Перський, побачивши, що леви не пожерли Даниїла, мав пізнати, що Бог небесний є єдиним Богом.",
+    "uk": "Але оскільки у вогненній печі мали прославитися лише троє отроків, а у справі Віла, за царювання Кира, до лев’ячого рову мав бути вкинутий [лише] Даниїл, кожен із них був збережений для власного призначення й належного йому часу. Так Навуходоносор, цар вавилонян, побачивши, що вогонь нітрохи не пошкодив трьох отроків, мав прославити Бога; а Кир Перський, побачивши, що леви не пожерли Даниїла, мав пізнати, що Бог небесний є єдиним Богом.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 94,
+        "verse_end": 95,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 14,
+        "verse_start": 31,
+        "verse_end": 31,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 14,
+        "verse_start": 40,
+        "verse_end": 41,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "Кир Перський у грецькому тексті, Дарій Мідійський у слов’янському свідку. Збережено розбіжність; Дан. 14 не ототожнювати беззастережно з Дан. 6.",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.26.4",
@@ -3061,7 +3278,9 @@
     "uk": "Так Бог, у визначені часи спрямовуючи перебіг подій через Своїх слуг, пророків, спонукає всіх людей прийти до пізнання Його.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
-    "reference_status": "not_mapped"
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "reference_notes": "Загальне авторське міркування; окреме біблійне місце не встановлено в первинній звірці."
   },
   {
     "id": "hippolytus_daniel.2.27.1",
@@ -3079,8 +3298,19 @@
     },
     "uk": "Тоді отроки, зв’язані разом зі своїм одягом і головними уборами, були вкинуті в палаючу вогненну піч за наказом царя.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 21,
+        "verse_end": 23,
+        "relation": "paraphrase",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "σαραβάροις — предмет перського одягу; переклад «головні убори» умовний, потребує остаточної лексикографічної звірки.",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.27.2",
@@ -3098,8 +3328,18 @@
     },
     "uk": "Скажи мені, Навуходоносоре, з якої причини ти наказуєш укинути їх у вогонь зв’язаними? Чи щоб вони не втекли? Чи щоб, бувши незв’язаними, не загасили вогонь ногами? Але не ти чиниш це, а хтось інший, хто діє в тобі.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 20,
+        "verse_end": 23,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.27.3",
@@ -3115,10 +3355,20 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Тому й Писання говорить: «Тоді вигляд царя змінився». Бо він був одним, а став іншим. Спочатку цар був людиною, яка боялася Бога; потім, звеличившись проти Нього, змінився, наслідуючи діла диявола.",
+    "uk": "Тому й Писання говорить: «Тоді вигляд царя змінився». Бо він був одним, а став іншим. Спочатку цар був людиною, яка боялася Бога; потім, повставши проти Нього, змінився, наслідуючи діла диявола.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 19,
+        "verse_end": 19,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.27.4",
@@ -3134,10 +3384,29 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Тому справедливо Писання заздалегідь проголосило: «Я — Бог і не змінився», щоб показати, що Бог незмінний і неперемінний. Вигляд же царя змінився, щоб легко було зрозуміти, що він — людина, і розпізнати того спокусника, який діє в ньому, постійно наслідуючи діла Божі та бажаючи різними способами обманути людину.",
+    "uk": "Тому справедливо Писання заздалегідь проголосило: «Я — Бог і не змінився», щоб показати, що Бог непереложний і незмінний. Вигляд же царя змінився, щоб легко було зрозуміти, що він — людина, і розпізнати того ошуканця, який діє в ньому, постійно наслідуючи діла Божі та бажаючи різними способами обманути людину.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 56,
+        "chapter": 3,
+        "verse_start": 6,
+        "verse_end": 6,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 19,
+        "verse_end": 19,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "Мал. 3:6 у цитаті Іполита відрізняється від видання Філарета. ἄτρεπτος / ἀναλλοίωτος — богословські терміни незмінності.",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.27.5",
@@ -3155,8 +3424,19 @@
     },
     "uk": "Бо, говорить Писання, на вісімнадцятому році цар Навуходоносор зробив золотий образ заввишки шістдесят ліктів і завширшки шість ліктів та поставив його на рівнині Деїра в землі Вавилонській.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 1,
+        "verse_end": 1,
+        "relation": "quotation",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "Вісімнадцятий рік збережено за джерелом, хоча у Дан. 3:1 видання Філарета він відсутній.",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.27.6",
@@ -3172,10 +3452,29 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, числом вісімнадцяти років він наслідував Ісуса, Сина Божого, Який, прийшовши у світ, воскресив із мертвих Свій власний образ — людину — і явив його ученикам чистим і непорочним, немов золото.",
+    "uk": "Отже, числом вісімнадцяти років він наслідував Ісуса, Сина Божого, Який, перебуваючи у світі, воскресив із мертвих Свій власний образ — людину — і явив його ученикам чистим і непорочним, немов золото.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 1,
+        "verse_end": 1,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      },
+      {
+        "book_id": 0,
+        "chapter": 1,
+        "verse_start": 26,
+        "verse_end": 27,
+        "relation": "allusion",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "Авторська типологія числа 18; Бут. 1:26–27 — алюзія на образ Божий, не пряма цитата.",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.27.7",
@@ -3191,10 +3490,21 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Висотою в шістдесят ліктів він зобразив шістдесят патріархів, через яких за плоттю був прообразований і сформований образ Божий — Слово, Яке було звеличене понад усіх патріархів.",
+    "uk": "Висотою в шістдесят ліктів він наслідував шістдесят патріархів, через яких за плоттю був відтворений і сформований образ Божий — Слово, Яке було звеличене понад усіх патріархів.",
     "translation_status": "draft_grc_deu",
-    "bible_refs": [],
-    "reference_status": "not_mapped"
+    "bible_refs": [
+      {
+        "book_id": 40,
+        "chapter": 3,
+        "verse_start": 1,
+        "verse_end": 1,
+        "relation": "commentary",
+        "numbering": "filaret_app"
+      }
+    ],
+    "reference_status": "filaret_app_first_pass",
+    "revision_notes": "Число 60 і патріархи — авторська типологія, не пряма біблійна цитата.",
+    "revision_status": "first_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.27.8",
