@@ -4308,7 +4308,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Збережено третю особу наказового способу в пісні творіння."
   },
   {
     "id": "hippolytus_daniel.2.29.9",
@@ -4324,7 +4326,7 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Потім вони перейшли до вод — річок, джерел і морів; далі — до істот, що рухаються у водах, морських велетнів і риб; потім — до птахів небесних, худоби й диких звірів.",
+    "uk": "Потім вони перейшли до вод — річок, джерел і морів; далі — до істот, що рухаються у водах, великих морських істот і риб; потім — до птахів небесних, худоби й диких звірів.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4337,7 +4339,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "κήτη — великі морські істоти, не обов’язково кити; κτήνη — худоба. Відновлений артикль не має окремого українського відповідника."
   },
   {
     "id": "hippolytus_daniel.2.29.10",
@@ -4353,7 +4357,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Потім вони перейшли до синів людських, за порядком підносячи піснеспів.",
+    "uk": "Потім вони перейшли до синів людських, підносячи піснеспів у належному порядку.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4366,7 +4370,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.29.11",
@@ -4382,7 +4387,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Далі вони назвали підземне: духів ангелів, які утримують Тартар, і душі праведників, щоб і вони разом із ними оспівували Бога.",
+    "uk": "Далі вони назвали підземне — духів ангелів, які стережуть Тартар, і душі праведників, щоб і вони разом із ними оспівували Бога.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4396,7 +4401,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Тартар і ангели, що його утримують, — авторська інтерпретація Дан. 3:86, не дослівний текст пісні.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ταρταρούχων — тих, хто тримає під владою або стереже Тартар; збережено специфічну авторську космологічну лексику."
   },
   {
     "id": "hippolytus_daniel.2.29.12",
@@ -4412,7 +4419,7 @@
       "supplied": 3,
       "surplus": 0
     },
-    "uk": "А завершивши все, вони назвали самих себе останніми, як найменших і смиренних, говорячи: «Благословляйте, Ананіє, Азаріє й Мисаїле, [Господа, оспівуйте] та превозносьте Його навіки. Бо Він визволив нас з аду, спас нас від руки смерті, визволив нас із середини палаючого полум’я, і з-посеред вогню визволив нас. Дякуйте Господу, бо Він благий, бо навіки милість Його».",
+    "uk": "А завершивши все, вони останніми назвали самих себе, як найменших і смиренних, говорячи: «Благословляйте, Ананіє, Азаріє й Мисаїле, [Господа, оспівуйте] та превозносьте Його навіки. Бо Він визволив нас з аду, спас нас від руки смерті, визволив нас із-посеред палаючого полум’я, і з-посеред вогню визволив нас. Дякуйте Господу, бо Він благий, бо навіки милість Його».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4425,7 +4432,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Збережено порядок імен Ананія, Азарія, Мисаїл та повтор формули визволення. ᾅδης — ад; ἐξομολογεῖσθε — дякуйте, воздавайте хвалу."
   },
   {
     "id": "hippolytus_daniel.2.30.1",
@@ -4463,7 +4472,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Першеособове прохання Іполита про уділ мученицького свідчення та христологічна інтерпретація четвертого в печі; не слова біблійного оповідача.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Особисте молитовне звернення Іполита до отроків збережено; ἔνσαρκον — воплоченим, у плоті."
   },
   {
     "id": "hippolytus_daniel.2.30.2",
@@ -4492,7 +4503,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Надлишковий артикль {ὁ} не відтворено."
   },
   {
     "id": "hippolytus_daniel.2.30.3",
@@ -4508,7 +4521,7 @@
       "supplied": 3,
       "surplus": 0
     },
-    "uk": "Перебувши одну годину в печі, ви навчилися, як було створено світ. Бо [Слово] було [з вами й] говорило через вас — Воно знає, як було здійснено творіння.",
+    "uk": "Перебувши одну годину в печі, ви навчилися, як було здійснено творіння. Бо [Слово] було [з вами й] промовляло через вас — Воно знає, як було здійснено творіння.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4530,7 +4543,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Реконструкції грецького тексту часткові; німецький свідок підтверджує зміст.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "δημιουργία — здійснення творіння, творча діяльність; повтор збережено."
   },
   {
     "id": "hippolytus_daniel.2.30.4",
@@ -4546,7 +4561,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Дивовижне, улюблені, те, що троє отроків висловили в печі через піснеспіви: як вони не оминули нічого зі створеного, щоб ніщо не вважалося незалежним чи самовладним. Натомість, охопивши й назвавши все — небесне, земне й підземне, — вони показали, що все є слугами Бога, Який створив усе через Слово, щоб ніхто не хвалився, ніби щось зі створеного є ненародженим чи безначальним.",
+    "uk": "Дивовижне, улюблені, те, що троє отроків висловили в печі через піснеспіви: як вони не оминули нічого зі створеного, щоб ніщо не вважалося вільним від підлеглості Богові чи самовладним. Натомість, охопивши й назвавши все — небесне, земне й підземне, — вони показали, що все служить Богові, Який створив усе через Слово, щоб ніхто не хвалився, ніби щось зі створеного є ненародженим чи безначальним.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4568,7 +4583,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "ἀγέννητον (ненароджене) та ἄναρχον (безначальне) — терміни полеміки про створеність; не змішувати з ἀγένητον без критичного апарату.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "αὐτεξούσιον тут стосується незалежності творіння від Творця; ἀγέννητον та ἄναρχον — ненароджене й безначальне. Не розширювати до загального заперечення свободи волі."
   },
   {
     "id": "hippolytus_daniel.2.30.5",
@@ -4584,7 +4601,7 @@
       "supplied": 4,
       "surplus": 0
     },
-    "uk": "Нехай же замовкнуть прибічники вчень єресіархів, які, називаючи сили, еони й еманації, вигадують порожні небилиці, щоб незвичними словами легко обманювати й губити людей та [примушувати] поклонятися неіснуючому як існуючому, [інші образи] знову створюючи [в] серцях людей, подібно до Навуходоносора.",
+    "uk": "Нехай же припинять це прибічники вчень єресіархів, які, називаючи сили, еони й еманації, вигадують порожні небилиці, щоб незвичними словами легко обманювати й губити людей та [примушувати] поклонятися неіснуючому як існуючому, знову створюючи [інші образи в] серцях людей, подібно до Навуходоносора.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4598,7 +4615,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "αἰῶνες та προβολαί — еони й еманації у контексті полеміки з гностичними системами.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "αἰῶνες та προβολαί — еони й еманації у полеміці з гностичними ученнями. Збережено реконструйовані слова."
   },
   {
     "id": "hippolytus_daniel.2.30.6",
@@ -4614,7 +4633,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо Писання, охопивши все — чи то начала, чи влади, чи сили, чи престоли, чи господства, чи будь-яке ім’я, яке іменується, — усе підкорило й поставило на служіння Богові як Господу та Владиці, щоб усе оспівувало, благословляло й прославляло Того, Хто його створив.",
+    "uk": "Бо Писання, охопивши все — чи то начала, чи власті, чи сили, чи престоли, чи господства, чи будь-яке ім’я, яке іменується, — усе підкорило Богові як Господу та Владиці й поставило на служіння Йому, щоб усе оспівувало, благословляло й прославляло Того, Хто його створив.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4644,7 +4663,9 @@
     ],
     "reference_status": "filaret_app_first_pass",
     "revision_notes": "Поєднані алюзії на Еф. 1:21 і Кол. 1:16; не дослівна цитата одного вірша.",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Перелік небесних чинів збережено в порядку Іполита; містить біблійні алюзії, які потребують семантичної звірки."
   },
   {
     "id": "hippolytus_daniel.2.30.7",
@@ -4660,7 +4681,7 @@
       "supplied": 2,
       "surplus": 0
     },
-    "uk": "Тому Ананія, Азарія та Мисаїл, назвавши все суще, додали: «Благословляйте, усі, хто шанує Господа, Бога [богів], оспівуйте й дякуйте Господу, бо навіки милість Його».",
+    "uk": "Тому Ананія, Азарія та Мисаїл, назвавши все суще, додали: «Благословляйте, усі, хто шанує Господа, Бога [богів], оспівуйте й дякуйте, бо навіки милість Його».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4673,7 +4694,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Не додано другого «Господу», якого немає в грецькому тексті."
   },
   {
     "id": "hippolytus_daniel.2.31.1",
@@ -4702,7 +4725,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Збережено біблійну форму розповіді та міру в ліктях; не перераховано в сучасні одиниці."
   },
   {
     "id": "hippolytus_daniel.2.31.2",
@@ -4731,7 +4756,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.2.31.3",
@@ -4747,7 +4773,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бачите, наскільки розсудливим виявляється сам вогонь, розпізнаючи й караючи винних? Адже слуг Божих він не торкнувся, а невіруючих і безбожних халдеїв спалив. І ті, що перебували всередині печі, були зрошувані ангелом, а ті, які гадали, що безпечно стоять поза піччю, самі були знищені вогнем.",
+    "uk": "Бачите, яким розсудливим виявляється сам вогонь, розпізнаючи й караючи винних? Адже слуг Божих він не торкнувся, а невіруючих і безбожних халдеїв спалив. І ті, що перебували всередині печі, були зрошувані ангелом, а ті, які гадали, що безпечно стоять поза піччю, самі загинули від вогню.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4760,7 +4786,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ἐδροσίζοντο — були зрошувані, освіжувані росою; персоніфікація вогню є авторським тлумаченням."
   },
   {
     "id": "hippolytus_daniel.2.31.4",
@@ -4776,7 +4804,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "І, як говорить Писання, «ангел Божий зійшов разом з Азарією та його супутниками в піч, викинув полум’я вогню з печі й зробив середину печі немов подих роси, що віє. І вогонь зовсім не торкнувся їх, не завдав їм болю й не заподіяв їм жодної шкоди».",
+    "uk": "І, як говорить Писання, «ангел Божий зійшов разом з Азарією та його супутниками в піч, викинув полум’я вогню з печі й зробив середину печі немов віяння росоносного вітру. І вогонь зовсім не торкнувся їх, не завдав їм болю й не потривожив їх».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4789,7 +4817,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "πνεῦμα δρόσου διασυρίζον — віяння росоносного вітру; збережено «ангел Божий» за грецьким читанням, німецький свідок має «ангел Господній»."
   },
   {
     "id": "hippolytus_daniel.2.32.1",
