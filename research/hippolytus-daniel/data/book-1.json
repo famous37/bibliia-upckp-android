@@ -13,7 +13,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бажаючи точно показати часи полону синів Ізраїлевих, викласти пророцтва, явлені у видіннях блаженного Даниїла, та розповісти про його виховання у Вавилоні від дитинства, приступаю й сам, щоб свідчити про святого й праведного мужа, який став пророком і свідком Христовим. Він не лише розкрив у ті часи видіння царя Навуходоносора, а й, навчивши юнаків, подібних до себе, явив світові вірних свідків.",
+    "uk": "Бажаючи точно визначити час полону синів Ізраїлевих, викласти пророцтва, явлені у видіннях блаженного Даниїла, та розповісти про його виховання у Вавилоні від дитинства, приступаю й сам, щоб засвідчити святість і праведність цього мужа, який став пророком і мучеником Христовим. Він не лише розкрив у ті часи видіння царя Навуходоносора, а й, навчивши юнаків, подібних до себе, явив світові вірних мучеників.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -26,7 +26,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "μάρτυς тут передано як «мученик» з огляду на христологічну типологію та подальший виклад; слово також має значення «свідок»."
   },
   {
     "id": "hippolytus_daniel.1.1.2",
@@ -42,7 +44,7 @@
       "supplied": 0,
       "surplus": 1
     },
-    "uk": "Він жив у часи пророчого служіння блаженного Єремії та царювання Іоакима, сина Іосії. […] Узятого в полон разом з іншими полоненими, його відвели з ними до Вавилона.",
+    "uk": "Він жив у часи пророчого служіння блаженного Єремії та царювання Іоакима, сина Іосії. […] Узятого в полон разом з іншими, його відвели з ними до Вавилона.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -63,7 +65,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Лакуну збережено; надлишкове {ὃς} не відновлюється."
   },
   {
     "id": "hippolytus_daniel.1.1.3",
@@ -79,7 +83,7 @@
       "supplied": 2,
       "surplus": 0
     },
-    "uk": "Будучи ще юнаком, він викрив старців, які на старості віддалися лихій пожадливості, вказуючи цим на небесного Суддю, Який мав [у дванадцятирічному віці] викрити в храмі старців, що стали порушниками закону.",
+    "uk": "Будучи ще юнаком, він викрив літніх старців, охоплених лихою пожадливістю, являючи цим образ небесного Судді, Який мав [у дванадцятирічному віці] викривати в храмі старців, що стали порушниками закону.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -92,7 +96,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Квадратні дужки позначають реконструйований віковий зворот."
   },
   {
     "id": "hippolytus_daniel.1.1.4",
@@ -121,7 +127,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.1.5",
@@ -137,7 +144,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Тож належало, щоб усе це так сповнилося на них, аби обраний рід праведників став явним для всіх, цнотливість блаженної Сусанни була відкрито засвідчена, а праведний і святий Даниїл був явлений народові як юний пророк.",
+    "uk": "Тож належало, щоб усе це так сповнилося на них, аби обраний рід праведників став явним для всіх, цнотливість блаженної Сусанни була відкрито засвідчена, а праведний і святий пророк Даниїл постав перед народом як юний пророк.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -150,7 +157,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.2.1",
@@ -166,11 +174,12 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, викладаючи докази цих подій, ми повинні точно розуміти те, що розглядаємо, щоб переконати слухачів. Не залишимо без уваги й того, які саме полони спіткали народ, якими вони були та за яких царів сталися.",
+    "uk": "Отже, викладаючи докази цих подій, ми повинні точно розуміти те, про що йдеться, щоб переконати слухачів. Не оминімо й того, які саме полони спіткали народ, якими вони були та за яких царів сталися.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.2.2",
@@ -199,7 +208,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Імена й родовід збережено за грецьким текстом, без гармонізації з 1 Пар. 3."
   },
   {
     "id": "hippolytus_daniel.1.2.3",
@@ -228,7 +239,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.2.4",
@@ -265,7 +277,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Десять талантів золота — читання Іполита; не виправляти за біблійним текстом."
   },
   {
     "id": "hippolytus_daniel.1.2.5",
@@ -302,7 +316,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.2.6",
@@ -318,7 +333,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Ув’язнений як приятель фараона, який поставив його на царство, він на тридцятому році був виведений із в’язниці Евіл-Меродахом, царем Вавилонським. Той обстриг йому голову; він був його радником і їв з ним за одним столом до дня смерті.",
+    "uk": "Ув’язнений як приятель фараона, який поставив його на царство, він на тридцятому році був звільнений Евіл-Меродахом, царем Вавилонським. Той обстриг йому голову; він був його радником і їв із ним за одним столом до дня смерті.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -339,7 +354,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Тридцятий рік і ототожнення царя збережено за автором."
   },
   {
     "id": "hippolytus_daniel.1.3.1",
@@ -368,7 +385,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Три роки — авторське читання, не виправляти на три місяці."
   },
   {
     "id": "hippolytus_daniel.1.3.2",
@@ -397,7 +416,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Десять тисяч за грецьким текстом; німецький свідок має одинадцять тисяч."
   },
   {
     "id": "hippolytus_daniel.1.3.3",
@@ -426,7 +447,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.3.4",
@@ -442,7 +464,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "На дванадцятому році проти нього прийшов Навуходоносор з усім військом халдеїв. Вони оточили місто облоговими укріпленнями, облягли його зусібіч і стиснули з усіх боків. Через це більшість його мешканців загинула від голоду, інші полягли від меча, а декого взяли в полон. Місто спалили вогнем, а храм і міський мур зруйнували.",
+    "uk": "На дванадцятому році проти нього прийшов Навуходоносор з усім військом халдеїв. Вони оточили місто облоговими укріпленнями, облягли його й замкнули з усіх боків. Через це більшість його мешканців загинула від голоду, інші полягли від меча, а декого взяли в полон. Місто спалили, а храм і міський мур зруйнували.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -455,7 +477,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Дванадцятий рік збережено за автором."
   },
   {
     "id": "hippolytus_daniel.1.3.5",
@@ -471,7 +495,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Військо халдеїв забрало всі скарби, знайдені в домі Господньому, а Навузардан, начальник кухарів, порубав усі посудини — золоті й срібні — та всю мідь і відвіз їх до Вавилона. Самого ж Седекію, він же Ієхонія, який уночі тікав із сімомастами мужами, війська халдеїв переслідували, наздогнали в Єрихоні й привели до царя Вавилонського в Девлафу.",
+    "uk": "Військо халдеїв забрало всі скарби, знайдені в домі Господньому, а Навузардан, начальник кухарів, порубав усі посудини — золоті й срібні — та всю мідь і відвіз їх до Вавилона. Самого ж Седекію, званого також Ієхонією, який уночі тікав із сімомастами мужами, війська халдеїв переслідували, наздогнали в Єрихоні й привели до царя Вавилонського в Девлафу.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -492,7 +516,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ἀρχιμάγειρος — буквально начальник кухарів; у біблійному контексті придворний урядовець, начальник охорони. Не замінювати авторські імена."
   },
   {
     "id": "hippolytus_daniel.1.3.6",
@@ -521,7 +547,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.3.7",
@@ -537,7 +564,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Схопивши його синів, цар заколов їх перед його очима, а Седекію, він же Ієхонія, осліпив і закував у залізні кайдани. Його відвели до Вавилона, де він молов на жорнах до дня своєї смерті.",
+    "uk": "Схопивши його синів, цар заколов їх перед його очима, а Седекію, званого також Ієхонією, осліпив і закував у залізні кайдани. Його відвели до Вавилона, де він молов на жорнах до дня своєї смерті.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -558,7 +585,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.3.8",
@@ -578,7 +606,9 @@
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Ніневію збережено за джерелом без історичної гармонізації."
   },
   {
     "id": "hippolytus_daniel.1.3.9",
@@ -607,7 +637,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Цитату передано за формою, наведеною Іполитом, без заміни масоретським текстом."
   },
   {
     "id": "hippolytus_daniel.1.4.1",
@@ -652,7 +684,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.5.1",
@@ -681,7 +714,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.5.2",
@@ -697,7 +731,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Отже, ця історія сталася пізніше, але була записана на початку книги, першою. Адже книжники мали звичай у Писаннях часто ставити пізніше перед ранішим.",
+    "uk": "Отже, ця історія сталася пізніше, але була записана першою, на початку книги. Адже книжники мали звичай у Писаннях часто ставити пізніше перед ранішим.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -710,7 +744,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Порядок Сусанни відповідає традиції тексту, яку обговорює автор."
   },
   {
     "id": "hippolytus_daniel.1.5.3",
@@ -730,7 +766,8 @@
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.5.4",
@@ -746,11 +783,12 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Це відбувалося за домобудівництвом Духа, щоб диявол не збагнув сказаного пророками у притчах і, спіймавши людину в пастку, не вбив її знову, вдруге.",
+    "uk": "Це відбувалося за домобудівництвом Духа, щоб диявол не збагнув сказаного пророками у притчах і, знову спіймавши людину в пастку, не вбив її вдруге.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.6.1",
@@ -779,7 +817,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.6.2",
@@ -808,7 +847,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.6.3",
@@ -837,7 +877,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.7.1",
