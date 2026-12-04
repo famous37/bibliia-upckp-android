@@ -4111,7 +4111,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Вони ж сказали йому: «Ось Даниїл, один із полонених синів Юдеї, не підкорився твоїй постанові й тричі на день звертається зі своїми проханнями до свого Бога». Тоді цар, почувши ці слова, дуже засмутився й докладав зусиль, щоб визволити Даниїла.",
+    "uk": "Вони ж сказали йому: «Ось Даниїл, один із полонених синів Юдеї, не підкорився твоїй постанові й тричі на день звертається зі своїми проханнями до свого Бога». Тоді цар, почувши ці слова, дуже засмутився через нього й докладав зусиль, щоб визволити Даниїла.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4124,7 +4124,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.25.4",
@@ -4153,7 +4154,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.25.5",
@@ -4169,7 +4171,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Але щоб він не був визволений людиною й щоб це не вважалося царською милістю, а радше виявилося ділом Божим, що здійснювалося над ним, коли вже настав вечір і цар розмовляв із сатрапами, заступаючись за нього, вони сказали: «Знай, царю, що за законом мідян і персів жодного наказу й жодної постанови, яку встановить цар, не належить змінювати». Цими словами вони бажали присоромити царя, мовляв, якщо видана ним постанова не залишиться чинною й непорушною, то й решту його постанов вважатимуть недійсними.",
+    "uk": "Але щоб він не був визволений людиною й щоб це не вважалося царською милістю, а радше виявилося ділом Божим, що здійснювалося над ним, коли вже настав вечір і цар розмовляв із сатрапами, заступаючись за нього, вони сказали: «Знай, царю, що за законом мідян і персів жодного наказу й жодної постанови, яку встановить цар, не належить змінювати». Цими словами вони бажали схилити царя до поступки, мовляв, якщо видана ним постанова не залишиться чинною й непорушною, то й решту його постанов вважатимуть недійсними.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4182,7 +4184,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.26.1",
@@ -4211,7 +4214,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.26.2",
@@ -4227,7 +4231,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Причина ж така: тоді, за часів Навуходоносора, хоча Даниїл був присутній, халдеї не звинуватили нікого іншого, окрім трьох отроків, бо саме їм було призначене мученицьке свідчення. Так само й тепер, за часів Дарія, звинуватили лише Даниїла, бо це було його покликання.",
+    "uk": "Причина ж така: тоді, за часів Навуходоносора, хоча Даниїл був присутній, халдеї не звинуватили нікого іншого, окрім трьох отроків, бо саме їм було призначене мучеництво. Так само й тепер, за часів Дарія, звинуватили лише Даниїла, бо це було його покликання.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4248,7 +4252,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.26.3",
@@ -4264,7 +4269,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Бо у визначені часи Богові не бракує людини, щоб через таких людей Він був прославлений, як говорить пророк: «Той, Хто творить Свої воїнства, кожного з них покличе на ім’я».",
+    "uk": "Бо в належний час Богові не бракує людей, через яких Він прославляється, як говорить пророк: «Той, Хто творить Свої воїнства, покличе кожного з них на ім’я».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4277,7 +4282,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.27.1",
@@ -4306,7 +4312,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.27.2",
@@ -4335,7 +4342,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.27.3",
@@ -4364,7 +4372,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.27.4",
@@ -4393,7 +4402,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.27.5",
@@ -4409,7 +4419,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Так само й начальники фарисеїв учинили щодо Спасителя, запечатавши камінь при сторожі.",
+    "uk": "Так само й начальники фарисеїв учинили зі Спасителем, запечатавши камінь і поставивши сторожу.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4422,7 +4432,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.28.1",
@@ -4451,7 +4462,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.3.28.2",
