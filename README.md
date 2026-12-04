@@ -2,6 +2,10 @@
 
 Українська Біблія в перекладі Патріарха Київського і всієї Руси-України Філарета. Розробник застосунку — Василь Шлемко.
 
+[Останній реліз / Latest release](https://github.com/famous37/bibliia-upckp-android/releases/latest) · [Відгуки / Feedback](https://github.com/famous37/bibliia-upckp-android/issues) · [Політика конфіденційності / Privacy policy](https://famous37.github.io/kalendar-upckp-android/privacy-bibliia.html)
+
+**English:** Ukrainian-language Orthodox Bible in the translation of Patriarch Filaret, with all 77 books, including Psalm 151, notes, cross-references and appendices. Offline reading, scripture search, bookmarks, copying and sharing, adjustable typography and reading themes. Signed Android APK and Google Play AAB are available in the latest release.
+
 ## Видання
 
 50 книг Старого Завіту та 27 книг Нового Завіту, включно з Псалмом 151. Збережено примітки, паралельні місця, чотири текстові додатки й шість сторінок покажчика старозавітних читань на церковних службах. Текст, пошук і додатки працюють офлайн.
@@ -16,7 +20,7 @@
 
 ## Android
 
-Версія 2.0.1. Мінімальна версія Android 8.0 (API 26). Цільова версія Android 17 (API 37). Пакет `ua.shlemko.bibliia` встановлюється поряд зі старим застосунком. Закладки попереднього видання зберігаються в ньому.
+Актуальний реліз — 3.0.2. Підписані APK та AAB доступні на сторінці останнього релізу. Мінімальна версія Android 8.0 (API 26). Цільова версія Android 17 (API 37). Пакет `ua.shlemko.bibliia` встановлюється поряд зі старим застосунком. Закладки попереднього видання зберігаються в ньому.
 
 ## Збирання
 
@@ -27,7 +31,7 @@ python3 tools/check_edition.py
 ./gradlew :app:assembleDebug
 ```
 
-Пакет для тестування з’явиться в `app/build/outputs/apk/debug/`. Для релізу виконайте `./gradlew :app:lintRelease :app:assembleRelease` і підпишіть APK ключем проєкту через Android Studio або apksigner.
+Пакет для тестування з’явиться в `app/build/outputs/apk/debug/`. Для релізу виконайте `./gradlew :app:lintRelease :app:assembleRelease` і використовуйте постійний ключ підпису проєкту.
 
 Тексти й ілюстрації вже включені. Повторний імпорт з початкового APK:
 
