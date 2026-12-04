@@ -3610,7 +3610,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Риторичні запитання та реконструйований початок збережено."
   },
   {
     "id": "hippolytus_daniel.1.20.5",
@@ -3626,7 +3628,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Навіщо ви, беззаконні, схиляєте цнотливу й непорочну душу неправдивими словами, щоб задовольнити свою пожадливість?",
+    "uk": "Навіщо ви, беззаконні, неправдивими словами схиляєте цнотливу й непорочну душу, щоб задовольнити власну пожадливість?",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3639,7 +3641,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.20.6",
@@ -3655,7 +3658,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Те саме сталося з Навуфеєм, ізраїльтянином, який не погодився віддати Ахавові свій виноградник, щоб із нього зробили город. І через це на праведника дали неправдиве свідчення, і він був несправедливо вбитий.",
+    "uk": "Те саме сталося з Навуфеєм, ізраїльтянином, який не погодився віддати Ахавові свій виноградник, щоб той перетворив його на город. Через це проти праведника дали неправдиве свідчення, і його несправедливо вбили.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3668,7 +3671,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Зіставлення з історією Навуфея є авторською біблійною аналогією; імена збережено в усталеній формі."
   },
   {
     "id": "hippolytus_daniel.1.20.7",
@@ -3684,7 +3689,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Такі ваші страшні зухвальства від початку — через обманщика, який від початку оселився у вас.",
+    "uk": "Такі ваші страшні зухвалі вчинки від початку — через обманщика, який від початку оселився у вас.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3697,7 +3702,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "πλάνος — обманщик; полемічний вислів відтворено як позицію історичного автора."
   },
   {
     "id": "hippolytus_daniel.1.20.8",
@@ -3713,7 +3720,7 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Бо справді був із нею Юнак із небес, але не для тілесного єднання з нею, а щоб наблизитися [до неї].",
+    "uk": "Бо справді був із нею Юнак із небес, Який не сходився з нею тілесно, а наближався [до неї].",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3726,7 +3733,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "προσερχόμενος — той, хто наближається; німецький свідок натомість передає спільну молитву. Обрано грецьке читання."
   },
   {
     "id": "hippolytus_daniel.1.21.1",
@@ -3742,7 +3751,7 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Почувши ці слова, блаженна Сусанна відчула біль у серці й захистила своє тіло, [бо] не бажала бути оскверненою беззаконними старцями.",
+    "uk": "Отже, почувши ці слова, блаженна Сусанна відчула біль у серці й захистила своє тіло, [бо] не бажала бути оскверненою беззаконними старцями.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3755,7 +3764,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ἔφραξε — загородила, захистила; німецький свідок має інше читання щодо тілесної реакції."
   },
   {
     "id": "hippolytus_daniel.1.21.2",
@@ -3784,7 +3795,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.21.3",
@@ -3800,7 +3812,7 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Бо коли обидва народи змовляються погубити душі святих, вони вичікують слушного дня й, увійшовши до дому Божого, коли там усі моляться та прославляють Бога, хапають декого, силоміць відводять і тримають, говорячи: «Ходіть, погодьтеся з нами й шануйте наших богів. Якщо ж ні, ми засвідчимо проти вас». А тих, хто не бажає цього робити, приводять до [вікаріїв] та звинувачують у діях, що суперечать постанові кесаря, і їх засуджують на смерть.",
+    "uk": "Бо коли обидва народи змовляються погубити душі святих, вони вичікують слушного дня й, увійшовши до дому Божого, коли там усі моляться та прославляють Бога, хапають декого, силоміць відводять і затримують, говорячи: «Ходіть, погодьтеся з нами й поклоніться нашим богам. Якщо ж ні, ми засвідчимо проти вас». А тих, хто не бажає цього робити, приводять до [вікаріїв] та звинувачують у діях, що суперечать постанові кесаря, і їх засуджують на смерть.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3813,7 +3825,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "βικάριοι — вікарії, представники римської цивільної влади, не церковна посада. Збережено реконструкцію та історичну полеміку автора."
   },
   {
     "id": "hippolytus_daniel.1.22.1",
@@ -3842,7 +3856,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Реконструйовані частини цитати Сусанни збережено; не замінено сучасним біблійним перекладом."
   },
   {
     "id": "hippolytus_daniel.1.22.2",
@@ -3858,7 +3874,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Погляньте на слова цнотливої жінки, про яку піклується Бог: «Тісно мені, — говорить вона, — з усіх боків». Бо Церква зазнає утисків і тісноти не лише від юдеїв, а й від язичників та від так званих неправдиво названих християн: постійно бачачи її цнотливість і непохитність, вони силкуються погубити її.",
+    "uk": "Погляньте на слова цнотливої жінки, про яку піклується Бог: «Тісно мені, — говорить вона, — з усіх боків». Бо Церква зазнає утисків і тісноти не лише від юдеїв, а й від язичників та від тих, хто неправдиво називається християнами: повсякчас бачачи її цнотливість і непохитність, вони силкуються погубити її.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3871,7 +3887,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ψευδώνυμοι Χριστιανοί — ті, хто неправдиво носить ім’я християн."
   },
   {
     "id": "hippolytus_daniel.1.22.3",
@@ -3900,7 +3918,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.22.4",
@@ -3916,7 +3935,7 @@
       "supplied": 4,
       "surplus": 0
     },
-    "uk": "«А якщо не зроблю, то не [уникну] ваших [рук]». І це вона сказала правдиво. Бо ті, кого приводять на суд за ім’я Христове, якщо виконають наказ людей, померли для Бога, але живуть для світу; якщо ж не виконають, то не уникнуть рук суддів, [але], засуджені ними, [помирають].",
+    "uk": "«А якщо не зроблю, то не [уникну] ваших [рук]». І це вона сказала правдиво. Бо ті, кого приводять на суд за ім’я Христове, якщо виконають наказ людей, помирають для Бога, але живуть для світу; якщо ж не виконають, то не уникнуть рук суддів, [але], засуджені ними, [помирають].",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3929,7 +3948,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Грецький текст переходить від минулого до теперішнього; українською вжито узагальнений теперішній час."
   },
   {
     "id": "hippolytus_daniel.1.22.5",
@@ -3945,7 +3966,7 @@
       "supplied": 2,
       "surplus": 0
     },
-    "uk": "[Бо краще] нам, не вчинивши цього, потрапити до їхніх рук, ніж згрішити перед Господом. Адже краще несправедливо померти від рук людей, щоб жити з Богом, ніж погодитися з ними, бути ними відпущеними й потрапити до рук Божих.",
+    "uk": "[Бо краще] нам, не вчинивши цього, потрапити до їхніх рук, ніж згрішити перед Господом. Адже краще несправедливо загинути від рук людей, щоб жити з Богом, ніж погодитися з ними, бути ними відпущеними й потрапити до рук Божих.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -3958,7 +3979,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.22.6",
@@ -3987,7 +4009,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Послідовність «жив, помер і воскрес» відрізняється від німецького свідка; збережено грецьку форму алюзії на Рим. 14:9."
   },
   {
     "id": "hippolytus_daniel.1.23.1",
@@ -4003,7 +4027,7 @@
       "supplied": 5,
       "surplus": 0
     },
-    "uk": "Цього здавна навчала нас блаженна Сусанна, в усьому являючи в собі прообрази таїнств Церкви. Її вірність, благочестя [і тілесна цнотливість проголошуються по всій землі донині].",
+    "uk": "Цього здавна навчала нас блаженна Сусанна, в усьому являючи в собі прообрази таїнств Церкви. Її вірність, благочестя [і тілесна цнотливість прославляються по всій землі донині].",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4016,7 +4040,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "μυστήρια — таїнства, таємниці; збережено еклезіологічну типологію."
   },
   {
     "id": "hippolytus_daniel.1.23.2",
@@ -4032,7 +4058,7 @@
       "supplied": 14,
       "surplus": 0
     },
-    "uk": "[Отже, благаю всіх, хто читає це Писання: жінок і дів, малих] і [великих], маючи [перед очима суд] Божий, візьміть її за приклад і наслідуйте її. Тоді й ви, [як Сусанна], [зможете] одержати захист від Бога й бути визволеними від другої смерті Словом, Яке жило [в] Даниїлі.",
+    "uk": "[Отже, благаю: усі, хто читає це Писання, жінки й діви, малі] і [великі], маючи [перед очима суд] Божий, візьміть її за приклад і наслідуйте її. Тоді й ви, [як Сусанна], [зможете] одержати захист від Бога й бути визволеними від другої смерті Словом, Яке жило [в] Даниїлі.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4045,7 +4071,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ἐκδικηθῆναι — одержати захист, бути виправданим; друга смерть збережена як есхатологічний образ."
   },
   {
     "id": "hippolytus_daniel.1.23.3",
@@ -4061,7 +4089,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Ви, чоловіки, прагніть доброчесності Іосифа, а ви, жінки, — чистоти й вірності Сусанни. Не давайте приводу для ганебного наклепу проти вас, щоб не підтвердити як правдиве те, що сказали старці.",
+    "uk": "Ви, чоловіки, прагніть доброчесності Іосифа, а ви, жінки, — чистоти й вірності Сусанни. Не давайте приводу для ганебних обвинувачень проти вас, щоб не підтвердити як правдиве те, що сказали старці.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4082,7 +4110,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.23.4",
@@ -4098,7 +4127,7 @@
       "supplied": 6,
       "surplus": 0
     },
-    "uk": "Бо проникло багато неправдомовців та ошуканців, які зводять непорочні душі святих: одні розбещують жінок переконливими словами й [схиляють] їх до власних пожадань, а інші [гублять чоловіків єретичними словами, щоб виконати власну волю].",
+    "uk": "Бо проникло багато неправдомовців та ошуканців, які зводять непорочні душі святих: одні розбещують жінок переконливими словами й [схиляють] їх до власних пожадань, а інші [гублять чоловіків єретичними словами, щоб здійснити власну волю].",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4111,7 +4140,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.23.5",
@@ -4140,7 +4170,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Цитата 2 Кор. 11:3 має форму «від пізнання Христа» за Іполитом; не гармонізувати з іншими біблійними текстами."
   },
   {
     "id": "hippolytus_daniel.1.23.6",
@@ -4156,7 +4188,7 @@
       "supplied": 3,
       "surplus": 0
     },
-    "uk": "Отямтеся, [усі] святі, благаю вас! Полюбіть істину й пізнайте чистоту Сусанни, яка не стала рабою плоті через пожадливість насолоди й не піддалася впливові старців, але від [усього] серця боялася Бога, обравши тимчасову смерть, щоб уникнути другої смерті у вогні.",
+    "uk": "Отямтеся, [усі] святі, благаю вас! Полюбіть істину й пізнайте чистоту Сусанни, яка не стала рабою плоті через жагу насолоди й не піддалася впливові старців, але від [усього] серця боялася Бога, обравши тимчасову смерть, щоб уникнути другої смерті у вогні.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4169,7 +4201,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ἀνανήψατε — отямтеся, отверезіться; образ другої смерті передано буквально."
   },
   {
     "id": "hippolytus_daniel.1.24.1",
@@ -4185,7 +4219,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Коли ж це відбувалося, говорить Писання, «Сусанна закричала гучним голосом, але й двоє старців закричали проти неї».",
+    "uk": "Коли ж це відбувалося, говорить Писання, «Сусанна скрикнула гучним голосом, але й двоє старців закричали проти неї».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4198,7 +4232,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.24.2",
@@ -4214,7 +4249,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "До кого ж волала Сусанна, як не до Бога? Як і Ісая говорить: «Тоді ти взиватимеш, і Бог почує тебе; ще коли ти говоритимеш, Він скаже: ось Я тут».",
+    "uk": "До кого ж волала Сусанна, як не до Бога? Як і Ісая говорить: «Тоді ти взиватимеш, і Бог вислухає тебе; ще коли ти говоритимеш, Він скаже: ось Я тут».",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4235,7 +4270,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.24.3",
@@ -4264,7 +4300,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Грецька цитата переходить від однини до множини; цю особливість збережено."
   },
   {
     "id": "hippolytus_daniel.1.24.4",
@@ -4301,7 +4339,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Широкі двері саду тлумачаться через образ широкого шляху; не ототожнювати з прямою цитатою без додаткової звірки."
   },
   {
     "id": "hippolytus_daniel.1.24.5",
@@ -4338,7 +4378,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.25.1",
@@ -4367,7 +4408,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "δοῦλοι — слуги (чоловічий рід або змішана група), на відміну від німецького Dienerinnen."
   },
   {
     "id": "hippolytus_daniel.1.25.2",
@@ -4383,7 +4426,7 @@
       "supplied": 1,
       "surplus": 0
     },
-    "uk": "Коли ж старці висловили свої слова, слуги дуже засоромилися, бо ніколи раніше не було сказано про Сусанну [лихого] слова.",
+    "uk": "Коли ж старці висловили свої звинувачення, слуги були вельми засоромлені, бо ніколи раніше не було сказано про Сусанну [лихого] слова.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4396,7 +4439,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.25.3",
@@ -4433,7 +4477,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "ἄχρι θανάτου — аж до смерті; німецький свідок має «після смерті». Збережено грецьке читання."
   },
   {
     "id": "hippolytus_daniel.1.25.4",
@@ -4453,7 +4499,8 @@
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.25.5",
@@ -4473,7 +4520,8 @@
     "translation_status": "draft_grc_deu",
     "bible_refs": [],
     "reference_status": "not_mapped",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.26.1",
@@ -4489,7 +4537,7 @@
       "supplied": 3,
       "surplus": 0
     },
-    "uk": "І сталося наступного дня, коли народ зібрався до її чоловіка Іоакима, що прийшли й двоє старців, сповнені беззаконного задуму проти Сусанни, щоб умертвити її. Перед народом вони сказали: «Пошліть за Сусанною, дочкою Хелкії, яка є дружиною Іоакима». За нею послали, і прийшла вона сама, її батьки, [і діти її] та всі її [родичі].",
+    "uk": "І сталося наступного дня, коли народ зібрався в її чоловіка Іоакима, що прийшли й двоє старців, сповнені беззаконного задуму проти Сусанни, щоб умертвити її. Перед народом вони сказали: «Пошліть за Сусанною, дочкою Хелкії, яка є дружиною Іоакима». За нею послали, і прийшла вона сама, її батьки, [і діти її] та всі її [родичі].",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4502,7 +4550,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.26.2",
@@ -4531,7 +4580,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.26.3",
@@ -4547,7 +4597,7 @@
       "supplied": 0,
       "surplus": 0
     },
-    "uk": "Сусанна ж була ніжною на вигляд і вельми вродливою. Адже вона була наділена красою — не розпусною тілесною красою, якою була наділена Ієзавель, і не обличчям, розмальованим різними барвами, але мала красу віри, цнотливості та освячення.",
+    "uk": "Сусанна ж була ніжною на вигляд і вельми вродливою. Адже її оточувала краса — не розпусна тілесна краса, якою була наділена Ієзавель, і не врода, створена різними барвами, але краса віри, цнотливості та освячення.",
     "translation_status": "draft_grc_deu",
     "bible_refs": [
       {
@@ -4568,7 +4618,8 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed"
   },
   {
     "id": "hippolytus_daniel.1.26.4",
@@ -4597,7 +4648,9 @@
       }
     ],
     "reference_status": "filaret_app_first_pass",
-    "revision_status": "first_pass_grc_deu_reviewed"
+    "revision_status": "first_pass_grc_deu_reviewed",
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "У цитаті 1 Кор. 11:10 Іполит вживає κάλυμμα («покривало»); не замінювати словом «влада» з інших форм біблійного тексту."
   },
   {
     "id": "hippolytus_daniel.1.26.5",
