@@ -1,8 +1,11 @@
-name: Bilingual Android 3.1.0 release
+name: Bilingual Android 3.1.1 release
 on:
   push:
     branches: ['test/bilingual-bible']
   workflow_dispatch:
+concurrency:
+  group: bilingual-311-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
   actions: read
@@ -77,14 +80,23 @@ jobs:
           retry_gradle :app:lintRelease :app:assembleRelease
           retry_gradle -PplayDistribution=true :app:bundleRelease
           mkdir -p dist
-          cp app/build/outputs/apk/release/app-release.apk dist/Bibliia-UPCKP-3.1.0.apk
-          cp app/build/outputs/bundle/release/app-release.aab dist/Bibliia-UPCKP-3.1.0.aab
+          cp app/build/outputs/apk/release/app-release.apk dist/Bibliia-UPCKP-3.1.1.apk
+          cp app/build/outputs/bundle/release/app-release.aab dist/Bibliia-UPCKP-3.1.1.aab
           "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs dist/*.apk | tee dist/signature.txt
           grep -qi 'b5bd654f490b6ce748453ebe5f68c74c2d37a9117774905f2b8c12882d6bbb60' dist/signature.txt
           python3 - <<'PY'
           import json,zipfile,glob
+          from pathlib import Path
           with zipfile.ZipFile(glob.glob('dist/*.apk')[0]) as z:
               assert z.testzip() is None
+              hip_path='assets/reader/data/hippolytus-daniel.json'
+              assert z.read(hip_path)==Path('app/src/main/'+hip_path).read_bytes()
+              hip=json.loads(z.read(hip_path))
+              assert hip['sourceCommit']=='5749a3a9b7da0f006abc5504cfa5adeea02acabc'
+              assert len(hip['entries'])==162
+              assert sum(len(e['paragraphs']) for e in hip['entries'])==861
+              assert sum(bool(s.get('note')) for e in hip['entries'] for s in e['sections'])==353
+              assert sum(len(s['refs']) for e in hip['entries'] for s in e['sections'])==1185
               base='assets/reader/data/'
               uk=json.loads(z.read(base+'catalog.json'))
               en=json.loads(z.read(base+'en/catalog.json'))
@@ -106,12 +118,12 @@ jobs:
           for expected in ["application-label:'Bible'", "application-label-uk:'Біблія'", "application-label-ru:'Біблія'"]:
               assert expected in text,expected
           PY
-          grep -q "versionCode='40' versionName='3.1.0'" dist/manifest-labels.txt
-          jarsigner -verify dist/Bibliia-UPCKP-3.1.0.aab
+          grep -q "versionCode='41' versionName='3.1.1'" dist/manifest-labels.txt
+          jarsigner -verify dist/Bibliia-UPCKP-3.1.1.aab
           (cd dist && sha256sum *.apk *.aab > SHA256SUMS.txt)
       - uses: actions/upload-artifact@v4
         with:
-          name: bibliia-310-candidate
+          name: bibliia-311-candidate
           path: |
             dist/
             app/src/main/assets/reader/data/en/provenance.json
@@ -151,7 +163,7 @@ jobs:
           adb shell settings put global window_animation_scale 0
           adb shell settings put global transition_animation_scale 0
           adb shell settings put global animator_duration_scale 0
-          curl --fail --location --retry 3 --max-time 120 'https://github.com/famous37/bibliia-upckp-android/releases/download/v3.0.2/Bibliia-UPCKP-3.0.2.apk' -o "$RUNNER_TEMP/previous-signed.apk"
+          curl --fail --location --retry 3 --max-time 120 'https://github.com/famous37/bibliia-upckp-android/releases/download/v3.1.0/Bibliia-UPCKP-3.1.0.apk' -o "$RUNNER_TEMP/previous-signed.apk"
           "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs "$RUNNER_TEMP/previous-signed.apk" | grep -qi 'b5bd654f490b6ce748453ebe5f68c74c2d37a9117774905f2b8c12882d6bbb60'
           adb install "$RUNNER_TEMP/previous-signed.apk"
           python3 - <<'PY'
@@ -163,8 +175,8 @@ jobs:
           tap("На початку створив Бог")
           tap("Додати до закладок")
           PY
-          adb install -r dist/Bibliia-UPCKP-3.1.0.apk
-          adb shell dumpsys package ua.shlemko.bibliia | grep 'versionName=3.1.0$'
+          adb install -r dist/Bibliia-UPCKP-3.1.1.apk
+          adb shell dumpsys package ua.shlemko.bibliia | grep 'versionName=3.1.1$'
           adb shell svc wifi disable
           adb shell svc data disable
           python3 - <<'PY'
@@ -196,7 +208,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: failure()
         with:
-          name: bibliia-310-diagnostics
+          name: bibliia-311-diagnostics
           path: diagnostics/
           if-no-files-found: ignore
   publish:
@@ -208,7 +220,7 @@ jobs:
     steps:
       - uses: actions/download-artifact@v4
         with:
-          name: bibliia-310-candidate
+          name: bibliia-311-candidate
           path: release-artifacts
       - name: Publish stable GitHub release after checks
         env:
@@ -219,21 +231,22 @@ jobs:
           cd release-artifacts/dist
           sha256sum -c SHA256SUMS.txt
           grep -qi 'b5bd654f490b6ce748453ebe5f68c74c2d37a9117774905f2b8c12882d6bbb60' signature.txt
-          if gh release view v3.1.0 >/dev/null 2>&1; then
-            echo 'Release v3.1.0 already exists; leaving it unchanged.'
+          if gh release view v3.1.1 >/dev/null 2>&1; then
+            echo 'Release v3.1.1 already exists; leaving it unchanged.'
             exit 0
           fi
           cat > notes.md <<'EOF'
           ## Українська
-          - Українська та англійська Біблія з офлайн-читанням і перемиканням мови.
-          - Святоотцівська бібліотека: Іполит Римський (4 книги тлумачень на Даниїла), Іоан Золотоустий та Феофілакт Болгарський.
-          - Біблійні відповідники, оновлена навігація, уніфікований інтерфейс, закладки й копіювання з посиланням.
+          - Іполит Римський: оновлена редакція всіх чотирьох книг тлумачення на Даниїла (861 параграф, 353 примітки).
+          - Збережено біблійні відповідники, інші святоотцівські твори, інтерфейс і навігацію.
+          - Український переклад звірено в межах доступних джерел; повний критичний апарат GCS 2000 ще не перевірено.
           - Постійний цифровий підпис; оновлення без видалення попередньої версії.
           ## English
-          - Offline Ukrainian and English Bible with language switching.
-          - Ukrainian patristic library: Hippolytus of Rome, John Chrysostom and Theophylact of Ohrid.
-          - Improved navigation, unified interface, scripture references and bookmarks.
+          - Revised Ukrainian edition of Hippolytus of Rome's Commentary on Daniel: four books, 861 paragraphs and 353 notes.
+          - Preserves Scripture references, other patristic works, navigation and bookmarks.
+          - The complete GCS 2000 critical apparatus has not yet been collated.
           - Signed APK for GitHub and AAB for Google Play.
           EOF
-          gh release create v3.1.0 Bibliia-UPCKP-3.1.0.apk Bibliia-UPCKP-3.1.0.aab SHA256SUMS.txt --target "$GITHUB_SHA" --title 'Біблія | Bible 3.1.0' --notes-file notes.md --latest
-          gh release view v3.1.0 --json isDraft,isPrerelease,assets,url
+          gh release create v3.1.1 Bibliia-UPCKP-3.1.1.apk Bibliia-UPCKP-3.1.1.aab SHA256SUMS.txt --target "$GITHUB_SHA" --title 'Біблія | Bible 3.1.1' --notes-file notes.md --latest
+          gh release view v3.1.1 --json isDraft,isPrerelease,assets,url
+          gh api --method POST "repos/$GITHUB_REPOSITORY/dispatches" -f event_type=bible-311-published
