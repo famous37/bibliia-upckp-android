@@ -6,7 +6,6 @@ This is a structural/content identity audit, not a critical apparatus review.
 import argparse
 import json
 import re
-from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -50,7 +49,7 @@ def main():
         sid = source["section"]
         require(text == sid + " " + source["uk"], f"Reader text: {sid}")
         require(record["refs"] == source["bible_refs"], f"Reader references: {sid}")
-        require((record.get("note") or "") == (source.get("literary_revision_note") or ""), f"Reader note: {sid}")
+        require((record.get("note") or "") == (source.get("literary_revision_note") or source.get("revision_note") or ""), f"Reader note: {sid}")
         require(record.get("sourceUrns") == source["source_urns"], f"Reader URNs: {sid}")
         require(record.get("editorial") == source["editorial_greek"], f"Reader editorial flags: {sid}")
         require(record.get("status") == source["translation_status"], f"Reader status: {sid}")
@@ -66,7 +65,8 @@ def main():
     require(len(set(listed)) == len(listed), "Duplicate index triples")
     require(set(listed) == expected, "Reverse index mismatch")
     report = dict(chapters=len(reader["entries"]), sections=len(sections),
-                  notes=sum(bool(s.get("literary_revision_note")) for s in sections),
+                  literary_notes=sum(bool(s.get("literary_revision_note")) for s in sections),
+                  displayed_notes=sum(bool(s.get("literary_revision_note") or s.get("revision_note")) for s in sections),
                   ranges=sum(len(s["bible_refs"]) for s in sections),
                   mapped=sum(bool(s["bible_refs"]) for s in sections),
                   indexed_verses=len(index), unique_triples=len(expected),
