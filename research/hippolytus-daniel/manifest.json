@@ -240,6 +240,29 @@
       "txt_exports": "txt/",
       "published_apk_and_web": "not_updated",
       "pdf": "not_updated"
+    },
+    "distribution_identity_audit": {
+      "date": "2026-12-05",
+      "report": "audit/DISTRIBUTION_IDENTITY_AUDIT_2026-12-05.md",
+      "checker": "verify_distribution.py",
+      "reader_branch": "test/bilingual-bible",
+      "reader_blob": "c4a03e6e3ffec61da9ad09087e57a92c77246e6c",
+      "sections_identical": 861,
+      "chapters": 162,
+      "literary_notes": 347,
+      "first_pass_fallback_notes": 6,
+      "reader_notes": 353,
+      "txt_exports_identical": 5,
+      "reference_ranges": 1185,
+      "mapped_sections": 785,
+      "indexed_verses": 1373,
+      "unique_index_triples": 2909,
+      "index_discrepancies": 0,
+      "reader_discrepancies": 0,
+      "published_tag": "v3.1.0",
+      "published_tag_source_commit": "50f7965f870925cf82d36550623951fb00ef4c0d",
+      "publication_status": "not_cleared",
+      "scope": "Direct source/reader/TXT/index identity audit; no verification of published binaries, PDFs, or full critical apparatus."
     }
   }
 }
