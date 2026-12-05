@@ -226,6 +226,20 @@
       "scope": "Control cases without corresponding bracket types in Ukrainian; does not certify the complete critical apparatus or published editions.",
       "critical_apparatus_status": "not_obtained",
       "publication_status": "not_cleared"
+    },
+    "distribution_sync": {
+      "date": "2026-12-05",
+      "text_source_commit": "5749a3a9b7da0f006abc5504cfa5adeea02acabc",
+      "android_source_commit": "770bb42da22ab2e981b17146582e2153d5c1d8c8",
+      "chapters": 162,
+      "sections": 861,
+      "changed_reader_paragraphs": 4,
+      "updated_reader_notes": 23,
+      "reference_ranges": 1185,
+      "mapped_sections": 785,
+      "txt_exports": "txt/",
+      "published_apk_and_web": "not_updated",
+      "pdf": "not_updated"
     }
   }
 }
