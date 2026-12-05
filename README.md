@@ -5,9 +5,11 @@
 
 [![Android release](https://img.shields.io/badge/Android-3.1.0-315448)](https://github.com/famous37/bibliia-upckp-android/releases/latest) [![Web edition](https://img.shields.io/badge/Web-3.1.0-315448)](https://famous37.github.io/bibliia-upckp-android/)
 
-**[Відкрити Біблію / Read online](https://famous37.github.io/bibliia-upckp-android/)** · **[Завантажити Android / Download APK](https://github.com/famous37/bibliia-upckp-android/releases/latest)** · [Відгуки / Feedback](https://github.com/famous37/bibliia-upckp-android/issues)
+**[Читати у браузері / Read online](https://famous37.github.io/bibliia-upckp-android/)** · **[Android APK](https://github.com/famous37/bibliia-upckp-android/releases/download/v3.1.0/Bibliia-UPCKP-3.1.0.apk)** · [Google Play AAB](https://github.com/famous37/bibliia-upckp-android/releases/download/v3.1.0/Bibliia-UPCKP-3.1.0.aab) · [Відгуки / Feedback](https://github.com/famous37/bibliia-upckp-android/issues)
 
 ## Українська
+
+**[Відкрити Біблію у браузері](https://famous37.github.io/bibliia-upckp-android/)** — читання Святого Письма та українських святоотцівських тлумачень без встановлення на смартфонах, планшетах і комп’ютерах. Після повного завантаження ресурсів підтримується офлайн-читання.
 
 Біблія в перекладі Святійшого Патріарха Київського і всієї Руси-України Філарета, видання Української Православної Церкви Київського Патріархату, та англійське біблійне видання. Застосунок призначений для читання Святого Письма, вивчення біблійних текстів і святоотцівської спадщини.
 
@@ -40,6 +42,8 @@
 - Безкоштовно, без реклами, реєстрації та вбудованої аналітики.
 
 ## English
+
+**[Open the Bible in your browser](https://famous37.github.io/bibliia-upckp-android/)** — Scripture and Ukrainian patristic commentaries without installation on phones, tablets and computers. Offline reading is supported after the complete resource download.
 
 A bilingual Bible reader for Android and web, designed for Scripture reading and the study of early Christian and Orthodox patristic writings.
 
@@ -78,7 +82,7 @@ The commentary library is available in Ukrainian, through the Fathers tab and re
 | Web | [famous37.github.io/bibliia-upckp-android](https://famous37.github.io/bibliia-upckp-android/) |
 | Downloads | [Signed APK and Google Play AAB](https://github.com/famous37/bibliia-upckp-android/releases/latest) |
 
-Android updates retain the project signing key. The web edition is built from the exact published APK reader resources, with SHA-256 integrity checks, responsive browser tests and offline caching. Bookmarks and preferences remain local to each installation or browser.
+Published Android updates retain the project signing key. The released APK and AAB are the distribution reference for version 3.1.0. The web edition is built from the exact published APK reader resources, with SHA-256 integrity checks, responsive browser tests and offline caching. Bookmarks and preferences remain local to each installation or browser.
 
 ## Джерела / Sources
 

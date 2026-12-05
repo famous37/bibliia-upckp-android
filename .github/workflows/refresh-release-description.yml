@@ -1,0 +1,23 @@
+name: Refresh Bible 3.1.0 release description
+on:
+  push:
+    branches: [main]
+    paths: ['RELEASE.md', '.github/workflows/refresh-release-description.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  description:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update published release description only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=v3.1.0
+          [[ "$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)" == "$tag" ]]
+          gh release view "$tag" --json assets | jq -e '[.assets[].name] | index("Bibliia-UPCKP-3.1.0.apk") != null and index("Bibliia-UPCKP-3.1.0.aab") != null' >/dev/null
+          gh release edit "$tag" --notes-file RELEASE.md
+          gh release view "$tag" --json body --jq .body
