@@ -4,7 +4,7 @@ from pathlib import Path
 root=Path('app/src/main/assets/reader/data')
 p=json.loads((root/'hippolytus-daniel.json').read_text())
 assert p['editorialStatus']=='draft'
-assert p['sourceCommit']=='50f7965f870925cf82d36550623951fb00ef4c0d'
+assert p['sourceCommit']=='5749a3a9b7da0f006abc5504cfa5adeea02acabc'
 counts=collections.Counter();seen=set();refs=0;mapped=0;cache={}
 assert p['license']=='CC BY 4.0' and p['licenseUrl']=='https://creativecommons.org/licenses/by/4.0/'
 assert len({e['id'] for e in p['entries']})==len(p['entries'])
