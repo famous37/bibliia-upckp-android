@@ -103,7 +103,7 @@ jobs:
           for attempt in {1..15}; do
             ok=1
             for asset in version.json index.html reader.js browser.js sw.js data/hippolytus-daniel.json; do
-              if ! curl --fail --silent --show-error --location --max-time 20 -H 'Cache-Control: no-cache' "$base/$asset?check=$GITHUB_SHA-$attempt" -o "$RUNNER_TEMP/live-${asset//\//_}" || ! cmp -s "dist-web/$asset" "$RUNNER_TEMP/live-$asset"; then
+              if ! curl --fail --silent --show-error --location --max-time 20 -H 'Cache-Control: no-cache' "$base/$asset?check=$GITHUB_SHA-$attempt" -o "$RUNNER_TEMP/live-${asset//\//_}" || ! cmp -s "dist-web/$asset" "$RUNNER_TEMP/live-${asset//\//_}"; then
                 echo "Live asset not yet current: $asset"
                 ok=0
                 break
