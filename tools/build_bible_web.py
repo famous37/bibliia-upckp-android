@@ -6,7 +6,18 @@ from PIL import Image, ImageDraw
 
 root = Path(__file__).resolve().parents[1]
 apk = Path(sys.argv[1])
-assert hashlib.sha256(apk.read_bytes()).hexdigest() == '3db2665a50bb06765625c8538d6f9f21f601280acb565db0a575784f8cc5146d', 'Unexpected APK digest'
+version = sys.argv[2] if len(sys.argv)>2 else '3.1.0'
+assert version in ('3.1.0','3.1.1'), 'Unsupported release version'
+old_digest = '3db2665a50bb06765625c8538d6f9f21f601280acb565db0a575784f8cc5146d'
+if version == '3.1.0':
+    expected_digest = old_digest
+else:
+    assert len(sys.argv)==4, 'Provide SHA256SUMS.txt for the signed release'
+    rows = Path(sys.argv[3]).read_text(encoding='utf-8').splitlines()
+    matches = [line.split()[0] for line in rows if len(line.split())==2 and line.split()[1].lstrip('*')==f'Bibliia-UPCKP-{version}.apk']
+    assert len(matches)==1 and re.fullmatch(r'[0-9a-f]{64}',matches[0]), 'Missing/invalid release digest'
+    expected_digest = matches[0]
+assert hashlib.sha256(apk.read_bytes()).hexdigest() == expected_digest, 'Unexpected APK digest'
 out = root / 'dist-web'
 if out.exists():
     shutil.rmtree(out)
@@ -39,6 +50,10 @@ for b in english:
 hip=json.loads((out/'data/hippolytus-daniel.json').read_text(encoding='utf-8'))
 assert sum(len(e['paragraphs']) for e in hip['entries'])==861
 assert sum(len(s['refs']) for e in hip['entries'] for s in e['sections'])==1185
+if version == '3.1.1':
+    assert hip['sourceCommit']=='5749a3a9b7da0f006abc5504cfa5adeea02acabc'
+    assert len(hip['entries'])==162
+    assert sum(bool(s.get('note')) for e in hip['entries'] for s in e['sections'])==353
 for lang in ('','en/'):
     article=json.loads((out/'data'/lang/'94.json').read_text(encoding='utf-8'))[0]
     assert len(article['sources'])==14 and article['author']
@@ -57,11 +72,11 @@ s = change(s, "connect-src 'self';", "connect-src 'self'; manifest-src 'self'; w
 s = change(s, '<title>Біблія</title>', '''<title>Біблія УПЦ КП</title>
 <meta name="description" content="Українська та англійська Біблія. Переклад Патріарха Філарета, Септуагінта, тлумачення Іполита Римського, Іоана Золотоустого та Феофілакта Болгарського. Offline Ukrainian and English Bible.">
 <meta name="theme-color" content="#faf8f2">
-<meta name="bible-version" content="3.1.0">
+<meta name="bible-version" content="__VERSION__">
 <link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-192.png">
 <link rel="manifest" href="site.webmanifest"><script src="init.js"></script>''')
 s = change(s, '<link rel="stylesheet" href="style.css"><script defer src="reader.js"></script>', '<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="browser.css"><script defer src="reader.js"></script><script defer src="browser.js"></script>')
-p.write_text(s, encoding='utf-8')
+p.write_text(s.replace('__VERSION__',version), encoding='utf-8')
 p = out / 'reader.js'
 s = p.read_text(encoding='utf-8')
 assert s.rstrip().endswith('start();')
@@ -76,7 +91,7 @@ d.line([(417,624),(663,754)],fill='#F9EDCE',width=56)
 for n in (192,512):
     im.resize((n,n),Image.Resampling.LANCZOS).save(out/f'icon-{n}.png',optimize=True)
 (out/'.nojekyll').touch()
-(out/'version.json').write_text(json.dumps({'version':'3.1.0','apk_sha256':hashlib.sha256(apk.read_bytes()).hexdigest()},sort_keys=True)+'\n',encoding='utf-8')
+(out/'version.json').write_text(json.dumps({'version':version,'apk_sha256':hashlib.sha256(apk.read_bytes()).hexdigest()},sort_keys=True)+'\n',encoding='utf-8')
 files=sorted(p.relative_to(out).as_posix() for p in out.rglob('*') if p.is_file() and p.name not in ('sw.js','.nojekyll'))
 digest=hashlib.sha256()
 for name in files:

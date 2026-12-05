@@ -9,6 +9,8 @@ on:
       - 'tools/test-bible-browser.mjs'
       - '.github/workflows/deploy-bible-pages.yml'
   workflow_dispatch:
+  repository_dispatch:
+    types: [bible-311-published]
 
 permissions:
   contents: read
@@ -33,10 +35,18 @@ jobs:
         with:
           node-version: '22'
       - name: Verify Bible edition and build website
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
         run: |
-          curl --fail --location --retry 3 --max-time 180 'https://github.com/famous37/bibliia-upckp-android/releases/download/v3.1.0/Bibliia-UPCKP-3.1.0.apk' -o "$RUNNER_TEMP/bibliia.apk"
+          set -euo pipefail
+          tag="$(gh release view --json tagName,isDraft,isPrerelease --jq 'select(.isDraft==false and .isPrerelease==false)|.tagName')"
+          case "$tag" in v3.1.0|v3.1.1) ;; *) echo "Unexpected stable release: $tag"; exit 1;; esac
+          version="${tag#v}"
+          echo "BIBLE_VERSION=$version" >> "$GITHUB_ENV"
+          gh release download "$tag" --pattern "Bibliia-UPCKP-$version.apk" --pattern SHA256SUMS.txt --dir "$RUNNER_TEMP"
           python -m pip install Pillow==11.3.0
-          python tools/build_bible_web.py "$RUNNER_TEMP/bibliia.apk"
+          python tools/build_bible_web.py "$RUNNER_TEMP/Bibliia-UPCKP-$version.apk" "$version" "$RUNNER_TEMP/SHA256SUMS.txt"
           for f in dist-web/*.js; do node --check "$f"; done
       - name: Test mobile, tablet, desktop and offline reading
         run: |
@@ -92,8 +102,8 @@ jobs:
           base="${SITE_URL%/}"
           for attempt in {1..15}; do
             ok=1
-            for asset in version.json index.html reader.js browser.js sw.js; do
-              if ! curl --fail --silent --show-error --location --max-time 20 -H 'Cache-Control: no-cache' "$base/$asset?check=$GITHUB_SHA-$attempt" -o "$RUNNER_TEMP/live-$asset" || ! cmp -s "dist-web/$asset" "$RUNNER_TEMP/live-$asset"; then
+            for asset in version.json index.html reader.js browser.js sw.js data/hippolytus-daniel.json; do
+              if ! curl --fail --silent --show-error --location --max-time 20 -H 'Cache-Control: no-cache' "$base/$asset?check=$GITHUB_SHA-$attempt" -o "$RUNNER_TEMP/live-${asset//\//_}" || ! cmp -s "dist-web/$asset" "$RUNNER_TEMP/live-$asset"; then
                 echo "Live asset not yet current: $asset"
                 ok=0
                 break
@@ -101,7 +111,7 @@ jobs:
             done
             if [ "$ok" = 1 ]; then
               cat "$RUNNER_TEMP/live-version.json"
-              echo "Public website matches the tested 3.1.0 deployment."
+              echo "Public website matches the tested signed APK deployment."
               exit 0
             fi
             sleep 10

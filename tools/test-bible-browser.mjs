@@ -4,6 +4,8 @@ import {spawn} from 'node:child_process';
 import {setTimeout as sleep} from 'node:timers/promises';
 const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1','--directory','dist-web'],{stdio:'ignore'});
 const base='http://127.0.0.1:8765/';
+const expectedVersion=process.env.BIBLE_VERSION||'3.1.0';
+assert.ok(['3.1.0','3.1.1'].includes(expectedVersion));
 let browser;
 try{
  for(let i=0;i<50;i++){try{if((await fetch(base)).ok)break;}catch{}await sleep(100);}
@@ -13,11 +15,16 @@ try{
   p.on('pageerror',e=>errors.push(e.message));
   await p.goto(base);await p.locator('.verse').first().waitFor();
   assert.equal(await p.locator('.hero h1').textContent(),'Буття');
-  assert.equal(await p.locator('meta[name="bible-version"]').getAttribute('content'),'3.1.0');
+  assert.equal(await p.locator('meta[name="bible-version"]').getAttribute('content'),expectedVersion);
   assert.equal(await p.locator('#language-switch').count(),1);
   assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
   const counts=await p.evaluate(()=>Object.fromEntries(commentaryAuthors(commentaryEntries.filter(isOffline)).map(g=>[g.key,g.entries.length])));
-  assert.ok(counts.chrysostom===299&&counts.theophylact===259&&counts.hippolytus>0,JSON.stringify(counts));
+  assert.ok(counts.chrysostom===299&&counts.theophylact===259&&counts.hippolytus===162,JSON.stringify(counts));
+  if(expectedVersion==='3.1.1'){
+   const hip=await p.evaluate(()=>fetch('data/hippolytus-daniel.json').then(r=>r.json()));
+   assert.equal(hip.sourceCommit,'5749a3a9b7da0f006abc5504cfa5adeea02acabc');
+   assert.equal(hip.entries.flatMap(e=>e.sections).filter(s=>s.note).length,353);
+  }
   await p.getByRole('button',{name:'Отці',exact:true}).click();
   assert.equal(await p.locator('.father-group').count(),3);
   await p.locator('[data-action="father-select:hippolytus"]').click();
@@ -78,9 +85,9 @@ try{
   await p.keyboard.press('Escape');assert.equal(await p.locator('#nav').isVisible(),true);
   await p.waitForFunction(()=>!!navigator.serviceWorker.controller,{},{timeout:90000});
   const cached=await p.evaluate(async()=>{const r=await caches.match(new URL('version.json',location.href).href);return r?await r.json():null;});
-  assert.equal(cached?.version,'3.1.0');
+  assert.equal(cached?.version,expectedVersion);
   await ctx.setOffline(true);await p.reload();await p.locator('.verse').first().waitFor();
-  assert.equal(await p.locator('meta[name="bible-version"]').getAttribute('content'),'3.1.0');
+  assert.equal(await p.locator('meta[name="bible-version"]').getAttribute('content'),expectedVersion);
   await p.getByRole('button',{name:'Отці',exact:true}).click();assert.equal(await p.locator('.father-group').count(),3);
   assert.deepEqual(errors,[]);console.log('Verified '+width+'x'+height,counts);await ctx.close();
  }
