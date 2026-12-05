@@ -2111,7 +2111,8 @@
     ],
     "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
-    "literary_revision_status": "second_pass_grc_reviewed"
+    "literary_revision_status": "second_pass_grc_reviewed",
+    "literary_revision_note": "Грецький текст є єдиним доступним свідком у корпусі PTA; німецький паралельний параграф відсутній. Дві цитати з Єз. 28:2, 9 не гармонізовано."
   },
   {
     "id": "hippolytus_daniel.4.12.7",
@@ -3722,7 +3723,8 @@
     "bible_refs": [],
     "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
-    "literary_revision_status": "second_pass_grc_deu_reviewed"
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Чотири дні до квітневих нон — 2 квітня, вісім днів до січневих календ — 25 грудня, вісім днів до квітневих календ — 25 березня (римський інклюзивний рахунок). Грецька редакція маркує 25 грудня як surplus, німецький переклад слов’янського свідка містить цю дату. Вік під час Страстей і рік Тиберія також різняться. Первісність читань без апарату GCS не встановлено."
   },
   {
     "id": "hippolytus_daniel.4.23.4",
@@ -9257,7 +9259,8 @@
     ],
     "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
-    "literary_revision_status": "second_pass_grc_deu_reviewed"
+    "literary_revision_status": "second_pass_grc_deu_reviewed",
+    "literary_revision_note": "Відновлений артикль [οἱ] не має самостійного українського відповідника; дужки не потрібні."
   },
   {
     "id": "hippolytus_daniel.4.51.1",
@@ -10727,7 +10730,8 @@
     "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "revision_note": "Німецький відповідник відсутній (S fehlt); звірено за грецьким.",
-    "literary_revision_status": "second_pass_grc_reviewed"
+    "literary_revision_status": "second_pass_grc_reviewed",
+    "literary_revision_note": "Слов’янський свідок у німецькому виданні відсутній ([ S fehlt ]). Поняття παλιγγενεσία передано як відродження; збережено зв’язок духовної купелі та випробувань."
   },
   {
     "id": "hippolytus_daniel.4.58.6",
@@ -10758,7 +10762,8 @@
     "reference_status": "filaret_app_semantic_review_provisional",
     "revision_status": "first_pass_grc_deu_reviewed",
     "revision_note": "Німецький відповідник відсутній (S fehlt); звірено за грецьким.",
-    "literary_revision_status": "second_pass_grc_reviewed"
+    "literary_revision_status": "second_pass_grc_reviewed",
+    "literary_revision_note": "Слов’янський свідок у німецькому виданні відсутній. αὐτεξούσιον — свобода волі / самовизначення; автор застосовує це поняття до обох груп людей."
   },
   {
     "id": "hippolytus_daniel.4.59.1",
