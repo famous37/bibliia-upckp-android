@@ -199,6 +199,33 @@
         "duplicates": 0
       },
       "publication_status": "not_cleared"
+    },
+    "textual_markup_audit": {
+      "date": "2026-12-05",
+      "sections_checked": 861,
+      "sections_with_editorial_marks": 245,
+      "tei_json_count_mismatches": 0,
+      "gaps_preserved": 9,
+      "supplied_tags_in_numbered_sections": 798,
+      "surplus_tags_in_numbered_sections": 63,
+      "report": "audit/TEXTUAL_MARKUP_AUDIT_2026-12-05.md"
+    },
+    "editorial_control_review": {
+      "date": "2026-12-05",
+      "supplied_cases_reviewed": 25,
+      "surplus_cases_reviewed": 29,
+      "unique_sections_reviewed": 52,
+      "literary_revision_notes": 347,
+      "uk_text_corrections": [
+        "1.1.2",
+        "2.27.10",
+        "3.5.1",
+        "4.13.3"
+      ],
+      "report": "audit/EDITORIAL_CONTROL_REVIEW_2026-12-05.md",
+      "scope": "Control cases without corresponding bracket types in Ukrainian; does not certify the complete critical apparatus or published editions.",
+      "critical_apparatus_status": "not_obtained",
+      "publication_status": "not_cleared"
     }
   }
 }
