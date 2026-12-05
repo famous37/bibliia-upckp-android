@@ -16,6 +16,10 @@ try{
   await p.goto(base);await p.locator('.verse').first().waitFor();
   assert.equal(await p.locator('.hero h1').textContent(),'Буття');
   assert.equal(await p.locator('meta[name="bible-version"]').getAttribute('content'),expectedVersion);
+  await p.locator('#about').click();
+  await p.locator('#sheet .about-brand .sub').waitFor({state:'visible'});
+  assert.equal(await p.locator('#sheet .about-brand .sub').textContent(),expectedVersion);
+  await p.locator('#sheet [data-action="close"]').click();
   assert.equal(await p.locator('#language-switch').count(),1);
   assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
   const counts=await p.evaluate(()=>Object.fromEntries(commentaryAuthors(commentaryEntries.filter(isOffline)).map(g=>[g.key,g.entries.length])));
@@ -88,6 +92,10 @@ try{
   assert.equal(cached?.version,expectedVersion);
   await ctx.setOffline(true);await p.reload();await p.locator('.verse').first().waitFor();
   assert.equal(await p.locator('meta[name="bible-version"]').getAttribute('content'),expectedVersion);
+  await p.locator('#about').click();
+  await p.locator('#sheet .about-brand .sub').waitFor({state:'visible'});
+  assert.equal(await p.locator('#sheet .about-brand .sub').textContent(),expectedVersion);
+  await p.locator('#sheet [data-action="close"]').click();
   await p.getByRole('button',{name:'Отці',exact:true}).click();assert.equal(await p.locator('.father-group').count(),3);
   assert.deepEqual(errors,[]);console.log('Verified '+width+'x'+height,counts);await ctx.close();
  }

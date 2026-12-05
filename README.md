@@ -3,9 +3,9 @@
 **Українська та англійська Біблія для Android і браузера зі святоотцівськими тлумаченнями.**  
 **Ukrainian and English Bible for Android and web with patristic commentaries.**
 
-[![Android release](https://img.shields.io/badge/Android-3.1.0-315448)](https://github.com/famous37/bibliia-upckp-android/releases/latest) [![Web edition](https://img.shields.io/badge/Web-3.1.0-315448)](https://famous37.github.io/bibliia-upckp-android/)
+[![Android release](https://img.shields.io/badge/Android-3.1.1-315448)](https://github.com/famous37/bibliia-upckp-android/releases/latest) [![Web edition](https://img.shields.io/badge/Web-3.1.1-315448)](https://famous37.github.io/bibliia-upckp-android/)
 
-**[Читати у браузері / Read online](https://famous37.github.io/bibliia-upckp-android/)** · **[Android APK](https://github.com/famous37/bibliia-upckp-android/releases/download/v3.1.0/Bibliia-UPCKP-3.1.0.apk)** · [Google Play AAB](https://github.com/famous37/bibliia-upckp-android/releases/download/v3.1.0/Bibliia-UPCKP-3.1.0.aab) · [Відгуки / Feedback](https://github.com/famous37/bibliia-upckp-android/issues)
+**[Читати у браузері / Read online](https://famous37.github.io/bibliia-upckp-android/)** · **[Android APK](https://github.com/famous37/bibliia-upckp-android/releases/download/v3.1.1/Bibliia-UPCKP-3.1.1.apk)** · [Google Play AAB](https://github.com/famous37/bibliia-upckp-android/releases/download/v3.1.1/Bibliia-UPCKP-3.1.1.aab) · [Відгуки / Feedback](https://github.com/famous37/bibliia-upckp-android/issues)
 
 ## Українська
 
@@ -77,12 +77,12 @@ The commentary library is available in Ukrainian, through the Fathers tab and re
 
 | | |
 |---|---|
-| Android | **3.1.0** (versionCode 40), Android 8.0+ (API 26) |
+| Android | **3.1.1** (versionCode 41), Android 8.0+ (API 26) |
 | Package | `ua.shlemko.bibliia` |
 | Web | [famous37.github.io/bibliia-upckp-android](https://famous37.github.io/bibliia-upckp-android/) |
 | Downloads | [Signed APK and Google Play AAB](https://github.com/famous37/bibliia-upckp-android/releases/latest) |
 
-Published Android updates retain the project signing key. The released APK and AAB are the distribution reference for version 3.1.0. The web edition is built from the exact published APK reader resources, with SHA-256 integrity checks, responsive browser tests and offline caching. Bookmarks and preferences remain local to each installation or browser.
+Published Android updates retain the project signing key. The released APK and AAB are the distribution reference for version 3.1.1. The web edition is built from the exact published APK reader resources, with SHA-256 integrity checks, responsive browser tests and offline caching. Bookmarks and preferences remain local to each installation or browser.
 
 ## Джерела / Sources
 
@@ -94,14 +94,14 @@ Published Android updates retain the project signing key. The released APK and A
 
 ## Збірка / Build
 
-- [Android 3.1.0 source and release](https://github.com/famous37/bibliia-upckp-android/tree/v3.1.0) — the release workflow prepares the complete bilingual corpus and curated commentary packs, verifies the signature, and tests upgrades on Android.
-- [Web deployment workflow](https://github.com/famous37/bibliia-upckp-android/actions/workflows/deploy-bible-pages.yml) — builds from the signed 3.1.0 APK, tests multiple screen sizes and offline reading, deploys and verifies the live website.
+- [Android 3.1.1 source and release](https://github.com/famous37/bibliia-upckp-android/tree/v3.1.1) — the release workflow prepares the complete bilingual corpus and curated commentary packs, verifies the signature, and tests upgrades on Android.
+- [Web deployment workflow](https://github.com/famous37/bibliia-upckp-android/actions/workflows/deploy-bible-pages.yml) — builds from the signed 3.1.1 APK, tests multiple screen sizes and offline reading, deploys and verifies the live website.
 
 To build the web edition locally from the published APK:
 
 ```sh
 python -m pip install Pillow==11.3.0
-python tools/build_bible_web.py /path/to/Bibliia-UPCKP-3.1.0.apk
+python tools/build_bible_web.py /path/to/Bibliia-UPCKP-3.1.1.apk 3.1.1 /path/to/SHA256SUMS.txt
 python -m http.server --directory dist-web 8765
 ```
 

@@ -79,6 +79,9 @@ s = change(s, '<link rel="stylesheet" href="style.css"><script defer src="reader
 p.write_text(s.replace('__VERSION__',version), encoding='utf-8')
 p = out / 'reader.js'
 s = p.read_text(encoding='utf-8')
+# Android obtains its version from the native bridge. The browser must use
+# the version of the same HTML/reader resource set, including offline.
+s = change(s, "version=bridge?.appVersion?.()||'3.1.0'", "version=bridge?.appVersion?.()||document.querySelector('meta[name=\\\"bible-version\\\"]')?.content||'—'")
 assert s.rstrip().endswith('start();')
 p.write_text(s.rstrip()[:-len('start();')]+'\n', encoding='utf-8')
 
