@@ -219,7 +219,7 @@ function groupOrder(a,b,groups){
 }
 function workRow(e,withCycle=false,context=null){
   const citation=e.authorId==='hippolytus'?(context?['Книга '+volumeGroup(e),hippolytusRelations(hippolytusSections(e,context.book,context.chapter,context.verse).flatMap(x=>x.refs))].filter(Boolean).join(' · '):(fatherPath[0]==='hippolytus'&&fatherPath.length===2?'':('Книга '+volumeGroup(e)))):[withCycle&&!context?workCycle(e):'',workCitation(e,context),context&&chrysostomParallels(e,context.book,context.chapter,context.verse).length&&!directCommentary(e,context.book,context.chapter,context.verse)?'Біблійні паралелі':''].filter(Boolean).join(' · ');
-  const title=context&&context.verse>0&&e.authorId==='theophylact'?'Тлумачення вірша':workTitle(e);
+  const title=context&&e.authorId==='tertullian'?workCycle(e)+' · '+workTitle(e):context&&context.verse>0&&e.authorId==='theophylact'?'Тлумачення вірша':workTitle(e);
   return '<button class="row work-row" data-action="commentary-text:'+commentaryEntries.indexOf(e)+'"><span class="row-main"><span class="row-title">'+esc(title)+'</span>'+(citation?'<span class="sub work-citation">'+esc(citation)+'</span>':'')+'</span>'+icon('next','end')+'</button>';
 }
 function fatherGroupRow(action,title,subtitle,count){
@@ -388,9 +388,9 @@ function showCommentaryText(i){
   const v=commentaryFromVerse&&current?current.ch.rows[selectedRow]?.[0]:0;
   if(commentaryFromVerse&&(!Number.isInteger(v)||v<=0)){closeSheet();return;}
   const context=current?{book:current.b.id,chapter:current.ch.n,verse:v}:null;
-  const title=v>0&&e.authorId==='theophylact'?'Тлумачення вірша':workTitle(e);
+  const title=e.authorId==='tertullian'?workCycle(e)+' · '+workTitle(e):v>0&&e.authorId==='theophylact'?'Тлумачення вірша':workTitle(e);
   const citation=context?ref(current.b,current.ch.n,v):workCitation(e);
-  const metadata=[e.author||fatherName(e.authorId||'chrysostom'),e.authorId==='hippolytus'?'Книга '+volumeGroup(e):workVolume(e)].filter(Boolean).join(' · ');
+  const metadata=[e.author||fatherName(e.authorId||'chrysostom'),e.authorId==='hippolytus'?'Книга '+volumeGroup(e):workVolume(e),e.authorId==='tertullian'&&context?(directCommentary(e,context.book,context.chapter,context.verse)?'Тлумачення':'Біблійні паралелі'):''].filter(Boolean).join(' · ');
   sheetOpen(title,'<p class="ref commentary-reference">'+esc(citation)+'</p><p class="sub commentary-author">'+esc(metadata)+'</p>'+workBody(e,v,current?.b.id??null,current?.ch.n??null)+actButton('commentary-list-back','До тлумачень','action','prev'));
   sheet.classList.add('reading-sheet');
 }

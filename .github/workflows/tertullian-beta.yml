@@ -133,13 +133,14 @@ jobs:
           (cd dist && sha256sum *.apk *.aab > SHA256SUMS.txt)
       - uses: actions/upload-artifact@v4
         with:
-          name: bibliia-311-candidate
+          name: bibliia-tertullian-beta-320-candidate
           path: |
             dist/
             app/src/main/assets/reader/data/en/provenance.json
             bible-text-audit.json
             uk-unicode-repair.json
             corpus-audit.json
+            tertullian-audit.json
             theophylact-audit.json
             commentary-coverage.json
             patristic-editorial-audit.json
@@ -203,6 +204,7 @@ jobs:
           tap("Switch to Ukrainian")
           find("Буття")
           tap("Отці")
+          find("Тертуліан")
           find("Іполит Римський")
           find("Іоан Золотоустий")
           find("Феофілакт Болгарський")
@@ -218,6 +220,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: failure()
         with:
-          name: bibliia-311-diagnostics
+          name: bibliia-tertullian-beta-320-diagnostics
           path: diagnostics/
           if-no-files-found: ignore
