@@ -6,8 +6,8 @@ android {
         applicationId 'ua.shlemko.bibliia'
         minSdk 26
         targetSdk 37
-        versionCode 48
-        versionName '3.2.0-beta.7'
+        versionCode 49
+        versionName '3.2.0'
         buildConfigField 'boolean', 'PLAY_DISTRIBUTION', (project.findProperty('playDistribution') == 'true').toString()
     }
     def releaseStore = System.getenv('BIBLIIA_KEYSTORE_PATH')

@@ -1,0 +1,1 @@
+(()=>{try{const p=JSON.parse(localStorage.getItem('bibliia.settings'))||{},r=document.documentElement,m=p.theme==='amoled'?'amoled':p.theme==='dark'||(!p.theme||p.theme==='system')&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';r.dataset.theme=m;r.dataset.dark=m==='light'?'0':'1';}catch(_){}})();
