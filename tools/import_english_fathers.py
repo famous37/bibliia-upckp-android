@@ -8,7 +8,7 @@ from bs4 import BeautifulSoup, NavigableString, Tag
 ROOT=Path('app/src/main/assets/reader/data/en')
 WRITINGS='5f4e75335fa5068c76a62834afbf91bd329166a4'
 INDEX='e6ec8f9d1b4ff88b8b48580e1682d8c8bd6abb22'
-AUTHORS={'chrysostom':'St John Chrysostom','hippolytus':'St Hippolytus of Rome','jerome':'St Jerome of Stridon'}
+AUTHORS={'chrysostom':'St John Chrysostom','jerome':'St Jerome of Stridon'}
 CYCLES={'Matthew':61,'John':60,'the Acts of the Apostles':87,'Romans':73,'1 Corinthians':74,'2 Corinthians':75,'Galatians':76,'Ephesians':77,'Philippians':78,'Colossians':79,'1 Thessalonians':80,'2 Thessalonians':81,'1 Timothy':82,'2 Timothy':83,'Titus':84,'Philemon':85,'Hebrews':86}
 JEROME={'Matthew':61,'Daniel':40,'Ecclesiastes':29,'Isaiah':34,'Jeremiah':35,'Ezekiel':39,'Hosea':45,'Joel':46,'Amos':47,'Obadiah':48,'Jonah':49,'Micah':50,'Nahum':51,'Habakkuk':52,'Zephaniah':53,'Haggai':54,'Zechariah':55,'Malachi':56,'Galatians':76,'Ephesians':77,'Titus':84,'Philemon':85}
 NT=set(CYCLES.values())
@@ -104,41 +104,11 @@ def main():
             edition='Gleason L. Archer (1958)' if name=='Daniel' else 'English translation, Historical Christian Faith'
             add('jerome',path,'Commentary on '+name,h,b,ps,c,f,l,edition,num)
             packs['jerome'][-1]['sourceEdition']=meta.split('Other English translations:')[0].strip()
-    hip=args.writings/'Hippolytus of Rome'/'Fragments - Exegetical. Fragments from Commentaries on Various Books of Scripture.html'
-    cycle='Exegetical fragments';book=None
-    for num,(h,ps) in enumerate(partition(blocks(article(hip))),1):
-        if re.search(r'On Daniel|Scholia on Daniel|Other Fragments on Daniel|Song of the Three Children',h,re.I):cycle='Fragments on Daniel';book=40
-        elif re.search(r'On Genesis|Upon Genesis|Hexa',h,re.I):cycle='Fragments on Genesis';book=0
-        elif not re.fullmatch(r'[IVX]+\.',h):cycle='Exegetical fragments';book=None
-        if h.lower().startswith('scholia on daniel'):
-            # The printed text has explicit chapter-and-verse lemmata, with
-            # continuing verses introduced by a number. Retain the whole chapter.
-            c=None;group=[];anchors=[]
-            def flush_scholia():
-                if not group:return
-                add('hippolytus',hip,cycle,h.rstrip('.')+(f' — Chapter {c}' if c else ''),40,group[:],c,edition='Ante-Nicene Fathers, vol. 5 — Scholia on Daniel',number=num*100+(c or 0))
-                e=packs['hippolytus'][-1]
-                # Chapters 1–2 have compatible verse division; later chapters
-                # remain chapter-level until the Greek numbering is reconciled.
-                if c in (1,2):
-                    for f,anchor in anchors:
-                        if valid(40,c,f,f):e['verseRanges'].append(dict(book=40,chapter=c,first=f,last=f,evidence='editorial-lemma',anchor=anchor[:200]))
-            for t in ps:
-                m=re.match(r'(?i)^Chap(?:ter)?\.?\s+([IVXL]+|\d+)\.\s*(\d+)\.',t)
-                if m:
-                    flush_scholia();group=[];anchors=[];c=roman(m[1])
-                    anchors.append((int(m[2]),t))
-                elif c and (m:=re.match(r'^(\d+)\.\s*["“]',t)):
-                    anchors.append((int(m[1]),t))
-                group.append(t)
-            flush_scholia()
-        else:
-            add('hippolytus',hip,cycle,h,book,ps,edition='Ante-Nicene Fathers, vol. 5 — exegetical fragments',number=num*100)
     # Only matching source excerpts are used for indexing, not redistributed.
     names={b['title'].split(' (')[0]:i for i,b in cats.items() if i in NT}
     names['Acts']=87
     cache={}
-    for author,dirname in [('chrysostom','John Chrysostom'),('jerome','Jerome'),('hippolytus','Hippolytus of Rome')]:
+    for author,dirname in [('chrysostom','John Chrysostom'),('jerome','Jerome')]:
         for path in (args.index/dirname).glob('*.toml'):
             m=re.fullmatch(r'(.+) (\d+)_(\d+)(?:-(\d+))?',path.stem)
             if not m or m[1] not in names:continue
@@ -157,19 +127,11 @@ def main():
                     if q not in cache[e['id']]:continue
                     r=dict(book=b,chapter=c,first=f,last=l,evidence='editorial-lemma',anchor='Matched source excerpt: '+item.get('source_title',''))
                     if not any((x['book'],x['chapter'],x['first'],x['last'])==(b,c,f,l) for x in e['verseRanges']):e['verseRanges'].append(r)
-    for e in packs['hippolytus']:
-        if e['seriesBook']!=40:continue
-        cs=set()
-        for t in e['paragraphs']:
-            for m in re.finditer(r'(?im)^Daniel\s+([IVXL]+|\d+)[.:]\s*\d+',t):
-                c=roman(m[1])
-                if 1<=c<=12:cs.add(c)
-        e['englishChapters']=[[40,c] for c in sorted(cs)]
+    (ROOT/'fathers-hippolytus.json').unlink(missing_ok=True)
     for author,entries in packs.items():
         assert entries and all(e['paragraphs'] for e in entries),author
         (ROOT/('fathers-'+author+'.json')).write_text(json.dumps(dict(schema=1,authorId=author,author=AUTHORS[author],entries=entries,sourceCommit=WRITINGS,indexCommit=INDEX),ensure_ascii=False,separators=(',',':')),encoding='utf-8')
         print(author,len(entries),'texts;',sum(len(e['verseRanges']) for e in entries),'verse ranges')
-    assert len(packs['chrysostom'])>400 and len(packs['jerome'])>30 and len(packs['hippolytus'])>10
+    assert len(packs['chrysostom'])>400 and len(packs['jerome'])>30
     assert any(r['book']==60 and r['chapter']==3 and r['first']<=16<=r['last'] for e in packs['chrysostom'] for r in e['verseRanges']), 'John 3:16 index'
-    assert any(r['book']==40 and r['chapter']==1 and r['first']==1 for e in packs['hippolytus'] for r in e['verseRanges']), 'Daniel 1:1 scholion index'
 if __name__=='__main__':main()

@@ -57,7 +57,7 @@ jobs:
             dir="$RUNNER_TEMP/$source"
             git init -q "$dir"
             git -C "$dir" remote add origin "https://github.com/HistoricalChristianFaith/$source.git"
-            git -C "$dir" sparse-checkout set 'John Chrysostom' 'Hippolytus of Rome' Jerome
+            git -C "$dir" sparse-checkout set 'John Chrysostom' Jerome
             if [ "$source" = Writings-Database ]; then rev=5f4e75335fa5068c76a62834afbf91bd329166a4; else rev=e6ec8f9d1b4ff88b8b48580e1682d8c8bd6abb22; fi
             git -C "$dir" fetch --depth=1 --filter=blob:none origin "$rev"
             git -C "$dir" checkout --detach FETCH_HEAD
@@ -138,7 +138,8 @@ jobs:
                   ch=json.loads(z.read(base+'en/'+str(b['id'])+'.json'))
                   assert len(ch)==b['count']
               assert json.loads(z.read(base+'offline-commentaries.json'))['entries']
-              for author in ('chrysostom','hippolytus','jerome'):
+              assert base+'en/fathers-hippolytus.json' not in z.namelist()
+              for author in ('chrysostom','jerome'):
                   path=base+'en/fathers-'+author+'.json'
                   assert z.read(path)==Path('app/src/main/'+path).read_bytes()
                   pack=json.loads(z.read(path))
