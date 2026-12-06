@@ -128,6 +128,38 @@ try{
  assert.equal(await p.locator('[data-action="verse-commentary"]').textContent().then(t=>t.trim()),'Тлумачення вірша');
  assert.doesNotMatch(await p.locator('#sheet').textContent(),/індексовано/i);
  await p.click('[data-action="close"]');
+ // Verify actual Filaret notes, inherited book names, verse-specific links and exact return.
+ await p.evaluate(()=>openChapter(60,3));
+ await p.waitForFunction(()=>current?.b.id===60&&current?.ch.n===3&&!freezing);
+ await p.evaluate(()=>selectVerse(current.ch.rows.findIndex(([v])=>v===16)));
+ assert.ok(await p.locator('#sheet .verse-note-links [data-bible-ref="60:6:40:40"]').count());
+ await p.locator('#sheet [data-bible-ref="60:6:40:40"]').click();
+ await p.waitForFunction(()=>current?.b.id===60&&current?.ch.n===6&&!freezing);
+ assert.equal(await p.locator('.flash .num').first().textContent(),'40');
+ await p.locator('.reference-return').click();
+ await p.waitForFunction(()=>current?.b.id===60&&current?.ch.n===3&&!freezing&&!overlay.hidden);
+ assert.match(await p.locator('#sheet-title').textContent(),/3:16/);
+ await p.click('[data-action="close"]');
+ await p.evaluate(()=>openChapter(0,1));
+ await p.waitForFunction(()=>current?.b.id===0&&current?.ch.n===1&&!freezing);
+ await p.locator('details.notes summary').click();
+ assert.ok(await p.locator('details.notes [data-bible-ref="27:135:5:5"]').count());
+ await p.locator('details.notes [data-bible-ref="27:135:5:5"]').first().click();
+ await p.waitForFunction(()=>current?.b.id===27&&current?.ch.n===135&&!freezing);
+ await p.locator('.reference-return').click();
+ await p.waitForFunction(()=>current?.b.id===0&&current?.ch.n===1&&!freezing&&document.querySelector('details.notes')?.open);
+ // Patristic index links go to the same Bible and restore the commentary sheet.
+ await p.evaluate(()=>openChapter(61,6));
+ await p.waitForFunction(()=>current?.b.id===61&&current?.ch.n===6&&!freezing);
+ await p.evaluate(()=>{selectVerse(current.ch.rows.findIndex(([v])=>v===11));showCommentaries(true,'tertullian');});
+ await p.locator('#sheet .work-row').filter({hasText:'Про молитву'}).first().click();
+ await p.waitForSelector('#sheet .commentary-text');
+ await p.locator('#sheet .commentary-text [data-bible-ref="60:6:35:35"]').first().click();
+ await p.waitForFunction(()=>current?.b.id===60&&current?.ch.n===6&&!freezing);
+ await p.locator('.reference-return').click();
+ await p.waitForFunction(()=>current?.b.id===61&&current?.ch.n===6&&!freezing&&!overlay.hidden&&sheet.classList.contains('reading-sheet'));
+ assert.match(await p.locator('#sheet-title').textContent(),/Про молитву/);
+ await p.click('[data-action="close"]');
  // Shared chapter and verse menus, without the old author-specific action.
  await p.evaluate(()=>openChapter(0,2));
  await p.waitForFunction(()=>current?.b.id===0&&current?.ch.n===2&&!freezing);

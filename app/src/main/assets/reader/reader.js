@@ -135,6 +135,137 @@ function passageRefs(e,context=null,paragraph=null){
   }
   return ranges.filter(r=>byId.has(r.book)&&Number.isInteger(r.chapter)&&Number.isInteger(r.first)&&Number.isInteger(r.last)&&r.first>0&&r.last>=r.first&&(!context||r.book===context.book&&r.chapter===context.chapter&&(!context.verse||r.first<=context.verse&&context.verse<=r.last)));
 }
+
+// All internal Bible links share one validated destination and preserve their reading origin.
+let refAliasCache=null,refBusy=false;
+function refAliases(){
+  if(refAliasCache?.catalog===catalog)return refAliasCache;
+  const aliases=new Map();
+  const key=s=>s.toLocaleLowerCase().replace(/\s+/g,' ').trim();
+  for(const b of catalog.filter(b=>b.section!=='app')){
+    for(const a of [b.title,...b.aliases])if(a)aliases.set(key(a.replace(/\.$/,'')),b.id);
+  }
+  if(language==='uk')for(const [a,b] of Object.entries({'Іоан':60,'Йо':60,'Матф':61,'Марк':62,'Лук':59,'Римл':73,'Флмн':85,'Євр':86,'Об':88,'Йоіл':46,'Іона':49,'Іон':49}))if(byId.has(b))aliases.set(key(a),b);
+  const quote=s=>s.replace(/[.*+?^$(){}|[\]\\]/g,'\\function passageLabel(e,context=null,paragraph=null){').replace(/ /g,'\\s+');
+  const names=[...aliases.keys()].sort((a,b)=>b.length-a.length).map(quote).join('|');
+  refAliasCache={catalog,aliases,key,pattern:new RegExp('(^|[^\\p{L}\\p{N}])('+names+')\\.?\\s+(\\d{1,3})\\s*[:,]\\s*(\\d{1,3})(?:\\s*[–—-]\\s*(\\d{1,3}))?','giu')};
+  return refAliasCache;
+}
+function refTarget(book,chapter,first,last=first){
+  const b=byId.get(book);
+  return b&&b.section!=='app'&&Number.isInteger(chapter)&&chapter>=1&&chapter<=b.count&&Number.isInteger(first)&&Number.isInteger(last)&&first>=0&&last>=first&&(first>0||last===0);
+}
+function referenceButton(book,chapter,first,last,label){
+  return refTarget(book,chapter,first,last)?'<button type="button" class="bible-ref-link" data-bible-ref="'+[book,chapter,first,last].join(':')+'" aria-label="'+esc(tr('Перейти: ','Go to: ')+rangeCitation({book,chapter,first,last}))+'">'+esc(label)+'</button>':esc(label);
+}
+function rangeLink(r){return referenceButton(r.book,r.chapter,r.first,r.last,rangeCitation(r));}
+// Preserve original punctuation; recognize named references and unambiguous same-book continuations.
+function parsedRefs(text,{notes=false,entry=null,paragraph=null}={}){
+  const {aliases,key,pattern}=refAliases(),out=[];
+  const rx=new RegExp(pattern.source,pattern.flags);
+  let m;
+  while((m=rx.exec(text))){
+    const start=m.index+m[1].length,book=aliases.get(key(m[2])),chapter=Number(m[3]),first=Number(m[4]),last=Number(m[5]||m[4]),end=rx.lastIndex;
+    const accept=(s,e,c,f,l)=>{
+      if(/^[\d:]|^\s*[–—-]\s*\d+\s*:/.test(text.slice(e)))return;
+      if(!refTarget(book,c,f,l))return;
+      // Patristic texts may use a different Psalter/Daniel numbering. Only aligned index links are safe there.
+      if(entry&&[17,21,27,35,40].includes(book)&&!passageRefs(entry,null,paragraph).some(r=>r.book===book&&r.chapter===c&&r.first<=f&&r.last>=l))return;
+      out.push({start:s,end:e,book,chapter:c,first:f,last:l});
+    };
+    accept(start,end,chapter,first,last);
+    let cursor=end,c=chapter;
+    for(let n=0;n<20;n++){
+      const tail=text.slice(cursor);
+      const next=tail.match(/^\s*;\s*(\d{1,3})\s*[:,]\s*(\d{1,3})(?:\s*[–—-]\s*(\d{1,3}))?/);
+      const same=next?null:tail.match(/^\s*,\s*(\d{1,3})(?:\s*[–—-]\s*(\d{1,3}))?(?!\d|\s*:)/);
+      if(!next&&!same)break;
+      const z=next||same,raw=z[0],digits=raw.search(/\d/);
+      if(next)c=Number(next[1]);
+      const f=Number(next?next[2]:same[1]),l=Number((next?next[3]:same[2])||f);
+      accept(cursor+digits,cursor+raw.length,c,f,l);
+      cursor+=raw.length;
+    }
+    rx.lastIndex=Math.max(rx.lastIndex,cursor);
+  }
+  return out;
+}
+function linkifyRefs(text,options={}){
+  let html='',at=0;
+  for(const r of parsedRefs(text,options)){
+    if(r.start<at)continue;
+    html+=esc(text.slice(at,r.start))+referenceButton(r.book,r.chapter,r.first,r.last,text.slice(r.start,r.end));
+    at=r.end;
+  }
+  return html+esc(text.slice(at));
+}
+function noteGroups(text){
+  const marks=[...text.matchAll(/\[(\d+)\]/g)];
+  return marks.map((m,i)=>({v:Number(m[1]),text:text.slice(m.index+m[0].length,marks[i+1]?.index??text.length)}));
+}
+function noteMarkup(text,b,ch){
+  const groups=noteGroups(text);
+  if(!groups.length)return linkifyRefs(text,{notes:true});
+  const first=text.indexOf('[');
+  return esc(text.slice(0,first))+groups.map(g=>referenceButton(b.id,ch.n,g.v,g.v,'['+g.v+']')+linkifyRefs(g.text,{notes:true})).join('');
+}
+function verseNotesMarkup(c,v,t){
+  const notes=c.ch.rows.filter(([n])=>n<0).map(([,s])=>s),groups=notes.flatMap(noteGroups).filter(g=>g.v===Number(v));
+  const marks=[...new Set((t.match(/\*+/g)||[]))];
+  const foot=notes.filter(s=>marks.includes(s.match(/^\s*(\*+)/)?.[1]));
+  if(!groups.length&&!foot.length)return '';
+  return '<section class="verse-note-links"><p class="label">'+esc(tr('Примітки й паралельні місця','Notes and cross-references'))+'</p>'+foot.map(s=>'<p class="note">'+linkifyRefs(s,{notes:true})+'</p>').join('')+groups.map(g=>'<p class="note">'+linkifyRefs(g.text.trim(),{notes:true})+'</p>').join('')+'</section>';
+}
+const referenceReturn=document.createElement('button');
+referenceReturn.type='button';referenceReturn.className='reference-return';referenceReturn.dataset.action='reference-return';referenceReturn.hidden=true;
+document.body.append(referenceReturn);
+function syncReferenceReturn(){
+  const prev=historyStack.at(-1);
+  referenceReturn.hidden=!(prev?.linkOrigin&&overlay.hidden&&view==='reader');
+  referenceReturn.innerHTML=icon('prev')+esc(tr('До попереднього місця','Back to previous passage'));
+}
+function captureReferenceOrigin(){
+  const openNotes=[...page.querySelectorAll('details.notes')].map(n=>n.open);
+  const snapshot={openNotes,selectedRow,commentaryFromVerse,commentaryAuthorSelected,focusReading,scroll:main.scrollTop};
+  if(!overlay.hidden)snapshot.sheet={title:sheet.querySelector('#sheet-title')?.textContent||'',body:sheet.querySelector('.sheet-body')?.innerHTML||'',scroll:sheet.querySelector('.sheet-body')?.scrollTop||0,reading:sheet.classList.contains('reading-sheet')};
+  return snapshot;
+}
+async function followBibleRef(raw){
+  if(refBusy||switchingLanguage||freezing)return;
+  const parts=raw.split(':').map(Number);
+  if(parts.length!==4||!refTarget(...parts))return;
+  const [book,chapter,first,last]=parts;
+  refBusy=true;
+  try{
+    const chapters=await getBook(book),ch=chapters.find(c=>c.n===chapter);
+    const row=first?ch?.rows.findIndex(([v])=>verseIncludes(v,first)):-1;
+    const end=first?ch?.rows.findIndex(([v])=>verseIncludes(v,last)):-1;
+    if(!ch||(first&&(row<0||end<row))){showToast(tr('Посилання відсутнє в цій редакції','Reference not available in this edition'));return;}
+    const origin=captureReferenceOrigin();
+    pushHistory();
+    historyStack.at(-1).linkOrigin=origin;
+    if(focusReading)setFocusReading(false);
+    await openChapter(book,chapter,first?row:null,{flash:!!first,rangeEnd:first?end:null});
+    syncReferenceReturn();
+  }catch(_){showToast(tr('Не вдалося відкрити уривок','Unable to open passage'));}
+  finally{refBusy=false;}
+}
+function restoreReferenceOrigin(origin){
+  // Wait for openChapter's deferred scroll restoration, then restore the original sheet and exact scroll.
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{
+    [...page.querySelectorAll('details.notes')].forEach((d,i)=>{d.open=!!origin.openNotes[i];});
+    main.scrollTop=origin.scroll;
+    selectedRow=origin.selectedRow;commentaryFromVerse=origin.commentaryFromVerse;commentaryAuthorSelected=origin.commentaryAuthorSelected;
+    if(origin.focusReading&&!focusReading)setFocusReading(true);
+    if(origin.sheet){
+      sheetOpen(origin.sheet.title,origin.sheet.body);
+      sheet.classList.toggle('reading-sheet',origin.sheet.reading);
+      sheet.querySelector('.sheet-body').scrollTop=origin.sheet.scroll;
+    }
+    syncReferenceReturn();
+  }));
+}
+
 function passageLabel(e,context=null,paragraph=null){
   const rs=passageRefs(e,context,paragraph),labels=[];
   const direct=compactRanges(rs.filter(r=>r.relation==='commentary'));
@@ -148,8 +279,15 @@ function passageLabel(e,context=null,paragraph=null){
   return labels.join(' · ');
 }
 function passageMarkup(e,context=null,paragraph=null){
-  const label=passageLabel(e,context,paragraph);
-  return label?'<p class="ref commentary-passage">'+esc(label)+'</p>':'';
+  const rs=passageRefs(e,context,paragraph),labels=[];
+  const direct=compactRanges(rs.filter(r=>r.relation==='commentary')),other=compactRanges(rs.filter(r=>r.relation!=='commentary'));
+  if(direct.length)labels.push('Тлумачення: '+direct.map(rangeLink).join('; '));
+  if(paragraph===null&&!direct.length){
+    const ch=checkedChapter(e);
+    if(ch&&(!context||ch.book===context.book&&ch.chapter===context.chapter))labels.push('Тлумачення глави: '+referenceButton(ch.book,ch.chapter,0,0,ref(byId.get(ch.book),ch.chapter,0)));
+  }
+  if(other.length)labels.push('Біблійні паралелі: '+other.map(rangeLink).join('; '));
+  return labels.length?'<p class="ref commentary-passage">'+labels.join(' · ')+'</p>':'';
 }
 function workCitation(e,context=null){
   const parts=[workVolume(e)];
@@ -352,7 +490,7 @@ function hippolytusParagraph(e,i,fullNumber=false){
   const prefix=section+' ';
   const raw=e.paragraphs[i];
   const text=raw.startsWith(prefix)?raw.slice(prefix.length):raw;
-  return '<p class="hippolytus-paragraph"><span class="hippolytus-number" aria-label="Параграф '+esc(section)+'">'+esc(number)+'</span> '+esc(text)+'</p>';
+  return '<p class="hippolytus-paragraph"><span class="hippolytus-number" aria-label="Параграф '+esc(section)+'">'+esc(number)+'</span> '+linkifyRefs(text,{entry:e,paragraph:i})+'</p>';
 }
 // Match only explicit, indexed ranges in the bundled Filaret numbering.
 const HIPPOLYTUS_RELATIONS={commentary:'Тлумачення',quotation:'Цитата',paraphrase:'Парафраз',allusion:'Алюзія'};
@@ -370,10 +508,10 @@ function workBody(e,verse=0,book=null,chapter=null){
   }
   if(e.authorId==='hippolytus'){
     // Library reading remains complete; contextual reading shows matching paragraphs only.
-    if(book!==null&&chapter!==null)return hippolytusSections(e,book,chapter,verse).map(({p,i,refs})=>'<section class="hippolytus-parallel"><p class="sub">'+esc(hippolytusRelations(refs))+'</p>'+passageMarkup(e,{book,chapter,verse},i)+'<article class="commentary-text hippolytus-text" data-citation="'+esc(e.author+' · '+e.cycleTitle+' · '+p.section)+'">'+hippolytusParagraph(e,i,true)+'</article></section>').join('');
+    if(book!==null&&chapter!==null)return hippolytusSections(e,book,chapter,verse).map(({p,i,refs})=>'<section class="hippolytus-parallel"><p class="sub">'+esc(hippolytusRelations(refs))+'</p>'+passageMarkup(e,null,i)+'<article class="commentary-text hippolytus-text" data-citation="'+esc(e.author+' · '+e.cycleTitle+' · '+p.section)+'">'+hippolytusParagraph(e,i,true)+'</article></section>').join('');
     return '<article class="commentary-text hippolytus-text" data-citation="'+esc(e.author+' · '+e.cycleTitle+' · Книга '+volumeGroup(e)+' · '+e.title)+'">'+e.paragraphs.map((_,i)=>passageMarkup(e,null,i)+hippolytusParagraph(e,i)).join('')+'</article>';
   }
-  return '<article class="commentary-text" data-citation="'+esc([e.author||fatherName(e.authorId||'chrysostom'),(e.authorId==='tertullian')?workCycle(e):'',workTitle(e),workVolume(e)].filter(Boolean).join(' · '))+'">'+indices.map(i=>(e.authorId==='tertullian'?passageMarkup(e,book===null?null:{book,chapter,verse},i):'')+'<p>'+esc(e.paragraphs[i])+'</p>').join('')+'</article>'+(e.translator?'<p class="sub">'+esc('Переклад: '+e.translator)+'</p>':'')+(e.excerpt?'<p class="sub">'+esc(e.source+' · '+workCycle(e)+' · '+e.sourceSection)+'</p>':'');
+  return '<article class="commentary-text" data-citation="'+esc([e.author||fatherName(e.authorId||'chrysostom'),(e.authorId==='tertullian')?workCycle(e):'',workTitle(e),workVolume(e)].filter(Boolean).join(' · '))+'">'+indices.map(i=>(e.authorId==='tertullian'?passageMarkup(e,null,i):'')+'<p>'+linkifyRefs(e.paragraphs[i],{entry:e,paragraph:i})+'</p>').join('')+'</article>'+(e.translator?'<p class="sub">'+esc('Переклад: '+e.translator)+'</p>':'')+(e.excerpt?'<p class="sub">'+esc(e.source+' · '+workCycle(e)+' · '+e.sourceSection)+'</p>':'');
 }
 function openCommentarySource(i){
   const entry=commentaryEntries[i];if(!entry)return;
@@ -391,7 +529,7 @@ function showCommentaryText(i){
   const title=(e.authorId==='tertullian')?workCycle(e)+' · '+workTitle(e):workTitle(e);
   const citation=context?ref(current.b,current.ch.n,v):workCitation(e);
   const metadata=[e.author||fatherName(e.authorId||'chrysostom'),e.authorId==='hippolytus'?'Книга '+volumeGroup(e):workVolume(e),(e.authorId==='tertullian')&&context?(directCommentary(e,context.book,context.chapter,context.verse)?'Тлумачення':'Біблійні паралелі'):''].filter(Boolean).join(' · ');
-  sheetOpen(title,'<p class="ref commentary-reference">'+esc(citation)+'</p><p class="sub commentary-author">'+esc(metadata)+'</p>'+(e.authorId==='tertullian'?'':passageMarkup(e,context))+workBody(e,v,current?.b.id??null,current?.ch.n??null)+actButton('commentary-list-back','До тлумачень','action','prev'));
+  sheetOpen(title,'<p class="ref commentary-reference">'+(context?referenceButton(context.book,context.chapter,context.verse,context.verse,citation):esc(citation))+'</p><p class="sub commentary-author">'+esc(metadata)+'</p>'+(e.authorId==='tertullian'?'':passageMarkup(e,context))+workBody(e,v,current?.b.id??null,current?.ch.n??null)+actButton('commentary-list-back','До тлумачень','action','prev'));
   sheet.classList.add('reading-sheet');
 }
 const CANON_ARTICLE_ID=94;
@@ -528,7 +666,7 @@ function goTab(v){
   if(!catalog.length||v===view)return;
   if(focusReading)setFocusReading(false);
   if(v==='books'&&(view==='article'||view==='scans')){returnToAppendices();return;}
-  savePlace();closeSheet(false);historyStack.length=0;
+  savePlace();closeSheet(false);historyStack.length=0;syncReferenceReturn();
   if(v==='reader'){openChapter(place.b,place.c,place.r,{y:place.y});return;}
   enter(v);
   if(v==='books'){const last=byId.get(place.b);section=last?last.section:'old';filter='';showBooks();}
@@ -543,7 +681,7 @@ function sheetOpen(title,body){
   if(fresh)sheetFocus=document.activeElement;
   sheet.classList.remove('reading-sheet');
   sheet.innerHTML='<header class="sheet-head"><h2 id="sheet-title">'+esc(title)+'</h2><button class="icon-button" data-action="close" aria-label="Закрити">'+icon('close')+'</button></header><div class="sheet-body">'+body+'</div>';
-  overlay.hidden=false;sheet.scrollTop=0;sheet.querySelector('.sheet-body').scrollTop=0;sheet.querySelector('button').focus({preventScroll:true});
+  overlay.hidden=false;syncReferenceReturn();sheet.scrollTop=0;sheet.querySelector('.sheet-body').scrollTop=0;sheet.querySelector('button').focus({preventScroll:true});
   animateReading(sheet,fresh?'sheet':'page');
   if(fresh&&$('shade').animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)$('shade').animate([{opacity:0},{opacity:1}],{duration:210,easing:'ease-out'});
   [document.querySelector('.top'),main,nav,$('exit-fullscreen')].forEach(e=>{e.inert=true;e.setAttribute('aria-hidden','true');});
@@ -551,7 +689,7 @@ function sheetOpen(title,body){
 function closeSheet(restore=true){
   if(overlay.hidden)return;
   window.getSelection()?.removeAllRanges();
-  overlay.hidden=true;sheet.innerHTML='';
+  overlay.hidden=true;sheet.innerHTML='';syncReferenceReturn();
   [document.querySelector('.top'),main,nav,$('exit-fullscreen')].forEach(e=>{e.inert=false;e.removeAttribute('aria-hidden');});
   if(restore&&sheetFocus&&sheetFocus.isConnected)sheetFocus.focus({preventScroll:true});
 }
@@ -610,7 +748,7 @@ async function openChapter(id,n,r=null,opts={}){
       }
       if(v<0){
         if(!inNotes){inNotes=true;content+='<details class="notes"><summary>Примітки й паралельні місця</summary>';}
-        content+='<p class="note" data-row="'+i+'">'+esc(t)+'</p>';return;
+        content+='<p class="note" data-row="'+i+'">'+noteMarkup(t,b,ch)+'</p>';return;
       }
       if(inNotes){content+='</details>';inNotes=false;}
       if(app&&i===0&&fold(t)===fold(title))return;
@@ -624,9 +762,9 @@ async function openChapter(id,n,r=null,opts={}){
       if(token!==version)return;
       if(row){
         main.scrollTop+=row.getBoundingClientRect().top-readingTop()-(Number(opts.y)||0)+2;
-        if(opts.flash){row.classList.add('flash');setTimeout(()=>row.classList.remove('flash'),1700);}
+        if(opts.flash){const highlighted=[...page.querySelectorAll('[data-row]')].filter(el=>Number(el.dataset.row)>=Number(r)&&Number(el.dataset.row)<=Number(opts.rangeEnd??r)&&!el.closest('details'));highlighted.forEach(el=>el.classList.add('flash'));setTimeout(()=>highlighted.forEach(el=>el.classList.remove('flash')),2000);}
       }else main.scrollTop=0;
-      freezing=false;savePlace();if(!opts.seamless)animateReading(page);
+      freezing=false;savePlace();syncReferenceReturn();if(!opts.seamless)animateReading(page);
     });
   }catch(_){
     if(version===token){freezing=false;page.innerHTML=empty('reader','Не вдалося відкрити книгу','Спробуйте відкрити її ще раз.')+actButton('retry','Повторити');}
@@ -651,7 +789,7 @@ function selectVerse(r){
   selectedRow=r;
   const c=current,[v,t]=c.ch.rows[r];
   const found=marks.some(x=>x.b===c.b.id&&x.c===c.ch.n&&x.r===r);
-  sheetOpen(ref(c.b,c.ch.n,v),'<blockquote>'+esc(t)+'</blockquote>'+actButton('mark',found?'Прибрати із закладок':'Додати до закладок','action','saved')+actButton('copy','Скопіювати уривок','action','copy')+actButton('share','Поділитися','action','share')+(v>0&&commentaryMatches(c.b.id,c.ch.n,v).length?actButton('verse-commentary',commentaryHeading(commentaryMatches(c.b.id,c.ch.n,v),c.b.id,c.ch.n,v),'action','fathers'):v>0&&commentaryMatches(c.b.id,c.ch.n).length?actButton('chapter-from-verse',commentaryHeading(commentaryMatches(c.b.id,c.ch.n),c.b.id,c.ch.n),'action','fathers'):''));
+  sheetOpen(ref(c.b,c.ch.n,v),'<blockquote>'+esc(t)+'</blockquote>'+verseNotesMarkup(c,v,t)+actButton('mark',found?'Прибрати із закладок':'Додати до закладок','action','saved')+actButton('copy','Скопіювати уривок','action','copy')+actButton('share','Поділитися','action','share')+(v>0&&commentaryMatches(c.b.id,c.ch.n,v).length?actButton('verse-commentary',commentaryHeading(commentaryMatches(c.b.id,c.ch.n,v),c.b.id,c.ch.n,v),'action','fathers'):v>0&&commentaryMatches(c.b.id,c.ch.n).length?actButton('chapter-from-verse',commentaryHeading(commentaryMatches(c.b.id,c.ch.n),c.b.id,c.ch.n),'action','fathers'):''));
 }
 function markOrSend(a){
   const {b,ch}=current,r=selectedRow,[v,t]=ch.rows[r], title=ref(b,ch.n,v);
@@ -866,6 +1004,7 @@ function act(a){
     case 'hippolytus-slavonic':openSourceUrl('https://github.com/PatristicTextArchive/pta_data/blob/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0037/pta001/pta0037.pta001.pta-deu1.xml');break;
     case 'hippolytus-license':openSourceUrl('https://creativecommons.org/licenses/by/4.0/');break;
     case 'father-author':fatherGo('chrysostom');break;
+    case 'reference-return':window.readerBack();break;
     case 'father-back':fatherBack();break;
     case 'commentary-list-back':showCommentaries(commentaryFromVerse,commentaryAuthorSelected);break;
     case 'commentary-authors':showCommentaries(commentaryFromVerse);break;
@@ -901,6 +1040,7 @@ document.addEventListener('click',e=>{
   if(el.id==='fullscreen'||el.id==='exit-fullscreen'){if(focusReading||!$('fullscreen').hidden)setFocusReading(!focusReading);return;}
   if(el.id==='brand'){goTab('reader');return;}if(el.id==='appearance'){settings();return;}if(el.id==='about'){about();return;}
   const d=el.dataset;
+  if(d.bibleRef!==undefined){followBibleRef(d.bibleRef);return;}
   if(d.canonSource!==undefined){const url=current?.b.id===CANON_ARTICLE_ID?current.ch.sources?.[d.canonSource]:null;if(url)openSourceUrl(url);return;}
   if(d.appendix!==undefined){pushHistory();appendixId=d.appendix;scan=0;enter('scans');showScans();animateReading(page);return;}
   if(d.lectionary!==undefined){jumpAppendix(scan+Number(d.lectionary));return;}
@@ -935,10 +1075,11 @@ window.readerBack=()=>{
   const prev=historyStack.pop();
   if(prev){
     savePlace();section=prev.section;filter=prev.filter;query=prev.query;scan=prev.scan;appendixId=prev.appendixId||'paremii';
-    if(prev.view==='reader')openChapter(prev.place.b,prev.place.c,prev.place.r,{y:prev.place.y});
-    else if(prev.view==='article'&&prev.article)openChapter(prev.article.b,prev.article.c,prev.article.r,{y:prev.article.y});
+    if(prev.view==='reader'){openChapter(prev.place.b,prev.place.c,prev.place.r,{y:prev.place.y}).then(()=>{if(prev.linkOrigin)restoreReferenceOrigin(prev.linkOrigin);});}
+    else if(prev.view==='article'&&prev.article){openChapter(prev.article.b,prev.article.c,prev.article.r,{y:prev.article.y}).then(()=>{if(prev.linkOrigin)restoreReferenceOrigin(prev.linkOrigin);});}
     else{enter(prev.view);if(view==='books')showBooks();if(view==='search')showSearch();if(view==='saved')showMarks();if(view==='scans')showScans();if(view==='fathers'){fatherPath=prev.fatherPath||[];fatherScroll=prev.fatherScroll||[];fatherQuery=prev.fatherQuery||'';fatherLimit=prev.fatherLimit||60;showFathers();}main.scrollTop=prev.scroll;}
-    return true;
+    if(prev.linkOrigin&&prev.view!=='reader'&&prev.view!=='article')restoreReferenceOrigin(prev.linkOrigin);
+    syncReferenceReturn();return true;
   }
   if(view==='article'||view==='scans'){returnToAppendices();return true;}
   if(view!=='reader'){goTab('reader');return true;}savePlace();return false;
@@ -1038,7 +1179,7 @@ async function switchLanguage(){
     if(oldView==='reader'&&!mapped){showToast(language==='en'?'This book has no direct Ukrainian equivalent.':'Ця книга не має прямого англійського відповідника.');return;}
     savePlace();window.getSelection()?.removeAllRanges();closeSheet(false);
     clearTimeout(placeTimer);clearTimeout(searchTimer);searchRun++;version++;
-    current=null;historyStack.length=0;books.clear();indexed.clear();lastSearch=null;
+    current=null;historyStack.length=0;syncReferenceReturn();books.clear();indexed.clear();lastSearch=null;
     configureLanguage(next);put('language',language);catalog=nextCatalog;byId=new Map(catalog.map(b=>[b.id,b]));
     if(language==='uk')await ensureUkrainianCorpus();
     if(mapped){books.set(mapped.b,Promise.resolve(data));place={b:mapped.b,c:mapped.c,r:row,y:row===null?0:anchor.y};put('position',place);}
