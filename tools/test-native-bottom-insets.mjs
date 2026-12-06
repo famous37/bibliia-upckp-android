@@ -69,9 +69,9 @@ try{
     }
     await sleep(250);
     for(const position of [0,.5,1]){
-     const m=await evaluate("(()=>{const s=document.querySelector('#sheet'),b=s.querySelector('.sheet-body');b.scrollTop=(b.scrollHeight-b.clientHeight)*"+position+";const safe=JSON.parse(BibleAndroid.safeInsets())[1];return {safe,css:parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--safe-bottom')),viewport:innerHeight,width:innerWidth,sheet:s.getBoundingClientRect().bottom,body:b.getBoundingClientRect().bottom,padding:parseFloat(getComputedStyle(s).paddingBottom),scroll:b.scrollTop,extent:b.scrollHeight-b.clientHeight};})()");
+     const m=await evaluate("(()=>{const s=document.querySelector('#sheet'),b=s.querySelector('.sheet-body');b.scrollTop=(b.scrollHeight-b.clientHeight)*"+position+";const safe=JSON.parse(BibleAndroid.safeInsets())[1];return {safe,css:parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--safe-bottom')),viewport:innerHeight,width:innerWidth,sheet:s.getBoundingClientRect().bottom,body:b.getBoundingClientRect().bottom,padding:parseFloat(getComputedStyle(s).paddingBottom),bodyPadding:parseFloat(getComputedStyle(b).paddingBottom),scroll:b.scrollTop,extent:b.scrollHeight-b.clientHeight};})()");
      assert.ok(m.safe>0&&m.css>=m.safe-1,JSON.stringify(m));
-     if(m.width<700){const reserve=m.css+Math.min(m.css,8);assert.ok(Math.abs(m.sheet-m.viewport)<=1&&m.body<=m.viewport-reserve+1&&Math.abs(m.padding-reserve)<=1,JSON.stringify(m));}
+     if(m.width<700){const reserve=m.css+Math.min(m.css,8);assert.ok(Math.abs(m.sheet-m.viewport)<=1&&Math.abs(m.body-m.viewport)<=1&&m.padding===0&&m.bodyPadding>=24+reserve-1,JSON.stringify(m));}
      else assert.ok(m.body<=m.viewport-m.css+1,JSON.stringify(m));
      if(position===1)assert.ok(Math.abs(m.scroll-m.extent)<=2,JSON.stringify(m));
     }

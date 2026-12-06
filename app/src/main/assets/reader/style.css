@@ -636,19 +636,22 @@ body.is-scrolling #reader-chrome{box-shadow:none}
 .appendix-table td,.appendix-table th{overflow-wrap:break-word;padding:7px 9px}
 .appendix-document .bible-ref-link,.appendix-paragraph .bible-ref-link{display:inline;vertical-align:baseline}
 
-/* Mobile bottom sheets draw their surface behind the transparent Android gesture bar.
-   The inset remains outside the scrollable content so actions stay above system gestures.
-   Desktop/tablet centered dialogs retain their existing geometry. */
+/* Edge-to-edge mobile dialogs: let text scroll under the transparent system bar.
+   Reserve the gesture inset INSIDE the scrollable content, not outside its viewport.
+   At the end of scrolling, the last text or action is above the gesture region.
+   Centered desktop/tablet dialogs retain their previous geometry. */
 @media(max-width:699px){
- /* Reserve a small optical clearance in addition to the real system gesture area.
-    The scrollport ends before this area at every scroll position, not just at the end. */
  #overlay{padding-bottom:0;--sheet-gesture-clearance:calc(var(--safe-bottom) + min(var(--safe-bottom),8px))}
  #sheet,#sheet.reading-sheet,.focus-reading #sheet.reading-sheet{
-  padding-bottom:var(--sheet-gesture-clearance);
+  padding-bottom:0;
   max-height:calc(100dvh - var(--safe-top) - 6px);
  }
  #sheet{max-height:min(calc(88dvh + var(--sheet-gesture-clearance)),calc(100dvh - var(--safe-top) - 6px))}
- #sheet .sheet-body{flex:1 1 auto;min-height:0;overflow-y:auto;scroll-padding-bottom:24px;clip-path:inset(0)}
+ #sheet .sheet-body,#sheet.reading-sheet .sheet-body{
+  flex:1 1 auto;min-height:0;overflow-y:auto;
+  padding-bottom:calc(24px + var(--sheet-gesture-clearance));
+  scroll-padding-bottom:calc(24px + var(--sheet-gesture-clearance));
+ }
 }
 @media(max-width:699px) and (max-height:500px) and (orientation:landscape){
  #sheet{max-height:calc(100dvh - var(--safe-top) - 6px)}
