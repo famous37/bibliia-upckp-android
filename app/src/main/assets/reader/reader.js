@@ -589,8 +589,12 @@ function showFathers(){
     syncFullscreenControl();return;
   }
   const title=depth===0?tr('Отці та церковні письменники','Church Fathers'):depth===1?fatherName(fatherPath[0]):depth===2?(byWorkAuthor(fatherPath[0])?fatherPath[1]:fatherPath[0]==='hippolytus'?'Книга '+fatherPath[1]:fatherPath[1]==='other'?'Інші видання':'Том '+fatherPath[1]):fatherPath[2];
-  page.innerHTML=back+heading(title)+(depth===0?'<div class="father-author-list">'+commentaryAuthors(all).map(g=>fatherGroupRow('father-select:'+encodeURIComponent(g.key),g.name,fatherCentury(g.key),g.entries.length)).join('')+'</div>':(depth===1&&fatherCentury(fatherPath[0])?'<p class="sub father-century">'+esc(fatherCentury(fatherPath[0]))+'</p>':'')+(depth===1&&fatherPath[0]==='hippolytus'&&language==='uk'?'<p class="ref">'+esc(HIPPOLYTUS_TITLE)+'</p>':'')+field('father-query',depth?tr('Знайти твір або уривок','Find a work or passage'):tr('Пошук у всій бібліотеці','Search the library'),fatherQuery)+'<div id="father-list"></div>');
-  if(depth||fatherQuery)listFathers();
+  const authors=depth===0?'<div class="father-author-list">'+commentaryAuthors(all).map(g=>fatherGroupRow('father-select:'+encodeURIComponent(g.key),g.name,fatherCentury(g.key),g.entries.length)).join('')+'</div>':'';
+  const century=depth===1&&fatherCentury(fatherPath[0])?'<p class="sub father-century">'+esc(fatherCentury(fatherPath[0]))+'</p>':'';
+  const introduction=depth===1&&fatherPath[0]==='hippolytus'&&language==='uk'?'<p class="ref">'+esc(HIPPOLYTUS_TITLE)+'</p>':'';
+  const search=field('father-query',depth?tr('Знайти твір або уривок','Find a work or passage'):tr('Пошук у всій бібліотеці','Search the library'),fatherQuery);
+  page.innerHTML=back+heading(title)+century+introduction+search+authors+'<div id="father-list"></div>';
+  listFathers();
   syncFullscreenControl();
 }
 function listFathers(){

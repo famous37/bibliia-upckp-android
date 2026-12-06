@@ -62,6 +62,8 @@ try{
  await p.waitForSelector('.father-author-list');
  assert.equal(await p.locator('.father-author-list .father-group').count(),3);
  assert.deepEqual(await p.locator('.father-author-list .row-title').allTextContents(),['St Hippolytus of Rome','St John Chrysostom','St Jerome of Stridon']);
+ assert.equal(await p.locator('#father-query').count(),1);
+ assert.equal(await p.locator('#father-list').count(),1);
  await p.locator('#father-query').fill('Homilies on John');
  assert.ok(await p.locator('#father-list .work-row').count()>0);
  assert.equal(await p.locator('.father-author-list').isVisible(),false);
@@ -121,6 +123,13 @@ try{
  await p.waitForSelector('.father-author-list');
  const authorRows=p.locator('.father-author-list .father-group');
  assert.equal(await authorRows.count(),3);
+ assert.equal(await p.locator('#father-query').count(),1);
+ await p.locator('#father-query').fill('Тертуліан');
+ assert.ok(await p.locator('#father-list .work-row').count()>0);
+ assert.equal(await p.locator('.father-author-list').isVisible(),false);
+ await p.locator('#father-query').fill('');
+ assert.equal(await authorRows.count(),3);
+ assert.equal(await p.locator('.father-author-list').isVisible(),true);
  assert.deepEqual(await p.evaluate(()=>[...new Set(commentaryEntries.map(e=>e.authorId))].sort()),['chrysostom','hippolytus','tertullian']);
  assert.ok(await p.evaluate(()=>commentaryMatches(60,3,5).some(e=>e.authorId==='tertullian'&&directCommentary(e,60,3,5))));
  assert.ok(await p.evaluate(()=>commentaryEntries.some(e=>e.authorId==='tertullian'&&e.biblicalParallels.some(r=>r.evidence==='source-note'&&r.contextEnd-r.contextStart>1))));
