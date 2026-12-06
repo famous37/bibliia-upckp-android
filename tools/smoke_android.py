@@ -67,10 +67,39 @@ def launch():
     adb("shell", "am", "start", "-W", "-n", PACKAGE + "/.ReaderActivity")
 
 
+def acknowledge_immersive_confirmation(timeout=12):
+    """Acknowledge the Android SystemUI first-run immersive education dialog."""
+    deadline = time.monotonic() + timeout
+    while time.monotonic() < deadline:
+        raw = adb("exec-out", "uiautomator", "dump", "/dev/tty")
+        start, end = raw.find("<?xml"), raw.find("</hierarchy>")
+        if start >= 0 and end > start:
+            nodes = list(ElementTree.fromstring(raw[start:end + len("</hierarchy>")]).iter("node"))
+            for node in nodes:
+                if node.get("package") != "com.android.systemui":
+                    continue
+                label = node.get("text", "") or node.get("content-desc", "")
+                if label.lower().strip() not in ("got it", "ok"):
+                    continue
+                if "Viewing full screen" not in raw and "immersive" not in raw.lower():
+                    continue
+                bounds = re.fullmatch(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", node.get("bounds", ""))
+                if bounds:
+                    left, top, right, bottom = map(int, bounds.groups())
+                    adb("shell", "input", "tap", str((left+right)//2), str((top+bottom)//2))
+                    print("Acknowledged Android SystemUI immersive education", flush=True)
+                    time.sleep(1)
+                    return
+            if any(n.get("package") == PACKAGE and "На початку створив Бог" in n.get("text", "") for n in nodes):
+                return
+        time.sleep(.5)
+
+
 def main():
     launch()
     find("Буття")
     tap("Повноекранне читання")
+    acknowledge_immersive_confirmation()
     find("На початку створив Бог")
     raw=adb("exec-out","uiautomator","dump","/dev/tty")
     for label in ("Вийти з повноекранного режиму","Старий Завіт","Тлумачення глави","Повноекранне читання"):
