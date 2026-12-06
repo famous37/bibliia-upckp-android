@@ -158,6 +158,16 @@ def main():
         if bid in excluded or uk[bid]['count']!=en[bid]['count']:continue
         u=u_targets.get(str(bid),{});e=e_targets.get(str(bid),{})
         aligned[str(bid)]=[int(c) for c in e if c in u and e[c] and (uk[bid]['section']=='new' or u[c]==e[c])]
+    from english_appendix_editorial import apply_editorial
+    apply_editorial(source,result)
+    residual=[]
+    for doc in result['documents']:
+        for sec in doc['sections']:
+            for block in sec['blocks']:
+                groups=[c['runs'] for row in block['rows'] for c in row] if block['kind']=='table' else [block['runs']]
+                for runs in groups:
+                    t=''.join(r[0] for r in runs)
+                    if cyr.search(t):residual.append(t)
     result['alignedChapters']=aligned
     result['translation']={'source':'Ukrainian church appendices','method':'machine-assisted','model':MODEL,'revision':REV}
     write(ROOT/'en/church-appendices.json',result)
