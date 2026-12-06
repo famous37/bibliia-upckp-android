@@ -140,6 +140,14 @@ try{
  await p.waitForFunction(()=>current?.b.id===60&&current?.ch.n===6&&!freezing);
  assert.equal(await p.locator('.flash .num').first().textContent(),'40');
  assert.match(await p.locator('.reference-destination').textContent(),/6:40/);
+ // Linked verse placement and a common scrolling-chrome transition.
+ const anchor=await p.evaluate(()=>{
+   const verse=document.querySelector('.flash'),r=verse.getBoundingClientRect(),style=getComputedStyle(verse);
+   const surfaces=['.top','#nav','.reference-bar'].map(s=>getComputedStyle(document.querySelector(s)).transitionDuration);
+   return {top:r.top,edge:readingTop(),bottom:r.bottom,nav:document.querySelector('#nav').getBoundingClientRect().top,outline:style.outlineStyle,shadow:style.boxShadow,surfaces};
+ });
+ assert.ok(anchor.top>=anchor.edge+10&&anchor.bottom<=anchor.nav&&anchor.outline==='none'&&anchor.shadow.includes('inset'),JSON.stringify(anchor));
+ assert.ok(anchor.surfaces.every(s=>s===anchor.surfaces[0]),JSON.stringify(anchor.surfaces));
  for(const [width,height] of [[320,568],[393,852],[852,393]]){
    await p.setViewportSize({width,height});
    const bounds=await p.evaluate(()=>{
@@ -180,6 +188,7 @@ try{
  assert.ok(johnLink,'De oratione VI must contain a clickable reference covering John 6:35');
  await p.locator('#sheet .commentary-text [data-bible-ref="'+johnLink+'"]').first().click();
  await p.waitForFunction(()=>current?.b.id===60&&current?.ch.n===6&&!freezing);
+ assert.ok(await p.evaluate(()=>document.querySelector('.flash').getBoundingClientRect().top>=readingTop()+10));
  await p.locator('.reference-return').click();
  await p.waitForFunction(()=>current?.b.id===61&&current?.ch.n===6&&!freezing&&!overlay.hidden&&sheet.classList.contains('reading-sheet'));
  assert.match(await p.locator('#sheet-title').textContent(),/Про молитву/);

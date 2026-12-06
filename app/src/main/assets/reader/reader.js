@@ -303,9 +303,7 @@ function restoreReferenceOrigin(origin){
     selectedRow=origin.selectedRow;commentaryFromVerse=origin.commentaryFromVerse;commentaryAuthorSelected=origin.commentaryAuthorSelected;
     if(origin.focusReading&&!focusReading)setFocusReading(true);
     if(origin.sheet){
-      sheetOpen(origin.sheet.title,origin.sheet.body);
-      sheet.classList.toggle('reading-sheet',origin.sheet.reading);
-      sheet.querySelector('.sheet-body').scrollTop=origin.sheet.scroll;
+      sheetOpen(origin.sheet.title,origin.sheet.body,{reading:origin.sheet.reading,scroll:origin.sheet.scroll});
     }
     syncReferenceReturn();
   }));
@@ -574,8 +572,7 @@ function showCommentaryText(i){
   const title=(e.authorId==='tertullian')?workCycle(e)+' · '+workTitle(e):workTitle(e);
   const citation=context?ref(current.b,current.ch.n,v):workCitation(e);
   const metadata=[e.author||fatherName(e.authorId||'chrysostom'),e.authorId==='hippolytus'?'Книга '+volumeGroup(e):workVolume(e),(e.authorId==='tertullian')&&context?(directCommentary(e,context.book,context.chapter,context.verse)?'Тлумачення':'Біблійні паралелі'):''].filter(Boolean).join(' · ');
-  sheetOpen(title,'<p class="ref commentary-reference">'+(context?referenceButton(context.book,context.chapter,context.verse,context.verse,citation):esc(citation))+'</p><p class="sub commentary-author">'+esc(metadata)+'</p>'+(e.authorId==='tertullian'?'':passageMarkup(e,context))+workBody(e,v,current?.b.id??null,current?.ch.n??null)+actButton('commentary-list-back','До тлумачень','action','prev'));
-  sheet.classList.add('reading-sheet');
+  sheetOpen(title,'<p class="ref commentary-reference">'+(context?referenceButton(context.book,context.chapter,context.verse,context.verse,citation):esc(citation))+'</p><p class="sub commentary-author">'+esc(metadata)+'</p>'+(e.authorId==='tertullian'?'':passageMarkup(e,context))+workBody(e,v,current?.b.id??null,current?.ch.n??null)+actButton('commentary-list-back','До тлумачень','action','prev'),{reading:true});
 }
 const CANON_ARTICLE_ID=94;
 function loadCatalogFor(lang){
@@ -664,9 +661,8 @@ function animateReading(element,kind='page'){
   if(!element?.animate)return;
   for(const a of element.getAnimations())a.cancel();
   if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  const sheetMotion=kind==='sheet',chrome=kind==='chrome';
-  // Fade only: neither the verse anchor nor the dialog may leave the safe area, even for a single animation frame.
-  element.animate([{opacity:sheetMotion?.88:.96},{opacity:1}],{duration:sheetMotion?160:chrome?140:160,easing:'cubic-bezier(.2,.75,.25,1)',fill:'none'});
+  // Shared motion curve; no translation or scale that could clip content.
+  element.animate([{opacity:kind==='shade'?0:.94},{opacity:1}],{duration:160,easing:'cubic-bezier(.2,.75,.25,1)',fill:'none'});
 }
 function activeTab(){return view==='scans'||view==='article'?'books':view;}
 function syncFullscreenControl(){
@@ -722,21 +718,25 @@ function goTab(v){
   if(v==='fathers'&&language==='uk'){fatherPath=[];fatherScroll=[];fatherQuery='';fatherLimit=60;showFathers();}
   animateReading(page);
 }
-function sheetOpen(title,body){
+function sheetOpen(title,body,{reading=false,scroll=0}={}){
   window.getSelection()?.removeAllRanges();
   const fresh=overlay.hidden;
   if(fresh)sheetFocus=document.activeElement;
-  sheet.classList.remove('reading-sheet');
+  // Apply final geometry before showing or focusing the dialog.
+  sheet.classList.toggle('reading-sheet',reading);
   const back=/(?:data-action="(?:commentary-list-back|commentary-authors|commentary-back|about-back)")/.test(body);
   sheet.innerHTML='<header class="sheet-head">'+(back?'<button class="icon-button sheet-back" data-action="sheet-back" aria-label="'+esc(tr('Назад','Back'))+'">'+icon('prev')+'</button>':'')+'<h2 id="sheet-title">'+esc(title)+'</h2><button class="icon-button sheet-close" data-action="close" aria-label="'+esc(tr('Закрити','Close'))+'">'+icon('close')+'</button></header><div class="sheet-body">'+body+'</div>';
-  overlay.hidden=false;syncReferenceReturn();sheet.scrollTop=0;sheet.querySelector('.sheet-body').scrollTop=0;sheet.querySelector('.sheet-close').focus({preventScroll:true});
-  animateReading(sheet,fresh?'sheet':'page');
-  if(fresh&&$('shade').animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)$('shade').animate([{opacity:0},{opacity:1}],{duration:210,easing:'ease-out'});
+  overlay.hidden=false;syncReferenceReturn();sheet.scrollTop=0;
+  sheet.querySelector('.sheet-close').focus({preventScroll:true});
+  sheet.querySelector('.sheet-body').scrollTop=scroll;
+  animateReading(sheet);
+  if(fresh)animateReading($('shade'),'shade');
   [document.querySelector('.top'),main,nav,$('exit-fullscreen')].forEach(e=>{e.inert=true;e.setAttribute('aria-hidden','true');});
 }
 function closeSheet(restore=true){
   if(overlay.hidden)return;
   window.getSelection()?.removeAllRanges();
+  for(const el of [sheet,$('shade')])for(const animation of el.getAnimations())animation.cancel();
   overlay.hidden=true;sheet.innerHTML='';syncReferenceReturn();
   [document.querySelector('.top'),main,nav,$('exit-fullscreen')].forEach(e=>{e.inert=false;e.removeAttribute('aria-hidden');});
   if(restore&&sheetFocus&&sheetFocus.isConnected)sheetFocus.focus({preventScroll:true});
@@ -809,8 +809,14 @@ async function openChapter(id,n,r=null,opts={}){
     requestAnimationFrame(()=>{
       if(token!==version)return;
       if(row){
-        main.scrollTop+=row.getBoundingClientRect().top-readingTop()-(Number(opts.y)||0)+2;
-        if(opts.flash){const highlighted=[...page.querySelectorAll('[data-row]')].filter(el=>Number(el.dataset.row)>=Number(r)&&Number(el.dataset.row)<=Number(opts.rangeEnd??r)&&!el.closest('details'));highlighted.forEach(el=>el.classList.add('flash'));setTimeout(()=>highlighted.forEach(el=>el.classList.remove('flash')),2000);}
+        if(opts.flash){
+          const highlighted=[...page.querySelectorAll('[data-row]')].filter(el=>Number(el.dataset.row)>=Number(r)&&Number(el.dataset.row)<=Number(opts.rangeEnd??r)&&!el.closest('details'));
+          highlighted.forEach(el=>el.classList.add('flash'));
+          setTimeout(()=>highlighted.forEach(el=>el.classList.remove('flash')),2000);
+        }
+        // Keep explicit targets below translucent chrome; preserve saved-position offsets.
+        const gap=opts.flash?12:-2;
+        main.scrollTop+=row.getBoundingClientRect().top-readingTop()-(Number(opts.y)||0)-gap;
       }else main.scrollTop=0;
       freezing=false;savePlace();syncReferenceReturn();if(!opts.seamless)animateReading(page);
     });

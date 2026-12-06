@@ -38,7 +38,7 @@ h2{font-size:1.12rem}h3{font-size:1rem}
 .words{flex:1;overflow-wrap:anywhere;font:400 var(--size)/var(--leading) var(--face)}
 .para{color:var(--muted)}.appendix .para{color:var(--ink)}
 .marked .num,.para.marked{box-shadow:inset 3px 0 var(--green);padding-left:6px}
-.flash{outline:1px solid var(--green);background:var(--tint)}
+.flash{outline:none;box-shadow:inset 0 0 0 1px var(--green);background:var(--tint)}
 .notes{margin:12px 0;border-block:1px solid var(--line)}
 .notes summary{min-height:47px;padding:13px 0;color:var(--green);font-size:.92rem;font-weight:650;cursor:pointer}
 .note{font:1rem/1.55 var(--face);overflow-wrap:anywhere;padding:8px 0}
@@ -555,3 +555,10 @@ body.is-scrolling .top,body.is-scrolling #nav{background:var(--chrome-scroll);bo
 .focus-reading #main{scroll-padding-top:calc(var(--safe-top) + 8px);scroll-padding-bottom:calc(var(--safe-bottom) + 16px)}
 .focus-reading .wrap{padding-top:calc(var(--safe-top) + 12px);padding-bottom:calc(var(--safe-bottom) + 20px)}
 @media(max-height:500px) and (orientation:landscape){.reference-caption{flex-direction:row;align-items:center;gap:8px;flex-wrap:nowrap}.reference-destination,.reference-origin{min-width:0}}
+
+/* Shared scrolling chrome and non-shifting passage highlight. */
+.top,#nav,.reference-bar{transition:background-color 160ms var(--motion-ease),border-color 160ms var(--motion-ease)}
+body.is-scrolling .reference-bar{background:var(--chrome-scroll);border-color:transparent}
+.verse.flash,.para.flash{outline:none;box-shadow:inset 0 0 0 1px var(--green);background:var(--tint)}
+@media(prefers-reduced-motion:reduce){.top,#nav,.reference-bar{transition:none!important}}
+@media(prefers-reduced-transparency:reduce){body.is-scrolling .reference-bar{background:var(--paper);border-color:var(--line);backdrop-filter:none;-webkit-backdrop-filter:none}}
