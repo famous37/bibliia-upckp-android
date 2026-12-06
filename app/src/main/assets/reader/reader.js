@@ -123,7 +123,7 @@ function compactRanges(ranges){
   }
   return merged;
 }
-function rangeCitation(r){const b=byId.get(r.book);return ref(b,r.chapter,r.first)+(r.first===r.last?'':'–'+r.last);}
+function rangeCitation(r){const b=byId.get(r.book);return ref(b,r.chapter,r.first)+(r.endChapter&&r.endChapter!==r.chapter?'–'+r.endChapter+(r.last?':'+r.last:''):r.first===r.last?'':'–'+r.last);}
 // Unified passage labels; chapter-level evidence is not promoted to verse-level evidence.
 function passageRefs(e,context=null,paragraph=null){
   let ranges=[];
@@ -165,6 +165,78 @@ function referenceButton(book,chapter,first,last,label){
   return refTarget(book,chapter,first,last)?'<button type="button" class="bible-ref-link" data-bible-ref="'+[book,chapter,first,last].join(':')+'" aria-label="'+esc(tr('Перейти: ','Go to: ')+rangeCitation({book,chapter,first,last}))+'">'+esc(label)+'</button>':esc(label);
 }
 function rangeLink(r){return referenceButton(r.book,r.chapter,r.first,r.last,rangeCitation(r));}
+function appendixRefValid(r){
+  const end=r.endChapter||r.chapter;
+  return end===r.chapter?refTarget(r.book,r.chapter,r.first,r.last):
+    end>r.chapter&&refTarget(r.book,r.chapter,r.first,r.first)&&refTarget(r.book,end,r.last,r.last)&&Boolean(r.first)===Boolean(r.last);
+}
+function appendixRefButton(r,label,html=null){
+  if(!appendixRefValid(r))return html??esc(label);
+  const data=[r.book,r.chapter,r.first,r.last,...(r.endChapter&&r.endChapter!==r.chapter?[r.endChapter]:[])].join(':');
+  return '<button type="button" class="bible-ref-link" data-bible-ref="'+data+'" aria-label="'+esc(tr('Перейти: ','Go to: ')+rangeCitation(r))+'">'+(html??esc(label))+'</button>';
+}
+// Appendix documents explicitly name books or supply the book in a Gospel table column.
+// Keep comparison-edition numbering and incomplete citations plain rather than guessing.
+function appendixRefs(text,bookHint=null,articleId=null){
+  const {aliases:original,key}=refAliases(),aliases=new Map(original),out=[];
+  const extras=language==='uk'?{'Числ':3,'Премудр. Соломона':31,'Премудр Соломона':31,'Премудр':31,'Ісая':34,'Юд':71,'Іуд':71,'Флп':78,'Сол':81,'Єзек':39,'Іс Нав':6,'Прем. Сол':31,'Премудр. Ісуса сина Сирахового':32,'Посл. Єр':37}: {'Matt':61,'Mk':62,'Lk':59,'Jn':60,'Isa':34,'Heb':86,'Gen':0,'Ps':27,'2 Macc':23,'1 Macc':22,'3 Macc':24,'Tob':19,'Jude':71,'1 Tim':82,'2 Thess':81,'Acts':87,'Amos':47};
+  delete extras['Сол']; // No unqualified Thessalonian epistle.
+  for(const [name,id] of Object.entries(extras))if(byId.has(id))aliases.set(key(name),id);
+  const quote=s=>s.replace(/[.*+?^$\{\}()|[\]\\]/g,ch=>'\\'+ch).replace(/ /g,'\\s+');
+  const names=[...aliases.keys()].sort((a,b)=>b.length-a.length).map(quote).join('|');
+  const named=new RegExp('(^|[^\\p{L}\\p{N}])('+names+')\\.?\\s*(?=\\d|гл\\.|ch\\.)','giu');
+  const passage=/^(\d{1,3})\s*[:,]\s*(\d{1,3})(?:\s*[–—-]\s*(\d{1,3})(?:\s*[:,]\s*(\d{1,3}))?)?/;
+  const chapterOnly=/^(?:(?:гл\.|ch\.)\s*)?(\d{1,3})(?:\s*[–—-]\s*(\d{1,3}))?/i;
+  function add(start,end,r){
+    if(end<=start||/^\d/.test(text.slice(end)))return false;
+    // Do not connect the KJV comparison Psalm to the LXX numbering of this edition.
+    if(articleId===94&&r.book===27&&r.chapter===40&&r.first===6&&/\bKJV\b/.test(text))return false;
+    if(!appendixRefValid(r))return false;
+    out.push({start,end,...r});return true;
+  }
+  function at(book,start,num,allowChapter){
+    let m=passage.exec(text.slice(num)),end,r;
+    if(m){
+      end=num+m[0].length;
+      // An interrupted digit sequence from PDF extraction must not become a different verse.
+      if(/^\s+\d/.test(text.slice(end))&&/^\s+\d(?:[.;,)]|$)/.test(text.slice(end)))return num;
+      r={book,chapter:+m[1],first:+m[2],last:+(m[4]||m[3]||m[2]),endChapter:m[4]?+m[3]:+m[1]};
+    }else if(allowChapter&&(m=chapterOnly.exec(text.slice(num)))){
+      end=num+m[0].length;
+      if(byId.get(book)?.count===1&&!/^(?:гл\.|ch\.)/i.test(m[0]))r={book,chapter:1,first:+m[1],last:+(m[2]||m[1])};
+      else r={book,chapter:+m[1],first:0,last:0,endChapter:+(m[2]||m[1])};
+    }else return num;
+    add(start,end,r);
+    let c=r.endChapter||r.chapter;
+    // Same-book continuation: semicolon + chapter/verse, comma + additional verses.
+    if(!r.first)return end;
+    for(let i=0;i<30;i++){
+      const tail=text.slice(end);
+      const next=tail.match(/^\s*;\s*(\d{1,3})\s*[:,]\s*(\d{1,3})(?:\s*[–—-]\s*(\d{1,3})(?:\s*[:,]\s*(\d{1,3}))?)?/);
+      const same=next?null:tail.match(/^\s*[,\.]\s*(\d{1,3})(?:\s*[–—-]\s*(\d{1,3}))?(?!\d|\s*[:,]\s*\d)/);
+      if(!next&&!same)break;
+      const z=next||same,begin=end+z[0].search(/\d/),finish=end+z[0].length;
+      const rr=next?{book,chapter:+z[1],first:+z[2],last:+(z[4]||z[3]||z[2]),endChapter:z[4]?+z[3]:+z[1]}:{book,chapter:c,first:+z[1],last:+(z[2]||z[1])};
+      add(begin,finish,rr);c=rr.endChapter||rr.chapter;end=finish;
+    }
+    return end;
+  }
+  if(bookHint!==null){
+    const numbers=/\d{1,3}\s*[:,]\s*\d{1,3}/g;let m;
+    while((m=numbers.exec(text))){const end=at(bookHint,m.index,m.index,false);numbers.lastIndex=Math.max(numbers.lastIndex,end);}
+  }else{
+    let m;while((m=named.exec(text))){
+      const book=aliases.get(key(m[2])),start=m.index+m[1].length,num=named.lastIndex;
+      const end=at(book,start,num,true);named.lastIndex=Math.max(named.lastIndex,end);
+    }
+  }
+  return out.sort((a,b)=>a.start-b.start).filter((r,i,a)=>!i||r.start>=a[i-1].end);
+}
+function appendixText(text,articleId=null){
+  let html='',at=0;
+  for(const r of appendixRefs(text,null,articleId)){html+=esc(text.slice(at,r.start))+appendixRefButton(r,text.slice(r.start,r.end));at=r.end;}
+  return html+esc(text.slice(at));
+}
 // Preserve original punctuation; recognize named references and unambiguous same-book continuations.
 function parsedRefs(text,{notes=false,entry=null,paragraph=null}={}){
   const {aliases,key,pattern}=refAliases(),out=[];
@@ -243,7 +315,7 @@ function syncReferenceReturn(){
   referenceBar.inert=!overlay.hidden;
   if(!active)return;
   referenceBar.setAttribute('aria-label',tr('Біблійна навігація','Passage navigation'));
-  const kind=origin.sheet?.info?tr('До інформації','To information'):origin.sheet?.reading||(!origin.sheet&&prev.view==='fathers')?tr('До тлумачення','To commentary'):origin.sheet||origin.openNotes?.some(Boolean)?tr('До приміток','To notes'):tr('До попереднього місця','To previous passage');
+  const kind=origin.sheet?.info?tr('До інформації','To information'):prev.view==='article'||prev.view==='scans'?tr('До додатка','To appendix'):origin.sheet?.reading||(!origin.sheet&&prev.view==='fathers')?tr('До тлумачення','To commentary'):origin.sheet||origin.openNotes?.some(Boolean)?tr('До приміток','To notes'):tr('До попереднього місця','To previous passage');
   referenceReturn.innerHTML=icon('prev')+'<span>'+esc(tr('Назад','Back'))+'</span>';
   referenceReturn.setAttribute('aria-label',kind);
   referenceReturn.title=kind;
@@ -276,20 +348,21 @@ function captureReferenceOrigin(){
 async function followBibleRef(raw){
   if(refBusy||switchingLanguage||freezing)return;
   const parts=raw.split(':').map(Number);
-  if(parts.length!==4||!refTarget(...parts))return;
-  const [book,chapter,first,last]=parts;
+  if(parts.length!==4&&parts.length!==5)return;
+  const [book,chapter,first,last,endChapter=chapter]=parts;
+  if(!appendixRefValid({book,chapter,first,last,endChapter}))return;
   refBusy=true;
   const startVersion=version,wasOpen=!overlay.hidden,source=sheet.querySelector('.sheet-body');
   try{
     const chapters=await getBook(book),ch=chapters.find(c=>c.n===chapter);
     if(version!==startVersion||switchingLanguage||wasOpen!==!overlay.hidden||(wasOpen&&source!==sheet.querySelector('.sheet-body')))return;
     const row=first?ch?.rows.findIndex(([v])=>verseIncludes(v,first)):-1;
-    const end=first?ch?.rows.findIndex(([v])=>verseIncludes(v,last)):-1;
+    const end=first?(endChapter===chapter?ch?.rows.findIndex(([v])=>verseIncludes(v,last)):ch?.rows.findLastIndex(([v])=>parseInt(v,10)>0)):-1;
     if(!ch||(first&&(row<0||end<row))){showToast(tr('Посилання відсутнє в цій редакції','Reference not available in this edition'));return;}
     const origin=captureReferenceOrigin();
     pushHistory();
     historyStack.at(-1).linkOrigin=origin;
-    historyStack.at(-1).linkTarget={book,chapter,first,last};
+    historyStack.at(-1).linkTarget={book,chapter,first,last,endChapter};
     if(focusReading)setFocusReading(false);
     await openChapter(book,chapter,first?row:null,{flash:!!first,rangeEnd:first?end:null});
     syncReferenceReturn();
@@ -803,6 +876,9 @@ async function openChapter(id,n,r=null,opts={}){
       }
       if(inNotes){content+='</details>';inNotes=false;}
       if(app&&i===0&&fold(t)===fold(title))return;
+      if(app&&!(v>0)){
+        content+='<p class="para appendix-paragraph'+(saved.has(i)?' marked':'')+'" data-row="'+i+'"><span class="words">'+appendixText(t,b.id)+'</span></p>';return;
+      }
       content+='<button class="'+(v?'verse':'para')+(saved.has(i)?' marked':'')+'" data-row="'+i+'" data-select="'+i+'">'+(v?'<span class="num">'+v+'</span>':'')+'<span class="words">'+esc(t)+'</span></button>';
     });
     if(inNotes)content+='</details>';
@@ -850,7 +926,7 @@ function selectVerse(r){
   selectedRow=r;chapterCommentaryFromVerse=false;
   const c=current,[v,t]=c.ch.rows[r];
   const found=marks.some(x=>x.b===c.b.id&&x.c===c.ch.n&&x.r===r);
-  sheetOpen(ref(c.b,c.ch.n,v),'<blockquote>'+esc(t)+'</blockquote>'+verseNotesMarkup(c,v,t)+actButton('mark',found?'Прибрати із закладок':'Додати до закладок','action','saved')+actButton('copy','Скопіювати уривок','action','copy')+actButton('share','Поділитися','action','share')+(v>0&&commentaryMatches(c.b.id,c.ch.n,v).length?actButton('verse-commentary',commentaryHeading(commentaryMatches(c.b.id,c.ch.n,v),c.b.id,c.ch.n,v),'action','fathers'):v>0&&commentaryMatches(c.b.id,c.ch.n).length?actButton('chapter-from-verse',commentaryHeading(commentaryMatches(c.b.id,c.ch.n),c.b.id,c.ch.n),'action','fathers'):''));
+  sheetOpen(ref(c.b,c.ch.n,v),'<blockquote>'+(c.b.section==='app'?appendixText(t,c.b.id):esc(t))+'</blockquote>'+verseNotesMarkup(c,v,t)+actButton('mark',found?'Прибрати із закладок':'Додати до закладок','action','saved')+actButton('copy','Скопіювати уривок','action','copy')+actButton('share','Поділитися','action','share')+(v>0&&commentaryMatches(c.b.id,c.ch.n,v).length?actButton('verse-commentary',commentaryHeading(commentaryMatches(c.b.id,c.ch.n,v),c.b.id,c.ch.n,v),'action','fathers'):v>0&&commentaryMatches(c.b.id,c.ch.n).length?actButton('chapter-from-verse',commentaryHeading(commentaryMatches(c.b.id,c.ch.n),c.b.id,c.ch.n),'action','fathers'):''));
 }
 function markOrSend(a){
   const {b,ch}=current,r=selectedRow,[v,t]=ch.rows[r], title=ref(b,ch.n,v);
@@ -858,7 +934,7 @@ function markOrSend(a){
     const exists=marks.some(x=>x.b===b.id&&x.c===ch.n&&x.r===r);
     marks=marks.filter(x=>!(x.b===b.id&&x.c===ch.n&&x.r===r));
     if(!exists)marks.unshift({b:b.id,c:ch.n,r,v,text:t});
-    put('marks',marks);page.querySelector('[data-select="'+r+'"]').classList.toggle('marked',!exists);showToast(exists?'Закладку прибрано':'Додано до закладок');
+    put('marks',marks);page.querySelector('[data-row="'+r+'"]')?.classList.toggle('marked',!exists);showToast(exists?'Закладку прибрано':'Додано до закладок');
   }else{
     const clip=t+'\n'+title+(b.id===CANON_ARTICLE_ID?' · '+ch.author:b.section==='app'?'':' · '+editionName(b));
     if(window.BibleAndroid){if(a==='copy')BibleAndroid.copy(clip);else BibleAndroid.share(clip);if(a==='copy')showToast('Уривок скопійовано');}
@@ -956,13 +1032,31 @@ function resultRow(h){
   return '<button class="row" data-open="'+h.b+'" data-c="'+h.c+'" data-r="'+h.r+'"><span class="row-main"><span class="ref">'+esc(ref(b,h.c,h.v))+(h.v===-1?' · Примітка':'')+'</span><span class="row-text">'+esc(h.text)+'</span></span>'+icon('next','end')+'</button>';
 }
 function showMarks(){page.innerHTML=heading('Закладки')+(marks.length?marks.map(resultRow).join(''):empty('saved','Поки що немає закладок','Торкніться вірша під час читання й виберіть «Додати до закладок».'));}
-function appendixRuns(runs){
-  return runs.map(([t,b,i,v])=>{let s=esc(t).replace(/\n/g,'<br>');if(v==='sub'||v==='sup')s='<'+v+'>'+s+'</'+v+'>';if(b)s='<strong>'+s+'</strong>';if(i)s='<em>'+s+'</em>';return s;}).join('');
+function appendixRuns(runs,bookHint=null,link=true){
+  const text=runs.map(r=>r[0]).join(''),spans=[];let pos=0;
+  for(const [t,b,i,v] of runs){spans.push({start:pos,end:pos+t.length,b,i,v});pos+=t.length;}
+  function render(start,end){
+    return spans.filter(r=>r.end>start&&r.start<end).map(r=>{
+      let s=esc(text.slice(Math.max(start,r.start),Math.min(end,r.end))).replace(/\n/g,'<br>');
+      if(r.v==='sub'||r.v==='sup')s='<'+r.v+'>'+s+'</'+r.v+'>';
+      if(r.b)s='<strong>'+s+'</strong>';if(r.i)s='<em>'+s+'</em>';return s;
+    }).join('');
+  }
+  let html='',at=0;
+  for(const r of link?appendixRefs(text,bookHint):[]){html+=render(at,r.start)+appendixRefButton(r,text.slice(r.start,r.end),render(r.start,r.end));at=r.end;}
+  return html+render(at,text.length);
 }
 function appendixBlock(b){
-  if(b.kind==='table')return '<div class="appendix-table" tabindex="0" aria-label="Таблиця; прокручується горизонтально"><table>'+b.rows.map(row=>'<tr>'+row.map(c=>{const tag=c.header?'th':'td';return '<'+tag+' colspan="'+Math.min(20,Math.max(1,Number(c.colspan)||1))+'" rowspan="'+Math.min(200,Math.max(1,Number(c.rowspan)||1))+'">'+appendixRuns(c.runs)+'</'+tag+'>';}).join('')+'</tr>').join('')+'</table></div>';
-  if(b.kind==='heading')return '<h2>'+appendixRuns(b.runs)+'</h2>';
-  return '<p>'+appendixRuns(b.runs)+'</p>';
+  if(b.kind==='table')return '<div class="appendix-table" tabindex="0" aria-label="Таблиця; прокручується горизонтально"><table>'+b.rows.map(row=>{
+    // The four final columns are Matthew, Mark, Luke and John, on numbered event rows.
+    const gospelRow=appendixId==='harmony'&&row.length>=6&&/^\s*\d+\s*$/.test(row[0].runs.map(r=>r[0]).join(''));
+    return '<tr>'+row.map((c,i)=>{
+      const tag=c.header?'th':'td',hint=gospelRow&&i>=row.length-4?[61,62,59,60][i-row.length+4]:null;
+      return '<'+tag+' colspan="'+Math.min(20,Math.max(1,Number(c.colspan)||1))+'" rowspan="'+Math.min(200,Math.max(1,Number(c.rowspan)||1))+'">'+appendixRuns(c.runs,hint,appendixId!=='psalms')+'</'+tag+'>';
+    }).join('')+'</tr>';
+  }).join('')+'</table></div>';
+  if(b.kind==='heading')return '<h2>'+appendixRuns(b.runs,null,appendixId!=='psalms')+'</h2>';
+  return '<p>'+appendixRuns(b.runs,null,appendixId!=='psalms')+'</p>';
 }
 async function showScans(){
   const token=version,id=appendixId;
@@ -1104,7 +1198,9 @@ function act(a){
   }
 }
 document.addEventListener('click',e=>{
-  const el=e.target.closest('button');if(!el||el.disabled||!el.isConnected||switchingLanguage)return;
+  const el=e.target.closest('button');
+  if(!el){const para=e.target.closest('.appendix-paragraph[data-row]');if(para&&overlay.hidden&&!switchingLanguage&&!window.getSelection()?.toString().trim()&&performance.now()-lastSelectionChange>350)selectVerse(+para.dataset.row);return;}
+  if(el.disabled||!el.isConnected||switchingLanguage)return;
   if(el.id==='fullscreen'||el.id==='exit-fullscreen'){if(focusReading||!$('fullscreen').hidden)setFocusReading(!focusReading);return;}
   if(el.id==='brand'){goTab('reader');return;}if(el.id==='appearance'){settings();return;}if(el.id==='about'){about();return;}
   const d=el.dataset;
@@ -1145,8 +1241,8 @@ window.readerBack=()=>{
     savePlace();section=prev.section;filter=prev.filter;query=prev.query;scan=prev.scan;appendixId=prev.appendixId||'paremii';
     if(prev.view==='reader'){openChapter(prev.place.b,prev.place.c,prev.place.r,{y:prev.place.y}).then(()=>{if(prev.linkOrigin)restoreReferenceOrigin(prev.linkOrigin);});}
     else if(prev.view==='article'&&prev.article){openChapter(prev.article.b,prev.article.c,prev.article.r,{y:prev.article.y}).then(()=>{if(prev.linkOrigin)restoreReferenceOrigin(prev.linkOrigin);});}
-    else{enter(prev.view);if(view==='books')showBooks();if(view==='search')showSearch();if(view==='saved')showMarks();if(view==='scans')showScans();if(view==='fathers'){fatherPath=prev.fatherPath||[];fatherScroll=prev.fatherScroll||[];fatherQuery=prev.fatherQuery||'';fatherLimit=prev.fatherLimit||60;showFathers();}main.scrollTop=prev.scroll;}
-    if(prev.linkOrigin&&prev.view!=='reader'&&prev.view!=='article')restoreReferenceOrigin(prev.linkOrigin);
+    else{enter(prev.view);if(view==='books')showBooks();if(view==='search')showSearch();if(view==='saved')showMarks();if(view==='scans'){showScans().then(()=>{if(view==='scans'){main.scrollTop=prev.scroll;if(prev.linkOrigin)restoreReferenceOrigin(prev.linkOrigin);}});}if(view==='fathers'){fatherPath=prev.fatherPath||[];fatherScroll=prev.fatherScroll||[];fatherQuery=prev.fatherQuery||'';fatherLimit=prev.fatherLimit||60;showFathers();}main.scrollTop=prev.scroll;}
+    if(prev.linkOrigin&&prev.view!=='reader'&&prev.view!=='article'&&prev.view!=='scans')restoreReferenceOrigin(prev.linkOrigin);
     syncReferenceReturn();return true;
   }
   if(view==='article'||view==='scans'){returnToAppendices();return true;}

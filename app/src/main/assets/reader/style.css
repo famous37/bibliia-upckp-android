@@ -602,3 +602,9 @@ body.is-scrolling #reader-chrome{box-shadow:none}
 #reader-chrome .reference-caption{min-width:0}
 #reader-chrome .reference-destination{font-weight:650}
 @media(prefers-reduced-transparency:reduce){body.is-scrolling #reader-chrome{box-shadow:inset 0 -1px 0 var(--line)}}
+
+/* Appendix prose stays selectable; links share the reader's inline visual language. */
+.appendix-paragraph{display:block;cursor:text;min-height:0;color:var(--ink);padding-block:7px}
+.appendix-paragraph .words,.appendix-document p,.appendix-table td{-webkit-user-select:text;user-select:text}
+.appendix-paragraph .bible-ref-link,.appendix-document .bible-ref-link{font:inherit;line-height:inherit;white-space:normal;min-width:0;max-width:100%;overflow-wrap:anywhere}
+.appendix-table .bible-ref-link{padding-inline:1px}
