@@ -56,6 +56,8 @@ try{
  assert.deepEqual(await p.evaluate(()=>[...new Set(commentaryEntries.map(e=>e.authorId))].sort()),['chrysostom','hippolytus','jerome']);
  assert.ok(await p.evaluate(()=>commentaryMatches(60,3,16).some(e=>e.authorId==='chrysostom')));
  assert.ok(await p.evaluate(()=>commentaryMatches(61,5).some(e=>e.authorId==='jerome')));
+ assert.ok(await p.evaluate(()=>commentaryMatches(40,1,1).some(e=>e.authorId==='hippolytus')));
+ assert.ok(await p.evaluate(()=>commentaryMatches(40,2).some(e=>e.authorId==='hippolytus')));
  await p.click('[data-tab="fathers"]');
  await p.waitForSelector('.father-author-list');
  assert.equal(await p.locator('.father-author-list .father-group').count(),3);
