@@ -65,7 +65,8 @@ try{
  assert.equal(await p.locator('#sheet [data-action="chapter-from-verse"]').count(),1);
  await p.locator('#sheet [data-action="verse-commentary"]').click();
  await p.locator('#sheet [data-action="commentary-author:chrysostom"]').click();
- await p.locator('#sheet .work-row').first().click();
+ if(await p.locator('#sheet .work-row').count())await p.locator('#sheet .work-row').first().click();
+ await p.waitForSelector('#sheet .commentary-text');
  assert.match(await p.locator('#sheet .commentary-text').textContent(),/Maker of all things/);
  assert.ok(await p.locator('#sheet [data-bible-ref="0:1:3:5"]').count());
  await p.click('[data-action="close"]');
