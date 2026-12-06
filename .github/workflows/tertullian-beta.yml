@@ -163,7 +163,18 @@ jobs:
           fi
           "$ANDROID_HOME/emulator/emulator" -avd bible -no-window -noaudio -no-boot-anim -no-snapshot -gpu swiftshader_indirect >"$RUNNER_TEMP/emulator.log" 2>&1 &
           emulator_pid=$!
-          trap 'kill "$emulator_pid" 2>/dev/null || true' EXIT
+          cleanup() {
+            status=$?
+            if [ "$status" -ne 0 ]; then
+              mkdir -p diagnostics
+              timeout 20 adb logcat -d -t 1000 > diagnostics/logcat.txt || true
+              timeout 15 adb exec-out screencap -p > diagnostics/screen.png || true
+              timeout 20 adb exec-out uiautomator dump /dev/tty > diagnostics/window.xml || true
+              cp "$RUNNER_TEMP/emulator.log" diagnostics/ || true
+            fi
+            kill "$emulator_pid" 2>/dev/null || true
+          }
+          trap cleanup EXIT
           adb start-server
           for attempt in {1..160}; do
             kill -0 "$emulator_pid" 2>/dev/null || { cat "$RUNNER_TEMP/emulator.log"; exit 1; }
@@ -196,7 +207,7 @@ jobs:
           python3 - <<'PY'
           import sys
           sys.path.insert(0,'tools')
-          from smoke_android import launch,find,tap,adb,PACKAGE
+          from smoke_android import launch,find,tap,adb,PACKAGE,find_scrolling
           launch()
           tap("Закладки")
           find("Буття 1:1")
@@ -207,19 +218,18 @@ jobs:
           tap("Switch to Ukrainian")
           find("Буття")
           tap("Отці")
-          find("Тертуліан")
-          find("Іполит Римський")
-          find("Іоан Золотоустий")
-          find("Феофілакт Болгарський")
+          find_scrolling("Дідахі")
+          find_scrolling("Тертуліан")
+          find_scrolling("Іполит Римський")
+          find_scrolling("Іоан Золотоустий")
+          find_scrolling("Феофілакт Болгарський")
           print("Signed in-place upgrade, retained bookmark, offline bilingual reader and Fathers passed.")
           PY
       - name: Capture failure diagnostics
         if: failure()
         run: |
           mkdir -p diagnostics
-          timeout 20 adb logcat -d -t 1000 > diagnostics/logcat.txt || true
-          timeout 15 adb exec-out screencap -p > diagnostics/screen.png || true
-          cp "$RUNNER_TEMP/emulator.log" diagnostics/ || true
+          if [ -f "$RUNNER_TEMP/emulator.log" ]; then cp "$RUNNER_TEMP/emulator.log" diagnostics/; fi
       - uses: actions/upload-artifact@v4
         if: failure()
         with:

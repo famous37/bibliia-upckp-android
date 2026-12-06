@@ -14,8 +14,8 @@ def adb(*args):
     return result.stdout.strip()
 
 
-def find(label):
-    deadline = time.monotonic() + 75
+def find(label, timeout=75):
+    deadline = time.monotonic() + timeout
     names = []
     while time.monotonic() < deadline:
         raw = adb("exec-out", "uiautomator", "dump", "/dev/tty")
@@ -41,6 +41,21 @@ def find(label):
                             return (left + right) // 2, (top + bottom) // 2
         time.sleep(0.5)
     raise AssertionError(f"Missing {label!r} in Android accessibility tree: {names[:25]}")
+
+
+def find_scrolling(label, max_swipes=12):
+    """Find a visible row in a scrollable WebView, not merely an off-screen XML node."""
+    size = adb("shell", "wm", "size")
+    w, h = map(int, re.findall(r"(\d+)x(\d+)", size)[-1])
+    for attempt in range(max_swipes + 1):
+        try:
+            return find(label, timeout=4)
+        except AssertionError:
+            if attempt == max_swipes:
+                raise
+            adb("shell", "input", "swipe", str(w//2), str(int(h*.77)),
+                str(w//2), str(int(h*.32)), "400")
+            time.sleep(.5)
 
 
 def tap(label):
