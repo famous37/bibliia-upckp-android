@@ -17,6 +17,9 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - uses: gradle/actions/setup-gradle@v4
       - name: Reuse exact verified stable reader resources
         env:
@@ -57,7 +60,18 @@ jobs:
         env:
           BIBLIIA_KEYSTORE_PASSWORD: ${{ secrets.BIBLIIA_KEYSTORE_PASSWORD }}
         run: |
-          ./gradlew --console=plain :app:lintRelease :app:assembleRelease :app:assembleDebug
+          set -euo pipefail
+          for attempt in 1 2 3 4; do
+            if ./gradlew --console=plain :app:lintRelease :app:assembleRelease :app:assembleDebug 2>&1 | tee "$RUNNER_TEMP/beta-gradle.log"; then
+              break
+            fi
+            if ! grep -Eqi '429|Too Many Requests|Connection reset|Read timed out|502 Bad Gateway|503 Service Unavailable' "$RUNNER_TEMP/beta-gradle.log" || [ "$attempt" -eq 4 ]; then
+              cp "$RUNNER_TEMP/beta-gradle.log" diagnostics/gradle-failure.log
+              exit 1
+            fi
+            echo "Transient dependency server failure; retry $((attempt+1))/4 after backoff"
+            sleep "$((attempt*45))"
+          done
           mkdir -p dist
           cp app/build/outputs/apk/release/app-release.apk dist/Bibliia-UPCKP-3.2.1-beta.2.apk
           "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs dist/*.apk | tee dist/signature.txt
