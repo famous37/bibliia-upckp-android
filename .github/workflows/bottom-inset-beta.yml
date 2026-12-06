@@ -2,6 +2,9 @@ name: Bible bottom inset beta
 on:
   push:
     branches: ['test/3.2.1-bottom-inset']
+concurrency:
+  group: bible-bottom-inset-beta
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
@@ -130,6 +133,7 @@ jobs:
           PY
           adb root
           adb wait-for-device
+          adb shell pm clear ua.shlemko.bibliia
           python3 tools/smoke_android.py
       - uses: actions/upload-artifact@v4
         if: success()

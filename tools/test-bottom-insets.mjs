@@ -11,7 +11,7 @@ try{
   const ctx=await browser.newContext({viewport:{width,height}}),p=await ctx.newPage(),errors=[];
   p.on('pageerror',e=>errors.push(e.message));
   await p.goto('http://127.0.0.1:8765/');await p.locator('.verse').first().waitFor();
-  await p.evaluate(([t,b])=>window.readerInsets(t,b),[top,bottom]);
+  await p.evaluate(([t,b])=>{window.readerInsets(t,b);window.BibleAndroid={appVersion:()=> '3.2.1-beta.1',automaticUpdates:()=>true,playDistribution:()=>false,updateStatus:()=> 'Оновлення ще не перевірялися'};},[top,bottom]);
   for(const lang of ['uk','en']){
    if(lang==='en'){await p.locator('#language-switch').click();await p.waitForFunction(()=>language==='en'&&!switchingLanguage&&!freezing);}
    for(const theme of ['light','dark','amoled']){
@@ -27,6 +27,7 @@ try{
      if(width<700){assert.ok(Math.abs(m.bottom-height)<=1&&Math.abs(m.padding-bottom)<=1,JSON.stringify(m));}
      else{assert.ok(m.bottom<=height-bottom+1,JSON.stringify(m));}
      await p.locator('.sheet-body').evaluate(e=>e.scrollTop=e.scrollHeight);
+     if(width===393&&bottom===24&&lang==='en'&&theme==='dark')await p.screenshot({path:'diagnostics/'+dialog+'-en-dark-inset.png'});
      await p.locator('#sheet [data-action="close"]').click();
     }
    }
