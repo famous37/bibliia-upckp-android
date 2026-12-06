@@ -1,7 +1,7 @@
 name: Android
 on:
   push:
-    branches-ignore: ['test/bilingual-bible']
+    branches-ignore: ['test/bilingual-bible', 'test/tertullian-beta']
   pull_request:
   workflow_dispatch:
     inputs:

@@ -1,0 +1,223 @@
+name: Tertullian Android beta (artifacts only)
+on:
+  push:
+    branches: ['test/tertullian-beta']
+  workflow_dispatch:
+concurrency:
+  group: tertullian-beta-320-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+  actions: read
+jobs:
+  internal:
+    if: github.ref_name == 'test/tertullian-beta'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Validate English corpus before Android build
+        run: |
+          python3 tools/test_import_english_bible.py
+          python3 tools/import_english_bible.py
+          python3 tools/normalize_uk_unicode.py
+          python3 tools/audit_bible_text.py --report bible-text-audit.json
+          node --check app/src/main/assets/reader/reader.js
+      - uses: actions/download-artifact@v4
+        with:
+          name: bibliia-chrysostom-rc5-test
+          run-id: 46323613113
+          github-token: ${{ github.token }}
+          path: previous
+      - name: Preserve Ukrainian texts and prepare English Bible
+        run: |
+          python3 tools/check_edition.py
+          python3 -m pip install beautifulsoup4==4.13.4
+          python3 tools/expand_patristic_index.py
+          python3 tools/prepare_ukrainian_exegesis.py --previous previous/dist/Bibliia-UPCKP-3.0.0-rc.5.apk --out app/src/main/assets/reader/data/offline-commentaries.json --report corpus-audit.json
+          python3 tools/import_theophylact.py --data app/src/main/assets/reader/data --report theophylact-audit.json
+          python3 tools/audit_commentary_coverage.py
+          python3 tools/audit_patristic_text.py
+          python3 tools/verify_hippolytus.py
+          python3 tools/import_church_appendices.py --data app/src/main/assets/reader/data --report appendices-audit.json
+          git diff --exit-code -- app/src/main/assets/reader/data/catalog.json
+      - name: Build Tertullian corpus from pinned source
+        run: |
+          git clone https://github.com/famous37/tertullian-ua.git "$RUNNER_TEMP/tertullian"
+          git -C "$RUNNER_TEMP/tertullian" checkout --detach c5506dac17ab3a17406b61e0e33c6840e0994489
+          python3 tools/import_tertullian.py "$RUNNER_TEMP/tertullian"
+      - name: Test bilingual reader in Chromium
+        run: |
+          npm install --no-save playwright
+          npx playwright install chromium
+          node tools/test_bilingual_reader.mjs
+      - name: Install Android SDK
+        run: |
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'platforms;android-37.0' 'build-tools;36.0.0' 'emulator' 'system-images;android-37.0;google_apis;x86_64'
+      - name: Permanent signing
+        env:
+          KEYSTORE_BASE64: ${{ secrets.BIBLIIA_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.BIBLIIA_KEYSTORE_PASSWORD }}
+        run: |
+          test -n "$KEYSTORE_BASE64"
+          test -n "$KEYSTORE_PASSWORD"
+          umask 077
+          printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/bibliia-release.p12"
+          echo "BIBLIIA_KEYSTORE_PATH=$RUNNER_TEMP/bibliia-release.p12" >> "$GITHUB_ENV"
+      - name: Build signed APK and Play AAB
+        env:
+          BIBLIIA_KEYSTORE_PASSWORD: ${{ secrets.BIBLIIA_KEYSTORE_PASSWORD }}
+        run: |
+          set -o pipefail
+          retry_gradle() {
+            for attempt in 1 2 3; do
+              if ./gradlew --console=plain "$@" 2>&1 | tee "$RUNNER_TEMP/gradle-build.log"; then return 0; fi
+              if ! grep -Eqi '429|Too Many Requests|Connection reset|Read timed out|502 Bad Gateway|503 Service Unavailable' "$RUNNER_TEMP/gradle-build.log"; then return 1; fi
+              if [ "$attempt" = 3 ]; then return 1; fi
+              sleep "$((attempt*30))"
+            done
+          }
+          retry_gradle :app:lintRelease :app:assembleRelease
+          retry_gradle -PplayDistribution=true :app:bundleRelease
+          mkdir -p dist
+          cp app/build/outputs/apk/release/app-release.apk dist/Bibliia-UPCKP-3.2.0-beta.1.apk
+          cp app/build/outputs/bundle/release/app-release.aab dist/Bibliia-UPCKP-3.2.0-beta.1.aab
+          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs dist/*.apk | tee dist/signature.txt
+          grep -qi 'b5bd654f490b6ce748453ebe5f68c74c2d37a9117774905f2b8c12882d6bbb60' dist/signature.txt
+          python3 - <<'PY'
+          import json,zipfile,glob
+          from pathlib import Path
+          with zipfile.ZipFile(glob.glob('dist/*.apk')[0]) as z:
+              assert z.testzip() is None
+              hip_path='assets/reader/data/hippolytus-daniel.json'
+              assert z.read(hip_path)==Path('app/src/main/'+hip_path).read_bytes()
+              hip=json.loads(z.read(hip_path))
+              assert hip['sourceCommit']=='5749a3a9b7da0f006abc5504cfa5adeea02acabc'
+              assert len(hip['entries'])==162
+              assert sum(len(e['paragraphs']) for e in hip['entries'])==861
+              assert sum(bool(s.get('note')) for e in hip['entries'] for s in e['sections'])==353
+              assert sum(len(s['refs']) for e in hip['entries'] for s in e['sections'])==1185
+              tert_path='assets/reader/data/tertullian-commentaries.json'
+              assert z.read(tert_path)==Path('app/src/main/'+tert_path).read_bytes()
+              tert=json.loads(z.read(tert_path))
+              assert sum(e['number']>0 for e in tert['entries'])==874
+              assert any(e['biblicalParallels'] for e in tert['entries'])
+              base='assets/reader/data/'
+              uk=json.loads(z.read(base+'catalog.json'))
+              en=json.loads(z.read(base+'en/catalog.json'))
+              assert sum(x['section']=='new' for x in en)==27
+              assert sum(x['section']=='old' for x in uk)==50
+              for prefix in ['', 'en/']:
+                  article=json.loads(z.read(base+prefix+'94.json'))[0]
+                  assert len(article['sources'])==14 and article['author'] and len(article['rows'])>30
+              for b in en:
+                  ch=json.loads(z.read(base+'en/'+str(b['id'])+'.json'))
+                  assert len(ch)==b['count']
+              assert json.loads(z.read(base+'offline-commentaries.json'))['entries']
+              assert json.loads(z.read(base+'theophylact-commentaries.json'))['entries']
+          PY
+          "$ANDROID_HOME/build-tools/36.0.0/aapt2" dump badging dist/*.apk > dist/manifest-labels.txt
+          python3 - <<'PY'
+          from pathlib import Path
+          text=Path('dist/manifest-labels.txt').read_text()
+          for expected in ["application-label:'Bible'", "application-label-uk:'Біблія'", "application-label-ru:'Біблія'"]:
+              assert expected in text,expected
+          PY
+          grep -q "versionCode='42' versionName='3.2.0-beta.1'" dist/manifest-labels.txt
+          jarsigner -verify dist/Bibliia-UPCKP-3.2.0-beta.1.aab
+          (cd dist && sha256sum *.apk *.aab > SHA256SUMS.txt)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bibliia-311-candidate
+          path: |
+            dist/
+            app/src/main/assets/reader/data/en/provenance.json
+            bible-text-audit.json
+            uk-unicode-repair.json
+            corpus-audit.json
+            theophylact-audit.json
+            commentary-coverage.json
+            patristic-editorial-audit.json
+          if-no-files-found: error
+      - name: Android 17 upgrade and offline bilingual smoke test
+        run: |
+          set -euo pipefail
+          export PATH="$ANDROID_HOME/platform-tools:$PATH"
+          export ANDROID_USER_HOME="$RUNNER_TEMP/bible-android"
+          export ANDROID_AVD_HOME="$ANDROID_USER_HOME/avd"
+          mkdir -p "$ANDROID_AVD_HOME"
+          sudo setfacl -m "u:$(id -un):rw" /dev/kvm
+          image='system-images;android-37.0;google_apis;x86_64'
+          echo no | "$ANDROID_HOME/cmdline-tools/latest/bin/avdmanager" create avd --name bible --package "$image" --device pixel_6 --path "$ANDROID_AVD_HOME/bible.avd"
+          if [ ! -s "$ANDROID_AVD_HOME/bible.ini" ]; then
+            printf 'avd.ini.encoding=UTF-8\npath=%s/bible.avd\ntarget=android-37.0\n' "$ANDROID_AVD_HOME" > "$ANDROID_AVD_HOME/bible.ini"
+          fi
+          "$ANDROID_HOME/emulator/emulator" -avd bible -no-window -noaudio -no-boot-anim -no-snapshot -gpu swiftshader_indirect >"$RUNNER_TEMP/emulator.log" 2>&1 &
+          emulator_pid=$!
+          trap 'kill "$emulator_pid" 2>/dev/null || true' EXIT
+          adb start-server
+          for attempt in {1..160}; do
+            kill -0 "$emulator_pid" 2>/dev/null || { cat "$RUNNER_TEMP/emulator.log"; exit 1; }
+            if adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' | grep -qx 1; then break; fi
+            sleep 2
+          done
+          adb shell getprop sys.boot_completed | tr -d '\r' | grep -qx 1
+          adb shell input keyevent KEYCODE_WAKEUP
+          adb shell wm dismiss-keyguard
+          adb shell settings put system screen_off_timeout 1800000
+          adb shell settings put global window_animation_scale 0
+          adb shell settings put global transition_animation_scale 0
+          adb shell settings put global animator_duration_scale 0
+          curl --fail --location --retry 3 --max-time 120 'https://github.com/famous37/bibliia-upckp-android/releases/download/v3.1.1/Bibliia-UPCKP-3.1.1.apk' -o "$RUNNER_TEMP/previous-signed.apk"
+          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs "$RUNNER_TEMP/previous-signed.apk" | grep -qi 'b5bd654f490b6ce748453ebe5f68c74c2d37a9117774905f2b8c12882d6bbb60'
+          adb install "$RUNNER_TEMP/previous-signed.apk"
+          python3 - <<'PY'
+          import sys
+          sys.path.insert(0,'tools')
+          from smoke_android import launch,find,tap
+          launch()
+          find("Буття")
+          tap("На початку створив Бог")
+          tap("Додати до закладок")
+          PY
+          adb install -r dist/Bibliia-UPCKP-3.2.0-beta.1.apk
+          adb shell dumpsys package ua.shlemko.bibliia | grep 'versionName=3.2.0-beta.1$'
+          adb shell svc wifi disable
+          adb shell svc data disable
+          python3 - <<'PY'
+          import sys
+          sys.path.insert(0,'tools')
+          from smoke_android import launch,find,tap,adb,PACKAGE
+          launch()
+          tap("Закладки")
+          find("Буття 1:1")
+          tap("Читання")
+          find("Буття")
+          tap("Switch to English")
+          find("Genesis")
+          tap("Switch to Ukrainian")
+          find("Буття")
+          tap("Отці")
+          find("Іполит Римський")
+          find("Іоан Золотоустий")
+          find("Феофілакт Болгарський")
+          print("Signed in-place upgrade, retained bookmark, offline bilingual reader and Fathers passed.")
+          PY
+      - name: Capture failure diagnostics
+        if: failure()
+        run: |
+          mkdir -p diagnostics
+          timeout 20 adb logcat -d -t 1000 > diagnostics/logcat.txt || true
+          timeout 15 adb exec-out screencap -p > diagnostics/screen.png || true
+          cp "$RUNNER_TEMP/emulator.log" diagnostics/ || true
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: bibliia-311-diagnostics
+          path: diagnostics/
+          if-no-files-found: ignore
