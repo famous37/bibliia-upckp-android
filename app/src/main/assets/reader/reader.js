@@ -86,7 +86,7 @@ function normalizePack(pack){
 async function loadOffline(){
   const packs=await Promise.all(['data/offline-commentaries.json','data/hippolytus-daniel.json','data/tertullian-commentaries.json'].map(p=>jsonFile(p).catch(()=>null)));
   const chrys=normalizePack(packs[0]).filter(e=>e.authorId==='chrysostom'&&e.language==='Українська'&&['Наша Парафія','Благовіст'].includes(e.source)&&e.translation!=='machine'&&!e.translationModel&&!e.id.startsWith('historical-'));
-  commentaryEntries=[...chrys,...normalizePack(packs[1]),...normalizePack(packs[2]).filter(e=>e.biblicalParallels?.length&&e.biblicalParallels.every(r=>r.relation==='commentary'))];
+  commentaryEntries=[...chrys,...normalizePack(packs[1]),...normalizePack(packs[2]).filter(e=>e.biblicalParallels?.length)];
 }
 window.commentaryImportComplete=async ok=>{
   if(!ok){showToast('Не вдалося імпортувати збірку.');return;}
@@ -131,7 +131,7 @@ function passageRefs(e,context=null,paragraph=null){
     ranges=(e.sections||[]).flatMap((s,i)=>paragraph===null||paragraph===i?(s.refs||[]).filter(r=>r.numbering==='filaret_app').map(r=>({book:r.book_id,chapter:r.chapter,first:r.verse_start,last:r.verse_end,relation:r.relation})):[]);
   }else{
     if(paragraph===null)ranges.push(...checkedRanges(e).map(r=>({...r,relation:'commentary'})));
-    ranges.push(...(e.biblicalParallels||[]).filter(r=>r.evidence==='explicit-citation'&&(paragraph===null||r.paragraph===paragraph)).map(r=>({...r,relation:r.relation==='commentary'?'commentary':'parallel'})));
+    ranges.push(...(e.biblicalParallels||[]).filter(r=>['explicit-citation','source-note'].includes(r.evidence)&&(paragraph===null||r.paragraph===paragraph)).map(r=>({...r,relation:r.relation==='commentary'?'commentary':'parallel'})));
   }
   return ranges.filter(r=>byId.has(r.book)&&Number.isInteger(r.chapter)&&Number.isInteger(r.first)&&Number.isInteger(r.last)&&r.first>0&&r.last>=r.first&&(!context||r.book===context.book&&r.chapter===context.chapter&&(!context.verse||r.first<=context.verse&&context.verse<=r.last)));
 }
@@ -290,7 +290,7 @@ function matchingSections(e,b,c,v){
 }
 function chrysostomParallels(e,b,c,v=0){
   if((!['chrysostom','tertullian'].includes(e.authorId||'chrysostom'))||!Array.isArray(e.biblicalParallels))return [];
-  return e.biblicalParallels.filter(r=>r.evidence==='explicit-citation'&&r.book===b&&r.chapter===c&&Number.isInteger(r.first)&&Number.isInteger(r.last)&&r.first>0&&r.last>=r.first&&(!v||r.first<=v&&v<=r.last)&&Number.isInteger(r.paragraph)&&r.paragraph>=0&&r.paragraph<e.paragraphs.length);
+  return e.biblicalParallels.filter(r=>['explicit-citation','source-note'].includes(r.evidence)&&r.book===b&&r.chapter===c&&Number.isInteger(r.first)&&Number.isInteger(r.last)&&r.first>0&&r.last>=r.first&&(!v||r.first<=v&&v<=r.last)&&Number.isInteger(r.paragraph)&&r.paragraph>=0&&r.paragraph<e.paragraphs.length);
 }
 function directCommentary(e,b,c,v=0){
   if(e.authorId==='tertullian')return chrysostomParallels(e,b,c,v).some(r=>r.relation==='commentary');
@@ -366,7 +366,7 @@ function hippolytusRelations(refs){
 function workBody(e,verse=0,book=null,chapter=null){
   let indices=e.paragraphs.map((_,i)=>i);
   if(book!==null&&chapter!==null&&chrysostomParallels(e,book,chapter,verse).length&&(e.authorId==='tertullian'||!directCommentary(e,book,chapter,verse))){
-    indices=[...new Set(chrysostomParallels(e,book,chapter,verse).map(r=>r.paragraph))].sort((a,b)=>a-b);
+    indices=[...new Set(chrysostomParallels(e,book,chapter,verse).flatMap(r=>e.authorId==='tertullian'?Array.from({length:(r.contextEnd??r.paragraph+1)-(r.contextStart??r.paragraph)},(_,i)=>(r.contextStart??r.paragraph)+i):[r.paragraph]))].sort((a,b)=>a-b);
   }
   if(e.authorId==='hippolytus'){
     // Library reading remains complete; contextual reading shows matching paragraphs only.
@@ -689,7 +689,7 @@ function about(){
   sheetOpen(tr('Про застосунок','About'),'<div class="about-brand"><span class="brand-tile" aria-hidden="true">'+icon('logo')+'</span><span><strong>'+tr('Біблія','Bible')+'</strong><span class="sub">'+esc(version)+'</span></span></div>'+
     label('Українська редакція','Ukrainian edition')+paragraph('Переклад Патріарха Філарета. Видання УПЦ Київського Патріархату. 50 книг Старого Завіту, 27 книг Нового Завіту.','Translated by Patriarch Filaret. Published by the Ukrainian Orthodox Church of the Kyiv Patriarchate. 50 Old Testament and 27 New Testament books.')+
     label('Англійська редакція','English edition')+paragraph('Старий Завіт — оновлений англійський переклад Септуагінти Брентона; Новий Завіт — American Standard Version Byzantine Text. 3 Ездри (2 Esdras) — з архіву ASV. Збережено нумерацію першоджерел.','Old Testament — Updated Brenton English Septuagint; New Testament — American Standard Version Byzantine Text. 2 Esdras is from the ASV archive. Source versification is retained.')+
-    label('Тлумачення','Commentaries')+paragraph('Українська бібліотека тлумачень та біблійних паралелей: Тертуліан (вибрані біблійні тлумачення), священномученик Іполит Римський (тлумачення на книгу пророка Даниїла, 4 книги) і святитель Іоан Золотоустий. Доступна у вкладці «Отці» та через відповідні глави й вірші в українській редакції Біблії.','Ukrainian-language commentary library: Tertullian (selected biblical commentaries), St Hippolytus of Rome (Commentary on Daniel, four books) and St John Chrysostom. Available in the Fathers tab and through related chapters and verses in the Ukrainian Bible edition.')+
+    label('Тлумачення','Commentaries')+paragraph('Українська бібліотека тлумачень та біблійних паралелей: Тертуліан (біблійні тлумачення та контекстні уривки), священномученик Іполит Римський (тлумачення на книгу пророка Даниїла, 4 книги) і святитель Іоан Золотоустий. Доступна у вкладці «Отці» та через відповідні глави й вірші в українській редакції Біблії.','Ukrainian-language commentary library: Tertullian (biblical commentaries and contextual excerpts), St Hippolytus of Rome (Commentary on Daniel, four books) and St John Chrysostom. Available in the Fathers tab and through related chapters and verses in the Ukrainian Bible edition.')+
     label('Розробник','Developer')+paragraph('Василь Шлемко','Vasyl Shlemko')+
     actButton('sources',tr('Джерела','Sources'),'action','books')+actButton('privacy',tr('Політика конфіденційності','Privacy policy'),'action','next')+updateInfo);
 }

@@ -1,4 +1,4 @@
-"""Build only selected, manually anchored biblical exegesis from the pinned Tertullian corpus."""
+"""Index the full source corpus, preserving numbered exegetical context and distinguishing evidence."""
 import ast, json, re, sys, unicodedata
 from pathlib import Path
 src=Path(sys.argv[1])
@@ -28,22 +28,93 @@ def valid(b,c,first,last):
     if b not in verse_cache:
         verse_cache[b]={ch['n']:{v for v,_ in ch['rows'] if isinstance(v,int) and v>0} for ch in json.loads((data/f'{b}.json').read_text())}
     return 1<=first<=last and set(range(first,last+1))<=verse_cache[b].get(c,set())
-entries=[]; skipped=[]; indexed=0; manual=0
+# Only known source-note files, and only their explicit numbered biblical-reference sections.
+NOTE_FILES={
+ 'Ad Scapulam':['02_Ad_Scapulam_notes.txt'],
+ 'De idololatria':['04_De_idololatria_notes.txt'],
+ 'Adversus Iudaeos':['05_Adversus_Iudaeos_notes.txt'],
+ 'Scorpiace':['06_Scorpiace_notes.txt'],
+ 'De resurrectione carnis':['07_De_resurrectione_carnis_notes.txt'],
+ 'De baptismo':['08_De_baptismo_notes.txt'],
+ 'De carne Christi':['09_De_carne_Christi_notes.txt'],
+ 'De oratione':['notes/20_De_oratione_notes.md'],
+ 'De paenitentia':['notes/22_De_paenitentia_notes.md'],
+ 'De patientia':['notes/23_De_patientia_notes.md'],
+ 'De pudicitia':['notes/24_De_pudicitia_I-XII_notes.md','notes/24_De_pudicitia_XIII-XXII_notes.md'],
+ 'Ad uxorem I':['notes/26_Ad_uxorem_notes.md'],
+ 'Ad uxorem II':['notes/26_Ad_uxorem_notes.md'],
+ 'Ad martyras':['notes/27_Ad_martyras_notes.md'],
+ 'De virginibus velandis':['notes/De_virginibus_velandis_I-XVII_2026-12-06.md'],
+ 'De exhortatione castitatis':['notes/De_exhortatione_castitatis_I-XIII_2026-12-06.md'],
+ 'De fuga in persecutione':['notes/De_fuga_in_persecutione_I-XIV_2026-12-06.md'],
+ 'De ieiunio adversus psychicos':['notes/De_ieiunio_adversus_psychicos_I-XVII_2026-12-06.md'],
+}
+# A named book and explicit chapter:verse are mandatory for each independent citation.
+# Never silently map dual versifications or chapter-only notes to every verse.
+aliases.update({'Мф':61,'Мт':61,'Ін':60,'Рим':73,'Мк':62,'Лк':59,'Як':65,'Одкр':88,'Діян':87})
+pat=re.compile(r'(?<![\w])('+'|'.join(re.escape(a) for a in sorted(aliases,key=len,reverse=True))+r')\.?\s+(\d{1,3}):\s*(\d{1,3})(?:\s*[–—-]\s*(\d{1,3}))?(?![\d:])',re.IGNORECASE)
+alias_fold={k.casefold():v for k,v in aliases.items()}
+def explicit_refs(text):
+    for m in pat.finditer(text):
+        b=alias_fold[m[1].casefold()]
+        c,f,l=int(m[2]),int(m[3]),int(m[4] or m[3])
+        yield b,c,f,l,m[0]
+        # Continuations in the same citation: comma-separated verses; semicolon + chapter:verse.
+        tail=text[m.end():]
+        for _ in range(12):
+            more=re.match(r'\s*(?:,\s*(?:(\d{1,3}):\s*)?(\d{1,3})|;\s*(\d{1,3}):\s*(\d{1,3}))(?:\s*[–—-]\s*(\d{1,3}))?(?![\d:])',tail)
+            if not more:break
+            c=int(more[1] or more[3] or c)
+            f=int(more[2] or more[4]);l=int(more[5] or f)
+            yield b,c,f,l,m[0]+more[0]
+            tail=tail[more.end():]
+def note_map(unit):
+    found=[]
+    for name in NOTE_FILES.get(unit,[]):
+        raw=(src/name).read_text(encoding='utf-8-sig')
+        if name.endswith('.md'):
+            match=re.search(r'^## Біблійні відповідники[^\n]*\n(.*?)(?=^## |\Z)',raw,re.M|re.S)
+            if not match:continue
+            raw=match[1]
+            if unit.startswith('Ad uxorem '):
+                bk=unit.split()[-1]
+                match=re.search(r'^### Книга '+bk+r'\s*\n(.*?)(?=^### |\Z)',raw,re.M|re.S)
+                if not match:continue
+                raw=match[1]
+            # Numbered source paragraph ranges, not editorial prose or whole-work summaries.
+            for line in raw.splitlines():
+                marks=list(re.finditer(r'(?<![\w.])([IVXLCDM]+)\.(\d+)(?:[–—-](\d+))?\s*(?:—|:)\s*',line))
+                for k,m in enumerate(marks):
+                    section=line[m.end():marks[k+1].start() if k+1<len(marks) else len(line)]
+                    found.append((m[1],int(m[2]),int(m[3] or m[2]),section,name))
+        else:
+            for line in raw.splitlines():
+                m=re.match(r'^\d+\.\s+([IVXLCDM]+),\s*(\d+)(?:[–—-](\d+))?\.\s*(.*)',line)
+                if m:found.append((m[1],int(m[2]),int(m[3] or m[2]),m[4],name))
+    return found
+def paragraph_number(p):
+    m=re.match(r'^\s*(?:\[(\d+)\]|(\d+)\.)\s*',p)
+    return int(m[1] or m[2]) if m else None
+
+entries=[]; skipped=[]; indexed=0; manual=0; note_links=0; source_count=0
 for ui,u in enumerate(manifest['units'],1):
     base=env['base_name'](u['title'])
     title=env['TITLE'][base]
     if base!=u['title']: title+=' · Книга '+u['title'].split()[-1]
     chapters,_=env['read_unit'](u)
+    source_notes=note_map(u['title'])
     for label,lines in chapters:
         paras=[unicodedata.normalize('NFC',p) for p in lines]
         refs=[]; seen=set()
-        def add(b,c,f,l,i,relation='parallel'):
-            global indexed,manual
+        source_count+=1
+        def add(b,c,f,l,i,relation='parallel',evidence='explicit-citation',lo=None,hi=None,source_note=None):
+            global indexed,manual,note_links
             key=(b,c,f,l,i)
             if key in seen:return
             if not valid(b,c,f,l):return
             seen.add(key)
-            refs.append(dict(book=b,chapter=c,first=f,last=l,paragraph=i,evidence='explicit-citation',relation=relation))
+            refs.append(dict(book=b,chapter=c,first=f,last=l,paragraph=i,evidence=evidence,relation=relation,contextStart=i if lo is None else lo,contextEnd=i+1 if hi is None else hi,**({'sourceNote':source_note} if source_note else {})))
+            note_links+=evidence=='source-note'
             indexed+=1
             manual+=relation=='commentary'
         curated = {
@@ -97,25 +168,57 @@ for ui,u in enumerate(manifest['units'],1):
             # Manually checked passage: Ad Scapulam I.3 explains love of enemies.
             if u['title']=='Ad Scapulam' and label=='I' and p.startswith('3.') and 'любити навіть ворогів' in p:
                 add(61,5,44,44,i,'commentary')
-        # No unreviewed citation or incidental reference is included.
-        if not refs:
-            continue
-        keep=sorted({r['paragraph'] for r in refs})
+            for b,c,f,l,raw in explicit_refs(p):
+                if b in excluded or not valid(b,c,f,l):
+                    skipped.append([u['title'],label,i+1,raw]);continue
+                add(b,c,f,l,i)
+        # The edition already contains numbered, source-specific biblical indexes.
+        # These give the full range of paragraphs for an argument, not fabricated verse matches.
+        numbers={paragraph_number(p):i for i,p in enumerate(paras) if paragraph_number(p) is not None}
+        for ch,first,last,body,note in source_notes:
+            if ch!=label or not set(range(first,last+1))<=numbers.keys():continue
+            lo,hi=numbers[first],numbers[last]+1
+            if not 0<=lo<hi<=len(paras):continue
+            for b,c,f,l,raw in explicit_refs(body):
+                if b in excluded or not valid(b,c,f,l):
+                    skipped.append([u['title'],label,first,raw]);continue
+                # For duplicate references, retain the stronger relation and extend its context.
+                existing=[r for r in refs if r['book']==b and r['chapter']==c and r['first']==f and r['last']==l and lo<=r['paragraph']<hi]
+                if existing:
+                    for r in existing:
+                        r['contextStart']=min(r['contextStart'],lo)
+                        r['contextEnd']=max(r['contextEnd'],hi)
+                else:
+                    add(b,c,f,l,lo,'parallel','source-note',lo,hi,note)
+        if not refs:continue
+        # Keep connected arguments, but not the unrelated portions of entire treatises.
+        anchored={r['paragraph'] for r in refs}
+        for r in refs:
+            i=r['paragraph']
+            if i>0 and i-1 not in anchored:
+                r['contextStart']=min(r['contextStart'],i-1)
+            if i+1<len(paras) and i+1 not in anchored:
+                r['contextEnd']=max(r['contextEnd'],i+2)
+        keep=sorted({i for r in refs for i in range(r['contextStart'],r['contextEnd'])})
         remap={old:new for new,old in enumerate(keep)}
         paras=[paras[i] for i in keep]
         for r in refs:
             r['paragraph']=remap[r['paragraph']]
+            r['contextStart']=remap[r['contextStart']]
+            r['contextEnd']=remap[r['contextEnd']-1]+1
         number=next((n for n in range(1,200) if env['roman'](n)==label),0)
         entries.append(dict(id=f'tertullian-{ui}-{label}' if number else f'tertullian-{ui}-extra',authorId='tertullian',author='Тертуліан',title='Розділ '+label if number else label,number=number,cycleTitle=title,edition='Український переклад з латини · Василь Шлемко, 2026',source='Українське видання Тертуліана',language='Українська',license='Авторське українське видання · використання за дозволом упорядника',url=f'https://github.com/famous37/tertullian-ua/tree/{sha}',paragraphs=paras,biblicalParallels=refs))
 assert len({e['id'] for e in entries})==len(entries)
-assert 0<len(entries)<manifest['expected_chapters']==874
-assert all({r['paragraph'] for r in e['biblicalParallels']}==set(range(len(e['paragraphs']))) for e in entries)
-assert all(r['relation']=='commentary' for e in entries for r in e['biblicalParallels'])
+assert source_count>=manifest['expected_chapters']==874
+assert len(entries)>100
+assert all({i for r in e['biblicalParallels'] for i in range(r['contextStart'],r['contextEnd'])}==set(range(len(e['paragraphs']))) for e in entries)
+assert all(0<=r['contextStart']<=r['paragraph']<r['contextEnd']<=len(e['paragraphs']) for e in entries for r in e['biblicalParallels'])
+assert note_links>0
 assert indexed>0 and manual>=30
 assert all(e['paragraphs'] and all(p.strip() for p in e['paragraphs']) for e in entries)
 assert any(e['cycleTitle']=='Про хрещення' and any(r['book']==60 and r['chapter']==3 and r['first']==5 for r in e['biblicalParallels']) for e in entries)
 pack=dict(schema=1,authorId='tertullian',sourceCommit=sha,editorialStatus='beta',entries=entries)
 (data/'tertullian-commentaries.json').write_text(json.dumps(pack,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
-report=dict(works=len({e['cycleTitle'] for e in entries}),source_chapters=874,entries=len(entries),paragraphs=sum(len(e['paragraphs']) for e in entries),indexed_ranges=indexed,reviewed_direct=manual,unmapped=skipped,sourceCommit=sha)
+report=dict(works=len({e['cycleTitle'] for e in entries}),source_chapters=874,entries=len(entries),paragraphs=sum(len(e['paragraphs']) for e in entries),indexed_ranges=indexed,reviewed_direct=manual,note_links=note_links,unmapped=skipped,sourceCommit=sha)
 Path('tertullian-audit.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
 print({k:v for k,v in report.items() if k!='unmapped'},'unmapped:',len(skipped))

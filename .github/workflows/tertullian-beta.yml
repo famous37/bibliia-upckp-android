@@ -86,8 +86,8 @@ jobs:
           retry_gradle :app:lintRelease :app:assembleRelease
           retry_gradle -PplayDistribution=true :app:bundleRelease
           mkdir -p dist
-          cp app/build/outputs/apk/release/app-release.apk dist/Bibliia-UPCKP-3.2.0-beta.3.apk
-          cp app/build/outputs/bundle/release/app-release.aab dist/Bibliia-UPCKP-3.2.0-beta.3.aab
+          cp app/build/outputs/apk/release/app-release.apk dist/Bibliia-UPCKP-3.2.0-beta.4.apk
+          cp app/build/outputs/bundle/release/app-release.aab dist/Bibliia-UPCKP-3.2.0-beta.4.aab
           "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs dist/*.apk | tee dist/signature.txt
           grep -qi 'b5bd654f490b6ce748453ebe5f68c74c2d37a9117774905f2b8c12882d6bbb60' dist/signature.txt
           python3 - <<'PY'
@@ -106,8 +106,8 @@ jobs:
               tert_path='assets/reader/data/tertullian-commentaries.json'
               assert z.read(tert_path)==Path('app/src/main/'+tert_path).read_bytes()
               tert=json.loads(z.read(tert_path))
-              assert 0<len(tert['entries'])<874
-              assert all(e['biblicalParallels'] and all(r['relation']=='commentary' for r in e['biblicalParallels']) and {r['paragraph'] for r in e['biblicalParallels']}==set(range(len(e['paragraphs']))) for e in tert['entries'])
+              assert len(tert['entries'])>100
+              assert all(e['biblicalParallels'] and all(0<=r['contextStart']<=r['paragraph']<r['contextEnd']<=len(e['paragraphs']) for r in e['biblicalParallels']) and {i for r in e['biblicalParallels'] for i in range(r['contextStart'],r['contextEnd'])}==set(range(len(e['paragraphs']))) for e in tert['entries'])
               assert all('assets/reader/data/'+name not in z.namelist() for name in ('early-patristic-quotes.json','theophylact-commentaries.json','imported-commentaries.json'))
               base='assets/reader/data/'
               uk=json.loads(z.read(base+'catalog.json'))
@@ -130,12 +130,12 @@ jobs:
           for expected in ["application-label:'Bible'", "application-label-uk:'Біблія'", "application-label-ru:'Біблія'"]:
               assert expected in text,expected
           PY
-          grep -q "versionCode='44' versionName='3.2.0-beta.3'" dist/manifest-labels.txt
-          jarsigner -verify dist/Bibliia-UPCKP-3.2.0-beta.3.aab
+          grep -q "versionCode='45' versionName='3.2.0-beta.4'" dist/manifest-labels.txt
+          jarsigner -verify dist/Bibliia-UPCKP-3.2.0-beta.4.aab
           (cd dist && sha256sum *.apk *.aab > SHA256SUMS.txt)
       - uses: actions/upload-artifact@v4
         with:
-          name: bibliia-patristic-beta-320-3-candidate
+          name: bibliia-patristic-beta-320-4-candidate
           path: |
             dist/
             app/src/main/assets/reader/data/en/provenance.json
@@ -193,14 +193,23 @@ jobs:
           python3 - <<'PY'
           import sys
           sys.path.insert(0,'tools')
-          from smoke_android import launch,find,tap
+          from smoke_android import launch,find,tap,adb,PACKAGE
+          import time
           launch()
           find("Буття")
           tap("На початку створив Бог")
           tap("Додати до закладок")
+          tap("Закладки")
+          find("Буття 1:1")
+          time.sleep(2)
+          adb("shell","am","force-stop",PACKAGE)
+          launch()
+          tap("Закладки")
+          find("Буття 1:1")
+          adb("shell","am","force-stop",PACKAGE)
           PY
-          adb install -r dist/Bibliia-UPCKP-3.2.0-beta.3.apk
-          adb shell dumpsys package ua.shlemko.bibliia | grep 'versionName=3.2.0-beta.3$'
+          adb install -r dist/Bibliia-UPCKP-3.2.0-beta.4.apk
+          adb shell dumpsys package ua.shlemko.bibliia | grep 'versionName=3.2.0-beta.4$'
           adb shell svc wifi disable
           adb shell svc data disable
           python3 - <<'PY'
@@ -231,6 +240,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: failure()
         with:
-          name: bibliia-patristic-beta-320-3-diagnostics
+          name: bibliia-patristic-beta-320-4-diagnostics
           path: diagnostics/
           if-no-files-found: ignore
