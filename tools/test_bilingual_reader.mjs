@@ -302,6 +302,7 @@ try{
  await p.waitForFunction(()=>view==='article'&&current?.b.id===94&&!freezing);
  assert.equal(await p.locator('.canon-source').count(),14);
  assert.match(await p.locator('.passage').textContent(),/Author: Vasyl Shlemko/);
+ assert.deepEqual(await p.evaluate(()=>appendixRefs('Hebrews 11:35 — 2 Maccabees 6–7').map(({book,chapter,first,last,endChapter})=>[book,chapter,first,last,endChapter])),[[86,11,35,35,11],[23,6,0,0,7]]);
  assert.ok(await p.locator('.passage [data-bible-ref="86:11:35:35"]').count());
  assert.ok(await p.locator('.passage [data-bible-ref="23:6:0:0:7"]').count());
  assert.equal(await p.locator('.passage [data-bible-ref="27:40:6:6"]').count(),0);
@@ -323,7 +324,9 @@ try{
  assert.ok(await p.evaluate(()=>appendixRefs('Ін. 5, 30-6, 2')[0]?.endChapter===6));
  assert.ok(await p.evaluate(()=>appendixRefs('1, 1-18',60)[0]?.book===60));
  assert.ok(await p.evaluate(()=>appendixRefs('Вих. гл. 12')[0]?.chapter===12));
- assert.ok(await p.evaluate(()=>appendixRefs('Левит 26, 3–12, 14–17, 19–20, 22, 33, 40–41').length===6));
+ assert.deepEqual(await p.evaluate(()=>appendixRefs('Левит 26, 3–12, 14–17, 19–20, 22, 33, 40–41').map(r=>[r.chapter,r.first,r.last])),[[26,3,12],[26,14,17],[26,19,20],[26,22,22],[26,33,33],[26,40,41]]);
+ assert.deepEqual(await p.evaluate(()=>appendixRefs('Євр. 11:35 — 2 Мак. 6–7').map(r=>[r.book,r.chapter,r.first,r.last,r.endChapter])),[[86,11,35,35,11],[23,6,0,0,7]]);
+ assert.deepEqual(await p.evaluate(()=>appendixRefs('5, 1 – 7, 29',61).map(r=>[r.chapter,r.first,r.last,r.endChapter])),[[5,1,29,7]]);
  await p.locator('[data-action="contents"]').first().click();
  await p.waitForFunction(()=>view==='books'&&section==='app');
  assert.equal(await p.locator('#list [data-book]').first().getAttribute('data-book'),'94');

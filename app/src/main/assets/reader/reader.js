@@ -190,8 +190,27 @@ function appendixAliases(){
 }
 function appendixRefs(text,bookHint=null,articleId=null){
   const {aliases,key,pattern}=appendixAliases(),named=new RegExp(pattern.source,pattern.flags),out=[];
-  const passage=/^(\d{1,3})\s*[:,]\s*(\d{1,3})(?:\s*[–—-]\s*(\d{1,3})(?:\s*[:,]\s*(\d{1,3}))?)?/;
-  const chapterOnly=/^(?:(?:гл\.|ch\.)\s*)?(\d{1,3})(?:\s*[–—-]\s*(\d{1,3}))?/i;
+  // Em dashes in prose separate citations, not verses. Parse a verse list separately
+  // from a chapter-spanning range (colon notation, or liturgical comma notation).
+  const chapterOnly=/^(?:(?:гл\.|ch\.)\s*)?(\d{1,3})(?:\s*[-–]\s*(\d{1,3}))?/i;
+  function readPassage(book,s){
+    const m=/^(\d{1,3})\s*([:,])\s*(\d{1,3})/.exec(s);
+    if(!m)return null;
+    const chapter=+m[1],first=+m[3],r={book,chapter,first,last:first,endChapter:chapter};
+    let length=m[0].length;
+    const tail=s.slice(length),dash=/^(\s*[-–]\s*)(\d{1,3})(?!\d)/.exec(tail);
+    if(dash){
+      const number=+dash[2],rest=tail.slice(dash[0].length);
+      const endpoint=/^\s*([:,])\s*(\d{1,3})(?!\d)/.exec(rest);
+      const explicitCross=endpoint&&number>chapter&&(endpoint[1]===':'||(m[2]===','&&(number<first||/\s[-–]\s/.test(dash[1]))));
+      if(explicitCross){
+        r.endChapter=number;r.last=+endpoint[2];length+=dash[0].length+endpoint[0].length;
+      }else if(number>=first){
+        r.last=number;length+=dash[0].length;
+      }
+    }
+    return {r,length};
+  }
   function add(start,end,r){
     if(end<=start||/^\d/.test(text.slice(end)))return false;
     // Do not connect the KJV comparison Psalm to the LXX numbering of this edition.
@@ -200,12 +219,11 @@ function appendixRefs(text,bookHint=null,articleId=null){
     out.push({start,end,...r});return true;
   }
   function at(book,start,num,allowChapter){
-    let m=passage.exec(text.slice(num)),end,r;
-    if(m){
-      end=num+m[0].length;
-      // An interrupted digit sequence from PDF extraction must not become a different verse.
-      if(/^\s+\d/.test(text.slice(end))&&/^\s+\d(?:[.;,)]|$)/.test(text.slice(end)))return num;
-      r={book,chapter:+m[1],first:+m[2],last:+(m[4]||m[3]||m[2]),endChapter:m[4]?+m[3]:+m[1]};
+    const parsed=readPassage(book,text.slice(num));let m,end,r;
+    if(parsed){
+      end=num+parsed.length;r=parsed.r;
+      // Reject an interrupted digit sequence from PDF extraction rather than mislink it.
+      if(/^\s+\d(?:[.;,)]|$)/.test(text.slice(end)))return num;
     }else if(allowChapter&&(m=chapterOnly.exec(text.slice(num)))){
       end=num+m[0].length;
       if(byId.get(book)?.count===1&&!/^(?:гл\.|ch\.)/i.test(m[0]))r={book,chapter:1,first:+m[1],last:+(m[2]||m[1])};
@@ -217,12 +235,18 @@ function appendixRefs(text,bookHint=null,articleId=null){
     if(!r.first)return end;
     for(let i=0;i<30;i++){
       const tail=text.slice(end);
-      const next=tail.match(/^\s*;\s*(\d{1,3})\s*[:,]\s*(\d{1,3})(?:\s*[–—-]\s*(\d{1,3})(?:\s*[:,]\s*(\d{1,3}))?)?/);
-      const same=next?null:tail.match(/^\s*[,\.]\s*(\d{1,3})(?:\s*[–—-]\s*(\d{1,3}))?(?!\d|\s*[:,]\s*\d)/);
-      if(!next&&!same)break;
-      const z=next||same,begin=end+z[0].search(/\d/),finish=end+z[0].length;
-      const rr=next?{book,chapter:+z[1],first:+z[2],last:+(z[4]||z[3]||z[2]),endChapter:z[4]?+z[3]:+z[1]}:{book,chapter:c,first:+z[1],last:+(z[2]||z[1])};
-      add(begin,finish,rr);c=rr.endChapter||rr.chapter;end=finish;
+      const semi=/^\s*;\s*/.exec(tail);
+      if(semi){
+        const begin=end+semi[0].length,next=readPassage(book,text.slice(begin));
+        if(!next)break;
+        const finish=begin+next.length;
+        add(begin,finish,next.r);c=next.r.endChapter||next.r.chapter;end=finish;continue;
+      }
+      const same=/^\s*[,\.]\s*(\d{1,3})(?:\s*[-–]\s*(\d{1,3}))?/.exec(tail);
+      if(!same||/^\s*:/.test(tail.slice(same[0].length)))break;
+      const begin=end+same[0].search(/\d/),finish=end+same[0].length;
+      const rr={book,chapter:c,first:+same[1],last:+(same[2]||same[1])};
+      add(begin,finish,rr);end=finish;
     }
     return end;
   }
