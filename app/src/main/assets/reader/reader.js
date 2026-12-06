@@ -648,8 +648,8 @@ function animateReading(element,kind='page'){
   for(const a of element.getAnimations())a.cancel();
   if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   const sheetMotion=kind==='sheet',chrome=kind==='chrome';
-  const distance=sheetMotion?12:0; // Reading transitions must never move the verse anchor.
-  element.animate([{opacity:sheetMotion?.88:.96,transform:'translateY('+distance+'px)'},{opacity:1,transform:'translateY(0)'}],{duration:sheetMotion?220:chrome?140:160,easing:'cubic-bezier(.2,.75,.25,1)',fill:'none'});
+  // Fade only: neither the verse anchor nor the dialog may leave the safe area, even for a single animation frame.
+  element.animate([{opacity:sheetMotion?.88:.96},{opacity:1}],{duration:sheetMotion?160:chrome?140:160,easing:'cubic-bezier(.2,.75,.25,1)',fill:'none'});
 }
 function activeTab(){return view==='scans'||view==='article'?'books':view;}
 function syncFullscreenControl(){

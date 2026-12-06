@@ -526,3 +526,9 @@ body.is-scrolling .top,body.is-scrolling #nav{background:var(--paper);border-col
  #sheet,#sheet.reading-sheet{max-height:100%;height:100%;border-radius:14px 14px 0 0}
  .sheet-head{padding-block:4px}.sheet-body{padding-bottom:16px}
 }
+
+/* Keep dialog geometry inside the safe grid throughout transitions. */
+#overlay{overflow:hidden}
+#sheet,#sheet.reading-sheet,.focus-reading #sheet.reading-sheet{max-height:calc(100dvh - var(--safe-top) - var(--safe-bottom) - 6px)}
+#sheet{max-height:min(88dvh,calc(100dvh - var(--safe-top) - var(--safe-bottom) - 6px))}
+@media(max-height:500px) and (orientation:landscape){#sheet{max-height:calc(100dvh - var(--safe-top) - var(--safe-bottom) - 6px)}}
