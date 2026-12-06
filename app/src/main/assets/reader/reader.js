@@ -177,14 +177,19 @@ function appendixRefButton(r,label,html=null){
 }
 // Appendix documents explicitly name books or supply the book in a Gospel table column.
 // Keep comparison-edition numbering and incomplete citations plain rather than guessing.
-function appendixRefs(text,bookHint=null,articleId=null){
-  const {aliases:original,key}=refAliases(),aliases=new Map(original),out=[];
-  const extras=language==='uk'?{'Числ':3,'Премудр. Соломона':31,'Премудр Соломона':31,'Премудр':31,'Ісая':34,'Юд':71,'Іуд':71,'Флп':78,'Сол':81,'Єзек':39,'Іс Нав':6,'Прем. Сол':31,'Премудр. Ісуса сина Сирахового':32,'Посл. Єр':37}: {'Matt':61,'Mk':62,'Lk':59,'Jn':60,'Isa':34,'Heb':86,'Gen':0,'Ps':27,'2 Macc':23,'1 Macc':22,'3 Macc':24,'Tob':19,'Jude':71,'1 Tim':82,'2 Thess':81,'Acts':87,'Amos':47};
-  delete extras['Сол']; // No unqualified Thessalonian epistle.
+let appendixAliasCache=null;
+function appendixAliases(){
+  if(appendixAliasCache?.catalog===catalog)return appendixAliasCache;
+  const {aliases:original,key}=refAliases(),aliases=new Map(original);
+  const extras=language==='uk'?{'Числ':3,'Второзак':4,'Суддів':7,'Єрем':35,'Єзек':39,'Іоїль':46,'Захарія':55,'Софонія':53,'Малах':56,'Варух':38,'1 Сал':80,'Премудр. Соломона':31,'Премудр Соломона':31,'Премудр':31,'Ісая':34,'Юд':71,'Іуд':71,'Флп':78,'Іс Нав':6,'Прем. Сол':31,'Премудр. Ісуса сина Сирахового':32,'Посл. Єр':37}: {'Matt':61,'Mk':62,'Lk':59,'Jn':60,'Isa':34,'Heb':86,'Gen':0,'Ps':27,'2 Macc':23,'1 Macc':22,'3 Macc':24,'Tob':19,'Jude':71,'1 Tim':82,'2 Thess':81,'Acts':87,'Amos':47};
   for(const [name,id] of Object.entries(extras))if(byId.has(id))aliases.set(key(name),id);
   const quote=s=>s.replace(/[.*+?^$\{\}()|[\]\\]/g,ch=>'\\'+ch).replace(/ /g,'\\s+');
   const names=[...aliases.keys()].sort((a,b)=>b.length-a.length).map(quote).join('|');
-  const named=new RegExp('(^|[^\\p{L}\\p{N}])('+names+')\\.?\\s*(?=\\d|гл\\.|ch\\.)','giu');
+  const pattern=new RegExp('(^|[^\\p{L}\\p{N}])('+names+')\\.?\\s*(?=\\d|гл\\.|ch\\.)','giu');
+  return appendixAliasCache={catalog,aliases,key,pattern};
+}
+function appendixRefs(text,bookHint=null,articleId=null){
+  const {aliases,key,pattern}=appendixAliases(),named=new RegExp(pattern.source,pattern.flags),out=[];
   const passage=/^(\d{1,3})\s*[:,]\s*(\d{1,3})(?:\s*[–—-]\s*(\d{1,3})(?:\s*[:,]\s*(\d{1,3}))?)?/;
   const chapterOnly=/^(?:(?:гл\.|ch\.)\s*)?(\d{1,3})(?:\s*[–—-]\s*(\d{1,3}))?/i;
   function add(start,end,r){
@@ -322,7 +327,7 @@ function syncReferenceReturn(){
   referenceDismiss.setAttribute('aria-label',tr('Згорнути панель переходу','Dismiss passage bar'));
   referenceDismiss.title=tr('Згорнути панель переходу','Dismiss passage bar');
   const target=prev.linkTarget;
-  const same=current&&target&&current.b.id===target.book&&current.ch.n===target.chapter;
+  const same=current&&target&&current.b.id===target.book&&current.ch.n>=target.chapter&&current.ch.n<=(target.endChapter||target.chapter);
   const destination=current?(same?rangeCitation(target):ref(current.b,current.ch.n,0)):target?rangeCitation(target):'';
   referenceDestination.textContent=destination;referenceDestination.title=destination;
   referenceOrigin.textContent=kind;
@@ -1032,6 +1037,25 @@ function resultRow(h){
   return '<button class="row" data-open="'+h.b+'" data-c="'+h.c+'" data-r="'+h.r+'"><span class="row-main"><span class="ref">'+esc(ref(b,h.c,h.v))+(h.v===-1?' · Примітка':'')+'</span><span class="row-text">'+esc(h.text)+'</span></span>'+icon('next','end')+'</button>';
 }
 function showMarks(){page.innerHTML=heading('Закладки')+(marks.length?marks.map(resultRow).join(''):empty('saved','Поки що немає закладок','Торкніться вірша під час читання й виберіть «Додати до закладок».'));}
+function psalmComparisonRefs(text,spans){
+  const refs=[];let active=false,offset=0;
+  for(const line of text.split('\n')){
+    const start=offset;offset+=line.length+1;
+    if(/L[XХ]{2}\s+[MМ]/i.test(line)){active=true;continue;}
+    if(/Книги Царств/i.test(line)){active=false;continue;}
+    if(!active)continue;
+    const first=line.search(/\S/);
+    if(first<0||!/^\d/.test(line.slice(first)))continue;
+    const absolute=start+first,sub=spans.find(s=>s.v==='sub'&&s.start>absolute&&s.start<start+line.length);
+    const head=text.slice(absolute,sub?sub.start:start+line.length).match(/^\d{1,3}/);
+    if(!head)continue;
+    const chapter=Number(head[0]);let end=absolute+head[0].length,firstVerse=0,lastVerse=0;
+    if(sub&&sub.start===end){const verses=text.slice(sub.start,sub.end).match(/^(\d+)(?:[–—-](\d+))?$/);if(verses){firstVerse=+verses[1];lastVerse=+(verses[2]||verses[1]);end=sub.end;}}
+    const r={book:27,chapter,first:firstVerse,last:lastVerse,start:absolute,end};
+    if(appendixRefValid(r))refs.push(r);
+  }
+  return refs;
+}
 function appendixRuns(runs,bookHint=null,link=true){
   const text=runs.map(r=>r[0]).join(''),spans=[];let pos=0;
   for(const [t,b,i,v] of runs){spans.push({start:pos,end:pos+t.length,b,i,v});pos+=t.length;}
@@ -1043,7 +1067,8 @@ function appendixRuns(runs,bookHint=null,link=true){
     }).join('');
   }
   let html='',at=0;
-  for(const r of link?appendixRefs(text,bookHint):[]){html+=render(at,r.start)+appendixRefButton(r,text.slice(r.start,r.end),render(r.start,r.end));at=r.end;}
+  const refs=link?appendixRefs(text,bookHint):psalmComparisonRefs(text,spans);
+  for(const r of refs){html+=render(at,r.start)+appendixRefButton(r,text.slice(r.start,r.end),render(r.start,r.end));at=r.end;}
   return html+render(at,text.length);
 }
 function appendixBlock(b){

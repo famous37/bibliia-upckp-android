@@ -312,11 +312,14 @@ try{
  assert.ok(await p.locator('.passage [data-bible-ref="23:7:9:9"]').count());
  assert.ok(await p.locator('.passage [data-bible-ref="71:1:14:15"]').count());
  assert.equal(await p.locator('button button').count(),0);
- await p.locator('.passage [data-bible-ref="86:11:35:35"]').first().click();
+ const canonLink=p.locator('.passage [data-bible-ref="86:11:35:35"]').first();
+ await canonLink.scrollIntoViewIfNeeded();
+ const canonScroll=await p.evaluate(()=>main.scrollTop);
+ await canonLink.click();
  await p.waitForFunction(()=>current?.b.id===86&&current?.ch.n===11&&!freezing);
  assert.equal(await p.locator('.reference-origin').textContent(),'До додатка');
  await p.locator('.reference-return').click();
- await p.waitForFunction(()=>view==='article'&&current?.b.id===94&&!freezing);
+ await p.waitForFunction(s=>view==='article'&&current?.b.id===94&&!freezing&&Math.abs(main.scrollTop-s)<=2,canonScroll);
  assert.ok(await p.evaluate(()=>appendixRefs('Ін. 5, 30-6, 2')[0]?.endChapter===6));
  assert.ok(await p.evaluate(()=>appendixRefs('1, 1-18',60)[0]?.book===60));
  assert.ok(await p.evaluate(()=>appendixRefs('Вих. гл. 12')[0]?.chapter===12));
@@ -324,6 +327,28 @@ try{
  await p.locator('[data-action="contents"]').first().click();
  await p.waitForFunction(()=>view==='books'&&section==='app');
  assert.equal(await p.locator('#list [data-book]').first().getAttribute('data-book'),'94');
+ // Test the actual imported church appendices, including real table columns and exact scroll restoration.
+ for(const id of ['apostol','paremii','harmony','calendar','psalms']){
+   await p.locator('[data-appendix="'+id+'"]').click();
+   await p.waitForFunction(id=>view==='scans'&&appendixId===id&&!!document.querySelector('.appendix-document'),id);
+   if(id!=='psalms')assert.ok(await p.locator('.appendix-document .bible-ref-link').count()>0,id+' has no internal links');
+   if(id==='apostol'){
+     assert.ok(await p.locator('.appendix-document [data-bible-ref="60:1:1:17"]').count());
+     const link=p.locator('.appendix-document [data-bible-ref="60:5:30:2:6"]').first();
+     await link.scrollIntoViewIfNeeded();
+     const oldScroll=await p.evaluate(()=>main.scrollTop);
+     await link.click();
+     await p.waitForFunction(()=>current?.b.id===60&&current?.ch.n===5&&!freezing);
+     assert.equal(await p.locator('.reference-origin').textContent(),'До додатка');
+     await p.locator('.reference-return').click();
+     await p.waitForFunction(s=>view==='scans'&&appendixId==='apostol'&&!!document.querySelector('.appendix-document')&&Math.abs(main.scrollTop-s)<=2,oldScroll);
+   }
+   if(id==='paremii')assert.ok(await p.locator('.appendix-document [data-bible-ref="34:61:1:9"]').count());
+   if(id==='harmony')for(const target of ['61:1:1:1','62:1:1:3','59:1:1:4','60:1:1:18'])assert.ok(await p.locator('.appendix-table [data-bible-ref="'+target+'"]').count(),target);
+   if(id==='calendar')assert.ok(await p.locator('.appendix-document [data-bible-ref="1:12:0:0"]').count());
+   await p.locator('[data-action="contents"]').first().click();
+   await p.waitForFunction(()=>view==='books'&&section==='app');
+ }
  // All visible toolbar buttons use the same touch area and vertical center.
  for(const width of [320,355,393,768]){
    await p.setViewportSize({width,height:852});
