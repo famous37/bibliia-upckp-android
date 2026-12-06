@@ -45,7 +45,7 @@ jobs:
           cp "$RUNNER_TEMP/style.css" app/src/main/assets/reader/style.css
       - name: Test all dialog safe areas in both languages and themes
         run: |
-          npm install --no-save playwright
+          npm install --no-save playwright ws@8.18.3
           npx playwright install --with-deps chromium
           node tools/test-bottom-insets.mjs
       - name: Android SDK and permanent signing
