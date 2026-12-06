@@ -194,6 +194,25 @@ try{
     assert.ok(layers.nested&&layers.headerBlur==='blur(12px)'&&layers.headerBlur===layers.navBlur&&layers.topBlur==='none'&&layers.barBlur==='none'&&layers.topBg==='rgba(0, 0, 0, 0)'&&layers.barBg===layers.topBg&&Math.abs(layers.headerBottom-layers.barBottom)<=1&&Math.abs(layers.seam)<=1,JSON.stringify(layers));
  }
  await p.setViewportSize({width:393,height:852});
+ // Test the moving surface and the settled surface in every theme.
+ const chromeThemes=await p.evaluate(async()=>{
+   const original=pref.theme,results=[];
+   const sample=()=>{const read=s=>getComputedStyle(document.querySelector(s));return {header:read('#reader-chrome').backgroundColor,nav:read('#nav').backgroundColor,top:read('.top').backgroundColor,bar:read('.reference-bar').backgroundColor};};
+   try{
+     for(const theme of ['light','dark','amoled']){
+       pref.theme=theme;apply();resetNavSurface();
+       await new Promise(resolve=>setTimeout(resolve,190));
+       const still=sample();
+       main.scrollTop+=24;
+       await new Promise(resolve=>setTimeout(resolve,185));
+       const moving=sample(),active=document.body.classList.contains('is-scrolling');
+       results.push({theme,still,moving,active});
+       main.scrollTop-=24;resetNavSurface();
+     }
+     return results;
+   }finally{pref.theme=original;apply();resetNavSurface();}
+ });
+ assert.ok(chromeThemes.every(x=>[x.still,x.moving].every(y=>y.header===y.nav&&y.top==='rgba(0, 0, 0, 0)'&&y.bar===y.top)),JSON.stringify(chromeThemes));
 
  await p.locator('.reference-return').click();
  await p.waitForFunction(()=>current?.b.id===60&&current?.ch.n===3&&!freezing&&!overlay.hidden);
