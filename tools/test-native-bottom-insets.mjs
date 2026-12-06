@@ -36,7 +36,7 @@ try{
    for(const dialog of ['about','verse','commentary']){
     if(dialog==='about')await evaluate('about()');
     else if(dialog==='verse')await evaluate('selectVerse(0)');
-    else await evaluate("showCommentaries(); const g=commentaryAuthors(commentaryMatches(current.b.id,current.ch.n,0)); showCommentaries(false,g[0].key);");
+    else await evaluate("(()=>{const g=commentaryAuthors(commentaryMatches(current.b.id,current.ch.n,0));if(!g.length)throw Error('Missing commentary');showCommentaries(false,g[0].key);})()");
     if(dialog==='commentary'){
      await until("!!document.querySelector('#sheet .work-row')");
      await evaluate("document.querySelector('#sheet .work-row').click()");
@@ -50,7 +50,6 @@ try{
      else assert.ok(m.body<=m.viewport-m.css+1,JSON.stringify(m));
      if(position===1)assert.ok(Math.abs(m.scroll-m.extent)<=2,JSON.stringify(m));
     }
-    execFileSync('adb',['exec-out','screencap','-p'],{encoding:'buffer',timeout:30000,maxBuffer:12*1024*1024}).length;
     const {writeFileSync}=await import('node:fs');
     writeFileSync('diagnostics/native-'+lang+'-'+theme+'-'+dialog+'.png',execFileSync('adb',['exec-out','screencap','-p'],{maxBuffer:12*1024*1024,timeout:30000}));
     await evaluate('closeSheet()');
