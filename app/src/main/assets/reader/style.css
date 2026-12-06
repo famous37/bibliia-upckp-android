@@ -489,6 +489,40 @@ main{overflow-anchor:none;scroll-behavior:auto}
 .verse-note-links{border-top:1px solid var(--line);margin-top:12px;padding:9px 0 5px}
 .verse-note-links .note{font:1rem/1.65 var(--face);margin:5px 0}
 .commentary-text .commentary-passage{font:600 .88rem/1.65 var(--ui);color:var(--green);margin:12px 0 5px}
-.reference-return{position:fixed;z-index:7;bottom:calc(var(--nav-height) + var(--safe-bottom) + 9px);left:max(12px,env(safe-area-inset-left));display:flex;gap:5px;align-items:center;min-height:44px;padding:8px 14px;background:var(--panel);color:var(--green);border:1px solid var(--line);border-radius:24px;box-shadow:0 3px 12px #0002;font:600 .83rem/1.3 var(--ui)}
-.reference-return .ico{width:17px;height:17px}
-.reference-return[hidden],.focus-reading .reference-return{display:none!important}
+
+
+/* Reading chrome occupies layout space rather than covering the first or last verse. */
+.top{position:relative;inset:auto;flex:0 0 auto;width:100%;background:var(--paper)}
+#nav{position:relative;inset:auto;flex:0 0 auto;width:100%;background:var(--panel)}
+body.is-scrolling .top,body.is-scrolling #nav{background:var(--paper);border-color:var(--line)}
+#main{flex:1 1 0;min-width:0;min-height:0;width:100%;scroll-padding:10px 0 16px}
+.wrap{padding-top:clamp(14px,3vw,24px);padding-bottom:24px}
+.reference-bar{flex:0 0 auto;display:flex;align-items:center;gap:10px;min-height:54px;padding:4px clamp(12px,4vw,28px);border-bottom:1px solid var(--line);background:var(--panel);color:var(--green)}
+.reference-return{display:flex;flex:0 0 auto;gap:4px;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:4px 9px;border-radius:9px;color:var(--green);font:600 .84rem/1.3 var(--ui)}
+.reference-return .ico{width:20px;height:20px;flex:none}
+.reference-caption{min-width:0;display:flex;flex-direction:column;flex:1;gap:2px;line-height:1.25}
+.reference-destination{font:650 .92rem/1.25 var(--ui);overflow-wrap:anywhere}
+.reference-origin{font:.72rem/1.25 var(--ui);color:var(--muted);overflow-wrap:anywhere}
+.focus-reading .reference-bar{display:none!important}
+.focus-reading #main{scroll-padding-top:calc(var(--safe-top) + 8px);scroll-padding-bottom:calc(var(--safe-bottom) + 16px)}
+.focus-reading .wrap{padding-top:calc(var(--safe-top) + 12px);padding-bottom:calc(var(--safe-bottom) + 20px)}
+/* Dialogs: safe areas, stable controls, independent vertical reading area. */
+#overlay{padding:calc(var(--safe-top) + 6px) 0 var(--safe-bottom);grid-template-rows:minmax(0,1fr)}
+#sheet,#sheet.reading-sheet,.focus-reading #sheet.reading-sheet{min-width:0;min-height:0;max-height:100%;height:auto}
+#sheet{max-height:min(88dvh,100%);width:min(100%,610px)}
+#sheet.reading-sheet{max-height:100%;width:min(100%,760px)}
+.sheet-head{flex:0 0 auto;display:flex;align-items:flex-start;gap:7px;min-width:0;padding:8px clamp(10px,3vw,18px);max-height:40%}
+.sheet-head h2,.reading-sheet .sheet-head h2{flex:1;min-width:0;margin:0;align-self:center;font:650 clamp(17px,4.8vw,21px)/1.3 var(--ui);overflow-wrap:anywhere;max-height:min(28dvh,150px);overflow-y:auto;overscroll-behavior:contain}
+.sheet-head .icon-button{flex:0 0 44px;width:44px;height:44px;min-width:44px;min-height:44px;align-self:flex-start}
+.sheet-body,#sheet.reading-sheet .sheet-body{flex:1 1 auto;min-height:0;min-width:0;overflow-y:auto;overflow-x:hidden;padding:10px clamp(14px,4vw,30px) 24px;overscroll-behavior:contain;scroll-padding:10px 0 20px;overflow-wrap:anywhere}
+.sheet-body .action,.sheet-body .row{min-width:0;white-space:normal;overflow-wrap:anywhere}
+.sheet-body .action .ico{flex:none}
+.sheet-body .bible-ref-link{white-space:normal}
+.bible-ref-link:not(:disabled):active{transform:none;color:var(--ink);background:var(--tint)}
+@media(max-width:699px){#sheet.reading-sheet{height:100%;border-radius:18px 18px 0 0}}
+@media(max-height:500px) and (orientation:landscape){
+ .reference-bar{min-height:44px;padding-block:0;gap:8px}
+ .reference-caption{flex-direction:row;align-items:center;gap:12px;flex-wrap:wrap}
+ #sheet,#sheet.reading-sheet{max-height:100%;height:100%;border-radius:14px 14px 0 0}
+ .sheet-head{padding-block:4px}.sheet-body{padding-bottom:16px}
+}

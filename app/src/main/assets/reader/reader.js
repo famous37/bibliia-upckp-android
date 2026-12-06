@@ -222,13 +222,33 @@ function verseNotesMarkup(c,v,t){
   if(!groups.length&&!foot.length)return '';
   return '<section class="verse-note-links"><p class="label">'+esc(tr('Примітки й паралельні місця','Notes and cross-references'))+'</p>'+foot.map(s=>'<p class="note">'+linkifyRefs(s,{notes:true})+'</p>').join('')+groups.map(g=>'<p class="note">'+linkifyRefs(g.text.trim(),{notes:true})+'</p>').join('')+'</section>';
 }
+// A dedicated in-flow navigation strip: never overlays a line of Scripture.
+const referenceBar=document.createElement('section');
+referenceBar.className='reference-bar';referenceBar.hidden=true;referenceBar.setAttribute('aria-label','Біблійна навігація');
 const referenceReturn=document.createElement('button');
-referenceReturn.type='button';referenceReturn.className='reference-return';referenceReturn.dataset.action='reference-return';referenceReturn.hidden=true;
-document.body.append(referenceReturn);
+referenceReturn.type='button';referenceReturn.className='reference-return';referenceReturn.dataset.action='reference-return';
+const referenceCaption=document.createElement('div');referenceCaption.className='reference-caption';
+const referenceDestination=document.createElement('strong');referenceDestination.className='reference-destination';
+const referenceOrigin=document.createElement('span');referenceOrigin.className='reference-origin';
+referenceCaption.append(referenceDestination,referenceOrigin);
+referenceBar.append(referenceReturn,referenceCaption);
+main.before(referenceBar);
 function syncReferenceReturn(){
-  const prev=historyStack.at(-1);
-  referenceReturn.hidden=!(prev?.linkOrigin&&overlay.hidden&&view==='reader');
-  referenceReturn.innerHTML=icon('prev')+esc(tr('До попереднього місця','Back to previous passage'));
+  const prev=historyStack.at(-1),origin=prev?.linkOrigin,active=!!origin&&view==='reader';
+  referenceBar.hidden=!active;
+  referenceBar.inert=!overlay.hidden;
+  if(!active)return;
+  referenceBar.setAttribute('aria-label',tr('Біблійна навігація','Passage navigation'));
+  const kind=origin.sheet?.reading||prev.view==='fathers'?tr('До тлумачення','To commentary'):origin.sheet||origin.openNotes?.some(Boolean)?tr('До приміток','To notes'):tr('До попереднього місця','To previous passage');
+  referenceReturn.innerHTML=icon('prev')+'<span>'+esc(tr('Назад','Back'))+'</span>';
+  referenceReturn.setAttribute('aria-label',kind);
+  referenceReturn.title=kind;
+  const target=prev.linkTarget;
+  const same=current&&target&&current.b.id===target.book&&current.ch.n===target.chapter;
+  const destination=current?(same?rangeCitation(target):ref(current.b,current.ch.n,0)):target?rangeCitation(target):'';
+  referenceDestination.textContent=destination;referenceDestination.title=destination;
+  referenceOrigin.textContent=kind;
+  if(!overlay.hidden)referenceBar.setAttribute('aria-hidden','true');else referenceBar.removeAttribute('aria-hidden');
 }
 function captureReferenceOrigin(){
   const openNotes=[...page.querySelectorAll('details.notes')].map(n=>n.open);
@@ -250,6 +270,7 @@ async function followBibleRef(raw){
     const origin=captureReferenceOrigin();
     pushHistory();
     historyStack.at(-1).linkOrigin=origin;
+    historyStack.at(-1).linkTarget={book,chapter,first,last};
     if(focusReading)setFocusReading(false);
     await openChapter(book,chapter,first?row:null,{flash:!!first,rangeEnd:first?end:null});
     syncReferenceReturn();
@@ -260,6 +281,7 @@ function restoreReferenceOrigin(origin){
   // Wait for openChapter's deferred scroll restoration, then restore the original sheet and exact scroll.
   requestAnimationFrame(()=>requestAnimationFrame(()=>{
     [...page.querySelectorAll('details.notes')].forEach((d,i)=>{d.open=!!origin.openNotes[i];});
+    syncReferenceReturn();
     main.scrollTop=origin.scroll;
     selectedRow=origin.selectedRow;commentaryFromVerse=origin.commentaryFromVerse;commentaryAuthorSelected=origin.commentaryAuthorSelected;
     if(origin.focusReading&&!focusReading)setFocusReading(true);
@@ -599,7 +621,7 @@ window.readerInsets=(top,bottom)=>{
 };
 function readingTop(){
   if(focusReading)return main.getBoundingClientRect().top+(parseFloat(document.documentElement.style.getPropertyValue('--safe-top'))||0);
-  return document.querySelector('.top').getBoundingClientRect().bottom;
+  return main.getBoundingClientRect().top;
 }
 function setFocusReading(enabled){
   if(focusReading===!!enabled)return;
@@ -668,7 +690,7 @@ function pushHistory(){
   if(historyStack.length>25)historyStack.shift();
 }
 function enter(v){
-  clearTimeout(placeTimer);clearTimeout(searchTimer);searchRun++;version++;view=v;current=null;freezing=false;main.scrollTop=0;resetNavSurface();markNav();
+  clearTimeout(placeTimer);clearTimeout(searchTimer);searchRun++;version++;view=v;current=null;freezing=false;syncReferenceReturn();main.scrollTop=0;resetNavSurface();markNav();
 }
 function goTab(v){
   if(!catalog.length||v===view)return;
@@ -688,8 +710,9 @@ function sheetOpen(title,body){
   const fresh=overlay.hidden;
   if(fresh)sheetFocus=document.activeElement;
   sheet.classList.remove('reading-sheet');
-  sheet.innerHTML='<header class="sheet-head"><h2 id="sheet-title">'+esc(title)+'</h2><button class="icon-button" data-action="close" aria-label="Закрити">'+icon('close')+'</button></header><div class="sheet-body">'+body+'</div>';
-  overlay.hidden=false;syncReferenceReturn();sheet.scrollTop=0;sheet.querySelector('.sheet-body').scrollTop=0;sheet.querySelector('button').focus({preventScroll:true});
+  const back=/(?:data-action="(?:commentary-list-back|commentary-authors|commentary-back|about-back)")/.test(body);
+  sheet.innerHTML='<header class="sheet-head">'+(back?'<button class="icon-button sheet-back" data-action="sheet-back" aria-label="'+esc(tr('Назад','Back'))+'">'+icon('prev')+'</button>':'')+'<h2 id="sheet-title">'+esc(title)+'</h2><button class="icon-button sheet-close" data-action="close" aria-label="'+esc(tr('Закрити','Close'))+'">'+icon('close')+'</button></header><div class="sheet-body">'+body+'</div>';
+  overlay.hidden=false;syncReferenceReturn();sheet.scrollTop=0;sheet.querySelector('.sheet-body').scrollTop=0;sheet.querySelector('.sheet-close').focus({preventScroll:true});
   animateReading(sheet,fresh?'sheet':'page');
   if(fresh&&$('shade').animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)$('shade').animate([{opacity:0},{opacity:1}],{duration:210,easing:'ease-out'});
   [document.querySelector('.top'),main,nav,$('exit-fullscreen')].forEach(e=>{e.inert=true;e.setAttribute('aria-hidden','true');});
@@ -745,7 +768,7 @@ async function openChapter(id,n,r=null,opts={}){
   if(!opts.seamless)page.innerHTML='<p class="msg">Відкриваємо текст…</p>';
   try{
     const data=await getBook(b.id);if(version!==token)return;
-    const ch=data[n-1];current={b,ch};
+    const ch=data[n-1];current={b,ch};syncReferenceReturn();
     const app=b.section==='app',title=b.id===27?(language==='en'?'Psalm ':'Псалом ')+n:b.title;
     const saved=new Set(marks.filter(x=>x.b===b.id&&x.c===n).map(x=>x.r));
     let content='',inNotes=false;
@@ -1013,6 +1036,7 @@ function act(a){
     case 'hippolytus-license':openSourceUrl('https://creativecommons.org/licenses/by/4.0/');break;
     case 'father-author':fatherGo('chrysostom');break;
     case 'reference-return':window.readerBack();break;
+    case 'sheet-back':window.readerBack();break;
     case 'father-back':fatherBack();break;
     case 'commentary-list-back':showCommentaries(commentaryFromVerse,commentaryAuthorSelected);break;
     case 'commentary-authors':showCommentaries(commentaryFromVerse);break;
@@ -1078,7 +1102,7 @@ document.addEventListener('change',e=>{if(e.target.id==='scan-page'){jumpAppendi
 $('shade').addEventListener('click',()=>closeSheet());
 window.readerBack=()=>{
   if(!overlay.hidden){if(sheet.querySelector('[data-action="about-back"]')){about();return true;}if(sheet.classList.contains('reading-sheet')&&current){showCommentaries(commentaryFromVerse,commentaryAuthorSelected);return true;}if(current&&commentaryAuthorSelected&&sheet.querySelector('[data-action="commentary-authors"]')){showCommentaries(commentaryFromVerse);return true;}if(current&&sheet.querySelector('[data-action="commentary-back"]')){selectVerse(selectedRow);return true;}closeSheet();return true;}
-  if(focusReading){setFocusReading(false);return true;}
+  if(focusReading&&!historyStack.at(-1)?.linkOrigin){setFocusReading(false);return true;}
   if(view==='fathers'&&fatherBack())return true;
   const prev=historyStack.pop();
   if(prev){

@@ -139,6 +139,18 @@ try{
  await p.locator('#sheet [data-bible-ref="60:6:40:40"]').click();
  await p.waitForFunction(()=>current?.b.id===60&&current?.ch.n===6&&!freezing);
  assert.equal(await p.locator('.flash .num').first().textContent(),'40');
+ assert.match(await p.locator('.reference-destination').textContent(),/6:40/);
+ for(const [width,height] of [[320,568],[393,852],[852,393]]){
+   await p.setViewportSize({width,height});
+   const bounds=await p.evaluate(()=>{
+     const box=s=>document.querySelector(s).getBoundingClientRect();
+     const top=box('.top'),bar=box('.reference-bar'),main=box('#main'),nav=box('#nav');
+     return {top:top.bottom,barTop:bar.top,barBottom:bar.bottom,mainTop:main.top,mainBottom:main.bottom,navTop:nav.top,navBottom:nav.bottom,width:document.documentElement.scrollWidth};
+   });
+   assert.ok(bounds.top<=bounds.barTop+1&&bounds.barBottom<=bounds.mainTop+1&&bounds.mainBottom<=bounds.navTop+1&&bounds.navBottom<=height+1&&bounds.width<=width+1,JSON.stringify(bounds));
+ }
+ await p.setViewportSize({width:393,height:852});
+
  await p.locator('.reference-return').click();
  await p.waitForFunction(()=>current?.b.id===60&&current?.ch.n===3&&!freezing&&!overlay.hidden);
  assert.match(await p.locator('#sheet-title').textContent(),/3:16/);
@@ -166,6 +178,22 @@ try{
  await p.locator('.reference-return').click();
  await p.waitForFunction(()=>current?.b.id===61&&current?.ch.n===6&&!freezing&&!overlay.hidden&&sheet.classList.contains('reading-sheet'));
  assert.match(await p.locator('#sheet-title').textContent(),/Про молитву/);
+ // Verify full-height commentary, safe-area insets, long headers and scrollable actions.
+ for(const [width,height] of [[320,568],[393,852],[852,393],[768,1024]]){
+   await p.setViewportSize({width,height});
+   await p.evaluate(()=>window.readerInsets(24,20));
+   const layout=await p.evaluate(()=>{
+     const rect=s=>document.querySelector(s).getBoundingClientRect();
+     const panel=rect('#sheet'),header=rect('.sheet-head'),content=rect('.sheet-body'),close=rect('.sheet-close'),back=rect('.sheet-back');
+     const body=document.querySelector('.sheet-body');
+     body.scrollTop=body.scrollHeight;
+     return {top:panel.top,bottom:panel.bottom,left:panel.left,right:panel.right,headBottom:header.bottom,bodyTop:content.top,bodyBottom:content.bottom,bodyHeight:content.height,close:close.width,back:back.width,bodyWidth:body.clientWidth,scrollWidth:body.scrollWidth,end:body.scrollTop+body.clientHeight>=body.scrollHeight-2};
+   });
+   assert.ok(layout.top>=23&&layout.bottom<=height-19&&layout.left>=-1&&layout.right<=width+1&&layout.headBottom<=layout.bodyTop+1&&layout.bodyBottom<=layout.bottom+1&&layout.bodyHeight>80&&layout.close>=44&&layout.back>=44&&layout.scrollWidth<=layout.bodyWidth+1&&layout.end,JSON.stringify(layout));
+ }
+ await p.evaluate(()=>window.readerInsets(0,0));
+ await p.setViewportSize({width:393,height:852});
+
  await p.click('[data-action="close"]');
  // Shared chapter and verse menus, without the old author-specific action.
  await p.evaluate(()=>openChapter(0,2));
