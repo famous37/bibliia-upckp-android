@@ -23,6 +23,23 @@ try{
  console.log('Target visible verse:',after);
  assert.equal(after,16);
  assert.ok(await p.locator('details.notes summary').count());
+ await p.evaluate(()=>openChapter(13,11));
+ await p.waitForFunction(()=>current?.b.id===13&&current?.ch.n===11&&!freezing);
+ await p.locator('details.notes summary').click();
+ const compact=p.locator('details.notes .compact-notes');
+ assert.equal(await compact.count(),1);
+ assert.match(await compact.textContent(),/\[1\]\s*2 Sam\. 5:1/);
+ assert.doesNotMatch(await compact.textContent(),/\(2 Kingdoms\)/);
+ assert.equal(await compact.locator('[data-bible-ref="10:5:1:1"]').count(),1);
+ assert.ok(await compact.locator('.inline-note-group').count()>5);
+ assert.ok(await compact.evaluate(el=>[...el.querySelectorAll('.inline-note-group')].every(n=>getComputedStyle(n).display==='inline'&&getComputedStyle(n).borderBottomWidth==='0px')));
+ for(const width of [320,393,768]){
+   await p.setViewportSize({width,height:852});
+   assert.ok(await compact.evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+ }
+ await p.setViewportSize({width:393,height:852});
+ await p.evaluate(()=>openChapter(60,3));
+ await p.waitForFunction(()=>current?.b.id===60&&current?.ch.n===3&&!freezing);
  await p.evaluate(()=>selectVerse(current.ch.rows.findIndex(([v])=>v===16)));
  assert.match(await p.locator('#sheet .verse-note-links').textContent(),/Notes and cross-references/);
  assert.ok(await p.locator('#sheet [data-bible-ref="60:6:40:40"]').count());

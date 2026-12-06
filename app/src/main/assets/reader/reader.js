@@ -316,18 +316,26 @@ function noteMarkup(text,b,ch){
   const first=text.indexOf('[');
   return esc(text.slice(0,first))+groups.map(g=>referenceButton(b.id,ch.n,g.v,g.v,'['+g.v+']')+linkifyRefs(g.text,{notes:true})).join('');
 }
+// Conventional short book names are used only in compact annotations.
+// The destination toolbar, accessibility labels, and copied Scripture retain full names.
+const EN_NOTE_BOOKS={0:'Gen.',1:'Exod.',2:'Lev.',3:'Num.',4:'Deut.',6:'Josh.',7:'Judg.',8:'Ruth',9:'1 Sam.',10:'2 Sam.',11:'1 Kgs.',12:'2 Kgs.',13:'1 Chr.',14:'2 Chr.',15:'Ezra',16:'1 Esd.',17:'2 Esd.',19:'Tob.',20:'Jdt.',21:'Esth.',22:'1 Macc.',23:'2 Macc.',24:'3 Macc.',26:'Job',27:'Ps.',28:'Prov.',29:'Eccl.',30:'Song',31:'Wis.',32:'Sir.',34:'Isa.',35:'Jer.',36:'Lam.',37:'Ep. Jer.',38:'Bar.',39:'Ezek.',40:'Dan.',45:'Hos.',46:'Joel',47:'Amos',48:'Obad.',49:'Jonah',50:'Mic.',51:'Nah.',52:'Hab.',53:'Zeph.',54:'Hag.',55:'Zech.',56:'Mal.',59:'Luke',60:'John',61:'Matt.',62:'Mark',65:'Jas.',66:'1 Pet.',67:'2 Pet.',68:'1 John',69:'2 John',70:'3 John',71:'Jude',73:'Rom.',74:'1 Cor.',75:'2 Cor.',76:'Gal.',77:'Eph.',78:'Phil.',79:'Col.',80:'1 Thess.',81:'2 Thess.',82:'1 Tim.',83:'2 Tim.',84:'Titus',85:'Phlm.',86:'Heb.',87:'Acts',88:'Rev.',100:'Sus.',101:'Bel',102:'Pr. Man.'};
+function compactEnglishReference(book,chapter,first,last){
+  const name=EN_NOTE_BOOKS[book]||byId.get(book)?.title||'';
+  return name+' '+chapter+':'+first+(first===last?'':'–'+last);
+}
 function englishNotesMarkup(c,verse=null){
   const native=c.ch.nativeNotes||{},filaret=c.ch.filaretRefs||{},keys=[...new Set([...Object.keys(native),...Object.keys(filaret)])];
   const active=keys.filter(key=>verse===null||verseIncludes(key,Number(verse))||verseIncludes(verse,Number(key)));
   active.sort((a,b)=>parseInt(a,10)-parseInt(b,10));
-  return active.map(key=>{
-    const paragraphs=(native[key]||[]).map(n=>'<p class="note">'+appendixText(n.text)+'</p>').join('');
-    const references=(filaret[key]||[]).filter(r=>refTarget(...r)).map(([book,chapter,first,last])=>rangeLink({book,chapter,first,last}));
+  const groups=active.map(key=>{
+    const paragraphs=(native[key]||[]).map(n=>appendixText(n.text));
+    const references=(filaret[key]||[]).filter(r=>refTarget(...r)).map(([book,chapter,first,last])=>referenceButton(book,chapter,first,last,compactEnglishReference(book,chapter,first,last)));
     const first=parseInt(key,10),last=parseInt(key.split(/[-–]/).at(-1),10)||first;
-    const heading=verse===null?'<p class="note-group-label">'+referenceButton(c.b.id,c.ch.n,first,last,key)+'</p>':'';
-    if(!paragraphs&&!references.length)return '';
-    return '<section class="english-note-group">'+heading+paragraphs+(references.length?'<p class="note cross-reference-list">'+references.join(' · ')+'</p>':'')+'</section>';
-  }).join('');
+    const heading=verse===null?referenceButton(c.b.id,c.ch.n,first,last,'['+key+']')+' ':'';
+    const body=[...paragraphs,...(references.length?[references.join('; ') + '.']:[])].join(' ');
+    return body?'<span class="inline-note-group">'+heading+body+'</span>':'';
+  }).filter(Boolean);
+  return groups.length?'<p class="note compact-notes">'+groups.join(' ')+'</p>':'';
 }
 function verseNotesMarkup(c,v,t){
   if(language==='en'){
