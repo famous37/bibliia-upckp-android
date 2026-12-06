@@ -58,3 +58,14 @@ def apply_editorial(source,result):
             if usec['title'] in replacements:sec['title']=replacements[usec['title']]
             for b,ub in zip(sec['blocks'],usec['blocks']):
                 if b['kind']!='table' and text(ub) in replacements:replace(b,replacements[text(ub)])
+
+    # The two lectionaries have complete deterministic English editorial texts.
+    reviewed=json.loads(Path(__file__).with_name('english_lectionary_edited.json').read_text(encoding='utf-8'))
+    for doc in reviewed['documents']:
+        old=originals[doc['id']]
+        assert len(doc['sections'])==len(old['sections'])
+        for s,u in zip(doc['sections'],old['sections']):
+            assert len(s['blocks'])==len(u['blocks'])
+            assert all(b['kind']==c['kind'] for b,c in zip(s['blocks'],u['blocks']))
+        index=next(i for i,d in enumerate(result['documents']) if d['id']==doc['id'])
+        result['documents'][index]=doc
