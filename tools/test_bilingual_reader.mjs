@@ -155,9 +155,13 @@ try{
  await p.evaluate(()=>openChapter(61,6));
  await p.waitForFunction(()=>current?.b.id===61&&current?.ch.n===6&&!freezing);
  await p.evaluate(()=>{selectVerse(current.ch.rows.findIndex(([v])=>v===11));showCommentaries(true,'tertullian');});
- await p.locator('#sheet .work-row').filter({hasText:'Про молитву'}).first().click();
+ const prayerEntry=await p.evaluate(()=>commentaryEntries.findIndex(e=>e.authorId==='tertullian'&&e.cycleTitle==='Про молитву'&&e.title==='Розділ VI'&&e.biblicalParallels.some(r=>r.book===60&&r.chapter===6&&r.first<=35&&r.last>=35)));
+ assert.ok(prayerEntry>=0,'Missing De oratione VI with John 6:35');
+ await p.locator('#sheet [data-action="commentary-text:'+prayerEntry+'"]').click();
  await p.waitForSelector('#sheet .commentary-text');
- await p.locator('#sheet .commentary-text [data-bible-ref="60:6:35:35"]').first().click();
+ const johnLink=await p.locator('#sheet .commentary-text [data-bible-ref]').evaluateAll(els=>els.map(e=>e.dataset.bibleRef).find(s=>{const [b,c,f,l]=s.split(':').map(Number);return b===60&&c===6&&f<=35&&l>=35;}));
+ assert.ok(johnLink,'De oratione VI must contain a clickable reference covering John 6:35');
+ await p.locator('#sheet .commentary-text [data-bible-ref="'+johnLink+'"]').first().click();
  await p.waitForFunction(()=>current?.b.id===60&&current?.ch.n===6&&!freezing);
  await p.locator('.reference-return').click();
  await p.waitForFunction(()=>current?.b.id===61&&current?.ch.n===6&&!freezing&&!overlay.hidden&&sheet.classList.contains('reading-sheet'));
