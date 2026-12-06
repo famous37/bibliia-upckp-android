@@ -1,0 +1,70 @@
+name: Publish verified Bible 3.2.0
+on:
+  push:
+    branches: ['release/3.2.0']
+    paths: ['.github/workflows/publish-verified-320.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: bible-publish-320
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref_name == 'release/3.2.0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TESTED_SHA: '63c4c9fc993d0a6896610d6dac24d31dd12df8c2'
+      ORIGINAL_MAIN: 'edda10ff14273352bb8382520f7e50ca87a0ef97'
+      VERIFIED_RUN: '47668662257'
+      VERIFIED_ARTIFACT: '15996081228'
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: '63c4c9fc993d0a6896610d6dac24d31dd12df8c2'
+      - name: Verify completed tests and download the exact candidate
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$VERIFIED_RUN" > run.json
+          jq -e --arg sha "$TESTED_SHA" '.head_sha==$sha and .status=="completed" and .conclusion=="success" and .head_branch=="release/3.2.0"' run.json
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$VERIFIED_RUN/jobs" > jobs.json
+          jq -e '[.jobs[]|select(.name=="internal" and .conclusion=="success")|.steps[]|select(.conclusion=="success")|.name] as $steps | ["Build signed APK and Play AAB","Verify web edition from the exact signed APK","Verify APK and AAB reader assets match","Android 17 upgrade and offline bilingual smoke test"] | all(. as $s|$steps|index($s)!=null)' jobs.json
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$VERIFIED_ARTIFACT" > artifact.json
+          jq -e --arg sha "$TESTED_SHA" '.expired==false and .name=="bibliia-stable-320-candidate" and .workflow_run.head_sha==$sha and .workflow_run.id==47668662257 and .digest=="sha256:51b65b752681335755f1e91b7b581cad6ac3fb348b4da42e1596fb7d9461afa2"' artifact.json
+          gh run download "$VERIFIED_RUN" --name bibliia-stable-320-candidate --dir verified
+          (cd verified/dist && sha256sum -c SHA256SUMS.txt)
+          test -s verified/dist/Bibliia-UPCKP-3.2.0.apk
+          test -s verified/dist/Bibliia-UPCKP-3.2.0.aab
+          grep -qi 'b5bd654f490b6ce748453ebe5f68c74c2d37a9117774905f2b8c12882d6bbb60' verified/dist/signature.txt
+          grep -q "versionCode='49' versionName='3.2.0'" verified/dist/manifest-labels.txt
+          python3 - <<'PY'
+          import json,hashlib,pathlib
+          apk=pathlib.Path('verified/dist/Bibliia-UPCKP-3.2.0.apk')
+          web=json.loads(pathlib.Path('verified/dist-web/version.json').read_text())
+          assert web['version']=='3.2.0' and web['apk_sha256']==hashlib.sha256(apk.read_bytes()).hexdigest()
+          PY
+      - name: Publish signed Android release and synchronize main
+        run: |
+          set -euo pipefail
+          current="$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)"
+          [[ "$current" == "$ORIGINAL_MAIN" || "$current" == "$TESTED_SHA" ]]
+          if gh release view v3.2.0 >/dev/null 2>&1; then
+            gh release view v3.2.0 --json isDraft,isPrerelease,tagName,assets > release.json
+            jq -e '.isDraft and (.isPrerelease|not) and .tagName=="v3.2.0"' release.json
+            gh release upload v3.2.0 verified/dist/Bibliia-UPCKP-3.2.0.apk verified/dist/Bibliia-UPCKP-3.2.0.aab verified/dist/SHA256SUMS.txt --clobber
+          else
+            gh release create v3.2.0 verified/dist/Bibliia-UPCKP-3.2.0.apk verified/dist/Bibliia-UPCKP-3.2.0.aab verified/dist/SHA256SUMS.txt --target "$TESTED_SHA" --title 'Біблія | Bible 3.2.0' --notes-file RELEASE.md --draft
+          fi
+          gh release view v3.2.0 --json assets --jq '.assets[].name' | sort > actual-assets.txt
+          printf '%s\n' Bibliia-UPCKP-3.2.0.aab Bibliia-UPCKP-3.2.0.apk SHA256SUMS.txt | sort > expected-assets.txt
+          diff -u expected-assets.txt actual-assets.txt
+          if [ "$current" != "$TESTED_SHA" ]; then
+            gh api --method PATCH "repos/$GITHUB_REPOSITORY/git/refs/heads/main" -f sha="$TESTED_SHA" -F force=false
+          fi
+          gh release edit v3.2.0 --draft=false --prerelease=false --latest
+          gh release view v3.2.0 --json isDraft,isPrerelease,url,tagName --jq 'select(.isDraft==false and .isPrerelease==false)'
+      - name: Launch verified browser edition deployment
+        run: gh workflow run deploy-bible-pages.yml --ref main

@@ -2,6 +2,9 @@ name: Bible 3.2.0 stable release candidate
 on:
   push:
     branches: ['release/3.2.0']
+    paths-ignore:
+      - '.github/workflows/publish-verified-320.yml'
+      - '.github/workflows/stable-320.yml'
   workflow_dispatch:
     inputs:
       publish:
