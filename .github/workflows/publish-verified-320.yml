@@ -25,6 +25,7 @@ jobs:
       - uses: actions/checkout@v5
         with:
           ref: '63c4c9fc993d0a6896610d6dac24d31dd12df8c2'
+          persist-credentials: false
       - name: Verify completed tests and download the exact candidate
         run: |
           set -euo pipefail
@@ -47,8 +48,11 @@ jobs:
           assert web['version']=='3.2.0' and web['apk_sha256']==hashlib.sha256(apk.read_bytes()).hexdigest()
           PY
       - name: Publish signed Android release and synchronize main
+        env:
+          GH_TOKEN: ${{ secrets.RELEASE_TOKEN }}
         run: |
           set -euo pipefail
+          if [ -z "$GH_TOKEN" ]; then echo 'RELEASE_TOKEN secret is missing'; exit 1; fi
           current="$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)"
           [[ "$current" == "$ORIGINAL_MAIN" || "$current" == "$TESTED_SHA" ]]
           if gh release view v3.2.0 >/dev/null 2>&1; then
@@ -67,4 +71,6 @@ jobs:
           gh release edit v3.2.0 --draft=false --prerelease=false --latest
           gh release view v3.2.0 --json isDraft,isPrerelease,url,tagName --jq 'select(.isDraft==false and .isPrerelease==false)'
       - name: Launch verified browser edition deployment
+        env:
+          GH_TOKEN: ${{ secrets.RELEASE_TOKEN }}
         run: gh workflow run deploy-bible-pages.yml --ref main
