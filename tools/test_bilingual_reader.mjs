@@ -129,6 +129,9 @@ try{
  assert.doesNotMatch(await p.locator('#sheet').textContent(),/індексовано/i);
  await p.click('[data-action="close"]');
  // Verify actual Filaret notes, inherited book names, verse-specific links and exact return.
+ assert.ok(await p.evaluate(()=>referenceTargets.has('uk')&&referenceTargets.has('en')));
+ assert.equal(await p.evaluate(()=>refTarget(60,3,999,999)),false);
+ assert.equal(await p.evaluate(()=>refTarget(60,3,16,16)),true);
  await p.evaluate(()=>openChapter(60,3));
  await p.waitForFunction(()=>current?.b.id===60&&current?.ch.n===3&&!freezing);
  await p.evaluate(()=>selectVerse(current.ch.rows.findIndex(([v])=>v===16)));

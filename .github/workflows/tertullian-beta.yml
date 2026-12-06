@@ -51,6 +51,7 @@ jobs:
           git clone https://github.com/famous37/tertullian-ua.git "$RUNNER_TEMP/tertullian"
           git -C "$RUNNER_TEMP/tertullian" checkout --detach c5506dac17ab3a17406b61e0e33c6840e0994489
           python3 tools/import_tertullian.py "$RUNNER_TEMP/tertullian"
+          python3 tools/build_reference_targets.py
           rm -f app/src/main/assets/reader/data/{early-patristic-quotes,theophylact-commentaries,imported-commentaries}.json
       - name: Test bilingual reader in Chromium
         run: |
@@ -110,6 +111,10 @@ jobs:
               assert all(e['biblicalParallels'] and all(0<=r['contextStart']<=r['paragraph']<r['contextEnd']<=len(e['paragraphs']) for r in e['biblicalParallels']) and {i for r in e['biblicalParallels'] for i in range(r['contextStart'],r['contextEnd'])}==set(range(len(e['paragraphs']))) for e in tert['entries'])
               assert all('assets/reader/data/'+name not in z.namelist() for name in ('early-patristic-quotes.json','theophylact-commentaries.json','imported-commentaries.json'))
               base='assets/reader/data/'
+              for prefix in ['', 'en/']:
+                  target=base+prefix+'reference-targets.json'
+                  assert z.read(target)==Path('app/src/main/'+target).read_bytes()
+                  assert json.loads(z.read(target))['books']
               uk=json.loads(z.read(base+'catalog.json'))
               en=json.loads(z.read(base+'en/catalog.json'))
               assert sum(x['section']=='new' for x in en)==27

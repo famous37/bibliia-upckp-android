@@ -138,6 +138,7 @@ function passageRefs(e,context=null,paragraph=null){
 
 // All internal Bible links share one validated destination and preserve their reading origin.
 let refAliasCache=null,refBusy=false;
+const referenceTargets=new Map();
 function refAliases(){
   if(refAliasCache?.catalog===catalog)return refAliasCache;
   const aliases=new Map();
@@ -153,7 +154,12 @@ function refAliases(){
 }
 function refTarget(book,chapter,first,last=first){
   const b=byId.get(book);
-  return b&&b.section!=='app'&&Number.isInteger(chapter)&&chapter>=1&&chapter<=b.count&&Number.isInteger(first)&&Number.isInteger(last)&&first>=0&&last>=first&&(first>0||last===0);
+  if(!(b&&b.section!=='app'&&Number.isInteger(chapter)&&chapter>=1&&chapter<=b.count&&Number.isInteger(first)&&Number.isInteger(last)&&first>=0&&last>=first&&(first>0||last===0)))return false;
+  if(first===0)return true;
+  const table=referenceTargets.get(language);
+  if(!table)return true; // Older development checkout: still validate at navigation.
+  const ranges=table[String(book)]?.[String(chapter)]||[];
+  return ranges.some(([lo,hi])=>lo<=first&&last<=hi);
 }
 function referenceButton(book,chapter,first,last,label){
   return refTarget(book,chapter,first,last)?'<button type="button" class="bible-ref-link" data-bible-ref="'+[book,chapter,first,last].join(':')+'" aria-label="'+esc(tr('Перейти: ','Go to: ')+rangeCitation({book,chapter,first,last}))+'">'+esc(label)+'</button>':esc(label);
@@ -534,7 +540,9 @@ function showCommentaryText(i){
 }
 const CANON_ARTICLE_ID=94;
 function loadCatalogFor(lang){
-  return jsonFile(lang==='en'?'data/en/catalog.json':'data/catalog.json').then(list=>{
+  const root=lang==='en'?'data/en/':'data/';
+  return Promise.all([jsonFile(root+'catalog.json'),jsonFile(root+'reference-targets.json').catch(()=>null)]).then(([list,targets])=>{
+    if(targets?.schema===1&&targets.books)referenceTargets.set(lang,targets.books);
     const title=lang==='en'?'The Orthodox Bible: Text and Canon':'Православна Біблія: текст і канон';
     return list.concat([{id:CANON_ARTICLE_ID,title,original:title,aliases:lang==='en'?['Septuagint','Canon','Orthodox Bible']:['Септуагінта','Канон','Православна Біблія'],section:'app',group:lang==='en'?'Appendices':'Додатки',count:1}]);
   });
