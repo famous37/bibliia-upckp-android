@@ -1,4 +1,4 @@
-"""Build a reproducible offline Tertullian corpus; index explicit refs conservatively."""
+"""Build only selected, manually anchored biblical exegesis from the pinned Tertullian corpus."""
 import ast, json, re, sys, unicodedata
 from pathlib import Path
 src=Path(sys.argv[1])
@@ -47,6 +47,18 @@ for ui,u in enumerate(manifest['units'],1):
             indexed+=1
             manual+=relation=='commentary'
         curated = {
+            ('Adversus Marcionem IV','IX','[4]'): ('доторкнувся до прокаженого',[(59,5,13,13)]),
+            ('Adversus Marcionem IV','XI','[6]'): ('сини шлюбного чертога не можуть постити',[(59,5,34,35)]),
+            ('Adversus Marcionem IV','XII','[10]'): ('через відновлення всохлої руки',[(59,6,9,9)]),
+            ('Adversus Marcionem IV','XV','[3]'): ('значення цього слова',[(59,6,24,24)]),
+            ('Adversus Marcionem IV','XVI','[1]'): ('любіть ворогів ваших',[(59,6,27,28)]),
+            ('Adversus Marcionem IV','XVI','[2]'): ('навчає нового терпіння',[(59,6,29,29)]),
+            ('Adversus Marcionem IV','XVII','[4]'): ('щоб ми позичали тому, хто не поверне',[(59,6,35,35)]),
+            ('Adversus Marcionem IV','XVII','[11]'): ('добре дерево не приносить поганого плоду',[(59,6,39,45)]),
+            ('Adversus Marcionem IV','XX','[4]'): ('переможця духовних ворогів',[(59,8,30,30)]),
+            ('Adversus Marcionem IV','XX','[8]'): ('щоб спонукати до сповідання',[(59,8,45,46)]),
+            ('Adversus Marcionem IV','XXV','[7]'): ('все передано Йому Отцем',[(59,10,22,22)]),
+            ('Adversus Marcionem IV','XXVI','[10]'): ('силою Творця',[(59,11,14,19)]),
             ('De oratione','I','[4]'): ('молитися потай',[(61,6,6,6)]),
             ('De oratione','I','[5]'): ('нагромадженням слів',[(61,6,7,8)]),
             ('De oratione','I','[6]'): ('стислий виклад усього Євангелія',[(61,6,9,13),(59,11,2,4)]),
@@ -85,20 +97,25 @@ for ui,u in enumerate(manifest['units'],1):
             # Manually checked passage: Ad Scapulam I.3 explains love of enemies.
             if u['title']=='Ad Scapulam' and label=='I' and p.startswith('3.') and 'любити навіть ворогів' in p:
                 add(61,5,44,44,i,'commentary')
-            for m in pat.finditer(p):
-                b=aliases[m[1]]; c,f,l=int(m[2]),int(m[3]),int(m[4] or m[3])
-                if b in excluded or not valid(b,c,f,l):
-                    skipped.append([u['title'],label,i+1,m[0]]);continue
-                add(b,c,f,l,i)
+        # No unreviewed citation or incidental reference is included.
+        if not refs:
+            continue
+        keep=sorted({r['paragraph'] for r in refs})
+        remap={old:new for new,old in enumerate(keep)}
+        paras=[paras[i] for i in keep]
+        for r in refs:
+            r['paragraph']=remap[r['paragraph']]
         number=next((n for n in range(1,200) if env['roman'](n)==label),0)
         entries.append(dict(id=f'tertullian-{ui}-{label}' if number else f'tertullian-{ui}-extra',authorId='tertullian',author='Тертуліан',title='Розділ '+label if number else label,number=number,cycleTitle=title,edition='Український переклад з латини · Василь Шлемко, 2026',source='Українське видання Тертуліана',language='Українська',license='Авторське українське видання · використання за дозволом упорядника',url=f'https://github.com/famous37/tertullian-ua/tree/{sha}',paragraphs=paras,biblicalParallels=refs))
 assert len({e['id'] for e in entries})==len(entries)
-assert sum(e['number']>0 for e in entries)==manifest['expected_chapters']==874
+assert 0<len(entries)<manifest['expected_chapters']==874
+assert all({r['paragraph'] for r in e['biblicalParallels']}==set(range(len(e['paragraphs']))) for e in entries)
+assert all(r['relation']=='commentary' for e in entries for r in e['biblicalParallels'])
 assert indexed>0 and manual>=30
 assert all(e['paragraphs'] and all(p.strip() for p in e['paragraphs']) for e in entries)
-assert any(e['cycleTitle']=='Про хрещення' and any(r['book']==74 and r['chapter']==1 and r['first']==27 for r in e['biblicalParallels']) for e in entries)
+assert any(e['cycleTitle']=='Про хрещення' and any(r['book']==60 and r['chapter']==3 and r['first']==5 for r in e['biblicalParallels']) for e in entries)
 pack=dict(schema=1,authorId='tertullian',sourceCommit=sha,editorialStatus='beta',entries=entries)
 (data/'tertullian-commentaries.json').write_text(json.dumps(pack,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
-report=dict(works=manifest['distinct_works'],chapters=874,entries=len(entries),paragraphs=sum(len(e['paragraphs']) for e in entries),indexed_ranges=indexed,reviewed_direct=manual,unmapped=skipped,sourceCommit=sha)
+report=dict(works=len({e['cycleTitle'] for e in entries}),source_chapters=874,entries=len(entries),paragraphs=sum(len(e['paragraphs']) for e in entries),indexed_ranges=indexed,reviewed_direct=manual,unmapped=skipped,sourceCommit=sha)
 Path('tertullian-audit.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
 print({k:v for k,v in report.items() if k!='unmapped'},'unmapped:',len(skipped))
