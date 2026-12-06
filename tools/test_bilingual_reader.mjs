@@ -35,11 +35,20 @@ try{
  await p.waitForSelector('#sheet-title');
  assert.equal(await p.locator('#sheet-title').textContent(),'About');
  assert.match(await p.locator('#sheet').textContent(),/Ukrainian edition.*English edition.*Developer/s);
+ assert.match(await p.locator('#sheet').textContent(),/eight-pointed Orthodox cross.*slanted footrest/s);
+ assert.equal(await p.locator('.info-section h3').count(),5);
  assert.match(await p.locator('#sheet').textContent(),/Hippolytus of Rome.*Commentary on Daniel, four books.*John Chrysostom.*Ukrainian Bible edition/s);
  await p.click('[data-action="sources"]');
  assert.equal(await p.locator('#sheet-title').textContent(),'Sources');
  assert.match(await p.locator('#sheet').textContent(),/Hippolytus of Rome.*Patristic Text Archive.*CC BY 4.0/s);
+ assert.equal(await p.locator('[data-action="about-back"]').count(),1);
+ assert.equal(await p.locator('.sheet-head [data-action="about-back"]').count(),1);
  await p.click('[data-action="about-back"]');
+ await p.click('[data-action="privacy"]');
+ assert.equal(await p.locator('#sheet-title').textContent(),'Privacy policy');
+ assert.equal(await p.locator('.sheet-head [data-action="about-back"]').count(),1);
+ await p.evaluate(()=>window.readerBack());
+ assert.equal(await p.locator('#sheet-title').textContent(),'About');
  await p.click('[data-action="close"]');
  await p.click('#language-switch');
  await p.waitForFunction(()=>language==='uk'&&current?.b.id===60&&current?.ch.n===3&&!freezing);
@@ -101,6 +110,13 @@ try{
  await p.waitForSelector('.father-author-list');
  await p.click('#about');
  assert.equal(await p.locator('#sheet-title').textContent(),'Про застосунок');
+ assert.match(await p.locator('#sheet').textContent(),/Восьмикінцевий православний хрест.*нижня похила/s);
+ for(const [width,height] of [[320,568],[393,852],[852,393]]){
+   await p.setViewportSize({width,height});
+   const info=await p.evaluate(()=>{const panel=sheet.getBoundingClientRect(),body=sheet.querySelector('.sheet-body');body.scrollTop=body.scrollHeight;return {top:panel.top,bottom:panel.bottom,width:body.clientWidth,scrollWidth:body.scrollWidth,end:body.scrollTop+body.clientHeight>=body.scrollHeight-2};});
+   assert.ok(info.top>=0&&info.bottom<=height+1&&info.scrollWidth<=info.width+1&&info.end,JSON.stringify(info));
+ }
+ await p.setViewportSize({width:393,height:852});
  assert.match(await p.locator('#sheet').textContent(),/Іполит Римський.*Даниїла, 4 книги.*Іоан Золотоустий.*українській редакції Біблії/s);
  await p.click('[data-action="sources"]');
  assert.equal(await p.locator('#sheet-title').textContent(),'Джерела');

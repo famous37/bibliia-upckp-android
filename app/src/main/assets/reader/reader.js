@@ -718,14 +718,14 @@ function goTab(v){
   if(v==='fathers'&&language==='uk'){fatherPath=[];fatherScroll=[];fatherQuery='';fatherLimit=60;showFathers();}
   animateReading(page);
 }
-function sheetOpen(title,body,{reading=false,scroll=0}={}){
+function sheetOpen(title,body,{reading=false,scroll=0,backAction=''}={}){
   window.getSelection()?.removeAllRanges();
   const fresh=overlay.hidden;
   if(fresh)sheetFocus=document.activeElement;
   // Apply final geometry before showing or focusing the dialog.
   sheet.classList.toggle('reading-sheet',reading);
-  const back=/(?:data-action="(?:commentary-list-back|commentary-authors|commentary-back|about-back)")/.test(body);
-  sheet.innerHTML='<header class="sheet-head">'+(back?'<button class="icon-button sheet-back" data-action="sheet-back" aria-label="'+esc(tr('Назад','Back'))+'">'+icon('prev')+'</button>':'')+'<h2 id="sheet-title">'+esc(title)+'</h2><button class="icon-button sheet-close" data-action="close" aria-label="'+esc(tr('Закрити','Close'))+'">'+icon('close')+'</button></header><div class="sheet-body">'+body+'</div>';
+  const back=backAction||(/(?:data-action="(?:commentary-list-back|commentary-authors|commentary-back)")/.test(body)?'sheet-back':'');
+  sheet.innerHTML='<header class="sheet-head">'+(back?'<button class="icon-button sheet-back" data-action="'+esc(back)+'" aria-label="'+esc(tr('Назад','Back'))+'">'+icon('prev')+'</button>':'')+'<h2 id="sheet-title">'+esc(title)+'</h2><button class="icon-button sheet-close" data-action="close" aria-label="'+esc(tr('Закрити','Close'))+'">'+icon('close')+'</button></header><div class="sheet-body">'+body+'</div>';
   overlay.hidden=false;syncReferenceReturn();sheet.scrollTop=0;
   sheet.querySelector('.sheet-close').focus({preventScroll:true});
   sheet.querySelector('.sheet-body').scrollTop=scroll;
@@ -868,22 +868,26 @@ function settings(){
     '<p class="sample">На початку створив Бог небо і землю.</p>');
 }
 function tr(uk,en){return language==='en'?en:uk;}
-function about(){
-  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'3.1.0';
+let aboutScroll=0;
+function infoSection(uk,en,body){
+  return '<section class="info-section"><h3 class="label">'+esc(tr(uk,en))+'</h3>'+body+'</section>';
+}
+function infoParagraph(uk,en){return '<p>'+esc(tr(uk,en))+'</p>';}
+function about(scroll=0){
+  const bridge=window.BibleAndroid,version=bridge?.appVersion?.()||'';
   const automatic=bridge?.automaticUpdates?.()??false;
-  const label=(uk,en)=>'<p class="label">'+esc(tr(uk,en))+'</p>';
-  const paragraph=(uk,en)=>'<p>'+esc(tr(uk,en))+'</p>';
-  const updateInfo=label('Оновлення','Updates')+(bridge?.playDistribution?.()?paragraph('Оновлення через Google Play.','Updates via Google Play.'):
-    '<p class="sub" id="update-status" aria-live="polite">'+esc(localUpdateStatus(bridge?.updateStatus?.()))+'</p>'+(bridge?
-      actButton('check-updates',tr('Перевірити оновлення','Check for updates'),'action','refresh')+
-      '<div class="step update-step"><span>'+tr('Автоматична перевірка','Automatic checks')+'<small class="sub">'+tr('Раз на добу','Once a day')+'</small></span><button class="update-toggle" data-action="toggle-updates" role="switch" aria-label="'+tr('Автоматична перевірка оновлень','Automatic update checks')+'" aria-checked="'+automatic+'"><span class="switch-track"></span><span class="switch-label">'+(automatic?tr('Увімкнено','On'):tr('Вимкнено','Off'))+'</span></button></div>'+
-      actButton('update-notifications',tr('Сповіщення про оновлення','Update notifications'),'action','bell'):''));
-  sheetOpen(tr('Про застосунок','About'),'<div class="about-brand"><span class="brand-tile" aria-hidden="true">'+icon('logo')+'</span><span><strong>'+tr('Біблія','Bible')+'</strong><span class="sub">'+esc(version)+'</span></span></div>'+
-    label('Українська редакція','Ukrainian edition')+paragraph('Переклад Патріарха Філарета. Видання УПЦ Київського Патріархату. 50 книг Старого Завіту, 27 книг Нового Завіту.','Translated by Patriarch Filaret. Published by the Ukrainian Orthodox Church of the Kyiv Patriarchate. 50 Old Testament and 27 New Testament books.')+
-    label('Англійська редакція','English edition')+paragraph('Старий Завіт — оновлений англійський переклад Септуагінти Брентона; Новий Завіт — American Standard Version Byzantine Text. 3 Ездри (2 Esdras) — з архіву ASV. Збережено нумерацію першоджерел.','Old Testament — Updated Brenton English Septuagint; New Testament — American Standard Version Byzantine Text. 2 Esdras is from the ASV archive. Source versification is retained.')+
-    label('Тлумачення','Commentaries')+paragraph('Українська бібліотека тлумачень та біблійних паралелей: Тертуліан (біблійні тлумачення та контекстні уривки), священномученик Іполит Римський (тлумачення на книгу пророка Даниїла, 4 книги) і святитель Іоан Золотоустий. Доступна у вкладці «Отці» та через відповідні глави й вірші в українській редакції Біблії.','Ukrainian-language commentary library: Tertullian (biblical commentaries and contextual excerpts), St Hippolytus of Rome (Commentary on Daniel, four books) and St John Chrysostom. Available in the Fathers tab and through related chapters and verses in the Ukrainian Bible edition.')+
-    label('Розробник','Developer')+paragraph('Василь Шлемко','Vasyl Shlemko')+
-    actButton('sources',tr('Джерела','Sources'),'action','books')+actButton('privacy',tr('Політика конфіденційності','Privacy policy'),'action','next')+updateInfo);
+  const updateInfo=bridge?infoSection('Оновлення','Updates',bridge.playDistribution?.()?infoParagraph('Оновлення через Google Play.','Updates via Google Play.'):
+    '<p class="sub" id="update-status" aria-live="polite">'+esc(localUpdateStatus(bridge.updateStatus?.()))+'</p>'+
+    actButton('check-updates',tr('Перевірити оновлення','Check for updates'),'action','refresh')+
+    '<div class="step update-step"><span>'+tr('Автоматична перевірка','Automatic checks')+'<small class="sub">'+tr('Раз на добу','Once a day')+'</small></span><button class="update-toggle" data-action="toggle-updates" role="switch" aria-label="'+tr('Автоматична перевірка оновлень','Automatic update checks')+'" aria-checked="'+automatic+'"><span class="switch-track"></span><span class="switch-label">'+(automatic?tr('Увімкнено','On'):tr('Вимкнено','Off'))+'</span></button></div>'+
+    actButton('update-notifications',tr('Сповіщення про оновлення','Update notifications'),'action','bell')):'';
+  sheetOpen(tr('Про застосунок','About'),'<div class="info-menu"><div class="about-brand"><span class="brand-tile" aria-hidden="true">'+icon('logo')+'</span><span><strong>'+tr('Біблія','Bible')+'</strong>'+(version?'<span class="sub">'+esc(version)+'</span>':'')+'</span></div>'+
+    infoSection('Українська редакція','Ukrainian edition',infoParagraph('Переклад Патріарха Філарета. Видання УПЦ Київського Патріархату. 50 книг Старого Завіту, 27 книг Нового Завіту.','Translated by Patriarch Filaret. Published by the Ukrainian Orthodox Church of the Kyiv Patriarchate. 50 Old Testament and 27 New Testament books.'))+
+    infoSection('Англійська редакція','English edition',infoParagraph('Старий Завіт — оновлений англійський переклад Септуагінти Брентона; Новий Завіт — American Standard Version Byzantine Text. 3 Ездри (2 Esdras) — з архіву ASV. Збережено нумерацію першоджерел.','Old Testament — Updated Brenton English Septuagint; New Testament — American Standard Version Byzantine Text. 2 Esdras is from the ASV archive. Source versification is retained.'))+
+    infoSection('Тлумачення','Commentaries',infoParagraph('Тертуліан, священномученик Іполит Римський (тлумачення на книгу пророка Даниїла, 4 книги) та святитель Іоан Золотоустий. Тлумачення й біблійні паралелі доступні у вкладці «Отці» та у відповідних главах і віршах в українській редакції Біблії.','Tertullian, St Hippolytus of Rome (Commentary on Daniel, four books) and St John Chrysostom. Commentaries and cross-references are available in the Fathers tab and through related chapters and verses in the Ukrainian Bible edition.'))+
+    infoSection('Символ іконки','App icon',infoParagraph('Восьмикінцевий православний хрест — символ розп’яття і перемоги Христа над смертю. Верхня перекладина — табличка з написом, середня — для рук, нижня похила — підніжжя, яке традиційно нагадує про двох розбійників.','The eight-pointed Orthodox cross symbolizes Christ’s crucifixion and victory over death. The upper bar represents the inscription, the middle bar supports the arms, and the slanted footrest traditionally recalls the two thieves.'))+
+    infoSection('Розробник','Developer',infoParagraph('Василь Шлемко','Vasyl Shlemko'))+
+    '<div class="info-actions">'+actButton('sources',tr('Джерела','Sources'),'action','books')+actButton('privacy',tr('Політика конфіденційності','Privacy policy'),'action','info')+'</div>'+updateInfo+'</div>',{scroll});
 }
 function localUpdateStatus(value){
   if(language==='uk')return value||'Перевірка доступна в Android-застосунку';
@@ -898,7 +902,7 @@ function showPrivacy(){
     ['Версія Google Play не перевіряє оновлення через GitHub. Версія GitHub може звертатися до GitHub API; цей сервіс може обробляти IP-адресу та технічні дані запиту. При відкритті зовнішніх джерел або поширенні тексту діють правила вибраного стороннього сервісу.','The Google Play version does not check GitHub for updates. The GitHub version may contact the GitHub API, which may process IP addresses and technical request data. External sources and sharing are subject to the chosen third-party service’s policies.'],
     ['Локальні дані можна видалити через очищення сховища або видалення застосунку. Системні резервні копії керуються налаштуваннями Android.','Local data can be deleted by clearing app storage or uninstalling the app. System backups are controlled by Android settings.'],
     ['Повна політика та канал звернень до розробника доступні на вебсторінці.','The full policy and developer contact channel are available on the website.']];
-  sheetOpen(tr('Політика конфіденційності','Privacy policy'),paragraphs.map(([uk,en])=>'<p>'+esc(tr(uk,en))+'</p>').join('')+actButton('privacy-web',tr('Повна політика та контакти','Full policy and contact'),'action','next')+actButton('about-back',tr('Назад','Back'),'action','prev'));
+  sheetOpen(tr('Політика конфіденційності','Privacy policy'),'<div class="info-menu info-detail">'+paragraphs.map(([uk,en])=>infoParagraph(uk,en)).join('')+actButton('privacy-web',tr('Повна політика та контакти','Full policy and contact'),'action','next')+'</div>',{backAction:'about-back'});
 }
 function showSources(){
   const names=[
@@ -910,7 +914,7 @@ function showSources(){
     ['Благовіст — творіння Іоана Золотоустого','Blagovist — works of John Chrysostom'],
     ['Тертуліан — український переклад з латини, Василь Шлемко, 2026. Вибрані уривки.','Tertullian — Ukrainian translation from Latin, Vasyl Shlemko, 2026. Selected excerpts.'],
     ['Іполит Римський. Тлумачення на книгу пророка Даниїла (CPG 1873). GCS N.F. 7, 2000; Patristic Text Archive (BBAW), 2020. Український переклад і біблійний покажчик — адаптація.','Hippolytus of Rome. Commentary on Daniel (CPG 1873). GCS N.F. 7, 2000; Patristic Text Archive (BBAW), 2020. Adapted Ukrainian translation and biblical index.']];
-  sheetOpen(tr('Джерела','Sources'),names.map(([uk,en])=>'<p class="source-name">'+esc(tr(uk,en))+'</p>').join('')+actButton('hippolytus-source',tr('Іполит Римський · Грецький текст','Hippolytus of Rome · Greek text'),'action','next')+actButton('hippolytus-slavonic',tr('Слов’янська традиція · Німецький переклад','Slavonic tradition · German translation'),'action','next')+actButton('hippolytus-license','CC BY 4.0','action','next')+actButton('about-back',tr('Назад','Back'),'action','prev'));
+  sheetOpen(tr('Джерела','Sources'),'<div class="info-menu info-detail">'+names.map(([uk,en])=>'<p class="source-name">'+esc(tr(uk,en))+'</p>').join('')+'<div class="info-actions">'+actButton('tertullian-source',tr('Тертуліан · Українське видання','Tertullian · Ukrainian edition'),'action','next')+actButton('hippolytus-source',tr('Іполит Римський · Грецький текст','Hippolytus of Rome · Greek text'),'action','next')+actButton('hippolytus-slavonic',tr('Слов’янська традиція · Німецький переклад','Slavonic tradition · German translation'),'action','next')+actButton('hippolytus-license','CC BY 4.0','action','next')+'</div></div>',{backAction:'about-back'});
 }
 function openSourceUrl(url){
   if(window.BibleAndroid&&typeof BibleAndroid.openCommentarySource==='function')BibleAndroid.openCommentarySource(url);
@@ -1067,10 +1071,11 @@ function act(a){
     case 'check-updates':window.BibleAndroid?.checkUpdates?.();break;
     case 'toggle-updates':if(window.BibleAndroid){const button=sheet.querySelector('[data-action="toggle-updates"]');if(button){const enabled=button.getAttribute('aria-checked')!=='true';BibleAndroid.setAutomaticUpdates(enabled);button.setAttribute('aria-checked',String(enabled));button.querySelector('.switch-label').textContent=enabled?tr('Увімкнено','On'):tr('Вимкнено','Off');}}break;
     case 'update-notifications':window.BibleAndroid?.updateNotifications?.();break;
-    case 'sources':showSources();break;
-    case 'privacy':showPrivacy();break;
+    case 'sources':aboutScroll=sheet.querySelector('.sheet-body').scrollTop;showSources();break;
+    case 'privacy':aboutScroll=sheet.querySelector('.sheet-body').scrollTop;showPrivacy();break;
+    case 'tertullian-source':openSourceUrl('https://github.com/famous37/tertullian-ua');break;
     case 'privacy-web':if(window.BibleAndroid?.openPrivacyPolicy)BibleAndroid.openPrivacyPolicy();else window.open('https://famous37.github.io/kalendar-upckp-android/privacy-bibliia.html','_blank','noopener,noreferrer');break;
-    case 'about-back':about();break;
+    case 'about-back':about(aboutScroll);break;
     case 'source-parafia':openSourceUrl('https://parafia.org.ua/biblioteka/svyatoottsivski-tvory/ioan-zolotoustyj-povne-zibrannya-tvorin-u-12-tomah/');break;
     case 'source-toc':openSourceUrl('https://azbyka.org/otechnik/Ioann_Zlatoust/sobranie-sochinenij/');break;
     case 'source-azbyka':openSourceUrl('https://azbyka.ru/otechnik/Ioann_Zlatoust/');break;
@@ -1125,7 +1130,7 @@ document.addEventListener('input',e=>{
 document.addEventListener('change',e=>{if(e.target.id==='scan-page'){jumpAppendix(Number(e.target.value));}});
 $('shade').addEventListener('click',()=>closeSheet());
 window.readerBack=()=>{
-  if(!overlay.hidden){if(sheet.querySelector('[data-action="about-back"]')){about();return true;}if(sheet.classList.contains('reading-sheet')&&current){showCommentaries(commentaryFromVerse,commentaryAuthorSelected);return true;}if(current&&commentaryAuthorSelected&&sheet.querySelector('[data-action="commentary-authors"]')){showCommentaries(commentaryFromVerse);return true;}if(current&&sheet.querySelector('[data-action="commentary-back"]')){selectVerse(selectedRow);return true;}closeSheet();return true;}
+  if(!overlay.hidden){if(sheet.querySelector('[data-action="about-back"]')){about(aboutScroll);return true;}if(sheet.classList.contains('reading-sheet')&&current){showCommentaries(commentaryFromVerse,commentaryAuthorSelected);return true;}if(current&&commentaryAuthorSelected&&sheet.querySelector('[data-action="commentary-authors"]')){showCommentaries(commentaryFromVerse);return true;}if(current&&sheet.querySelector('[data-action="commentary-back"]')){selectVerse(selectedRow);return true;}closeSheet();return true;}
   if(focusReading&&!historyStack.at(-1)?.linkOrigin){setFocusReading(false);return true;}
   if(view==='fathers'&&fatherBack())return true;
   const prev=historyStack.pop();

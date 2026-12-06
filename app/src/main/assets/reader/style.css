@@ -562,3 +562,25 @@ body.is-scrolling .reference-bar{background:var(--chrome-scroll);border-color:tr
 .verse.flash,.para.flash{outline:none;box-shadow:inset 0 0 0 1px var(--green);background:var(--tint)}
 @media(prefers-reduced-motion:reduce){.top,#nav,.reference-bar{transition:none!important}}
 @media(prefers-reduced-transparency:reduce){body.is-scrolling .reference-bar{background:var(--paper);border-color:var(--line);backdrop-filter:none;-webkit-backdrop-filter:none}}
+
+/* Unified information dialogs and stable controls. */
+.info-menu{font:1rem/1.55 var(--ui);color:var(--ink)}
+.info-menu .about-brand{gap:12px;margin:0;padding:8px 0 14px}
+.info-menu .brand-tile{width:56px;height:56px;border-radius:14px}
+.info-menu .brand-tile .ico{width:40px;height:40px}
+.info-menu .about-brand strong{font-size:1.1rem;font-weight:650}
+.info-section{padding:12px 0;border-bottom:1px solid var(--line)}
+.info-section .label{margin:0 0 5px;font:650 .82rem/1.4 var(--ui);color:var(--green)}
+.info-section p,.info-detail>p{margin:0;font:inherit;overflow-wrap:anywhere}
+.info-section .sub{font-size:.85rem;color:var(--muted)}
+.info-actions{padding:2px 0}
+.info-menu .action{min-height:48px;gap:10px;padding:8px 4px;font:600 .95rem/1.4 var(--ui)}
+.info-menu .action .ico{width:22px;height:22px;flex:none}
+.info-detail>p{padding:12px 0;border-bottom:1px solid var(--line)}
+.info-menu .update-step{min-height:48px;border-block:1px solid var(--line)}
+.info-menu .update-step+button{border-top:0}
+.sheet-head .icon-button .ico{width:24px;height:24px;stroke-width:1.7}
+.sheet-body .action:focus-visible,.sheet-body .row:focus-visible{outline-offset:-2px}
+.sheet-body .bible-ref-link:focus-visible,.reference-return:focus-visible{outline-offset:-2px}
+.row-main,.row-title,.words{min-width:0;overflow-wrap:anywhere}
+@media(max-width:355px){.info-menu .update-step{gap:8px}.info-menu .action{gap:8px}}
