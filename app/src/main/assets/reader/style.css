@@ -608,3 +608,11 @@ body.is-scrolling #reader-chrome{box-shadow:none}
 .appendix-paragraph .words,.appendix-document p,.appendix-table td{-webkit-user-select:text;user-select:text}
 .appendix-paragraph .bible-ref-link,.appendix-document .bible-ref-link{font:inherit;line-height:inherit;white-space:normal;min-width:0;max-width:100%;overflow-wrap:anywhere}
 .appendix-table .bible-ref-link{padding-inline:1px}
+
+/* Bilingual annotations use the existing reading scale and reference buttons. */
+.english-note-group{padding:8px 0;border-bottom:1px solid var(--line);min-width:0}
+.english-note-group:last-child{border-bottom:0}
+.note-group-label{font:600 .85rem/1.4 var(--ui);color:var(--green);margin:0 0 3px}
+.english-note-group .note{margin:3px 0;overflow-wrap:anywhere}
+.verse-note-links .english-note-group{padding-top:0}
+.cross-reference-list .bible-ref-link{line-height:inherit;white-space:normal}

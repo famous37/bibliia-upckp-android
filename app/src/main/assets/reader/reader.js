@@ -316,7 +316,24 @@ function noteMarkup(text,b,ch){
   const first=text.indexOf('[');
   return esc(text.slice(0,first))+groups.map(g=>referenceButton(b.id,ch.n,g.v,g.v,'['+g.v+']')+linkifyRefs(g.text,{notes:true})).join('');
 }
+function englishNotesMarkup(c,verse=null){
+  const native=c.ch.nativeNotes||{},filaret=c.ch.filaretRefs||{},keys=[...new Set([...Object.keys(native),...Object.keys(filaret)])];
+  const active=keys.filter(key=>verse===null||verseIncludes(key,Number(verse))||verseIncludes(verse,Number(key)));
+  active.sort((a,b)=>parseInt(a,10)-parseInt(b,10));
+  return active.map(key=>{
+    const paragraphs=(native[key]||[]).map(n=>'<p class="note">'+appendixText(n.text)+'</p>').join('');
+    const references=(filaret[key]||[]).filter(r=>refTarget(...r)).map(([book,chapter,first,last])=>rangeLink({book,chapter,first,last}));
+    const first=parseInt(key,10),last=parseInt(key.split(/[-–]/).at(-1),10)||first;
+    const heading=verse===null?'<p class="note-group-label">'+referenceButton(c.b.id,c.ch.n,first,last,key)+'</p>':'';
+    if(!paragraphs&&!references.length)return '';
+    return '<section class="english-note-group">'+heading+paragraphs+(references.length?'<p class="note cross-reference-list">'+references.join(' · ')+'</p>':'')+'</section>';
+  }).join('');
+}
 function verseNotesMarkup(c,v,t){
+  if(language==='en'){
+    const html=englishNotesMarkup(c,v);
+    return html?'<section class="verse-note-links"><p class="label">'+esc(tr('Примітки й паралельні місця','Notes and cross-references'))+'</p>'+html+'</section>':'';
+  }
   const notes=c.ch.rows.filter(([n])=>n<0).map(([,s])=>s),groups=notes.flatMap(noteGroups).filter(g=>g.v===Number(v));
   const marks=[...new Set((t.match(/\*+/g)||[]))];
   const foot=notes.filter(s=>marks.includes(s.match(/^\s*(\*+)/)?.[1]));
@@ -911,6 +928,10 @@ async function openChapter(id,n,r=null,opts={}){
       content+='<button class="'+(v?'verse':'para')+(saved.has(i)?' marked':'')+'" data-row="'+i+'" data-select="'+i+'">'+(v?'<span class="num">'+v+'</span>':'')+'<span class="words">'+esc(t)+'</span></button>';
     });
     if(inNotes)content+='</details>';
+    if(language==='en'&&!app){
+      const annotations=englishNotesMarkup(current);
+      if(annotations)content+='<details class="notes"><summary>Notes and cross-references</summary>'+annotations+'</details>';
+    }
     page.innerHTML='<section class="hero">'+artwork+'<p class="eyebrow">'+icon('reader')+sections[b.section]+'</p><h1>'+esc(title)+'</h1><button class="hero-button" data-action="'+(app?'contents':'picker')+'">'+(app?'Усі додатки':b.id===27?(language==='en'?'Psalm '+n+' · Select':'Псалом '+n+' · Обрати'):chap(b,n)+esc(ch.mark))+' '+icon('down')+'</button></section>'+(commentaryMatches(b.id,n).length?actButton('chapter-commentary',commentaryHeading(commentaryMatches(b.id,n),b.id,n),'action chapter-commentary','fathers'):'')+'<article class="passage'+(app?' appendix':'')+'">'+content+'</article>'+turns();
     const row=r!==null&&Number(r)>=0?page.querySelector('[data-row="'+Number(r)+'"]'):null;
     if(row&&row.closest('details'))row.closest('details').open=true;
@@ -995,7 +1016,7 @@ function about(scroll=0){
     actButton('update-notifications',tr('Сповіщення про оновлення','Update notifications'),'action','bell')):'';
   sheetOpen(tr('Про застосунок','About'),'<div class="info-menu"><div class="about-brand"><span class="brand-tile" aria-hidden="true">'+icon('logo')+'</span><span><strong>'+tr('Біблія','Bible')+'</strong>'+(version?'<span class="sub">'+esc(version)+'</span>':'')+'</span></div>'+
     infoSection('Українська редакція','Ukrainian edition',infoParagraph('Переклад Патріарха Філарета. Видання УПЦ Київського Патріархату. 50 книг Старого Завіту, 27 книг Нового Завіту.','Translated by Patriarch Filaret. Published by the Ukrainian Orthodox Church of the Kyiv Patriarchate. 50 Old Testament and 27 New Testament books.'))+
-    infoSection('Англійська редакція','English edition',infoParagraph('Старий Завіт — оновлений англійський переклад Септуагінти Брентона; Новий Завіт — American Standard Version Byzantine Text. 3 Ездри (2 Esdras) — з архіву ASV. Збережено нумерацію першоджерел.','Old Testament — Updated Brenton English Septuagint; New Testament — American Standard Version Byzantine Text. 2 Esdras is from the ASV archive. Source versification is retained.'))+
+    infoSection('Англійська редакція','English edition',infoParagraph('Старий Завіт — оновлений англійський переклад Септуагінти Брентона; Новий Завіт — American Standard Version Byzantine Text. 3 Ездри (2 Esdras) — з архіву ASV. Збережено нумерацію першоджерел. Додано оригінальні примітки та паралельні місця видання Філарета за узгодженою нумерацією.','Old Testament — Updated Brenton English Septuagint; New Testament — American Standard Version Byzantine Text. 2 Esdras is from the ASV archive. Source versification is retained. Native notes and cross-references adapted from Patriarch Filaret’s edition are included where the numbering matches.'))+
     infoSection('Тлумачення','Commentaries',infoParagraph('Тертуліан, священномученик Іполит Римський (тлумачення на книгу пророка Даниїла, 4 книги) та святитель Іоан Золотоустий. Тлумачення й біблійні паралелі доступні у вкладці «Отці» та у відповідних главах і віршах в українській редакції Біблії.','Tertullian, St Hippolytus of Rome (Commentary on Daniel, four books) and St John Chrysostom. Commentaries and cross-references are available in the Fathers tab and through related chapters and verses in the Ukrainian Bible edition.'))+
     infoSection('Символіка іконки','Icon symbolism','<p>'+esc(tr('Восьмикінцевий православний хрест — знак спасіння і перемоги Христа над смертю','The eight-pointed Orthodox cross is a sign of salvation and Christ’s victory over death'))+' ('+referenceButton(79,2,14,15,tr('Кол. 2:14–15','Col. 2:14–15'))+'). '+esc(tr('Верхня перекладина — табличка з написом','The upper bar represents the inscription'))+' ('+referenceButton(60,19,19,19,tr('Ін. 19:19','John 19:19'))+'), '+esc(tr('середня — для рук Христа, нижня — підніжжя, нахил якого традиційно символізує спасіння розбійника, який покаявся, та загибель того, хто відкинув Христа','the middle bar is for Christ’s hands, and the lower bar is the footrest, whose slope traditionally symbolizes the salvation of the repentant thief and the condemnation of the one who rejected Christ'))+' ('+referenceButton(59,23,39,43,tr('Лк. 23:39–43','Luke 23:39–43'))+').</p>')+
     infoSection('Розробник','Developer',infoParagraph('Василь Шлемко','Vasyl Shlemko'))+

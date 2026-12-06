@@ -22,6 +22,17 @@ try{
  const after=await p.evaluate(()=>current.ch.rows[currentPosition().r]?.[0]);
  console.log('Target visible verse:',after);
  assert.equal(after,16);
+ assert.ok(await p.locator('details.notes summary').count());
+ await p.evaluate(()=>selectVerse(current.ch.rows.findIndex(([v])=>v===16)));
+ assert.match(await p.locator('#sheet .verse-note-links').textContent(),/Notes and cross-references/);
+ assert.ok(await p.locator('#sheet [data-bible-ref="60:6:40:40"]').count());
+ await p.locator('#sheet [data-bible-ref="60:6:40:40"]').click();
+ await p.waitForFunction(()=>current?.b.id===60&&current?.ch.n===6&&!freezing);
+ assert.equal(await p.locator('.reference-origin').textContent(),'To notes');
+ await p.locator('.reference-return').click();
+ await p.waitForFunction(()=>current?.b.id===60&&current?.ch.n===3&&!freezing&&!overlay.hidden);
+ assert.ok(await p.locator('#sheet [data-bible-ref="60:6:40:40"]').count());
+ await p.click('[data-action="close"]');
  assert.match(await p.locator('[data-turn="-1"]').getAttribute('aria-label'),/^Previous: /);
  assert.match(await p.locator('[data-turn="1"]').getAttribute('aria-label'),/^Next: /);
  assert.equal(await p.locator('[data-tab="fathers"]').count(),0);

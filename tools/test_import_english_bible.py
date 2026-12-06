@@ -22,6 +22,14 @@ class TestImport(unittest.TestCase):
 \v 3 \w Lord|lemma="Lord"\w* Almighty.
 """)
         self.assertEqual(chapters[0]['rows'],[[1,'O Lord Almighty, the God of our fathers.'],[2,'Word, and another word.'],[3,'Lord Almighty.']])
+    def test_native_notes_are_separate(self):
+        code,chapters=parse_usfm(r"""\id JHN
+\c 3
+\v 16 For God \f + \fr 3:16 \ft A textual note.\f* so loved the world. \x - \xo 3:16 \xt John 6:40; Romans 5:8.\x*
+\v 17 Next verse.
+""")
+        self.assertEqual(chapters[0]['rows'],[[16,'For God so loved the world.'],[17,'Next verse.']])
+        self.assertEqual(chapters[0]['nativeNotes']['16'],[{'kind':'note','text':'A textual note.'},{'kind':'parallel','text':'John 6:40; Romans 5:8.'}])
     def test_required_books(self):
         self.assertEqual(len(NT),27)
         self.assertEqual(len({x[0] for x in OT+NT}),len(OT+NT))

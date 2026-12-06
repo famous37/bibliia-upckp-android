@@ -52,6 +52,7 @@ jobs:
           git -C "$RUNNER_TEMP/tertullian" checkout --detach c5506dac17ab3a17406b61e0e33c6840e0994489
           python3 tools/import_tertullian.py "$RUNNER_TEMP/tertullian"
           python3 tools/build_reference_targets.py
+          python3 tools/import_english_notes.py
           rm -f app/src/main/assets/reader/data/{early-patristic-quotes,theophylact-commentaries,imported-commentaries}.json
       - name: Test bilingual reader in Chromium
         run: |

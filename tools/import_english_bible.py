@@ -8,7 +8,29 @@ NAMES={'LXX':'Updated Brenton English Septuagint','ASVBT':'American Standard Ver
 # Archived, unchanged eBible USFM packages; verify the published SHA-256
 # rather than relying on a live download from the server returning HTTP 403.
 HASHES={'LXX':'2bca3a239561a69ec001c3ca75a3d48dda0c1c715bb5b5dbe6dded117607441e','ASVBT':'cb85ed5119f70ced33d950590220b3dafaf89d4a86304531101aab14025afde1'}
+def native_notes(source):
+    """Extract edition-native notes independently of the canonical verse rows."""
+    notes=collections.defaultdict(lambda:collections.defaultdict(list))
+    pattern=re.compile(r'\\(?:c|v)\s+(\d+[a-z]?(?:[-–]\d+[a-z]?)?)|\\(f|fe|x|ef|ex)\s+(.*?)\\\2\*',re.S)
+    c=None;v=None
+    for m in pattern.finditer(source):
+        if m[1]:
+            if m[0].startswith('\\c '):c=int(m[1]);v=None
+            else:v=m[1]
+            continue
+        if c is None or v is None:continue
+        body=m[3]
+        body=re.sub(r'^\s*\S+\s*','',body,count=1)
+        body=re.sub(r'\\(?:fr|xo)\s+[^\\]*','',body)
+        body=re.sub(r'\\\+?w\s+([^\\|]+)(?:\|[^\\]*?)?\\\+?w\*',r'\1',body)
+        body=re.sub(r'\\\+?[a-z][a-z0-9]*(?:\*|[ \t]+)','',body,flags=re.I)
+        body=' '.join(body.split())
+        if not body or '\\' in body:continue
+        notes[c][v].append({'kind':'parallel' if m[2] in ('x','ex') else 'note','text':body})
+    return notes
+
 def parse_usfm(source):
+    annotations=native_notes(source)
     source=re.sub(r'\\(?:f|fe|ef|x|ex|fig|va|vp|ca)\s.*?\\(?:f|fe|ef|x|ex|fig|va|vp|ca)\*','',source,flags=re.S)
     code=re.search(r'^\\id\s+(\S+)',source,re.M).group(1).upper()
     chapters=collections.defaultdict(list)
@@ -44,7 +66,7 @@ def parse_usfm(source):
         assert len(labels)==len(set(labels)),(code,chapter,'duplicate verse label')
         assert all(t.strip() for v,t in rows),(code,chapter,'empty verse')
     assert set(chapters)==set(range(1,max(chapters)+1)),(code,list(chapters))
-    return code,[{'n':i,'mark':'','rows':chapters[i]} for i in range(1,max(chapters)+1)]
+    return code,[dict(n=i,mark='',rows=chapters[i],**({'nativeNotes':dict(annotations[i])} if annotations.get(i) else {})) for i in range(1,max(chapters)+1)]
 def fetch(key):
     required={code for _,code,_ in NT} | {'2ES'} if key=='ASVBT' else {code for _,code,_ in OT if code!='2ES'}
     filename=SOURCES[key]+'_usfm.zip'
