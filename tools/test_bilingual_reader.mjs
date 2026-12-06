@@ -35,7 +35,13 @@ try{
  await p.waitForSelector('#sheet-title');
  assert.equal(await p.locator('#sheet-title').textContent(),'About');
  assert.match(await p.locator('#sheet').textContent(),/Ukrainian edition.*English edition.*Developer/s);
- assert.match(await p.locator('#sheet').textContent(),/eight-pointed Orthodox cross.*slanted footrest/s);
+ assert.match(await p.locator('#sheet').textContent(),/eight-pointed Orthodox cross.*footrest.*repentant thief/s);
+ assert.equal(await p.locator('.info-section .bible-ref-link').count(),3);
+ await p.locator('.info-section .bible-ref-link[data-bible-ref="60:19:19:19"]').click();
+ await p.waitForFunction(()=>current?.b.id===60&&current?.ch.n===19&&!freezing);
+ assert.equal(await p.locator('.reference-origin').textContent(),'To information');
+ await p.locator('.reference-return').click();
+ await p.waitForFunction(()=>current?.b.id===60&&current?.ch.n===3&&!freezing&&!overlay.hidden&&document.querySelector('#sheet-title')?.textContent==='About');
  assert.equal(await p.locator('.info-section h3').count(),5);
  assert.match(await p.locator('#sheet').textContent(),/Hippolytus of Rome.*Commentary on Daniel, four books.*John Chrysostom.*Ukrainian Bible edition/s);
  await p.click('[data-action="sources"]');
@@ -110,7 +116,14 @@ try{
  await p.waitForSelector('.father-author-list');
  await p.click('#about');
  assert.equal(await p.locator('#sheet-title').textContent(),'Про застосунок');
- assert.match(await p.locator('#sheet').textContent(),/Восьмикінцевий православний хрест.*нижня похила/s);
+ assert.match(await p.locator('#sheet').textContent(),/Восьмикінцевий православний хрест.*підніжжя.*розбійника, який покаявся/s);
+ assert.equal(await p.locator('.info-section .bible-ref-link').count(),3);
+ await p.locator('.info-section .bible-ref-link[data-bible-ref="59:23:39:43"]').click();
+ await p.waitForFunction(()=>current?.b.id===59&&current?.ch.n===23&&!freezing);
+ assert.equal(await p.locator('.reference-origin').textContent(),'До інформації');
+ assert.equal(await p.locator('.flash').count(),5);
+ await p.locator('.reference-return').click();
+ await p.waitForFunction(()=>view==='fathers'&&!overlay.hidden&&document.querySelector('#sheet-title')?.textContent==='Про застосунок');
  for(const [width,height] of [[320,568],[393,852],[852,393]]){
    await p.setViewportSize({width,height});
    const info=await p.evaluate(()=>{const panel=sheet.getBoundingClientRect(),body=sheet.querySelector('.sheet-body');body.scrollTop=body.scrollHeight;return {top:panel.top,bottom:panel.bottom,width:body.clientWidth,scrollWidth:body.scrollWidth,end:body.scrollTop+body.clientHeight>=body.scrollHeight-2};});

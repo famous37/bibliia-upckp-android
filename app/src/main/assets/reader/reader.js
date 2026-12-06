@@ -243,7 +243,7 @@ function syncReferenceReturn(){
   referenceBar.inert=!overlay.hidden;
   if(!active)return;
   referenceBar.setAttribute('aria-label',tr('Біблійна навігація','Passage navigation'));
-  const kind=origin.sheet?.reading||prev.view==='fathers'?tr('До тлумачення','To commentary'):origin.sheet||origin.openNotes?.some(Boolean)?tr('До приміток','To notes'):tr('До попереднього місця','To previous passage');
+  const kind=origin.sheet?.info?tr('До інформації','To information'):origin.sheet?.reading||(!origin.sheet&&prev.view==='fathers')?tr('До тлумачення','To commentary'):origin.sheet||origin.openNotes?.some(Boolean)?tr('До приміток','To notes'):tr('До попереднього місця','To previous passage');
   referenceReturn.innerHTML=icon('prev')+'<span>'+esc(tr('Назад','Back'))+'</span>';
   referenceReturn.setAttribute('aria-label',kind);
   referenceReturn.title=kind;
@@ -269,8 +269,8 @@ function dismissReferenceBar(){
 }
 function captureReferenceOrigin(){
   const openNotes=[...page.querySelectorAll('details.notes')].map(n=>n.open);
-  const snapshot={openNotes,selectedRow,commentaryFromVerse,commentaryAuthorSelected,focusReading,scroll:main.scrollTop};
-  if(!overlay.hidden)snapshot.sheet={title:sheet.querySelector('#sheet-title')?.textContent||'',body:sheet.querySelector('.sheet-body')?.innerHTML||'',scroll:sheet.querySelector('.sheet-body')?.scrollTop||0,reading:sheet.classList.contains('reading-sheet')};
+  const snapshot={openNotes,selectedRow,commentaryFromVerse,commentaryAuthorSelected,chapterCommentaryFromVerse,focusReading,scroll:main.scrollTop};
+  if(!overlay.hidden)snapshot.sheet={title:sheet.querySelector('#sheet-title')?.textContent||'',body:sheet.querySelector('.sheet-body')?.innerHTML||'',scroll:sheet.querySelector('.sheet-body')?.scrollTop||0,reading:sheet.classList.contains('reading-sheet'),info:!!sheet.querySelector('.info-menu'),backAction:sheet.querySelector('.sheet-back')?.dataset.action||''};
   return snapshot;
 }
 async function followBibleRef(raw){
@@ -279,8 +279,10 @@ async function followBibleRef(raw){
   if(parts.length!==4||!refTarget(...parts))return;
   const [book,chapter,first,last]=parts;
   refBusy=true;
+  const startVersion=version,wasOpen=!overlay.hidden,source=sheet.querySelector('.sheet-body');
   try{
     const chapters=await getBook(book),ch=chapters.find(c=>c.n===chapter);
+    if(version!==startVersion||switchingLanguage||wasOpen!==!overlay.hidden||(wasOpen&&source!==sheet.querySelector('.sheet-body')))return;
     const row=first?ch?.rows.findIndex(([v])=>verseIncludes(v,first)):-1;
     const end=first?ch?.rows.findIndex(([v])=>verseIncludes(v,last)):-1;
     if(!ch||(first&&(row<0||end<row))){showToast(tr('Посилання відсутнє в цій редакції','Reference not available in this edition'));return;}
@@ -300,10 +302,10 @@ function restoreReferenceOrigin(origin){
     [...page.querySelectorAll('details.notes')].forEach((d,i)=>{d.open=!!origin.openNotes[i];});
     syncReferenceReturn();
     main.scrollTop=origin.scroll;
-    selectedRow=origin.selectedRow;commentaryFromVerse=origin.commentaryFromVerse;commentaryAuthorSelected=origin.commentaryAuthorSelected;
+    selectedRow=origin.selectedRow;commentaryFromVerse=origin.commentaryFromVerse;commentaryAuthorSelected=origin.commentaryAuthorSelected;chapterCommentaryFromVerse=!!origin.chapterCommentaryFromVerse;
     if(origin.focusReading&&!focusReading)setFocusReading(true);
     if(origin.sheet){
-      sheetOpen(origin.sheet.title,origin.sheet.body,{reading:origin.sheet.reading,scroll:origin.sheet.scroll});
+      sheetOpen(origin.sheet.title,origin.sheet.body,{reading:origin.sheet.reading,scroll:origin.sheet.scroll,backAction:origin.sheet.backAction});
     }
     syncReferenceReturn();
   }));
@@ -504,6 +506,7 @@ function commentaryAuthors(entries){
   }
   return [...groups.values()].sort((a,b)=>(['tertullian','hippolytus','chrysostom'].indexOf(a.key))-(['tertullian','hippolytus','chrysostom'].indexOf(b.key))||a.name.localeCompare(b.name,'uk'));
 }
+let chapterCommentaryFromVerse=false;
 function showCommentaries(verse=false,author=null,openSingle=false){
   if(!current)return;
   const {b,ch}=current;
@@ -522,7 +525,7 @@ function showCommentaries(verse=false,author=null,openSingle=false){
   }else{
     html+=groups.map(g=>fatherGroupRow('commentary-author:'+encodeURIComponent(g.key),g.name,fatherCentury(g.key),g.entries.length)).join('');
 
-    if(verse)html+=actButton('commentary-back','До вірша','action','prev');
+    if(verse||chapterCommentaryFromVerse)html+=actButton('commentary-back','До вірша','action','prev');
   }
   sheetOpen(selected?selected.name:commentaryHeading(entries,b.id,ch.n,v),html);
 }
@@ -830,17 +833,21 @@ function picker(b,mode='chapter'){
   const segment=canVerse?segments({chapter:b.id===27?'Псалми':'Глави',verse:'Вірші'},mode,'pick'):'';
   let grid='';
   if(mode==='verse'&&same){
-    current.ch.rows.forEach(([v],r)=>{if(parseInt(v,10)>0)grid+='<button data-jump="'+r+'" aria-label="Вірш '+v+'">'+v+'</button>';});
+    const active=currentPosition()?.r;
+    current.ch.rows.forEach(([v],r)=>{if(parseInt(v,10)>0)grid+='<button data-jump="'+r+'" aria-label="Вірш '+v+'" aria-pressed="'+(r===active)+'">'+v+'</button>';});
   }else{
     for(let i=1;i<=b.count;i++)grid+='<button data-chapter="'+i+'" aria-label="'+chap(b,i)+'" aria-pressed="'+Boolean(same&&current.ch.n===i)+'">'+i+'</button>';
   }
   sheetOpen(b.title,segment+'<div class="grid">'+grid+'</div>'+actButton('contents','До переліку книг','action','books'));
   const selected=sheet.querySelector('.grid [aria-pressed="true"]');
-  if(selected&&same&&current.ch.n>35)selected.scrollIntoView({block:'center'});
+  if(selected){
+    const body=sheet.querySelector('.sheet-body'),r=selected.getBoundingClientRect(),b=body.getBoundingClientRect();
+    if(r.bottom>b.bottom||r.top<b.top)body.scrollTop+=r.top-b.top-(body.clientHeight-r.height)/2;
+  }
 }
 function selectVerse(r){
   if(!current||!current.ch.rows[r])return;
-  selectedRow=r;
+  selectedRow=r;chapterCommentaryFromVerse=false;
   const c=current,[v,t]=c.ch.rows[r];
   const found=marks.some(x=>x.b===c.b.id&&x.c===c.ch.n&&x.r===r);
   sheetOpen(ref(c.b,c.ch.n,v),'<blockquote>'+esc(t)+'</blockquote>'+verseNotesMarkup(c,v,t)+actButton('mark',found?'Прибрати із закладок':'Додати до закладок','action','saved')+actButton('copy','Скопіювати уривок','action','copy')+actButton('share','Поділитися','action','share')+(v>0&&commentaryMatches(c.b.id,c.ch.n,v).length?actButton('verse-commentary',commentaryHeading(commentaryMatches(c.b.id,c.ch.n,v),c.b.id,c.ch.n,v),'action','fathers'):v>0&&commentaryMatches(c.b.id,c.ch.n).length?actButton('chapter-from-verse',commentaryHeading(commentaryMatches(c.b.id,c.ch.n),c.b.id,c.ch.n),'action','fathers'):''));
@@ -860,12 +867,12 @@ function markOrSend(a){
   }
   closeSheet();
 }
-function settings(){
+function settings(scroll=0){
   sheetOpen('Вигляд читання','<p class="label">Тема</p>'+segments({system:'Системна',light:'Світла',dark:'Темна',amoled:'AMOLED'},pref.theme,'theme')+
     '<p class="label">Шрифт</p>'+segments({serif:'Із зарубками',sans:'Без зарубок'},pref.face,'face')+
     '<div class="step"><span>Розмір тексту</span><span class="counter"><button data-size="-1" aria-label="Зменшити шрифт" '+(pref.size<=16?'disabled':'')+'>−</button><output>'+pref.size+'</output><button data-size="1" aria-label="Збільшити шрифт" '+(pref.size>=34?'disabled':'')+'>+</button></span></div>'+
     '<p class="label">Міжрядковий інтервал</p>'+segments({compact:'Щільний',normal:'Звичайний',wide:'Широкий'},pref.spacing,'spacing')+
-    '<p class="sample">На початку створив Бог небо і землю.</p>');
+    '<p class="sample">На початку створив Бог небо і землю.</p>',{scroll});
 }
 function tr(uk,en){return language==='en'?en:uk;}
 let aboutScroll=0;
@@ -885,7 +892,7 @@ function about(scroll=0){
     infoSection('Українська редакція','Ukrainian edition',infoParagraph('Переклад Патріарха Філарета. Видання УПЦ Київського Патріархату. 50 книг Старого Завіту, 27 книг Нового Завіту.','Translated by Patriarch Filaret. Published by the Ukrainian Orthodox Church of the Kyiv Patriarchate. 50 Old Testament and 27 New Testament books.'))+
     infoSection('Англійська редакція','English edition',infoParagraph('Старий Завіт — оновлений англійський переклад Септуагінти Брентона; Новий Завіт — American Standard Version Byzantine Text. 3 Ездри (2 Esdras) — з архіву ASV. Збережено нумерацію першоджерел.','Old Testament — Updated Brenton English Septuagint; New Testament — American Standard Version Byzantine Text. 2 Esdras is from the ASV archive. Source versification is retained.'))+
     infoSection('Тлумачення','Commentaries',infoParagraph('Тертуліан, священномученик Іполит Римський (тлумачення на книгу пророка Даниїла, 4 книги) та святитель Іоан Золотоустий. Тлумачення й біблійні паралелі доступні у вкладці «Отці» та у відповідних главах і віршах в українській редакції Біблії.','Tertullian, St Hippolytus of Rome (Commentary on Daniel, four books) and St John Chrysostom. Commentaries and cross-references are available in the Fathers tab and through related chapters and verses in the Ukrainian Bible edition.'))+
-    infoSection('Символ іконки','App icon',infoParagraph('Восьмикінцевий православний хрест — символ розп’яття і перемоги Христа над смертю. Верхня перекладина — табличка з написом, середня — для рук, нижня похила — підніжжя, яке традиційно нагадує про двох розбійників.','The eight-pointed Orthodox cross symbolizes Christ’s crucifixion and victory over death. The upper bar represents the inscription, the middle bar supports the arms, and the slanted footrest traditionally recalls the two thieves.'))+
+    infoSection('Символіка іконки','Icon symbolism','<p>'+esc(tr('Восьмикінцевий православний хрест — знак спасіння і перемоги Христа над смертю','The eight-pointed Orthodox cross is a sign of salvation and Christ’s victory over death'))+' ('+referenceButton(79,2,14,15,tr('Кол. 2:14–15','Col. 2:14–15'))+'). '+esc(tr('Верхня перекладина — табличка з написом','The upper bar represents the inscription'))+' ('+referenceButton(60,19,19,19,tr('Ін. 19:19','John 19:19'))+'), '+esc(tr('середня — для рук Христа, нижня — підніжжя, нахил якого традиційно символізує спасіння розбійника, який покаявся, та загибель того, хто відкинув Христа','the middle bar is for Christ’s hands, and the lower bar is the footrest, whose slope traditionally symbolizes the salvation of the repentant thief and the condemnation of the one who rejected Christ'))+' ('+referenceButton(59,23,39,43,tr('Лк. 23:39–43','Luke 23:39–43'))+').</p>')+
     infoSection('Розробник','Developer',infoParagraph('Василь Шлемко','Vasyl Shlemko'))+
     '<div class="info-actions">'+actButton('sources',tr('Джерела','Sources'),'action','books')+actButton('privacy',tr('Політика конфіденційності','Privacy policy'),'action','info')+'</div>'+updateInfo+'</div>',{scroll});
 }
@@ -1082,9 +1089,9 @@ function act(a){
     case 'source-blagovist':openSourceUrl('https://blagovist.info/');break;
     case 'import-commentaries':if(window.BibleAndroid)BibleAndroid.importCommentaries();break;
     case 'father-more':fatherLimit+=60;listFathers();break;
-    case 'chapter-from-verse':showCommentaries(false);break;
-    case 'chapter-commentary':showCommentaries();break;
-    case 'verse-commentary':showCommentaries(true);break;
+    case 'chapter-from-verse':chapterCommentaryFromVerse=true;showCommentaries(false);break;
+    case 'chapter-commentary':chapterCommentaryFromVerse=false;showCommentaries();break;
+    case 'verse-commentary':chapterCommentaryFromVerse=false;showCommentaries(true);break;
     case 'commentary-back':selectVerse(selectedRow);break;
     case 'close':closeSheet();break;
     case 'picker':picker(current.b);break;
@@ -1118,7 +1125,7 @@ document.addEventListener('click',e=>{
   if(d.clear){const f=$(d.clear);f.value='';f.dispatchEvent(new Event('input',{bubbles:true}));f.focus();return;}
   if(d.example){const f=$('query');f.value=d.example;f.dispatchEvent(new Event('input',{bubbles:true}));return;}
   const attr=['theme','face','spacing','size'].find(k=>d[k]!==undefined);
-  if(attr){pref[attr]=attr==='size'?pref.size+Number(d.size):d[attr];apply();put('settings',pref);settings();const x=sheet.querySelector('[data-'+attr+'="'+d[attr]+'"]');if(x&&!x.disabled)x.focus({preventScroll:true});}
+  if(attr){pref[attr]=attr==='size'?pref.size+Number(d.size):d[attr];const scroll=sheet.querySelector('.sheet-body').scrollTop;apply();put('settings',pref);settings(scroll);const x=sheet.querySelector('[data-'+attr+'="'+d[attr]+'"]');if(x&&!x.disabled)x.focus({preventScroll:true});}
 });
 document.addEventListener('input',e=>{
   if(e.target.id==='father-query'){fatherQuery=e.target.value;fatherLimit=60;listFathers();}
@@ -1132,7 +1139,7 @@ $('shade').addEventListener('click',()=>closeSheet());
 window.readerBack=()=>{
   if(!overlay.hidden){if(sheet.querySelector('[data-action="about-back"]')){about(aboutScroll);return true;}if(sheet.classList.contains('reading-sheet')&&current){showCommentaries(commentaryFromVerse,commentaryAuthorSelected);return true;}if(current&&commentaryAuthorSelected&&sheet.querySelector('[data-action="commentary-authors"]')){showCommentaries(commentaryFromVerse);return true;}if(current&&sheet.querySelector('[data-action="commentary-back"]')){selectVerse(selectedRow);return true;}closeSheet();return true;}
   if(focusReading&&!historyStack.at(-1)?.linkOrigin){setFocusReading(false);return true;}
-  if(view==='fathers'&&fatherBack())return true;
+  if(view==='fathers'&&!historyStack.at(-1)?.linkOrigin&&fatherBack())return true;
   const prev=historyStack.pop();
   if(prev){
     savePlace();section=prev.section;filter=prev.filter;query=prev.query;scan=prev.scan;appendixId=prev.appendixId||'paremii';

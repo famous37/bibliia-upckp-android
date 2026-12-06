@@ -584,3 +584,9 @@ body.is-scrolling .reference-bar{background:var(--chrome-scroll);border-color:tr
 .sheet-body .bible-ref-link:focus-visible,.reference-return:focus-visible{outline-offset:-2px}
 .row-main,.row-title,.words{min-width:0;overflow-wrap:anywhere}
 @media(max-width:355px){.info-menu .update-step{gap:8px}.info-menu .action{gap:8px}}
+
+/* Information links use the same inline treatment as biblical notes and commentary. */
+.info-section .bible-ref-link{font:inherit;color:var(--green);text-decoration:underline;text-underline-offset:.17em}
+.grid button[aria-pressed="true"]{font-weight:650}
+.sheet-body .grid button,.sheet-body .seg button{min-width:0}
+.sheet-body .seg button{white-space:normal;overflow-wrap:anywhere}
