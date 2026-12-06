@@ -51,6 +51,7 @@ jobs:
           git clone https://github.com/famous37/tertullian-ua.git "$RUNNER_TEMP/tertullian"
           git -C "$RUNNER_TEMP/tertullian" checkout --detach c5506dac17ab3a17406b61e0e33c6840e0994489
           python3 tools/import_tertullian.py "$RUNNER_TEMP/tertullian"
+          python3 tools/verify_early_quotes.py
       - name: Test bilingual reader in Chromium
         run: |
           npm install --no-save playwright
@@ -85,8 +86,8 @@ jobs:
           retry_gradle :app:lintRelease :app:assembleRelease
           retry_gradle -PplayDistribution=true :app:bundleRelease
           mkdir -p dist
-          cp app/build/outputs/apk/release/app-release.apk dist/Bibliia-UPCKP-3.2.0-beta.1.apk
-          cp app/build/outputs/bundle/release/app-release.aab dist/Bibliia-UPCKP-3.2.0-beta.1.aab
+          cp app/build/outputs/apk/release/app-release.apk dist/Bibliia-UPCKP-3.2.0-beta.2.apk
+          cp app/build/outputs/bundle/release/app-release.aab dist/Bibliia-UPCKP-3.2.0-beta.2.aab
           "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs dist/*.apk | tee dist/signature.txt
           grep -qi 'b5bd654f490b6ce748453ebe5f68c74c2d37a9117774905f2b8c12882d6bbb60' dist/signature.txt
           python3 - <<'PY'
@@ -107,6 +108,8 @@ jobs:
               tert=json.loads(z.read(tert_path))
               assert sum(e['number']>0 for e in tert['entries'])==874
               assert any(e['biblicalParallels'] for e in tert['entries'])
+              early_path='assets/reader/data/early-patristic-quotes.json'
+              assert z.read(early_path)==Path('app/src/main/'+early_path).read_bytes()
               base='assets/reader/data/'
               uk=json.loads(z.read(base+'catalog.json'))
               en=json.loads(z.read(base+'en/catalog.json'))
@@ -128,12 +131,12 @@ jobs:
           for expected in ["application-label:'Bible'", "application-label-uk:'Біблія'", "application-label-ru:'Біблія'"]:
               assert expected in text,expected
           PY
-          grep -q "versionCode='42' versionName='3.2.0-beta.1'" dist/manifest-labels.txt
-          jarsigner -verify dist/Bibliia-UPCKP-3.2.0-beta.1.aab
+          grep -q "versionCode='43' versionName='3.2.0-beta.2'" dist/manifest-labels.txt
+          jarsigner -verify dist/Bibliia-UPCKP-3.2.0-beta.2.aab
           (cd dist && sha256sum *.apk *.aab > SHA256SUMS.txt)
       - uses: actions/upload-artifact@v4
         with:
-          name: bibliia-tertullian-beta-320-candidate
+          name: bibliia-patristic-beta-320-2-candidate
           path: |
             dist/
             app/src/main/assets/reader/data/en/provenance.json
@@ -186,8 +189,8 @@ jobs:
           tap("На початку створив Бог")
           tap("Додати до закладок")
           PY
-          adb install -r dist/Bibliia-UPCKP-3.2.0-beta.1.apk
-          adb shell dumpsys package ua.shlemko.bibliia | grep 'versionName=3.2.0-beta.1$'
+          adb install -r dist/Bibliia-UPCKP-3.2.0-beta.2.apk
+          adb shell dumpsys package ua.shlemko.bibliia | grep 'versionName=3.2.0-beta.2$'
           adb shell svc wifi disable
           adb shell svc data disable
           python3 - <<'PY'
@@ -220,6 +223,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: failure()
         with:
-          name: bibliia-tertullian-beta-320-diagnostics
+          name: bibliia-patristic-beta-320-2-diagnostics
           path: diagnostics/
           if-no-files-found: ignore

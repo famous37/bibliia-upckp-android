@@ -46,7 +46,20 @@ for ui,u in enumerate(manifest['units'],1):
             refs.append(dict(book=b,chapter=c,first=f,last=l,paragraph=i,evidence='explicit-citation',relation=relation))
             indexed+=1
             manual+=relation=='commentary'
+        curated = {
+            ('De baptismo','III','2.'): ('Дух Божий носився над водами',[(0,1,1,2)]),
+            ('De baptismo','XII','1.'): ('нікому без хрещення',[(60,3,5,5)]),
+            ('De baptismo','XIII','3.'): ('встановлено закон хрестити',[(61,28,19,19),(60,3,5,5)]),
+            ('De baptismo','XVIII','1.'): ('до милостині',[(59,6,30,30),(61,7,6,6),(82,5,22,22)]),
+            ('Adversus Praxean','IV','[2]'): ('має бути повернена Сином Отцеві',[(74,15,24,28)]),
+            ('Adversus Praxean','V','[3]'): ('споконвіку у Бога було Слово',[(60,1,1,1)]),
+            ('Adversus Praxean','V','[5]'): ('із самого себе, як з образу',[(0,1,26,27)]),
+        }
         for i,p in enumerate(paras):
+            for (work,ch,prefix),(anchor,ranges) in curated.items():
+                if u['title']==work and label==ch and p.startswith(prefix) and anchor in p:
+                    for b,c,f,l in ranges:
+                        add(b,c,f,l,i,'commentary')
             # Manually checked passage: Ad Scapulam I.3 explains love of enemies.
             if u['title']=='Ad Scapulam' and label=='I' and p.startswith('3.') and 'любити навіть ворогів' in p:
                 add(61,5,44,44,i,'commentary')
@@ -59,7 +72,7 @@ for ui,u in enumerate(manifest['units'],1):
         entries.append(dict(id=f'tertullian-{ui}-{label}' if number else f'tertullian-{ui}-extra',authorId='tertullian',author='Тертуліан',title='Розділ '+label if number else label,number=number,cycleTitle=title,edition='Український переклад з латини · Василь Шлемко, 2026',source='Українське видання Тертуліана',language='Українська',license='Авторське українське видання · використання за дозволом упорядника',url=f'https://github.com/famous37/tertullian-ua/tree/{sha}',paragraphs=paras,biblicalParallels=refs))
 assert len({e['id'] for e in entries})==len(entries)
 assert sum(e['number']>0 for e in entries)==manifest['expected_chapters']==874
-assert indexed>0 and manual==1
+assert indexed>0 and manual>=10
 assert all(e['paragraphs'] and all(p.strip() for p in e['paragraphs']) for e in entries)
 assert any(e['cycleTitle']=='Про хрещення' and any(r['book']==74 and r['chapter']==1 and r['first']==27 for r in e['biblicalParallels']) for e in entries)
 pack=dict(schema=1,authorId='tertullian',sourceCommit=sha,editorialStatus='beta',entries=entries)
