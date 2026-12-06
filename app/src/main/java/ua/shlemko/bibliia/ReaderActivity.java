@@ -58,7 +58,15 @@ public final class ReaderActivity extends Activity {
             if (Build.VERSION.SDK_INT >= 30) {
                 Insets safe = wi.getInsets(WindowInsets.Type.systemBars() | WindowInsets.Type.displayCutout());
                 top=safe.top; bottom=safe.bottom; left=safe.left; right=safe.right;
-                keyboard=wi.getInsets(WindowInsets.Type.ime()).bottom;
+                // Gesture navigation can have a smaller visible bar than its reserved touch area.
+                // Keep the stable navigation inset until immersive reading is explicitly enabled.
+                if (!immersive) {
+                    int stableNav=wi.getInsetsIgnoringVisibility(WindowInsets.Type.navigationBars()).bottom;
+                    int mandatory=wi.getInsets(WindowInsets.Type.mandatorySystemGestures()).bottom;
+                    int tappable=wi.getInsets(WindowInsets.Type.tappableElement()).bottom;
+                    bottom=Math.max(bottom,Math.max(stableNav,Math.max(mandatory,tappable)));
+                }
+                keyboard=wi.isVisible(WindowInsets.Type.ime())?wi.getInsets(WindowInsets.Type.ime()).bottom:0;
             } else {
                 top=wi.getSystemWindowInsetTop(); bottom=wi.getStableInsetBottom();
                 left=wi.getSystemWindowInsetLeft(); right=wi.getSystemWindowInsetRight();
@@ -72,7 +80,7 @@ public final class ReaderActivity extends Activity {
                 }
             }
             float density=getResources().getDisplayMetrics().density;
-            safeTop=Math.round(top/density); safeBottom=Math.round((keyboard>bottom?0:bottom)/density);
+            safeTop=Math.round(top/density); safeBottom=(int)Math.ceil((keyboard>bottom?0:bottom)/density);
             view.setPadding(left,0,right,keyboard>bottom?keyboard:0);
             publishInsets();
             return wi;

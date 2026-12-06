@@ -57,14 +57,14 @@ jobs:
         env:
           BIBLIIA_KEYSTORE_PASSWORD: ${{ secrets.BIBLIIA_KEYSTORE_PASSWORD }}
         run: |
-          ./gradlew --console=plain :app:lintRelease :app:assembleRelease
+          ./gradlew --console=plain :app:lintRelease :app:assembleRelease :app:assembleDebug
           mkdir -p dist
-          cp app/build/outputs/apk/release/app-release.apk dist/Bibliia-UPCKP-3.2.1-beta.1.apk
+          cp app/build/outputs/apk/release/app-release.apk dist/Bibliia-UPCKP-3.2.1-beta.2.apk
           "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs dist/*.apk | tee dist/signature.txt
           grep -qi 'b5bd654f490b6ce748453ebe5f68c74c2d37a9117774905f2b8c12882d6bbb60' dist/signature.txt
           python3 - <<'PY'
           import zipfile
-          with zipfile.ZipFile('previous/Bibliia-UPCKP-3.2.0.apk') as a,zipfile.ZipFile('dist/Bibliia-UPCKP-3.2.1-beta.1.apk') as b:
+          with zipfile.ZipFile('previous/Bibliia-UPCKP-3.2.0.apk') as a,zipfile.ZipFile('dist/Bibliia-UPCKP-3.2.1-beta.2.apk') as b:
               paths={p for p in a.namelist() if p.startswith('assets/reader/') and not p.endswith('/')}
               assert paths=={p for p in b.namelist() if p.startswith('assets/reader/') and not p.endswith('/')}
               assert [p for p in sorted(paths) if a.read(p)!=b.read(p)]==['assets/reader/style.css']
@@ -73,7 +73,7 @@ jobs:
           (cd dist && sha256sum *.apk > SHA256SUMS.txt)
       - uses: actions/upload-artifact@v4
         with:
-          name: bibliia-321-beta1-signed-candidate-not-yet-native-tested
+          name: bibliia-321-beta2-signed-candidate-not-yet-native-tested
           path: dist/
           if-no-files-found: error
       - name: Android 17 signed in-place update and native smoke test
@@ -104,6 +104,9 @@ jobs:
           adb shell settings put global window_animation_scale 0
           adb shell settings put global transition_animation_scale 0
           adb shell settings put global animator_duration_scale 0
+          adb install app/build/outputs/apk/debug/app-debug.apk
+          node tools/test-native-bottom-insets.mjs
+          adb uninstall ua.shlemko.bibliia
           adb install previous/Bibliia-UPCKP-3.2.0.apk
           python3 - <<'PY'
           import sys,time
@@ -118,8 +121,8 @@ jobs:
           time.sleep(2)
           adb('shell','am','force-stop',PACKAGE)
           PY
-          adb install -r dist/Bibliia-UPCKP-3.2.1-beta.1.apk
-          adb shell dumpsys package ua.shlemko.bibliia | grep 'versionName=3.2.1-beta.1$'
+          adb install -r dist/Bibliia-UPCKP-3.2.1-beta.2.apk
+          adb shell dumpsys package ua.shlemko.bibliia | grep 'versionName=3.2.1-beta.2$'
           adb shell svc wifi disable
           adb shell svc data disable
           python3 - <<'PY'
@@ -162,12 +165,12 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: success()
         with:
-          name: bibliia-321-beta1-tested
+          name: bibliia-321-beta2-tested
           path: dist/
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: bibliia-321-beta1-diagnostics
+          name: bibliia-321-beta2-diagnostics
           path: diagnostics/
           if-no-files-found: ignore
