@@ -231,11 +231,15 @@ const referenceCaption=document.createElement('div');referenceCaption.className=
 const referenceDestination=document.createElement('strong');referenceDestination.className='reference-destination';
 const referenceOrigin=document.createElement('span');referenceOrigin.className='reference-origin';
 referenceCaption.append(referenceDestination,referenceOrigin);
-referenceBar.append(referenceReturn,referenceCaption);
+const referenceDismiss=document.createElement('button');
+referenceDismiss.type='button';referenceDismiss.className='reference-dismiss icon-button';referenceDismiss.dataset.action='reference-dismiss';
+referenceDismiss.innerHTML='<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></svg>';
+referenceBar.append(referenceReturn,referenceCaption,referenceDismiss);
 main.before(referenceBar);
 function syncReferenceReturn(){
-  const prev=historyStack.at(-1),origin=prev?.linkOrigin,active=!!origin&&view==='reader';
+  const prev=historyStack.at(-1),origin=prev?.linkOrigin,active=!!origin&&!prev.linkDismissed&&view==='reader';
   referenceBar.hidden=!active;
+  document.body.classList.toggle('has-reference',active);
   referenceBar.inert=!overlay.hidden;
   if(!active)return;
   referenceBar.setAttribute('aria-label',tr('Біблійна навігація','Passage navigation'));
@@ -243,12 +247,25 @@ function syncReferenceReturn(){
   referenceReturn.innerHTML=icon('prev')+'<span>'+esc(tr('Назад','Back'))+'</span>';
   referenceReturn.setAttribute('aria-label',kind);
   referenceReturn.title=kind;
+  referenceDismiss.setAttribute('aria-label',tr('Згорнути панель переходу','Dismiss passage bar'));
+  referenceDismiss.title=tr('Згорнути панель переходу','Dismiss passage bar');
   const target=prev.linkTarget;
   const same=current&&target&&current.b.id===target.book&&current.ch.n===target.chapter;
   const destination=current?(same?rangeCitation(target):ref(current.b,current.ch.n,0)):target?rangeCitation(target):'';
   referenceDestination.textContent=destination;referenceDestination.title=destination;
   referenceOrigin.textContent=kind;
   if(!overlay.hidden)referenceBar.setAttribute('aria-hidden','true');else referenceBar.removeAttribute('aria-hidden');
+}
+function dismissReferenceBar(){
+  const prev=historyStack.at(-1);
+  if(!prev?.linkOrigin||prev.linkDismissed)return;
+  const edge=readingTop(),anchor=immersiveReadingAnchor(edge);
+  const offset=anchor?anchor.getBoundingClientRect().top-edge:0;
+  prev.linkDismissed=true;
+  syncReferenceReturn();
+  if(anchor?.isConnected)main.scrollTop+=anchor.getBoundingClientRect().top-readingTop()-offset;
+  main.focus({preventScroll:true});
+  savePlace();
 }
 function captureReferenceOrigin(){
   const openNotes=[...page.querySelectorAll('details.notes')].map(n=>n.open);
@@ -621,7 +638,7 @@ window.readerInsets=(top,bottom)=>{
 };
 function readingTop(){
   if(focusReading)return main.getBoundingClientRect().top+(parseFloat(document.documentElement.style.getPropertyValue('--safe-top'))||0);
-  return main.getBoundingClientRect().top;
+  return (!referenceBar.hidden?referenceBar:document.querySelector('.top')).getBoundingClientRect().bottom;
 }
 function setFocusReading(enabled){
   if(focusReading===!!enabled)return;
@@ -1036,6 +1053,7 @@ function act(a){
     case 'hippolytus-license':openSourceUrl('https://creativecommons.org/licenses/by/4.0/');break;
     case 'father-author':fatherGo('chrysostom');break;
     case 'reference-return':window.readerBack();break;
+    case 'reference-dismiss':dismissReferenceBar();break;
     case 'sheet-back':window.readerBack();break;
     case 'father-back':fatherBack();break;
     case 'commentary-list-back':showCommentaries(commentaryFromVerse,commentaryAuthorSelected);break;

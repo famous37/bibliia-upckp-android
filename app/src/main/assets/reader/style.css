@@ -532,3 +532,26 @@ body.is-scrolling .top,body.is-scrolling #nav{background:var(--paper);border-col
 #sheet,#sheet.reading-sheet,.focus-reading #sheet.reading-sheet{max-height:calc(100dvh - var(--safe-top) - var(--safe-bottom) - 6px)}
 #sheet{max-height:min(88dvh,calc(100dvh - var(--safe-top) - var(--safe-bottom) - 6px))}
 @media(max-height:500px) and (orientation:landscape){#sheet{max-height:calc(100dvh - var(--safe-top) - var(--safe-bottom) - 6px)}}
+
+/* Restore the original translucent scrolling chrome; reserve the link bar in reading offsets. */
+:root{--reference-height:44px}
+body{--reference-space:0px}
+body.has-reference:not(.focus-reading){--reference-space:var(--reference-height)}
+.top{position:absolute;inset:0 0 auto;z-index:5;background:var(--chrome)}
+#nav{position:absolute;inset:auto 0 0;z-index:4;background:var(--chrome)}
+body.is-scrolling .top,body.is-scrolling #nav{background:var(--chrome-scroll);border-color:transparent}
+#main{scroll-padding-top:calc(var(--safe-top) + var(--top-height) + var(--reference-space) + 8px);scroll-padding-bottom:calc(var(--safe-bottom) + var(--nav-height) + 16px)}
+.wrap{padding-top:calc(var(--safe-top) + var(--top-height) + var(--reference-space) + clamp(14px,3vw,24px));padding-bottom:calc(var(--safe-bottom) + var(--nav-height) + 24px)}
+.reference-bar{position:absolute;z-index:5;inset:calc(var(--safe-top) + var(--top-height)) 0 auto;height:var(--reference-height);min-height:var(--reference-height);padding:0 clamp(8px,3vw,24px);gap:6px;background:var(--chrome);border-bottom:1px solid var(--line)}
+.reference-return{min-height:44px;padding:0 5px;gap:3px;font-size:.79rem}
+.reference-return .ico{width:18px;height:18px}
+.reference-caption{gap:0}
+.reference-destination{font:650 .84rem/1.16 var(--ui);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.reference-origin{font:.68rem/1.2 var(--ui);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.reference-dismiss{flex:0 0 44px;width:44px;min-width:44px;height:44px;min-height:44px;color:var(--green);display:grid;place-items:center}
+.reference-dismiss .ico{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+@supports ((backdrop-filter:blur(12px)) or (-webkit-backdrop-filter:blur(12px))){.top,#nav,.reference-bar{backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}}
+@media(prefers-reduced-transparency:reduce){.top,#nav,.reference-bar,body.is-scrolling .top,body.is-scrolling #nav{background:var(--paper);border-color:var(--line);backdrop-filter:none;-webkit-backdrop-filter:none}}
+.focus-reading #main{scroll-padding-top:calc(var(--safe-top) + 8px);scroll-padding-bottom:calc(var(--safe-bottom) + 16px)}
+.focus-reading .wrap{padding-top:calc(var(--safe-top) + 12px);padding-bottom:calc(var(--safe-bottom) + 20px)}
+@media(max-height:500px) and (orientation:landscape){.reference-caption{flex-direction:row;align-items:center;gap:8px;flex-wrap:nowrap}.reference-destination,.reference-origin{min-width:0}}

@@ -145,9 +145,10 @@ try{
    const bounds=await p.evaluate(()=>{
      const box=s=>document.querySelector(s).getBoundingClientRect();
      const top=box('.top'),bar=box('.reference-bar'),main=box('#main'),nav=box('#nav');
-     return {top:top.bottom,barTop:bar.top,barBottom:bar.bottom,mainTop:main.top,mainBottom:main.bottom,navTop:nav.top,navBottom:nav.bottom,width:document.documentElement.scrollWidth};
+     return {top:top.bottom,barTop:bar.top,barBottom:bar.bottom,barHeight:bar.height,readingTop:readingTop(),paddingTop:parseFloat(getComputedStyle(page).paddingTop),paddingBottom:parseFloat(getComputedStyle(page).paddingBottom),navTop:nav.top,navBottom:nav.bottom,width:document.documentElement.scrollWidth,close:box('.reference-dismiss').width,chrome:getComputedStyle(document.querySelector('.top')).backgroundColor,navChrome:getComputedStyle(document.querySelector('#nav')).backgroundColor};
    });
-   assert.ok(bounds.top<=bounds.barTop+1&&bounds.barBottom<=bounds.mainTop+1&&bounds.mainBottom<=bounds.navTop+1&&bounds.navBottom<=height+1&&bounds.width<=width+1,JSON.stringify(bounds));
+   assert.ok(bounds.top<=bounds.barTop+1&&Math.abs(bounds.barBottom-bounds.readingTop)<=1&&bounds.paddingTop>=bounds.barBottom&&bounds.paddingBottom>=bounds.navBottom-bounds.navTop&&bounds.navBottom<=height+1&&bounds.width<=width+1&&bounds.close>=44&&bounds.barHeight<=46,JSON.stringify(bounds));
+   assert.match(bounds.chrome,/^rgba\(/);assert.match(bounds.navChrome,/^rgba\(/);
  }
  await p.setViewportSize({width:393,height:852});
 
@@ -161,7 +162,11 @@ try{
  assert.ok(await p.locator('details.notes [data-bible-ref="27:135:5:5"]').count());
  await p.locator('details.notes [data-bible-ref="27:135:5:5"]').first().click();
  await p.waitForFunction(()=>current?.b.id===27&&current?.ch.n===135&&!freezing);
- await p.locator('.reference-return').click();
+ await p.locator('.reference-dismiss').click();
+ assert.equal(await p.locator('.reference-bar').isVisible(),false);
+ assert.ok(await p.evaluate(()=>current.b.id===27&&current.ch.n===135&&historyStack.at(-1).linkDismissed));
+ // Dismissal keeps reading and preserves the system Back path.
+ await p.evaluate(()=>window.readerBack());
  await p.waitForFunction(()=>current?.b.id===0&&current?.ch.n===1&&!freezing&&document.querySelector('details.notes')?.open);
  // Patristic index links go to the same Bible and restore the commentary sheet.
  await p.evaluate(()=>openChapter(61,6));

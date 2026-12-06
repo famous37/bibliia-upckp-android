@@ -87,8 +87,8 @@ jobs:
           retry_gradle :app:lintRelease :app:assembleRelease
           retry_gradle -PplayDistribution=true :app:bundleRelease
           mkdir -p dist
-          cp app/build/outputs/apk/release/app-release.apk dist/Bibliia-UPCKP-3.2.0-beta.6.apk
-          cp app/build/outputs/bundle/release/app-release.aab dist/Bibliia-UPCKP-3.2.0-beta.6.aab
+          cp app/build/outputs/apk/release/app-release.apk dist/Bibliia-UPCKP-3.2.0-beta.7.apk
+          cp app/build/outputs/bundle/release/app-release.aab dist/Bibliia-UPCKP-3.2.0-beta.7.aab
           "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs dist/*.apk | tee dist/signature.txt
           grep -qi 'b5bd654f490b6ce748453ebe5f68c74c2d37a9117774905f2b8c12882d6bbb60' dist/signature.txt
           python3 - <<'PY'
@@ -135,12 +135,12 @@ jobs:
           for expected in ["application-label:'Bible'", "application-label-uk:'Біблія'", "application-label-ru:'Біблія'"]:
               assert expected in text,expected
           PY
-          grep -q "versionCode='47' versionName='3.2.0-beta.6'" dist/manifest-labels.txt
-          jarsigner -verify dist/Bibliia-UPCKP-3.2.0-beta.6.aab
+          grep -q "versionCode='48' versionName='3.2.0-beta.7'" dist/manifest-labels.txt
+          jarsigner -verify dist/Bibliia-UPCKP-3.2.0-beta.7.aab
           (cd dist && sha256sum *.apk *.aab > SHA256SUMS.txt)
       - uses: actions/upload-artifact@v4
         with:
-          name: bibliia-patristic-beta-320-6-candidate
+          name: bibliia-patristic-beta-320-7-candidate
           path: |
             dist/
             app/src/main/assets/reader/data/en/provenance.json
@@ -213,8 +213,8 @@ jobs:
           find("Буття 1:1")
           adb("shell","am","force-stop",PACKAGE)
           PY
-          adb install -r dist/Bibliia-UPCKP-3.2.0-beta.6.apk
-          adb shell dumpsys package ua.shlemko.bibliia | grep 'versionName=3.2.0-beta.6$'
+          adb install -r dist/Bibliia-UPCKP-3.2.0-beta.7.apk
+          adb shell dumpsys package ua.shlemko.bibliia | grep 'versionName=3.2.0-beta.7$'
           adb shell svc wifi disable
           adb shell svc data disable
           python3 - <<'PY'
@@ -245,6 +245,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: failure()
         with:
-          name: bibliia-patristic-beta-320-6-diagnostics
+          name: bibliia-patristic-beta-320-7-diagnostics
           path: diagnostics/
           if-no-files-found: ignore
