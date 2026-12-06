@@ -25,6 +25,8 @@ const icons = {
   "logo": "<path d=\"M11.05 2H12.95V4.4H15.3V6.3H12.95V8.4H18.6V10.3H12.95V15.3L14.9 16.42V18.32L12.95 17.2V22H11.05V16.1L9.1 14.98V13.08L11.05 14.2V10.3H5.4V8.4H11.05V6.3H8.7V4.4H11.05Z\" fill=\"currentColor\" stroke=\"none\"/>",
   "appearance": "<path d=\"M3 18 8 5l5 13M4.7 13.7h6.6M16 11.5h2.5a2.5 2.5 0 0 1 2.5 2.5v4h-3.5a2 2 0 1 1 0-4H21\"/>"
 };
+const EN_APPENDICES=[["paremii","Index of Old Testament readings","Church lectionary"],["apostol","Index of Gospel and Epistle readings","Liturgical readings"],["harmony","Harmony of the four Gospels","Gospel chronology"],["psalms","Psalm numbering and book names","Comparative numbering"],["calendar","Biblical calendar","Months and feasts"]];
+function appendixList(){return language==='en'?EN_APPENDICES:APPENDICES;}
 const APPENDICES=[["paremii","Покажчик старозавітних читань","Паремії · повний церковний покажчик"],["apostol","Покажчик євангельських і апостольських читань","Богослужбові читання"],["harmony","Послідовність євангельських подій за чотирма євангелістами","Зіставлення Євангелій"],["psalms","Про нумерацію псалмів і назви книг","Порівняльна нумерація"],["calendar","Біблійний календар","Місяці та свята"]];
 const artwork='<svg class="hero-art" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width=".85" stroke-linecap="round" stroke-linejoin="round">'+icons.logo+'</svg>';
 const additionalIcons={
@@ -68,7 +70,7 @@ let place=get('position',{b:0,c:1,r:null,y:0});
 let catalog=[],byId=new Map(),current=null,view='reader',version=0,freezing=false,pendingChapter=null;
 let section='old',filter='',query='',limit=45;
 let searchRun=0,searchTimer,placeTimer,toastTimer,lastSearch=null;
-let sheetFocus,selectedRow,pickerBook,scan=0,appendixId='paremii',appendixCache=null,commentaryFromVerse=false,commentaryAuthorSelected=null;
+let sheetFocus,selectedRow,pickerBook,scan=0,appendixId='paremii',appendixCache=new Map(),commentaryFromVerse=false,commentaryAuthorSelected=null;
 const historyStack=[], books=new Map(), indexed=new Map();
 let commentaryEntries=[], commentaryIndex=[], fatherQuery='', fatherLimit=60, fatherPath=[], fatherScroll=[], commentaryAuthor='Святитель Іоан Золотоустий';
 
@@ -118,7 +120,7 @@ function seriesSection(entries){
 function libraryPath(e){return byWorkAuthor(e.authorId)?[e.authorId,workCycle(e),e.id]:e.authorId==='hippolytus'?['hippolytus',volumeGroup(e),e.id]:[e.authorId||'chrysostom',volumeGroup(e),workCycle(e),e.id];}
 function checkedRanges(e){
   if(e.referenceSchema!==1||!Array.isArray(e.verseRanges))return [];
-  return e.verseRanges.filter(r=>r&&r.evidence==='editorial-lemma'&&byId.has(r.book)&&Number.isInteger(r.chapter)&&r.chapter>=1&&r.chapter<=byId.get(r.book).count&&Number.isInteger(r.first)&&Number.isInteger(r.last)&&r.first>=1&&r.last>=r.first&&typeof r.anchor==='string'&&r.anchor.trim());
+  return e.verseRanges.filter(r=>r&&r.evidence==='editorial-lemma'&&byId.has(r.book)&&Number.isInteger(r.chapter)&&r.chapter>=1&&r.chapter<=byId.get(r.book).count&&Number.isInteger(r.first)&&Number.isInteger(r.last)&&r.first>=1&&r.last>=r.first&&typeof r.anchor==='string'&&r.anchor.trim()&&refTarget(r.book,r.chapter,r.first,r.last));
 }
 function checkedChapter(e){
   const r=e.chapterReference;
@@ -144,7 +146,7 @@ function passageRefs(e,context=null,paragraph=null){
     if(paragraph===null)ranges.push(...checkedRanges(e).map(r=>({...r,relation:'commentary'})));
     ranges.push(...(e.biblicalParallels||[]).filter(r=>['explicit-citation','source-note'].includes(r.evidence)&&(paragraph===null||r.paragraph===paragraph)).map(r=>({...r,relation:r.relation==='commentary'?'commentary':'parallel'})));
   }
-  return ranges.filter(r=>byId.has(r.book)&&Number.isInteger(r.chapter)&&Number.isInteger(r.first)&&Number.isInteger(r.last)&&r.first>0&&r.last>=r.first&&(!context||r.book===context.book&&r.chapter===context.chapter&&(!context.verse||r.first<=context.verse&&context.verse<=r.last)));
+  return ranges.filter(r=>byId.has(r.book)&&Number.isInteger(r.chapter)&&Number.isInteger(r.first)&&Number.isInteger(r.last)&&r.first>0&&r.last>=r.first&&refTarget(r.book,r.chapter,r.first,r.last)&&(!context||r.book===context.book&&r.chapter===context.chapter&&(!context.verse||r.first<=context.verse&&context.verse<=r.last)));
 }
 
 // All internal Bible links share one validated destination and preserve their reading origin.
@@ -192,7 +194,7 @@ let appendixAliasCache=null;
 function appendixAliases(){
   if(appendixAliasCache?.catalog===catalog)return appendixAliasCache;
   const {aliases:original,key}=refAliases(),aliases=new Map(original);
-  const extras=language==='uk'?{'Числ':3,'Второзак':4,'Суддів':7,'Єрем':35,'Єзек':39,'Іоїль':46,'Захарія':55,'Софонія':53,'Малах':56,'Варух':38,'1 Сал':80,'Премудр. Соломона':31,'Премудр Соломона':31,'Премудр':31,'Ісая':34,'Юд':71,'Іуд':71,'Флп':78,'Іс Нав':6,'Прем. Сол':31,'Премудр. Ісуса сина Сирахового':32,'Посл. Єр':37}: {'Matt':61,'Mk':62,'Lk':59,'Jn':60,'Isa':34,'Heb':86,'Gen':0,'Ps':27,'2 Macc':23,'1 Macc':22,'3 Macc':24,'Tob':19,'Jude':71,'1 Tim':82,'2 Thess':81,'Acts':87,'Amos':47};
+  const extras=language==='uk'?{'Числ':3,'Второзак':4,'Суддів':7,'Єрем':35,'Єзек':39,'Іоїль':46,'Захарія':55,'Софонія':53,'Малах':56,'Варух':38,'1 Сал':80,'Премудр. Соломона':31,'Премудр Соломона':31,'Премудр':31,'Ісая':34,'Юд':71,'Іуд':71,'Флп':78,'Іс Нав':6,'Прем. Сол':31,'Премудр. Ісуса сина Сирахового':32,'Посл. Єр':37}: {'Matt':61,'Matthew':61,'Psalm':27,'Wisdom':31,'Song of Songs':30,'Letter of Jeremiah':37,'1 Samuel':9,'2 Samuel':10,'1 Kings':11,'2 Kings':12,'Mk':62,'Lk':59,'Jn':60,'Isa':34,'Heb':86,'Gen':0,'Ps':27,'2 Macc':23,'1 Macc':22,'3 Macc':24,'Tob':19,'Jude':71,'1 Tim':82,'2 Thess':81,'Acts':87,'Amos':47};
   for(const [name,id] of Object.entries(extras))if(byId.has(id))aliases.set(key(name),id);
   const quote=s=>s.replace(/[.*+?^$\{\}()|[\]\\]/g,ch=>'\\'+ch).replace(/ /g,'\\s+');
   const names=[...aliases.keys()].sort((a,b)=>b.length-a.length).map(quote).join('|');
@@ -1122,9 +1124,9 @@ function listBooks(){
     const number=b.id===27?plural(b.count,'псалом','псалми','псалмів'):plural(b.count,'глава','глави','глав');
     str+=b.section==='app'?appendixRow('book',b.id,b.title):'<button class="row" data-book="'+b.id+'"><span class="row-main"><span class="row-title">'+esc(b.title)+'</span></span><span class="count">'+number+'</span>'+icon('next','end')+'</button>';
   });
-  for(const [id,title,desc] of (language==='en'?[]:APPENDICES)){
+  for(const [id,title,desc] of appendixList()){
     if((section==='app'&&!f)||(f&&fold(title+' '+desc).includes(f))){
-      if(last!=='Додатки'){str+='<p class="label">'+sections.app+'</p>';last=sections.app;}
+      if(last!==sections.app){str+='<p class="label">'+sections.app+'</p>';last=sections.app;}
       str+=appendixRow('appendix',id,title);
     }
   }
@@ -1140,7 +1142,7 @@ function psalmComparisonRefs(text,spans){
   for(const line of text.split('\n')){
     const start=offset;offset+=line.length+1;
     if(/L[XХ]{2}\s+[MМ]/i.test(line)){active=true;continue;}
-    if(/Книги Царств/i.test(line)){active=false;continue;}
+    if(/Книги Царств|Books of Kingdoms/i.test(line)){active=false;continue;}
     if(!active)continue;
     const first=line.search(/\S/);
     if(first<0||!/^\d/.test(line.slice(first)))continue;
@@ -1165,7 +1167,7 @@ function appendixRuns(runs,bookHint=null,link=true){
     }).join('');
   }
   let html='',at=0;
-  const refs=link?appendixRefs(text,bookHint):psalmComparisonRefs(text,spans);
+  const refs=link?appendixRefs(text,bookHint).filter(r=>language!=='en'||![15,16,17,18,21,27,32,35,40].includes(r.book)):psalmComparisonRefs(text,spans);
   for(const r of refs){html+=render(at,r.start)+appendixRefButton(r,text.slice(r.start,r.end),render(r.start,r.end));at=r.end;}
   return html+render(at,text.length);
 }
@@ -1183,11 +1185,12 @@ function appendixBlock(b){
 }
 async function showScans(){
   const token=version,id=appendixId;
-  const title=APPENDICES.find(a=>a[0]===id)?.[1]||'Додатки';
+  const lang=language,title=appendixList().find(a=>a[0]===id)?.[1]||sections.app;
   page.innerHTML=heading(title)+'<p class="sub">Завантаження…</p>';
   try{
-    const data=appendixCache||(appendixCache=await jsonFile('data/church-appendices.json'));
-    if(view!=='scans'||version!==token||id!==appendixId)return;
+    if(!appendixCache.has(lang))appendixCache.set(lang,await jsonFile((lang==='en'?'data/en/':'data/')+'church-appendices.json'));
+    const data=appendixCache.get(lang);
+    if(view!=='scans'||version!==token||id!==appendixId||lang!==language)return;
     const doc=data.documents.find(d=>d.id===id);
     if(!doc||!doc.sections.length)throw Error('missing appendix');
     scan=Math.max(0,Math.min(doc.sections.length-1,scan));
@@ -1483,6 +1486,8 @@ async function switchLanguage(){
     if(mapped){books.set(mapped.b,Promise.resolve(data));place={b:mapped.b,c:mapped.c,r:row,y:row===null?0:anchor.y};put('position',place);}
     if(articleSwitch){
       section='app';await openChapter(CANON_ARTICLE_ID,1,articleAnchor?.r??null,{y:articleAnchor?.y??0,seamless:true});
+    }else if(oldView==='scans'){
+      enter('scans');section='app';await showScans();
     }else if(oldView==='fathers'){
       enter('fathers');fatherPath=[];fatherScroll=[];fatherQuery='';fatherLimit=60;showFathers();
     }else if(oldView==='books'||oldView==='search'||oldView==='saved'){
@@ -1504,7 +1509,7 @@ const englishLabels=new Map(Object.entries({
  'Уривок скопійовано':'Passage copied','Додано до закладок':'Bookmark added','Закладку прибрано':'Bookmark removed',
  'Примітки й паралельні місця':'Notes and cross-references','Примітка':'Note','Увімкнено':'On','Вимкнено':'Off','Оновлення':'Updates','Джерела':'Sources','Політика конфіденційності':'Privacy policy','До переліку книг':'All books','Глави':'Chapters','Псалми':'Psalms','Вірші':'Verses','Перейти до місця':'Go to passage',
  'До отців':'Back to Fathers','До тлумачень':'Back to commentaries','До вірша':'Back to verse','Отці':'Fathers','Тлумачення вірша':'Verse commentary','Тлумачення глави':'Chapter commentary','Біблійні паралелі':'Biblical parallels',
- 'Біблійне посилання':'Bible reference','Показати ще':'Show more','Шукаємо у виданні…':'Searching…','Повторити':'Retry',
+ 'Завантаження…':'Loading…','Попередній розділ':'Previous section','Наступний розділ':'Next section','Розділ':'Section','Таблиця; прокручується горизонтально':'Table; scroll horizontally','Не вдалося відкрити додаток':'Unable to open appendix','Поверніться до додатків і повторіть спробу.':'Return to appendices and try again.','Біблійне посилання':'Bible reference','Показати ще':'Show more','Шукаємо у виданні…':'Searching…','Повторити':'Retry',
  'Введіть щонайменше дві літери.':'Enter at least two letters.','Збігів немає':'No matches','Книги не знайдено':'No books found',
  'Спробуйте коротшу фразу або іншу форму слова.':'Try a shorter phrase or another word.','Спробуйте біблійне скорочення або частину назви.':'Try a book abbreviation or part of its title.',
  'Поки що немає закладок':'No bookmarks yet','Торкніться вірша під час читання й виберіть «Додати до закладок».':'Tap a verse and choose Add bookmark.',

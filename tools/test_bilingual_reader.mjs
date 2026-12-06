@@ -383,6 +383,25 @@ try{
  assert.equal(await p.locator('h1').textContent(),'Books');
  await p.click('[data-section="app"]');
  assert.equal(await p.locator('#list [data-book]').first().getAttribute('data-book'),'94');
+ assert.equal(await p.locator('#list [data-appendix]').count(),5);
+ for(const id of ['apostol','paremii','harmony','calendar','psalms']){
+   await p.locator('[data-appendix="'+id+'"]').click();
+   await p.waitForFunction(id=>view==='scans'&&appendixId===id&&!!document.querySelector('.appendix-document'),id);
+   if(id!=='psalms')assert.ok(await p.locator('.appendix-document .bible-ref-link').count()>0,id+' English links');
+   if(id==='apostol'){
+     const link=p.locator('.appendix-document [data-bible-ref="60:1:1:17"]').first();
+     await link.click();
+     await p.waitForFunction(()=>current?.b.id===60&&current?.ch.n===1&&!freezing);
+     await p.locator('.reference-return').click();
+     await p.waitForFunction(()=>view==='scans'&&appendixId==='apostol'&&!!document.querySelector('.appendix-document'));
+     await p.click('#language-switch');
+     await p.waitForFunction(()=>language==='uk'&&view==='scans'&&!!document.querySelector('.appendix-document'));
+     await p.click('#language-switch');
+     await p.waitForFunction(()=>language==='en'&&view==='scans'&&!!document.querySelector('.appendix-document'));
+   }
+   await p.locator('[data-action="contents"]').first().click();
+   await p.waitForFunction(()=>view==='books'&&section==='app');
+ }
  await p.click('[data-book="94"]');
  await p.waitForFunction(()=>view==='article'&&current?.b.id===94&&!freezing);
  assert.equal(await p.locator('.canon-source').count(),14);
