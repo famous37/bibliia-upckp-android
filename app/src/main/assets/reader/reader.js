@@ -329,7 +329,7 @@ function showCommentaries(verse=false,author=null,openSingle=false){
   if(verse&&(!Number.isInteger(v)||v<=0)){closeSheet();return;}
   const entries=commentaryMatches(b.id,ch.n,v);
   if(!entries.length){if(verse)selectVerse(selectedRow);else closeSheet();return;}
-  const groups=commentaryAuthors(entries),selected=groups.find(g=>g.key===author);
+  const groups=commentaryAuthors(entries).sort((a,z)=>Number(z.entries.some(e=>directCommentary(e,b.id,ch.n,v)))-Number(a.entries.some(e=>directCommentary(e,b.id,ch.n,v)))),selected=groups.find(g=>g.key===author);
   commentaryAuthorSelected=selected?selected.key:null;
   const context={book:b.id,chapter:ch.n,verse:v};
   if(openSingle&&selected?.entries.length===1){showCommentaryText(commentaryEntries.indexOf(selected.entries[0]));return;}

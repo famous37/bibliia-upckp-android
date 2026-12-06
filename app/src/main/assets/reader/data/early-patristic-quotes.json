@@ -210,7 +210,7 @@
           "authorId": "early-didache",
           "author": "Дідахі",
           "cycleTitle": "Дідахі",
-          "title": "Розділ 8.2–3",
+          "title": "Розділ 8.2",
           "number": 6,
           "edition": "Українське видання · Апостольські мужі",
           "source": "Апостольські мужі",
@@ -220,9 +220,9 @@
           "url": "https://github.com/famous37/apostolic-fathers-upckp-android/blob/fb15a43f78fd401004cac6404b6fd712e0a42cc8/app/src/main/assets/data.js",
           "sourceCommit": "fb15a43f78fd401004cac6404b6fd712e0a42cc8",
           "sourceEntry": 1,
-          "sourceSection": "8.2–3",
+          "sourceSection": "8.2",
           "paragraphs": [
-            "Моліться не як лицеміри, а як звелів Господь у Своєму Євангелії, тобто моліться так:"
+            "Моліться не як лицеміри, а як звелів Господь у Своєму Євангелії, тобто моліться так: …"
           ],
           "biblicalParallels": [
             {
@@ -1006,7 +1006,7 @@
           "sourceEntry": 401,
           "sourceSection": "4",
           "paragraphs": [
-            "«Бог є Дух» і не живе в матерії, але Творець матеріальних духів і форм матеріальних,"
+            "«Бог є Дух» і не живе в матерії, але Творець матеріальних духів і форм матеріальних, …"
           ],
           "biblicalParallels": [
             {

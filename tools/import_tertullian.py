@@ -47,6 +47,28 @@ for ui,u in enumerate(manifest['units'],1):
             indexed+=1
             manual+=relation=='commentary'
         curated = {
+            ('De oratione','I','[4]'): ('молитися потай',[(61,6,6,6)]),
+            ('De oratione','I','[5]'): ('нагромадженням слів',[(61,6,7,8)]),
+            ('De oratione','I','[6]'): ('стислий виклад усього Євангелія',[(61,6,9,13),(59,11,2,4)]),
+            ('De oratione','II','[1]'): ('Отче, що єси на небесах',[(61,6,9,9),(60,1,12,12)]),
+            ('De oratione','III','[4]'): ("Нехай святиться ім'я Твоє",[(61,6,9,9)]),
+            ('De oratione','IV','[1]'): ('Нехай буде воля Твоя',[(61,6,10,10)]),
+            ('De oratione','IV','[5]'): ('не Моя, а Твоя воля',[(59,22,42,42)]),
+            ('De oratione','V','[1]'): ('Нехай прийде Царство Твоє',[(61,6,10,10)]),
+            ('De oratione','VI','[2]'): ('Хліб наш насущний',[(61,6,11,11),(59,11,3,3),(60,6,35,35),(74,11,24,24)]),
+            ('De oratione','VI','[3]'): ('подає камінь синові',[(61,7,9,11)]),
+            ('De oratione','VI','[4]'): ('Не турбуйтеся про завтрашній день',[(61,6,34,34),(59,12,16,21)]),
+            ('De oratione','VII','[1]'): ('Прости нам провини наші',[(61,6,12,12)]),
+            ('De oratione','VII','[2]'): ('простив борг тому рабові',[(61,18,23,35)]),
+            ('De oratione','VII','[3]'): ('сімдесят разів по сім',[(61,18,21,22),(59,6,37,37),(0,4,24,24)]),
+            ('De oratione','VIII','[1]'): ('Не введи нас у спокусу',[(61,6,13,13),(59,11,4,4)]),
+            ('De oratione','VIII','[2]'): ('ніби Господь спокушає',[(65,1,13,13)]),
+            ('De oratione','VIII','[5]'): ('Моліться, щоб не зазнати спокуси',[(61,26,41,41),(62,14,38,38)]),
+            ('De oratione','VIII','[6]'): ('Але визволи нас від лукавого',[(61,6,13,13)]),
+            ('De oratione','X','[1]'): ('Просіть, і одержите',[(60,16,24,24)]),
+            ('De oratione','XI','[1]'): ('не сходити до Божого жертовника',[(61,5,23,24)]),
+            ('De oratione','XI','[3]'): ('не довше заходу сонця',[(61,5,21,22),(77,4,26,26)]),
+            ('De oratione','XIII','[1]'): ('самим рукам необхідна духовна чистота',[(82,2,8,8)]),
             ('De baptismo','III','2.'): ('Дух Божий носився над водами',[(0,1,1,2)]),
             ('De baptismo','XII','1.'): ('нікому без хрещення',[(60,3,5,5)]),
             ('De baptismo','XIII','3.'): ('встановлено закон хрестити',[(61,28,19,19),(60,3,5,5)]),
@@ -72,7 +94,7 @@ for ui,u in enumerate(manifest['units'],1):
         entries.append(dict(id=f'tertullian-{ui}-{label}' if number else f'tertullian-{ui}-extra',authorId='tertullian',author='Тертуліан',title='Розділ '+label if number else label,number=number,cycleTitle=title,edition='Український переклад з латини · Василь Шлемко, 2026',source='Українське видання Тертуліана',language='Українська',license='Авторське українське видання · використання за дозволом упорядника',url=f'https://github.com/famous37/tertullian-ua/tree/{sha}',paragraphs=paras,biblicalParallels=refs))
 assert len({e['id'] for e in entries})==len(entries)
 assert sum(e['number']>0 for e in entries)==manifest['expected_chapters']==874
-assert indexed>0 and manual>=10
+assert indexed>0 and manual>=30
 assert all(e['paragraphs'] and all(p.strip() for p in e['paragraphs']) for e in entries)
 assert any(e['cycleTitle']=='Про хрещення' and any(r['book']==74 and r['chapter']==1 and r['first']==27 for r in e['biblicalParallels']) for e in entries)
 pack=dict(schema=1,authorId='tertullian',sourceCommit=sha,editorialStatus='beta',entries=entries)
