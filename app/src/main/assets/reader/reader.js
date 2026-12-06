@@ -222,7 +222,7 @@ function verseNotesMarkup(c,v,t){
   if(!groups.length&&!foot.length)return '';
   return '<section class="verse-note-links"><p class="label">'+esc(tr('Примітки й паралельні місця','Notes and cross-references'))+'</p>'+foot.map(s=>'<p class="note">'+linkifyRefs(s,{notes:true})+'</p>').join('')+groups.map(g=>'<p class="note">'+linkifyRefs(g.text.trim(),{notes:true})+'</p>').join('')+'</section>';
 }
-// A dedicated in-flow navigation strip: never overlays a line of Scripture.
+// A second toolbar row inside the single translucent reading header.
 const referenceBar=document.createElement('section');
 referenceBar.className='reference-bar';referenceBar.hidden=true;referenceBar.setAttribute('aria-label','Біблійна навігація');
 const referenceReturn=document.createElement('button');
@@ -235,7 +235,7 @@ const referenceDismiss=document.createElement('button');
 referenceDismiss.type='button';referenceDismiss.className='reference-dismiss icon-button';referenceDismiss.dataset.action='reference-dismiss';
 referenceDismiss.innerHTML='<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></svg>';
 referenceBar.append(referenceReturn,referenceCaption,referenceDismiss);
-main.before(referenceBar);
+$('reader-chrome').append(referenceBar);
 function syncReferenceReturn(){
   const prev=historyStack.at(-1),origin=prev?.linkOrigin,active=!!origin&&!prev.linkDismissed&&view==='reader';
   referenceBar.hidden=!active;
@@ -638,7 +638,7 @@ window.readerInsets=(top,bottom)=>{
 };
 function readingTop(){
   if(focusReading)return main.getBoundingClientRect().top+(parseFloat(document.documentElement.style.getPropertyValue('--safe-top'))||0);
-  return (!referenceBar.hidden?referenceBar:document.querySelector('.top')).getBoundingClientRect().bottom;
+  return $('reader-chrome').getBoundingClientRect().bottom;
 }
 function setFocusReading(enabled){
   if(focusReading===!!enabled)return;
@@ -734,14 +734,14 @@ function sheetOpen(title,body,{reading=false,scroll=0,backAction=''}={}){
   sheet.querySelector('.sheet-body').scrollTop=scroll;
   animateReading(sheet);
   if(fresh)animateReading($('shade'),'shade');
-  [document.querySelector('.top'),main,nav,$('exit-fullscreen')].forEach(e=>{e.inert=true;e.setAttribute('aria-hidden','true');});
+  [$('reader-chrome'),main,nav,$('exit-fullscreen')].forEach(e=>{e.inert=true;e.setAttribute('aria-hidden','true');});
 }
 function closeSheet(restore=true){
   if(overlay.hidden)return;
   window.getSelection()?.removeAllRanges();
   for(const el of [sheet,$('shade')])for(const animation of el.getAnimations())animation.cancel();
   overlay.hidden=true;sheet.innerHTML='';syncReferenceReturn();
-  [document.querySelector('.top'),main,nav,$('exit-fullscreen')].forEach(e=>{e.inert=false;e.removeAttribute('aria-hidden');});
+  [$('reader-chrome'),main,nav,$('exit-fullscreen')].forEach(e=>{e.inert=false;e.removeAttribute('aria-hidden');});
   if(restore&&sheetFocus&&sheetFocus.isConnected)sheetFocus.focus({preventScroll:true});
 }
 function chapterNeighbor(list,bookId,chapter,direction){

@@ -172,7 +172,7 @@ try{
  // Linked verse placement and a common scrolling-chrome transition.
  const anchor=await p.evaluate(()=>{
    const verse=document.querySelector('.flash'),r=verse.getBoundingClientRect(),style=getComputedStyle(verse);
-   const surfaces=['.top','#nav','.reference-bar'].map(s=>getComputedStyle(document.querySelector(s)).transitionDuration);
+   const surfaces=['#reader-chrome','#nav'].map(s=>getComputedStyle(document.querySelector(s)).transitionDuration);
    return {top:r.top,edge:readingTop(),bottom:r.bottom,nav:document.querySelector('#nav').getBoundingClientRect().top,outline:style.outlineStyle,shadow:style.boxShadow,surfaces};
  });
  assert.ok(anchor.top>=anchor.edge+10&&anchor.bottom<=anchor.nav&&anchor.outline==='none'&&anchor.shadow.includes('inset'),JSON.stringify(anchor));
@@ -182,10 +182,16 @@ try{
    const bounds=await p.evaluate(()=>{
      const box=s=>document.querySelector(s).getBoundingClientRect();
      const top=box('.top'),bar=box('.reference-bar'),main=box('#main'),nav=box('#nav');
-     return {top:top.bottom,barTop:bar.top,barBottom:bar.bottom,barHeight:bar.height,readingTop:readingTop(),paddingTop:parseFloat(getComputedStyle(page).paddingTop),paddingBottom:parseFloat(getComputedStyle(page).paddingBottom),navTop:nav.top,navBottom:nav.bottom,width:document.documentElement.scrollWidth,close:box('.reference-dismiss').width,chrome:getComputedStyle(document.querySelector('.top')).backgroundColor,navChrome:getComputedStyle(document.querySelector('#nav')).backgroundColor};
+     return {top:top.bottom,barTop:bar.top,barBottom:bar.bottom,barHeight:bar.height,readingTop:readingTop(),paddingTop:parseFloat(getComputedStyle(page).paddingTop),paddingBottom:parseFloat(getComputedStyle(page).paddingBottom),navTop:nav.top,navBottom:nav.bottom,width:document.documentElement.scrollWidth,close:box('.reference-dismiss').width,chrome:getComputedStyle(document.querySelector('#reader-chrome')).backgroundColor,navChrome:getComputedStyle(document.querySelector('#nav')).backgroundColor};
    });
    assert.ok(bounds.top<=bounds.barTop+1&&Math.abs(bounds.barBottom-bounds.readingTop)<=1&&bounds.paddingTop>=bounds.barBottom&&bounds.paddingBottom>=bounds.navBottom-bounds.navTop&&bounds.navBottom<=height+1&&bounds.width<=width+1&&bounds.close>=44&&bounds.barHeight<=46,JSON.stringify(bounds));
    assert.match(bounds.chrome,/^rgba\(/);assert.match(bounds.navChrome,/^rgba\(/);
+    const layers=await p.evaluate(()=>{
+      const header=document.querySelector('#reader-chrome'),top=document.querySelector('.top'),bar=document.querySelector('.reference-bar'),nav=document.querySelector('#nav');
+      const style=e=>getComputedStyle(e),h=header.getBoundingClientRect(),t=top.getBoundingClientRect(),b=bar.getBoundingClientRect();
+      return {nested:top.parentElement===header&&bar.parentElement===header,headerBlur:style(header).backdropFilter,navBlur:style(nav).backdropFilter,topBlur:style(top).backdropFilter,barBlur:style(bar).backdropFilter,topBg:style(top).backgroundColor,barBg:style(bar).backgroundColor,headerBottom:h.bottom,barBottom:b.bottom,seam:b.top-t.bottom};
+    });
+    assert.ok(layers.nested&&layers.headerBlur==='blur(12px)'&&layers.headerBlur===layers.navBlur&&layers.topBlur==='none'&&layers.barBlur==='none'&&layers.topBg==='rgba(0, 0, 0, 0)'&&layers.barBg===layers.topBg&&Math.abs(layers.headerBottom-layers.barBottom)<=1&&Math.abs(layers.seam)<=1,JSON.stringify(layers));
  }
  await p.setViewportSize({width:393,height:852});
 
@@ -201,6 +207,7 @@ try{
  await p.waitForFunction(()=>current?.b.id===27&&current?.ch.n===135&&!freezing);
  await p.locator('.reference-dismiss').click();
  assert.equal(await p.locator('.reference-bar').isVisible(),false);
+  assert.ok(await p.evaluate(()=>Math.abs(document.querySelector('#reader-chrome').getBoundingClientRect().bottom-document.querySelector('.top').getBoundingClientRect().bottom)<=1));
  assert.ok(await p.evaluate(()=>current.b.id===27&&current.ch.n===135&&historyStack.at(-1).linkDismissed));
  // Dismissal keeps reading and preserves the system Back path.
  await p.evaluate(()=>window.readerBack());

@@ -537,12 +537,14 @@ body.is-scrolling .top,body.is-scrolling #nav{background:var(--paper);border-col
 :root{--reference-height:44px}
 body{--reference-space:0px}
 body.has-reference:not(.focus-reading){--reference-space:var(--reference-height)}
-.top{position:absolute;inset:0 0 auto;z-index:5;background:var(--chrome)}
+#reader-chrome{position:absolute;inset:0 0 auto;z-index:5;width:100%;background:var(--chrome);box-shadow:inset 0 -1px 0 var(--line)}
+#reader-chrome .top{position:relative;inset:auto;z-index:auto;width:100%;height:calc(var(--safe-top) + var(--top-height));padding-top:var(--safe-top);background:transparent;border:0}
 #nav{position:absolute;inset:auto 0 0;z-index:4;background:var(--chrome)}
-body.is-scrolling .top,body.is-scrolling #nav{background:var(--chrome-scroll);border-color:transparent}
+body.is-scrolling #reader-chrome,body.is-scrolling #nav{background:var(--chrome-scroll);border-color:transparent}
+body.is-scrolling #reader-chrome{box-shadow:none}
 #main{scroll-padding-top:calc(var(--safe-top) + var(--top-height) + var(--reference-space) + 8px);scroll-padding-bottom:calc(var(--safe-bottom) + var(--nav-height) + 16px)}
 .wrap{padding-top:calc(var(--safe-top) + var(--top-height) + var(--reference-space) + clamp(14px,3vw,24px));padding-bottom:calc(var(--safe-bottom) + var(--nav-height) + 24px)}
-.reference-bar{position:absolute;z-index:5;inset:calc(var(--safe-top) + var(--top-height)) 0 auto;height:var(--reference-height);min-height:var(--reference-height);padding:0 clamp(8px,3vw,24px);gap:6px;background:var(--chrome);border-bottom:1px solid var(--line)}
+#reader-chrome .reference-bar{position:relative;z-index:auto;inset:auto;width:100%;max-width:760px;margin-inline:auto;height:var(--reference-height);min-height:var(--reference-height);padding:0 clamp(8px,3vw,24px);gap:6px;background:transparent;border:0}
 .reference-return{min-height:44px;padding:0 5px;gap:3px;font-size:.79rem}
 .reference-return .ico{width:18px;height:18px}
 .reference-caption{gap:0}
@@ -550,18 +552,20 @@ body.is-scrolling .top,body.is-scrolling #nav{background:var(--chrome-scroll);bo
 .reference-origin{font:.68rem/1.2 var(--ui);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .reference-dismiss{flex:0 0 44px;width:44px;min-width:44px;height:44px;min-height:44px;color:var(--green);display:grid;place-items:center}
 .reference-dismiss .ico{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-@supports ((backdrop-filter:blur(12px)) or (-webkit-backdrop-filter:blur(12px))){.top,#nav,.reference-bar{backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}}
-@media(prefers-reduced-transparency:reduce){.top,#nav,.reference-bar,body.is-scrolling .top,body.is-scrolling #nav{background:var(--paper);border-color:var(--line);backdrop-filter:none;-webkit-backdrop-filter:none}}
+/* Only the outer header samples the moving content, so there is no blur seam between rows. */
+:root{--chrome-blur:12px}
+#reader-chrome,#nav{backdrop-filter:blur(var(--chrome-blur));-webkit-backdrop-filter:blur(var(--chrome-blur))}
+#reader-chrome .top,#reader-chrome .reference-bar{background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none;transition:none}
+@media(prefers-reduced-transparency:reduce){#reader-chrome,#nav,body.is-scrolling #reader-chrome,body.is-scrolling #nav{background:var(--paper);border-color:var(--line);backdrop-filter:none;-webkit-backdrop-filter:none}}
+.focus-reading #reader-chrome{display:none}
 .focus-reading #main{scroll-padding-top:calc(var(--safe-top) + 8px);scroll-padding-bottom:calc(var(--safe-bottom) + 16px)}
 .focus-reading .wrap{padding-top:calc(var(--safe-top) + 12px);padding-bottom:calc(var(--safe-bottom) + 20px)}
 @media(max-height:500px) and (orientation:landscape){.reference-caption{flex-direction:row;align-items:center;gap:8px;flex-wrap:nowrap}.reference-destination,.reference-origin{min-width:0}}
 
 /* Shared scrolling chrome and non-shifting passage highlight. */
-.top,#nav,.reference-bar{transition:background-color 160ms var(--motion-ease),border-color 160ms var(--motion-ease)}
-body.is-scrolling .reference-bar{background:var(--chrome-scroll);border-color:transparent}
+#reader-chrome,#nav{transition:background-color 160ms var(--motion-ease),border-color 160ms var(--motion-ease),box-shadow 160ms var(--motion-ease)}
 .verse.flash,.para.flash{outline:none;box-shadow:inset 0 0 0 1px var(--green);background:var(--tint)}
-@media(prefers-reduced-motion:reduce){.top,#nav,.reference-bar{transition:none!important}}
-@media(prefers-reduced-transparency:reduce){body.is-scrolling .reference-bar{background:var(--paper);border-color:var(--line);backdrop-filter:none;-webkit-backdrop-filter:none}}
+@media(prefers-reduced-motion:reduce){#reader-chrome,#nav{transition:none!important}}
 
 /* Unified information dialogs and stable controls. */
 .info-menu{font:1rem/1.55 var(--ui);color:var(--ink)}
@@ -590,3 +594,11 @@ body.is-scrolling .reference-bar{background:var(--chrome-scroll);border-color:tr
 .grid button[aria-pressed="true"]{font-weight:650}
 .sheet-body .grid button,.sheet-body .seg button{min-width:0}
 .sheet-body .seg button{white-space:normal;overflow-wrap:anywhere}
+
+/* A continuous header: aligned content and consistent compact controls. */
+#reader-chrome .reference-return,#reader-chrome .reference-dismiss{border-radius:10px}
+#reader-chrome .reference-dismiss .ico{width:22px;height:22px;stroke-width:1.8}
+#reader-chrome .reference-return .ico{stroke-width:1.8}
+#reader-chrome .reference-caption{min-width:0}
+#reader-chrome .reference-destination{font-weight:650}
+@media(prefers-reduced-transparency:reduce){body.is-scrolling #reader-chrome{box-shadow:inset 0 -1px 0 var(--line)}}
