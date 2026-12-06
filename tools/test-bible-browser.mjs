@@ -29,7 +29,7 @@ try{
   }
   const counts=await p.evaluate(()=>Object.fromEntries(commentaryAuthors(commentaryEntries.filter(isOffline)).map(g=>[g.key,g.entries.length])));
   assert.ok(counts.chrysostom===299&&counts.tertullian>100&&counts.hippolytus===162&&!counts.theophylact,JSON.stringify(counts));
-  if(expectedVersion==='3.2.0'){
+  if(['3.2.0','3.2.1'].includes(expectedVersion)){
    const hip=await p.evaluate(()=>fetch('data/hippolytus-daniel.json').then(r=>r.json()));
    assert.equal(hip.sourceCommit,'5749a3a9b7da0f006abc5504cfa5adeea02acabc');
    assert.equal(hip.entries.flatMap(e=>e.sections).filter(s=>s.note).length,353);

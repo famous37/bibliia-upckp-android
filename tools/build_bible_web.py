@@ -50,7 +50,7 @@ for b in english:
 hip=json.loads((out/'data/hippolytus-daniel.json').read_text(encoding='utf-8'))
 assert sum(len(e['paragraphs']) for e in hip['entries'])==861
 assert sum(len(s['refs']) for e in hip['entries'] for s in e['sections'])==1185
-if version in ('3.1.1','3.2.0'):
+if version in ('3.1.1','3.2.0','3.2.1'):
     assert hip['sourceCommit']=='5749a3a9b7da0f006abc5504cfa5adeea02acabc'
     assert len(hip['entries'])==162
     assert sum(bool(s.get('note')) for e in hip['entries'] for s in e['sections'])==353
