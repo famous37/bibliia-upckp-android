@@ -65,10 +65,17 @@ jobs:
           done
           python3 tools/import_english_fathers.py "$RUNNER_TEMP/Writings-Database" "$RUNNER_TEMP/Commentaries-Database"
           rm -f app/src/main/assets/reader/data/{early-patristic-quotes,theophylact-commentaries,imported-commentaries}.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
       - name: Translate and validate English church appendices
+        env:
+          HF_HUB_DISABLE_XET: '1'
+          TOKENIZERS_PARALLELISM: 'false'
         run: |
-          python3 -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python3 -m pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cpu
           python3 -m pip install 'transformers==4.51.3' sentencepiece==0.2.0 sacremoses==0.1.1
+          python3 -m pip check
           python3 tools/translate_church_appendices_en.py
           python3 tools/audit_bilingual_index.py
       - name: Test bilingual reader in Chromium

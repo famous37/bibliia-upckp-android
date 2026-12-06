@@ -6,7 +6,7 @@ import collections, copy, json, re, os
 from pathlib import Path
 ROOT=Path('app/src/main/assets/reader/data')
 MODEL='Helsinki-NLP/opus-mt-uk-en'
-REV='1b9a2a0d1aa2a329d8476d2be5c7b0b27d5397b0'
+REV='1b9a2a0'
 def read(path):return json.loads(path.read_text(encoding='utf-8'))
 def write(path,obj):path.write_text(json.dumps(obj,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
 def main():
