@@ -22,6 +22,34 @@ try{
  const after=await p.evaluate(()=>current.ch.rows[currentPosition().r]?.[0]);
  console.log('Target visible verse:',after);
  assert.equal(after,16);
+ // Both languages share the same canonical group sequence. English source-only
+ // divisions stay available and are assigned to their corresponding groups.
+ await p.click('[data-tab="books"]');
+ await p.click('[data-section="old"]');
+ assert.deepEqual(await p.locator('#list > .label').allTextContents(),['Pentateuch','Historical Books','Wisdom Books','Major Prophets','Minor Prophets']);
+ assert.equal(await p.locator('#list [data-book]').count(),52);
+ const groups=await p.evaluate(()=>Object.fromEntries(catalog.filter(b=>b.section==='old').map(b=>[b.id,b.group])));
+ assert.equal(groups[102],groups[14]);
+ assert.equal(groups[100],groups[40]);
+ await p.click('[data-section="new"]');
+ assert.deepEqual(await p.locator('#list > .label').allTextContents(),['The Holy Gospels','Historical Book','Catholic Epistles','Pauline Epistles','Prophetic Book']);
+ assert.equal(await p.locator('#list [data-book]').count(),27);
+ await p.fill('#filter','Nehemiah');
+ assert.equal(await p.locator('#list [data-book="15"]').count(),1);
+ await p.fill('#filter','');
+ await p.click('#language-switch');
+ await p.waitForFunction(()=>language==='uk'&&view==='books');
+ await p.click('[data-section="old"]');
+ assert.equal(await p.locator('#list > .label').count(),5);
+ assert.equal(await p.locator('#list [data-book]').count(),50);
+ await p.click('[data-section="new"]');
+ assert.equal(await p.locator('#list > .label').count(),5);
+ assert.equal(await p.locator('#list [data-book]').count(),27);
+ await p.click('#language-switch');
+ await p.waitForFunction(()=>language==='en'&&view==='books');
+ await p.click('[data-tab="reader"]');
+ await p.waitForFunction(()=>current?.b.id===60&&current?.ch.n===3&&!freezing);
+
  assert.ok(await p.locator('details.notes summary').count());
  await p.evaluate(()=>openChapter(13,11));
  await p.waitForFunction(()=>current?.b.id===13&&current?.ch.n===11&&!freezing);

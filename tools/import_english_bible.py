@@ -94,12 +94,28 @@ def fetch(key):
 OT=[
 (0,'GEN','Genesis'),(1,'EXO','Exodus'),(2,'LEV','Leviticus'),(3,'NUM','Numbers'),(4,'DEU','Deuteronomy'),
 (6,'JOS','Joshua'),(7,'JDG','Judges'),(8,'RUT','Ruth'),(9,'1SA','1 Samuel (1 Kingdoms)'),(10,'2SA','2 Samuel (2 Kingdoms)'),(11,'1KI','1 Kings (3 Kingdoms)'),(12,'2KI','2 Kings (4 Kingdoms)'),
-(13,'1CH','1 Chronicles'),(14,'2CH','2 Chronicles'),(15,'EZR','Ezra and Nehemiah'),(16,'1ES','1 Esdras (2 Ezra)'),(17,'2ES','2 Esdras (3 Ezra)'),
+(13,'1CH','1 Chronicles'),(14,'2CH','2 Chronicles'),(102,'MAN','Prayer of Manasseh'),(15,'EZR','Ezra and Nehemiah'),(16,'1ES','1 Esdras (2 Ezra)'),(17,'2ES','2 Esdras (3 Ezra)'),
 (19,'TOB','Tobit'),(20,'JDT','Judith'),(21,'ESG','Esther (Greek)'),(22,'1MA','1 Maccabees'),(23,'2MA','2 Maccabees'),(24,'3MA','3 Maccabees'),
 (26,'JOB','Job'),(27,'PSA','Psalms'),(28,'PRO','Proverbs'),(29,'ECC','Ecclesiastes'),(30,'SNG','Song of Solomon'),(31,'WIS','Wisdom of Solomon'),(32,'SIR','Sirach'),
 (34,'ISA','Isaiah'),(35,'JER','Jeremiah'),(36,'LAM','Lamentations'),(37,'LJE','Epistle of Jeremiah'),(38,'BAR','Baruch'),(39,'EZK','Ezekiel'),(40,'DAG','Daniel (Greek)'),
-(100,'SUS','Susanna'),(101,'BEL','Bel and the Dragon'),(45,'HOS','Hosea'),(46,'JOL','Joel'),(47,'AMO','Amos'),(48,'OBA','Obadiah'),(49,'JON','Jonah'),(50,'MIC','Micah'),(51,'NAM','Nahum'),(52,'HAB','Habakkuk'),(53,'ZEP','Zephaniah'),(54,'HAG','Haggai'),(55,'ZEC','Zechariah'),(56,'MAL','Malachi'),(102,'MAN','Prayer of Manasseh')]
+(100,'SUS','Susanna'),(101,'BEL','Bel and the Dragon'),(45,'HOS','Hosea'),(46,'JOL','Joel'),(47,'AMO','Amos'),(48,'OBA','Obadiah'),(49,'JON','Jonah'),(50,'MIC','Micah'),(51,'NAM','Nahum'),(52,'HAB','Habakkuk'),(53,'ZEP','Zephaniah'),(54,'HAG','Haggai'),(55,'ZEC','Zechariah'),(56,'MAL','Malachi')]
 NT=[(61,'MAT','Matthew'),(62,'MRK','Mark'),(59,'LUK','Luke'),(60,'JHN','John'),(87,'ACT','Acts'),(65,'JAS','James'),(66,'1PE','1 Peter'),(67,'2PE','2 Peter'),(68,'1JN','1 John'),(69,'2JN','2 John'),(70,'3JN','3 John'),(71,'JUD','Jude'),(73,'ROM','Romans'),(74,'1CO','1 Corinthians'),(75,'2CO','2 Corinthians'),(76,'GAL','Galatians'),(77,'EPH','Ephesians'),(78,'PHP','Philippians'),(79,'COL','Colossians'),(80,'1TH','1 Thessalonians'),(81,'2TH','2 Thessalonians'),(82,'1TI','1 Timothy'),(83,'2TI','2 Timothy'),(84,'TIT','Titus'),(85,'PHM','Philemon'),(86,'HEB','Hebrews'),(88,'REV','Revelation')]
+# Use the Ukrainian printed-edition classification, while preserving the English
+# edition's distinct books and native verse numbering. The Prayer of Manasseh
+# follows Chronicles, where it appears in the Ukrainian edition.
+BOOK_GROUPS=[
+    ('Pentateuch', [0,1,2,3,4]),
+    ('Historical Books', [6,7,8,9,10,11,12,13,14,102,15,16,17,19,20,21,22,23,24]),
+    ('Wisdom Books', [26,27,28,29,30,31,32]),
+    ('Major Prophets', [34,35,36,37,38,39,40,100,101]),
+    ('Minor Prophets', [45,46,47,48,49,50,51,52,53,54,55,56]),
+    ('The Holy Gospels', [61,62,59,60]),
+    ('Historical Book', [87]),
+    ('Catholic Epistles', [65,66,67,68,69,70,71]),
+    ('Pauline Epistles', [73,74,75,76,77,78,79,80,81,82,83,84,85,86]),
+    ('Prophetic Book', [88]),
+]
+GROUP_BY_ID={bid:name for name,ids in BOOK_GROUPS for bid in ids}
 def write(path,value):path.write_text(json.dumps(value,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
 def main():
     sources={}; provenance={}
@@ -113,10 +129,11 @@ def main():
             assert all(ch['rows'] for ch in data),(key,code,'Empty chapter')
             count=sum(len(ch['rows']) for ch in data);total+=count
             aliases=[code,title.split(' (')[0],title.split(' (')[0].replace(' ','')]
+            aliases+= {9:['1 Kingdoms','1 Sam'],10:['2 Kingdoms','2 Sam'],11:['3 Kingdoms','1 Kgs'],12:['4 Kingdoms','2 Kgs'],15:['Ezra','Nehemiah'],16:['2 Ezra'],17:['3 Ezra'],30:['Song of Songs','Canticles'],32:['Ecclesiasticus'],37:['Letter of Jeremiah'],102:['Manasseh']}.get(ident,[])
             if code=='PSA':aliases+=['Psalm','Ps']
             if code=='JHN':aliases+=['Jn','Joh']
             if code=='MAT':aliases+=['Mt','Matt']
-            catalog.append({'id':ident,'title':title,'original':title,'aliases':aliases,'section':section,'group':'Old Testament' if section=='old' else 'New Testament','count':len(data),'edition':NAMES[key],'sourceCode':code})
+            catalog.append({'id':ident,'title':title,'original':title,'aliases':aliases,'section':section,'group':GROUP_BY_ID[ident],'count':len(data),'edition':NAMES[key],'sourceCode':code})
             write(ROOT/f'{ident}.json',data)
     assert len(NT)==27 and total>30000,(len(NT),total)
     assert 'beginning' in json.loads((ROOT/'0.json').read_text())[0]['rows'][0][1].lower()
