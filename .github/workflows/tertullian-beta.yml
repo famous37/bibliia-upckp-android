@@ -53,6 +53,17 @@ jobs:
           python3 tools/import_tertullian.py "$RUNNER_TEMP/tertullian"
           python3 tools/build_reference_targets.py
           python3 tools/import_english_notes.py
+          for source in Writings-Database Commentaries-Database; do
+            dir="$RUNNER_TEMP/$source"
+            git init -q "$dir"
+            git -C "$dir" remote add origin "https://github.com/HistoricalChristianFaith/$source.git"
+            git -C "$dir" sparse-checkout set 'John Chrysostom' 'Hippolytus of Rome' Jerome
+            if [ "$source" = Writings-Database ]; then rev=5f4e75335fa5068c76a62834afbf91bd329166a4; else rev=e6ec8f9d1b4ff88b8b48580e1682d8c8bd6abb22; fi
+            git -C "$dir" fetch --depth=1 --filter=blob:none origin "$rev"
+            git -C "$dir" checkout --detach FETCH_HEAD
+            test "$(git -C "$dir" rev-parse HEAD)" = "$rev"
+          done
+          python3 tools/import_english_fathers.py "$RUNNER_TEMP/Writings-Database" "$RUNNER_TEMP/Commentaries-Database"
           rm -f app/src/main/assets/reader/data/{early-patristic-quotes,theophylact-commentaries,imported-commentaries}.json
       - name: Test bilingual reader in Chromium
         run: |
@@ -127,6 +138,11 @@ jobs:
                   ch=json.loads(z.read(base+'en/'+str(b['id'])+'.json'))
                   assert len(ch)==b['count']
               assert json.loads(z.read(base+'offline-commentaries.json'))['entries']
+              for author in ('chrysostom','hippolytus','jerome'):
+                  path=base+'en/fathers-'+author+'.json'
+                  assert z.read(path)==Path('app/src/main/'+path).read_bytes()
+                  pack=json.loads(z.read(path))
+                  assert pack['authorId']==author and pack['entries']
 
           PY
           "$ANDROID_HOME/build-tools/36.0.0/aapt2" dump badging dist/*.apk > dist/manifest-labels.txt

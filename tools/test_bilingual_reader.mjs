@@ -52,7 +52,20 @@ try{
  await p.click('[data-action="close"]');
  assert.match(await p.locator('[data-turn="-1"]').getAttribute('aria-label'),/^Previous: /);
  assert.match(await p.locator('[data-turn="1"]').getAttribute('aria-label'),/^Next: /);
- assert.equal(await p.locator('[data-tab="fathers"]').count(),0);
+ assert.equal(await p.locator('[data-tab="fathers"]').count(),1);
+ assert.deepEqual(await p.evaluate(()=>[...new Set(commentaryEntries.map(e=>e.authorId))].sort()),['chrysostom','hippolytus','jerome']);
+ assert.ok(await p.evaluate(()=>commentaryMatches(60,3,16).some(e=>e.authorId==='chrysostom')));
+ assert.ok(await p.evaluate(()=>commentaryMatches(61,5).some(e=>e.authorId==='jerome')));
+ await p.click('[data-tab="fathers"]');
+ await p.waitForSelector('.father-author-list');
+ assert.equal(await p.locator('.father-author-list .father-group').count(),3);
+ await p.locator('.father-author-list .father-group').filter({hasText:'John Chrysostom'}).click();
+ await p.locator('#father-list .father-group').filter({hasText:'Homilies on John'}).click();
+ await p.locator('#father-list .work-row').first().click();
+ await p.waitForSelector('.commentary-text');
+ assert.ok((await p.locator('.commentary-text').textContent()).length>500);
+ await p.click('[data-tab="reader"]');
+ await p.waitForFunction(()=>current?.b.id===60&&current?.ch.n===3&&!freezing);
  assert.equal(await p.locator('#copy-selection').count(),0);
  await p.evaluate(()=>{const words=document.querySelectorAll('.passage .words');const r=document.createRange();r.setStart(words[1].firstChild,0);r.setEnd(words[3].firstChild,5);const s=getSelection();s.removeAllRanges();s.addRange(r);});
  const quote=await p.evaluate(()=>window.copySelectionWithSource());
@@ -71,7 +84,7 @@ try{
  await p.locator('.reference-return').click();
  await p.waitForFunction(()=>current?.b.id===60&&current?.ch.n===3&&!freezing&&!overlay.hidden&&document.querySelector('#sheet-title')?.textContent==='About');
  assert.equal(await p.locator('.info-section h3').count(),5);
- assert.match(await p.locator('#sheet').textContent(),/Hippolytus of Rome.*Commentary on Daniel, four books.*John Chrysostom.*Ukrainian Bible edition/s);
+ assert.match(await p.locator('#sheet').textContent(),/John Chrysostom.*Hippolytus of Rome.*Jerome of Stridon.*Ukrainian edition/s);
  await p.click('[data-action="sources"]');
  assert.equal(await p.locator('#sheet-title').textContent(),'Sources');
  assert.match(await p.locator('#sheet').textContent(),/Hippolytus of Rome.*Patristic Text Archive.*CC BY 4.0/s);
@@ -158,7 +171,7 @@ try{
    assert.ok(info.top>=0&&info.bottom<=height+1&&info.scrollWidth<=info.width+1&&info.end,JSON.stringify(info));
  }
  await p.setViewportSize({width:393,height:852});
- assert.match(await p.locator('#sheet').textContent(),/Іполит Римський.*Даниїла, 4 книги.*Іоан Золотоустий.*українській редакції Біблії/s);
+ assert.match(await p.locator('#sheet').textContent(),/Іполит Римський.*Даниїла, 4 книги.*Іоан Золотоустий.*Єронім Стридонський/s);
  await p.click('[data-action="sources"]');
  assert.equal(await p.locator('#sheet-title').textContent(),'Джерела');
  assert.match(await p.locator('#sheet').textContent(),/Patristic Text Archive.*CC BY 4.0/s);
