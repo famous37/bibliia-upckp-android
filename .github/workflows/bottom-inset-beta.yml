@@ -71,6 +71,11 @@ jobs:
               print('Only reader CSS changed; all '+str(len(paths)-1)+' other resources byte-identical')
           PY
           (cd dist && sha256sum *.apk > SHA256SUMS.txt)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bibliia-321-beta1-signed-candidate-not-yet-native-tested
+          path: dist/
+          if-no-files-found: error
       - name: Android 17 signed in-place update and native smoke test
         run: |
           set -euo pipefail
@@ -135,6 +140,25 @@ jobs:
           adb wait-for-device
           adb shell pm clear ua.shlemko.bibliia
           python3 tools/smoke_android.py
+          python3 - <<'PY'
+          import sys,time,subprocess
+          sys.path.insert(0,'tools')
+          from smoke_android import tap,find,find_scrolling,adb
+          tap('Читання')
+          tap('Про застосунок')
+          find_scrolling('Сповіщення про оновлення')
+          time.sleep(.5)
+          with open('diagnostics/native-about-dark.png','wb') as f:
+              subprocess.run(['adb','exec-out','screencap','-p'],stdout=f,check=True)
+          tap('Закрити')
+          tap('Бо так полюбив Бог')
+          find_scrolling('Поділитися')
+          time.sleep(.5)
+          with open('diagnostics/native-verse-dark.png','wb') as f:
+              subprocess.run(['adb','exec-out','screencap','-p'],stdout=f,check=True)
+          tap('Закрити')
+          print('Native bottom dialogs captured for visual review')
+          PY
       - uses: actions/upload-artifact@v4
         if: success()
         with:
