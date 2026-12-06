@@ -1,0 +1,41 @@
+{
+  "id": "en-chrysostom-genesis-3-3-excerpt",
+  "author": "St John Chrysostom",
+  "authorId": "chrysostom",
+  "title": "Homily 3, section 3",
+  "cycleTitle": "Homilies on Genesis",
+  "number": 3,
+  "edition": "Patrologia Graeca 53, Homily 3 §3 — English rendering from Greek (selected passage)",
+  "license": "Public domain source; new English translation",
+  "language": "English",
+  "source": "Patrologia Graeca 53",
+  "url": "https://sophiascriptura.com/p/chrysostom-hom-genesim/3-3",
+  "paragraphs": [
+    "After saying, “Let there be light,” and the light came into being, he continued, “And God saw that the light was good.” Consider, beloved, how greatly these words accommodate themselves to us.",
+    "What then? Before it came into existence, did he not know that it was good? Was it only after its production that sight revealed to the Maker the beauty of what he had produced? Who in his right mind would say such a thing? If even a man engaged in a craft perceives the purpose served by his work before he completes it or gives it shape, how much more did the Maker of all things, who by his word brought everything from non-existence into existence, know that the light was good before creating it?",
+    "Why, then, did he employ this expression? The blessed prophet speaks in accommodation to human ways. When people have worked with great care and completed their labours, they examine the result and then praise what they have made. In the same manner, divine Scripture, adapting itself to the weakness of our hearing, says, “And God saw that the light was good,” and continues, “And God separated the light from the darkness; and God called the light day, and the darkness he called night.” He allotted each its own sphere, setting boundaries for each from the very beginning, so that these might continually be observed without hindrance.",
+    "Anyone who thinks soundly can observe that from then until now neither has the light crossed its own boundaries nor has the darkness departed from its appointed order, producing confusion or disorder. This alone is sufficient to lead those who would be ungrateful to believe and obey the words of divine Scripture, so that they may at least imitate the order of the elements, which maintain their course unhindered, and may not exceed their own limits but recognise their own nature."
+  ],
+  "referenceSchema": 1,
+  "verseRanges": [
+    {
+      "book": 0,
+      "chapter": 1,
+      "first": 3,
+      "last": 5,
+      "evidence": "editorial-lemma",
+      "anchor": "Homily 3 §3: explicit exposition of Genesis 1:3–5"
+    }
+  ],
+  "seriesBook": 0,
+  "book": 0,
+  "from": 1,
+  "to": 1,
+  "chapterReference": {
+    "book": 0,
+    "chapter": 1,
+    "evidence": "explicit-heading"
+  },
+  "translation": "machine-assisted",
+  "sourceEdition": "PG 53, Homilies on Genesis 3.3; selected passage translated from Greek; not Robert C. Hill's translation"
+}

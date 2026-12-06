@@ -63,7 +63,7 @@ def main():
         e=dict(id='en-'+author+'-'+ident,author=AUTHORS[author],authorId=author,title=title,cycleTitle=cycle,number=number,edition=edition,license='Public domain',language='English',source='Historical Christian Faith',url='https://github.com/HistoricalChristianFaith/Writings-Database/blob/'+WRITINGS+'/'+quote(rel),paragraphs=paragraphs,referenceSchema=1,verseRanges=[],englishSource=rel,seriesBook=book)
         if book in cats and chapter and 1<=chapter<=cats[book]['count']:
             e.update(book=book,**{'from':chapter,'to':chapter},chapterReference=dict(book=book,chapter=chapter,evidence='explicit-heading'))
-            if first and book in NT and valid(book,chapter,first,last or first):
+            if first and (book in NT or book==0) and valid(book,chapter,first,last or first):
                 e['verseRanges'].append(dict(book=book,chapter=chapter,first=first,last=last or first,evidence='editorial-lemma',anchor=title))
         packs[author].append(e);by_source[rel].append(e)
     def headref(t):
@@ -88,8 +88,9 @@ def main():
             volume=10 if b==61 else 11 if b in (87,73) else 12 if b in (74,75) else 14 if b in (60,86) else 13
             add('chrysostom',path,cycle,'Homily '+str(number),b,[t for k,t in bs if k!='h1'],c,f,l,'NPNF, First Series, vol. '+str(volume),number)
     words='ZERO ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE TEN ELEVEN TWELVE THIRTEEN FOURTEEN'.split()
-    for name,b in JEROME.items():
-        path=args.writings/'Jerome'/('Commentary on '+name+'.html')
+    for name,b in {'Genesis':0,**JEROME}.items():
+        cycle='Hebrew Questions on Genesis' if b==0 else 'Commentary on '+name
+        path=args.writings/'Jerome'/(cycle+'.html')
         if not path.exists():continue
         a=article(path);header=a.find('i');meta=clean(header.get_text(' ',strip=True)) if header else ''
         if name!='Daniel' and 'english translation is released into the public domain' not in meta.lower():continue
@@ -102,8 +103,12 @@ def main():
             elif name=='Daniel' and h.upper().startswith('CHAPTER ') and h.upper().split()[-1] in words:c=words.index(h.upper().split()[-1])
             if name=='Daniel' and c and c>12:c=None
             edition='Gleason L. Archer (1958)' if name=='Daniel' else 'English translation, Historical Christian Faith'
-            add('jerome',path,'Commentary on '+name,h,b,ps,c,f,l,edition,num)
+            add('jerome',path,cycle,h,b,ps,c,f,l,edition,num)
             packs['jerome'][-1]['sourceEdition']=meta.split('Other English translations:')[0].strip()
+    # Selected passage from PG 53, Homily 3 §3; the explicit lemma covers Genesis 1:3–5.
+    excerpt=json.loads(Path('tools/english_genesis_excerpt.json').read_text(encoding='utf-8'))
+    assert all(valid(r['book'],r['chapter'],r['first'],r['last']) for r in excerpt['verseRanges'])
+    packs['chrysostom'].append(excerpt)
     # Only matching source excerpts are used for indexing, not redistributed.
     names={b['title'].split(' (')[0]:i for i,b in cats.items() if i in NT}
     names['Acts']=87
@@ -134,4 +139,6 @@ def main():
         print(author,len(entries),'texts;',sum(len(e['verseRanges']) for e in entries),'verse ranges')
     assert len(packs['chrysostom'])>400 and len(packs['jerome'])>30
     assert any(r['book']==60 and r['chapter']==3 and r['first']<=16<=r['last'] for e in packs['chrysostom'] for r in e['verseRanges']), 'John 3:16 index'
+    assert any(e['seriesBook']==0 and e.get('chapterReference',{}).get('chapter')==1 for e in packs['jerome']), 'Jerome Genesis chapter index'
+    assert any(r['book']==0 and r['chapter']==1 and r['first']<=4<=r['last'] for e in packs['chrysostom'] for r in e['verseRanges']), 'Genesis 1:4 commentary index'
 if __name__=='__main__':main()
