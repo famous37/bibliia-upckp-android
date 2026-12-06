@@ -1,0 +1,31 @@
+name: Refresh public Bible release information
+on:
+  push:
+    branches: [main]
+    paths: ['RELEASE.md', '.github/workflows/refresh-release-description.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: bible-release-description
+  cancel-in-progress: true
+jobs:
+  update:
+    if: github.repository == 'famous37/bibliia-upckp-android' && github.ref_name == 'main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Update description of the existing verified release
+        env:
+          GH_TOKEN: ${{ secrets.RELEASE_TOKEN }}
+        run: |
+          set -euo pipefail
+          test -n "$GH_TOKEN"
+          version="$(sed -n "s/^ *versionName '\\([^']*\\)'/\\1/p" app/build.gradle)"
+          tag="v$version"
+          gh release view --json tagName,isDraft,isPrerelease --jq '.tagName' | grep -Fx "$tag"
+          gh release view "$tag" --json isDraft,isPrerelease | jq -e '(.isDraft|not) and (.isPrerelease|not)'
+          gh release edit "$tag" --notes-file RELEASE.md
+          gh release view "$tag" --json body | jq -e '.body | contains("https://play.google.com/store/apps/details?id=ua.shlemko.bibliia") and contains("https://famous37.github.io/kalendar-upckp-android/privacy-bibliia.html")'

@@ -2,7 +2,15 @@
 
 Українська та англійська Біблія зі святоотцівськими тлумаченнями для Android і браузера. / Ukrainian and English Bible with patristic commentaries for Android and web.
 
-[Читати у браузері / Read online](https://famous37.github.io/bibliia-upckp-android/) · [Android APK / AAB](https://github.com/famous37/bibliia-upckp-android/releases/latest) · [Відгуки / Feedback](https://github.com/famous37/bibliia-upckp-android/issues)
+## Завантаження / Download
+
+| Платформа / Platform | Посилання / Link |
+| --- | --- |
+| Google Play | [Встановити / Install](https://play.google.com/store/apps/details?id=ua.shlemko.bibliia) |
+| Android (GitHub) | [Останній стабільний APK / Latest stable APK](https://github.com/famous37/bibliia-upckp-android/releases/latest) |
+| Web | [Читати у браузері / Read online](https://famous37.github.io/bibliia-upckp-android/) |
+
+[Політика конфіденційності / Privacy policy](https://famous37.github.io/kalendar-upckp-android/privacy-bibliia.html) · [Відгуки / Feedback](https://github.com/famous37/bibliia-upckp-android/issues)
 
 ## Українська
 
@@ -37,7 +45,13 @@ Free, without advertising or registration.
 
 ## Android / Web
 
-Android 8.0+ (API 26), package `ua.shlemko.bibliia`. The stable release workflow builds signed APK and Google Play AAB, runs bilingual Chromium and Android upgrade/offline tests, verifies identical reader assets and tests the website from the exact signed APK. Public releases are published only after the checks pass.
+Android 8.0+ (API 26) · `ua.shlemko.bibliia`.
+
+**Оновлення / Updates:** версія Google Play оновлюється через магазин; версія GitHub — через перевірку релізів у застосунку. Браузерна версія оновлює ресурси автоматично за наявності з'єднання.
+
+Google Play installations receive updates through Google Play; GitHub installations check GitHub releases in the app. The web reader updates its resources when online. Release dates may differ between channels.
+
+Stable releases are signed and tested for bilingual reading, offline access and Android upgrades. The browser edition uses the same reader and text resources.
 
 [Privacy policy / Політика конфіденційності](https://famous37.github.io/kalendar-upckp-android/privacy-bibliia.html)
 
