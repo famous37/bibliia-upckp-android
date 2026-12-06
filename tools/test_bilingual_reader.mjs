@@ -416,7 +416,7 @@ try{
  await p.click('[data-section="app"]');
  assert.equal(await p.locator('#list [data-book]').first().getAttribute('data-book'),'94');
  assert.equal(await p.locator('#list [data-appendix]').count(),5);
- assert.deepEqual((await p.locator('#list [data-book]').evaluateAll(els=>els.map(e=>Number(e.dataset.book)))).sort((a,b)=>a-b),[89,90,92,93,94]);
+ assert.deepEqual(await p.locator('#list [data-book]').evaluateAll(els=>els.map(e=>Number(e.dataset.book))),[94,92,93,90,89]);
  for(const id of [89,90,92,93]){
    await p.locator('[data-book="'+id+'"]').click();
    await p.waitForFunction(id=>view==='article'&&current?.b.id===id&&!freezing,id);
@@ -485,7 +485,7 @@ try{
  assert.deepEqual(await p.evaluate(()=>appendixRefs('5, 1 – 7, 29',61).map(r=>[r.chapter,r.first,r.last,r.endChapter])),[[5,1,29,7]]);
  await p.locator('[data-action="contents"]').first().click();
  await p.waitForFunction(()=>view==='books'&&section==='app');
- assert.equal(await p.locator('#list [data-book]').first().getAttribute('data-book'),'94');
+ assert.deepEqual(await p.locator('#list [data-book]').evaluateAll(els=>els.map(e=>Number(e.dataset.book))),[94,92,93,90,89]);
  // Test the actual imported church appendices, including real table columns and exact scroll restoration.
  for(const id of ['apostol','paremii','harmony','calendar','psalms']){
    await p.locator('[data-appendix="'+id+'"]').click();

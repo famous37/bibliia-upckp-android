@@ -1114,7 +1114,8 @@ function appendixRow(attr,id,title){
 function listBooks(){
   const f=fold(filter);
   const list=catalog.filter(b=>(!f?b.section===section:[b.title,b.original,b.group||''].concat(b.aliases||[]).some(x=>fold(x).includes(f))));
-  const priority=b=>b.section==='app'?(b.id===CANON_ARTICLE_ID?-1:b.id===92?0:b.id===93?1:2):0;
+  const appendixOrder=[CANON_ARTICLE_ID,92,93,90,89];
+  const priority=b=>b.section==='app'?(appendixOrder.includes(b.id)?appendixOrder.indexOf(b.id):99):0;
   list.sort((a,b)=>a.section===b.section?priority(a)-priority(b):0);
   let last='',str='';
   list.forEach(b=>{
