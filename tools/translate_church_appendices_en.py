@@ -32,6 +32,7 @@ def main():
         # punctuation and spaces verbatim; never let the model rewrite addresses.
         out=[];at=0
         for m in named.finditer(text):
+            if m.start()<at:continue
             out.extend(prose(text[at:m.start()]))
             bid=aliases[' '.join(m[1].casefold().split())]
             tail=text[m.end():]
@@ -73,6 +74,8 @@ def main():
     def translate_plan(text):
         if text.strip() in glossary:
             return [(False,text.replace(text.strip(),glossary[text.strip()],1))]
+        m=re.match(r'^(\s*)([123])\s*[-–]\s*(?:а|я)\s+паремія\s*:',text,re.I)
+        if m:return [(False,m[1]+{'1':'First','2':'Second','3':'Third'}[m[2]]+' reading:')]+split(text[m.end():])
         return split(text)
     result=copy.deepcopy(source); plans=[]
     def register(obj,key):
@@ -121,6 +124,16 @@ def main():
                         for x,y in zip(r,z):assert (x['rowspan'],x['colspan'],x['header'])==(y['rowspan'],y['colspan'],y['header'])
                 count+=1
         stats[d['id']]={'sections':len(d['sections']),'blocks':count}
+    # Only structurally aligned chapters can receive cross-edition links. The
+    # books with known rearrangements remain readable but unlinked until mapped.
+    u_targets=read(ROOT/'reference-targets.json')['books'];e_targets=read(ROOT/'en/reference-targets.json')['books']
+    aligned={}
+    excluded={15,16,17,18,21,32,35,40}
+    for bid in uk.keys()&en.keys():
+        if bid in excluded or uk[bid]['count']!=en[bid]['count']:continue
+        u=u_targets.get(str(bid),{});e=e_targets.get(str(bid),{})
+        aligned[str(bid)]=[int(c) for c in e if c in u and e[c] and (uk[bid]['section']=='new' or u[c]==e[c])]
+    result['alignedChapters']=aligned
     result['translation']={'source':'Ukrainian church appendices','method':'machine-assisted','model':MODEL,'revision':REV}
     write(ROOT/'en/church-appendices.json',result)
     write(Path('english-appendices-audit.json'),{'documents':stats,'translatedSegments':len(needed),'editorialReview':'pending'})

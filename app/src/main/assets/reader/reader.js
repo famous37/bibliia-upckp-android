@@ -646,7 +646,7 @@ function matchingSections(e,b,c,v){
 }
 function chrysostomParallels(e,b,c,v=0){
   if((!['chrysostom','tertullian'].includes(e.authorId||'chrysostom'))||!Array.isArray(e.biblicalParallels))return [];
-  return e.biblicalParallels.filter(r=>['explicit-citation','source-note'].includes(r.evidence)&&r.book===b&&r.chapter===c&&Number.isInteger(r.first)&&Number.isInteger(r.last)&&r.first>0&&r.last>=r.first&&(!v||r.first<=v&&v<=r.last)&&Number.isInteger(r.paragraph)&&r.paragraph>=0&&r.paragraph<e.paragraphs.length);
+  return e.biblicalParallels.filter(r=>['explicit-citation','source-note'].includes(r.evidence)&&r.book===b&&r.chapter===c&&Number.isInteger(r.first)&&Number.isInteger(r.last)&&r.first>0&&r.last>=r.first&&refTarget(b,c,r.first,r.last)&&(!v||r.first<=v&&v<=r.last)&&Number.isInteger(r.paragraph)&&r.paragraph>=0&&r.paragraph<e.paragraphs.length);
 }
 function directCommentary(e,b,c,v=0){
   if(e.authorId==='tertullian')return chrysostomParallels(e,b,c,v).some(r=>r.relation==='commentary');
@@ -715,7 +715,7 @@ function hippolytusParagraph(e,i,fullNumber=false){
 const HIPPOLYTUS_RELATIONS={commentary:'Тлумачення',quotation:'Цитата',paraphrase:'Парафраз',allusion:'Алюзія'};
 function hippolytusSections(e,b,c,v=0){
   if(e.authorId!=='hippolytus'||!Array.isArray(e.sections)||e.sections.length!==e.paragraphs.length||!byId.has(b)||!Number.isInteger(c)||c<1||c>byId.get(b).count||!Number.isInteger(v)||v<0)return [];
-  return e.sections.map((p,i)=>({p,i,refs:(Array.isArray(p.refs)?p.refs:[]).filter(r=>r.numbering==='filaret_app'&&Object.hasOwn(HIPPOLYTUS_RELATIONS,r.relation)&&r.book_id===b&&r.chapter===c&&Number.isInteger(r.verse_start)&&Number.isInteger(r.verse_end)&&r.verse_start>=1&&r.verse_end>=r.verse_start&&(!v||r.verse_start<=v&&v<=r.verse_end))})).filter(x=>x.refs.length);
+  return e.sections.map((p,i)=>({p,i,refs:(Array.isArray(p.refs)?p.refs:[]).filter(r=>r.numbering==='filaret_app'&&Object.hasOwn(HIPPOLYTUS_RELATIONS,r.relation)&&r.book_id===b&&r.chapter===c&&Number.isInteger(r.verse_start)&&Number.isInteger(r.verse_end)&&r.verse_start>=1&&r.verse_end>=r.verse_start&&refTarget(b,c,r.verse_start,r.verse_end)&&(!v||r.verse_start<=v&&v<=r.verse_end))})).filter(x=>x.refs.length);
 }
 function hippolytusRelations(refs){
   return Object.keys(HIPPOLYTUS_RELATIONS).filter(k=>refs.some(r=>r.relation===k)).map(k=>HIPPOLYTUS_RELATIONS[k]).join(' · ');
@@ -1167,7 +1167,12 @@ function appendixRuns(runs,bookHint=null,link=true){
     }).join('');
   }
   let html='',at=0;
-  const refs=link?appendixRefs(text,bookHint).filter(r=>language!=='en'||![15,16,17,18,21,27,32,35,40].includes(r.book)):psalmComparisonRefs(text,spans);
+  const refs=link?appendixRefs(text,bookHint).filter(r=>{
+    if(language!=='en')return true;
+    const aligned=appendixCache.get('en')?.alignedChapters?.[r.book]||[];
+    for(let c=r.chapter;c<=(r.endChapter||r.chapter);c++)if(!aligned.includes(c))return false;
+    return true;
+  }):psalmComparisonRefs(text,spans);
   for(const r of refs){html+=render(at,r.start)+appendixRefButton(r,text.slice(r.start,r.end),render(r.start,r.end));at=r.end;}
   return html+render(at,text.length);
 }
