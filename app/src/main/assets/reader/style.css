@@ -628,3 +628,10 @@ body.is-scrolling #reader-chrome{box-shadow:none}
 .father-turn .sub{font-size:.8rem;line-height:1.4}
 .focus-reading .father-turns{display:none!important}
 .father-author-list[hidden]{display:none!important}
+
+/* Same typography, reference density and wrapping for both appendix editions. */
+.appendix-document,.appendix-paragraph{min-width:0;overflow-wrap:break-word}
+.appendix-document h2{font-size:1.05rem;line-height:1.4;margin:18px 0 8px;overflow-wrap:anywhere}
+.appendix-document p{white-space:pre-wrap;overflow-wrap:break-word}
+.appendix-table td,.appendix-table th{overflow-wrap:break-word;padding:7px 9px}
+.appendix-document .bible-ref-link,.appendix-paragraph .bible-ref-link{display:inline;vertical-align:baseline}

@@ -1203,7 +1203,7 @@ async function showScans(){
     const options=doc.sections.map((s,i)=>'<option value="'+i+'" '+(i===scan?'selected':'')+'>'+esc(s.title)+'</option>').join('');
     page.innerHTML=actButton('contents','До додатків','btn father-back','prev')+heading(title)+
       (doc.sections.length>1?'<div class="lectionary-switch"><button class="icon-button" data-lectionary="-1" aria-label="Попередній розділ" '+(scan===0?'disabled':'')+'>'+icon('prev')+'</button><select id="scan-page" aria-label="Розділ">'+options+'</select><button class="icon-button" data-lectionary="1" aria-label="Наступний розділ" '+(scan===doc.sections.length-1?'disabled':'')+'>'+icon('next')+'</button></div>':'')+
-      '<article class="lectionary appendix-document">'+doc.sections.map((s,i)=>'<section class="appendix-part" id="appendix-part-'+i+'">'+s.blocks.map(appendixBlock).join('')+'</section>').join('')+'</article><div class="buttons appendix-footer">'+actButton('contents','До додатків','btn','prev')+'</div>';
+      '<article class="lectionary appendix-document">'+doc.sections.map((s,i)=>'<section class="appendix-part" id="appendix-part-'+i+'">'+s.blocks.filter((b,k)=>!(i===0&&k===0&&b.kind==='heading'&&fold(b.runs.map(r=>r[0]).join(''))===fold(title))).map(appendixBlock).join('')+'</section>').join('')+'</article><div class="buttons appendix-footer">'+actButton('contents','До додатків','btn','prev')+'</div>';
     if(scan>0)jumpAppendix(scan);
   }catch(_){if(view==='scans'&&version===token)page.innerHTML=empty('scan','Не вдалося відкрити додаток','Поверніться до додатків і повторіть спробу.')+actButton('contents','До додатків','btn','prev');}
 }

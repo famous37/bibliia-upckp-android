@@ -19,7 +19,6 @@ def main():
     cat=json.loads((a.data/'catalog.json').read_text(encoding='utf-8'))
     report=[];remaining=collections.Counter();changes=0
     for b in cat:
-        if b['section']=='app':continue
         file=a.data/(str(b['id'])+'.json');raw=file.read_bytes();data=json.loads(raw)
         for ch in data:
             for row in ch['rows']:

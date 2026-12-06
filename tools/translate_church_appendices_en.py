@@ -2,7 +2,8 @@
 Only prose is translated; digits, citation notation and table structure are preserved.
 Translation is machine-assisted, pending liturgical and editorial review.
 """
-import collections, copy, json, re, os
+import collections, copy, json, re, os, unicodedata
+from normalize_uk_unicode import repair
 from pathlib import Path
 ROOT=Path('app/src/main/assets/reader/data')
 MODEL='Helsinki-NLP/opus-mt-uk-en'
@@ -27,6 +28,11 @@ def main():
     digits=re.compile(r'\d+(?:\s*[-–—:,.]\s*\d+)*')
     cyr=re.compile(r'[А-Яа-яІіЇїЄєҐґ]')
     glossary={'Вступ':'Introduction','Понеділок':'Monday','Вівторок':'Tuesday','Середа':'Wednesday','Четвер':'Thursday','П’ятниця':'Friday','Пятниця':'Friday','Субота':'Saturday','Неділя':'Sunday','Неділя Пасхи':'Pascha Sunday','На літургії':'At the Divine Liturgy','На вечірні':'At Vespers','На утрені':'At Matins','1-а паремія':'First reading','2-а паремія':'Second reading','3-я паремія':'Third reading','Паремії':'Old Testament readings','Книги Царств':'Books of Kingdoms','Матфей':'Matthew','Марк':'Mark','Лука':'Luke','Іоан':'John','ВЕРЕСЕНЬ':'SEPTEMBER','ЖОВТЕНЬ':'OCTOBER','ЛИСТОПАД':'NOVEMBER','ГРУДЕНЬ':'DECEMBER','СІЧЕНЬ':'JANUARY','ЛЮТИЙ':'FEBRUARY','БЕРЕЗЕНЬ':'MARCH','КВІТЕНЬ':'APRIL','ТРАВЕНЬ':'MAY','ЧЕРВЕНЬ':'JUNE','ЛИПЕНЬ':'JULY','СЕРПЕНЬ':'AUGUST','ПОКАЖЧИК ЄВАНГЕЛЬСЬКИХ І АПОСТОЛЬСЬКИХ ЧИТАНЬ ЦЕРКОВНИХ':'INDEX OF CHURCH GOSPEL AND EPISTLE READINGS','ПОКАЖЧИК СТАРОЗАВІТНИХ ЧИТАНЬ ЦЕРКОВНИХ (ПАРЕМІЙ)':'INDEX OF CHURCH OLD TESTAMENT READINGS (PAROEMIAE)'}
+    glossary.update({"Неділя 2, про Фому. Антипасха":"Second Sunday of Pascha: Thomas Sunday (Antipascha)","Неділя 3, про мироносиць":"Third Sunday of Pascha: the Myrrh-bearing Women","Неділя 4, про розслабленого":"Fourth Sunday of Pascha: the Paralytic","Неділя 5, про самарянку":"Fifth Sunday of Pascha: the Samaritan Woman","Неділя 6, про сліпого":"Sixth Sunday of Pascha: the Man Born Blind","Неділя 7, святих отців І Вселенського Собору":"Seventh Sunday of Pascha: Fathers of the First Ecumenical Council","Неділя 8, День Святої Тройці":"Eighth Sunday of Pascha: Pentecost (Holy Trinity)","Неділя 1, Всіх Святих":"First Sunday after Pentecost: All Saints","Неділя 2, Всіх українських святих":"Second Sunday after Pentecost: All Ukrainian Saints","СТАРОЗАВІТНІ ЧИТАННЯ СИРНОЇ СЕДМИЦІ І СВЯТОГО ВЕЛИКОГО ПОСТУ":"OLD TESTAMENT READINGS FOR CHEESEFARE WEEK AND GREAT LENT","СТАРОЗАВІТНІ ЧИТАННЯ СВЯТОЇ П’ЯТДЕСЯТНИЦІ":"OLD TESTAMENT READINGS FOR HOLY PENTECOST","ПАРЕМІЇ ЗАГАЛЬНІ НА СВЯТА І СВЯТИМ":"COMMON OLD TESTAMENT READINGS FOR FEASTS AND SAINTS","ПАРЕМІЇ НА РІЗНІ ВИПАДКИ":"OLD TESTAMENT READINGS FOR VARIOUS OCCASIONS","АПОСТОЛИ ТА ЄВАНГЕЛІЯ СУБОТ І НЕДІЛЬНИХ ДНІВ СВЯТОГО ВЕЛИКОГО ПОСТУ":"EPISTLE AND GOSPEL READINGS FOR SATURDAYS AND SUNDAYS OF GREAT LENT","ЄВАНГЕЛІЯ УТРЕНІ НЕДІЛЬНІ":"SUNDAY MATINS GOSPEL READINGS","АПОСТОЛИ ТА ЄВАНГЕЛІЯ СВЯТ НЕПЕРЕХІДНИХ":"EPISTLE AND GOSPEL READINGS FOR FIXED FEASTS","АПОСТОЛИ І ЄВАНГЕЛІЯ ЗАГАЛЬНІ СВЯТИМ":"COMMON EPISTLE AND GOSPEL READINGS FOR SAINTS","АПОСТОЛИ ТА ЄВАНГЕЛІЯ ЗА УПОКІЙ":"EPISTLE AND GOSPEL READINGS FOR THE DEPARTED","АПОСТОЛИ ТА ЄВАНГЕЛІЯ НА РІЗНІ ВИПАДКИ":"EPISTLE AND GOSPEL READINGS FOR VARIOUS OCCASIONS","У Світле Христове Воскресіння на літургії":"On the Radiant Resurrection of Christ, at the Divine Liturgy","Неділя на утрені":"Sunday at Matins","Четвер (Вознесіння Господнє) на утрені":"Thursday (Ascension of the Lord), at Matins","Рік у церковному обчисленні часу, стосовно читання Євангелій і Апостолів, починається днем Світлого Христового Воскресіння і розділяється на три круги. Перший круг містить у собі вісім седмиць, або тижнів, починаючи від Пасхи до П’ятдесятниці або тижня Троїчного (включно); другий круг містить у собі тридцять шість седмиць, починається першою неділею після П’ятдесятниці і триває до Великого посту; третій круг містить у собі седмиці Великого посту.":"In the Church's reckoning of time, the annual cycle of Gospel and Epistle readings begins on the Radiant Resurrection of Christ and is divided into three periods. The first consists of eight weeks, from Pascha through Pentecost or Trinity Week inclusive. The second consists of thirty-six weeks, beginning on the first Sunday after Pentecost and continuing until Great Lent. The third consists of the weeks of Great Lent.","Календарні дати вказані за старим стилем, як і в богослужбових книгах. Цифри жирним шрифтом означають глави біблійних книг; цифри світлим шрифтом – стихи. “Паремії святителю”, “паремії Богородиці”, “паремії преподобному” тощо вказані нижче, у розділі “Паремії загальні на свята і святим”.":"Calendar dates follow the Old Style, as in the liturgical books. Bold numbers indicate chapters of biblical books, and regular-weight numbers indicate verses. The readings for a holy hierarch, the Theotokos, a venerable saint and other occasions are listed below under Common Old Testament Readings for Feasts and Saints.","На благословення дзвона":"For the blessing of a bell","На погребіння немовлят":"For the burial of infants","Подорожування в світ":"For travel","П’ятдесятниця":"Pentecost","Великий піст":"Great Lent","Сирна седмиця":"Cheesefare Week","Богородиці":"of the Theotokos","На освячення храму":"For the consecration of a church","На водосвяття":"For the blessing of water","Євангеліє":"Gospel","Апостол":"Epistle","Пролог":"Prologue","Вознесіння Господа":"Ascension of the Lord","Нумерація деяких псалмів":"Numbering of selected Psalms"})
+    def clean_source(text):
+        text=unicodedata.normalize('NFC',repair(text))
+        return text.replace('\u00ad','').replace('\u200b','').replace('\ufeff','').replace('\u00a0',' ')
+    glossary={clean_source(k):v for k,v in glossary.items()}
     def split(text):
         # Protect names in citations before splitting numbers. Keep all numbers,
         # punctuation and spaces verbatim; never let the model rewrite addresses.
@@ -58,6 +64,7 @@ def main():
         if not m:return [(False,text)]
         left,body,right=m.groups()
         if not body:return [(False,text)]
+        if body in glossary:return [(False,left+glossary[body]+right)]
         # Keep paragraphs within model context with no truncation.
         parts=re.split(r'(?<=[.!?])\s+',body) if len(body)>500 else [body]
         result=[(False,left)]
@@ -72,8 +79,11 @@ def main():
             else:result.append((True,p))
         return result+[(False,right)]
     def translate_plan(text):
+        text=clean_source(text)
         if text.strip() in glossary:
             return [(False,text.replace(text.strip(),glossary[text.strip()],1))]
+        m=re.fullmatch(r'\s*Неділя\s+(\d+)\s*',text)
+        if m:return [(False,'Sunday '+m[1])]
         m=re.match(r'^(\s*)([123])\s*[-–]\s*(?:а|я)\s+паремія\s*:',text,re.I)
         if m:return [(False,m[1]+{'1':'First','2':'Second','3':'Third'}[m[2]]+' reading:')]+split(text[m.end():])
         return split(text)
@@ -104,10 +114,25 @@ def main():
             outputs=model.generate(**inputs,max_new_tokens=384,num_beams=2)
             for original,translated in zip(batch,tok.batch_decode(outputs,skip_special_tokens=True)):
                 assert translated.strip(),('empty translation',original)
-                translations[original]=translated.strip()
+                translated=unicodedata.normalize('NFC',translated).strip()
+                # The fragment boundaries carry their own punctuation. Do not duplicate it.
+                if original[-1:].isalnum():translated=translated.rstrip('.;:!?')
+                translations[original]=translated
             if start%240==0:print('Translated',start+len(batch),'/',len(needed),flush=True)
+    def polish(text):
+        text=unicodedata.normalize('NFC',text)
+        text=re.sub(r'[\u00ad\u200b\u200c\u200d\ufeff]','',text)
+        text=re.sub(r'[ \t]{2,}',' ',text)
+        text=re.sub(r' +([,;:.!?])',r'\1',text)
+        text=re.sub(r'([,;:])\1+',r'\1',text)
+        text=re.sub(r'\.(?=\.)','',text) if '...' not in text else text
+        return text
+    residual=[]
     for obj,key,plan in plans:
-        obj[key]=''.join(translations[p] if flag else p for flag,p in plan)
+        value=polish(''.join(translations[p] if flag else p for flag,p in plan))
+        if cyr.search(value):residual.append(value)
+        assert '\ufffd' not in value,'replacement character in translation'
+        obj[key]=value
     # The original source text remains untouched and every section/block/cell survives.
     stats={}
     for orig,d in zip(source['documents'],result['documents']):
@@ -136,6 +161,8 @@ def main():
     result['alignedChapters']=aligned
     result['translation']={'source':'Ukrainian church appendices','method':'machine-assisted','model':MODEL,'revision':REV}
     write(ROOT/'en/church-appendices.json',result)
-    write(Path('english-appendices-audit.json'),{'documents':stats,'translatedSegments':len(needed),'editorialReview':'pending'})
+    write(Path('english-appendices-audit.json'),{'documents':stats,'translatedSegments':len(needed),'editorialReview':'pending','residualCyrillicSegments':residual})
     print(stats,flush=True)
+    print('Residual Cyrillic segments:',len(residual),flush=True)
+    for t in residual[:20]:print('Review:',t[:180],flush=True)
 if __name__=='__main__':main()
