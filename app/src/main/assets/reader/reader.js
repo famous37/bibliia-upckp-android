@@ -106,7 +106,16 @@ function workVolume(e){
   return v[e.seriesBook]?'Том '+v[e.seriesBook]:'';
 }
 function volumeGroup(e){return (workVolume(e).match(/^Том\s+([IVX]+)/i)||[])[1]||'other';}
-function workCycle(e){return e.cycleTitle||(e.seriesVerified===true?CYCLE_NAMES[e.seriesBook]:'')||'Інші твори';}
+function workCycle(e){return e.cycleTitle||(e.seriesVerified===true?CYCLE_NAMES[e.seriesBook]:'')||tr('Інші твори','Other works');}
+const FATHER_ORDER=['tertullian','hippolytus','chrysostom','jerome'];
+function authorRank(id){const i=FATHER_ORDER.indexOf(id);return i<0?99:i;}
+function workLocale(){return language==='en'?'en':'uk';}
+function sectionLabel(s){return s==='old'?tr('Старий Завіт','Old Testament'):s==='new'?tr('Новий Завіт','New Testament'):tr('Інші твори','Other works');}
+function seriesSection(entries){
+  const ids=new Set(entries.map(e=>byId.get(e.seriesBook)?.section).filter(s=>s==='old'||s==='new'));
+  return ids.size===1?[...ids][0]:'other';
+}
+function libraryPath(e){return byWorkAuthor(e.authorId)?[e.authorId,workCycle(e),e.id]:e.authorId==='hippolytus'?['hippolytus',volumeGroup(e),e.id]:[e.authorId||'chrysostom',volumeGroup(e),workCycle(e),e.id];}
 function checkedRanges(e){
   if(e.referenceSchema!==1||!Array.isArray(e.verseRanges))return [];
   return e.verseRanges.filter(r=>r&&r.evidence==='editorial-lemma'&&byId.has(r.book)&&Number.isInteger(r.chapter)&&r.chapter>=1&&r.chapter<=byId.get(r.book).count&&Number.isInteger(r.first)&&Number.isInteger(r.last)&&r.first>=1&&r.last>=r.first&&typeof r.anchor==='string'&&r.anchor.trim());
@@ -514,10 +523,11 @@ function titleOrder(e){
 }
 function naturalWorks(a,b){
   // Group before comparing ordinal values to avoid inconsistent pairwise sorting.
-  const author=(a.authorId||'chrysostom').localeCompare(b.authorId||'chrysostom');
+  const author=authorRank(a.authorId)-authorRank(b.authorId);
   const vol=volumeRank(a)-volumeRank(b);
-  const cycle=workCycle(a).localeCompare(workCycle(b),'uk',{numeric:true});
-  return author||vol||cycle||titleOrder(a)-titleOrder(b)||workTitle(a).localeCompare(workTitle(b),'uk',{numeric:true,sensitivity:'base'})||String(a.id).localeCompare(String(b.id));
+  const canonical=language==='en'?canonicalBookRank(a.seriesBook)-canonicalBookRank(b.seriesBook):0;
+  const cycle=workCycle(a).localeCompare(workCycle(b),workLocale(),{numeric:true});
+  return author||vol||canonical||cycle||titleOrder(a)-titleOrder(b)||workTitle(a).localeCompare(workTitle(b),workLocale(),{numeric:true,sensitivity:'base'})||String(a.id).localeCompare(String(b.id));
 }
 function volumeRank(e){
   const i=VOLUME_ORDER.indexOf(volumeGroup(e));
@@ -528,16 +538,17 @@ function canonicalBookRank(id){
   return i<0?999:i;
 }
 function groupOrder(a,b,groups){
-  if(a==='Інші твори')return b===a?0:1;
-  if(b==='Інші твори')return -1;
+  const other=tr('Інші твори','Other works');
+  if(a===other)return b===a?0:1;
+  if(b===other)return -1;
   const aa=groups.get(a),bb=groups.get(b);
-  if(byWorkAuthor(fatherPath[0]))return Math.min(...aa.map(e=>canonicalBookRank(e.seriesBook)))-Math.min(...bb.map(e=>canonicalBookRank(e.seriesBook)))||a.localeCompare(b,'uk');
+  if(byWorkAuthor(fatherPath[0]))return Math.min(...aa.map(e=>canonicalBookRank(e.seriesBook)))-Math.min(...bb.map(e=>canonicalBookRank(e.seriesBook)))||a.localeCompare(b,workLocale(),{numeric:true});
   const part=es=>Math.min(...es.map(e=>Number(workVolume(e).match(/книга\s+(\d+)/i)?.[1]||0)));
   return part(aa)-part(bb)||a.localeCompare(b,'uk',{numeric:true});
 }
 function workRow(e,withCycle=false,context=null){
-  const citation=[withCycle&&!context?workCycle(e):'',e.authorId==='hippolytus'&&language==='uk'?'Книга '+volumeGroup(e):workVolume(e),passageLabel(e,context)].filter(Boolean).join(' · ');
-  const title=context&&(e.authorId==='tertullian')?workCycle(e)+' · '+workTitle(e):workTitle(e);
+  const citation=[withCycle&&!context?fatherName(e.authorId)+' · '+workCycle(e):'',e.authorId==='hippolytus'&&language==='uk'?'Книга '+volumeGroup(e):workVolume(e),language==='en'?workCitation(e,context):passageLabel(e,context)].filter(Boolean).join(' · ');
+  const title=context&&(e.authorId==='tertullian'||language==='en')?workCycle(e)+' · '+workTitle(e):workTitle(e);
   return '<button class="row work-row" data-action="commentary-text:'+commentaryEntries.indexOf(e)+'"><span class="row-main"><span class="row-title">'+esc(title)+'</span>'+(citation?'<span class="sub work-citation">'+esc(citation)+'</span>':'')+'</span>'+icon('next','end')+'</button>';
 }
 function fatherGroupRow(action,title,subtitle,count){
@@ -562,26 +573,43 @@ function fatherBack(){
   else{fatherPath=fatherPath.slice(0,-1);fatherQuery='';fatherLimit=60;}
   showFathers();main.scrollTop=prev?.scroll||0;animateReading(page);return true;
 }
+function fatherTurns(e){
+  const sequence=scopedFathers().slice().sort(naturalWorks),i=sequence.findIndex(x=>x.id===e.id);
+  if(i<0||sequence.length<2)return '';
+  const button=(target,label,ico)=>target?'<button class="btn father-turn" data-action="father-turn:'+commentaryEntries.indexOf(target)+'" aria-label="'+esc(label+': '+workTitle(target))+'">'+icon(ico)+'<span class="row-main"><span>'+esc(label)+'</span><span class="sub">'+esc(workTitle(target))+'</span></span></button>':'<span></span>';
+  return '<div class="buttons father-turns">'+button(sequence[i-1],tr('Назад','Previous'),'prev')+button(sequence[i+1],tr('Далі','Next'),'next')+'</div>';
+}
 function showFathers(){
   const depth=fatherPath.length,all=scopedFathers();
   const back=depth?actButton('father-back',depth===1?tr('Отці','Fathers'):depth===2?fatherName(fatherPath[0]):byWorkAuthor(fatherPath[0])?fatherPath[1]:fatherPath[0]==='hippolytus'?'Книга '+fatherPath[1]:depth===4?fatherPath[2]:(fatherPath[1]==='other'?'Інші видання':'Том '+fatherPath[1]),'btn father-back','prev'):'';
   if(depth===4||(shortPathAuthor(fatherPath[0])&&depth===3)){
     const e=commentaryEntries.find(x=>x.id===fatherPath[depth-1]&&isOffline(x));
     if(!e){fatherBack();return;}
-    page.innerHTML=back+'<header class="work-head">'+(e.authorId==='hippolytus'&&language==='uk'?'<p class="sub">'+esc(workCycle(e)+' · Книга '+volumeGroup(e))+'</p><h1>'+esc(workTitle(e))+'</h1>':'<h1>'+esc(workTitle(e))+'</h1><p class="sub">'+esc(workCycle(e))+'</p>'+(workCitation(e)?'<p class="ref">'+esc(workCitation(e))+'</p>':''))+'</header>'+passageMarkup(e)+workBody(e);
+    page.innerHTML=back+'<header class="work-head">'+(e.authorId==='hippolytus'&&language==='uk'?'<p class="sub">'+esc(workCycle(e)+' · Книга '+volumeGroup(e))+'</p><h1>'+esc(workTitle(e))+'</h1>':'<h1>'+esc(workTitle(e))+'</h1><p class="sub">'+esc(workCycle(e))+'</p>' )+'</header>'+passageMarkup(e)+workBody(e)+fatherTurns(e);
     syncFullscreenControl();return;
   }
   const title=depth===0?tr('Отці та церковні письменники','Church Fathers'):depth===1?fatherName(fatherPath[0]):depth===2?(byWorkAuthor(fatherPath[0])?fatherPath[1]:fatherPath[0]==='hippolytus'?'Книга '+fatherPath[1]:fatherPath[1]==='other'?'Інші видання':'Том '+fatherPath[1]):fatherPath[2];
-  page.innerHTML=back+heading(title)+(depth===0?'<div class="father-author-list">'+commentaryAuthors(all).map(g=>fatherGroupRow('father-select:'+encodeURIComponent(g.key),g.name,fatherCentury(g.key),g.entries.length)).join('')+'</div>':(depth===1&&fatherCentury(fatherPath[0])?'<p class="sub father-century">'+esc(fatherCentury(fatherPath[0]))+'</p>':'')+(depth===1&&fatherPath[0]==='hippolytus'&&language==='uk'?'<p class="ref">'+esc(HIPPOLYTUS_TITLE)+'</p>':'')+field('father-query',tr('Знайти твір','Find a work'),fatherQuery)+'<div id="father-list"></div>');
-  if(depth)listFathers();
+  page.innerHTML=back+heading(title)+(depth===0?'<div class="father-author-list">'+commentaryAuthors(all).map(g=>fatherGroupRow('father-select:'+encodeURIComponent(g.key),g.name,fatherCentury(g.key),g.entries.length)).join('')+'</div>':(depth===1&&fatherCentury(fatherPath[0])?'<p class="sub father-century">'+esc(fatherCentury(fatherPath[0]))+'</p>':'')+(depth===1&&fatherPath[0]==='hippolytus'&&language==='uk'?'<p class="ref">'+esc(HIPPOLYTUS_TITLE)+'</p>':'')+field('father-query',depth?tr('Знайти твір або уривок','Find a work or passage'):tr('Пошук у всій бібліотеці','Search the library'),fatherQuery)+'<div id="father-list"></div>');
+  if(depth||fatherQuery)listFathers();
   syncFullscreenControl();
 }
 function listFathers(){
   const out=$('father-list');if(!out)return;
-  const term=fold(fatherQuery),all=scopedFathers();
-  if(term||fatherPath.length>=3||(shortPathAuthor(fatherPath[0])&&fatherPath.length===2)){
-    const matched=(term?all.filter(e=>fold(workTitle(e)+' '+workCycle(e)+' '+passageLabel(e)).includes(term)||e.paragraphs.some(p=>fold(p).includes(term))):all).sort(naturalWorks);
-    out.innerHTML=matched.slice(0,fatherLimit).map(e=>workRow(e,fatherPath.length<3&&fatherPath[0]!=='hippolytus')).join('')+(matched.length>fatherLimit?actButton('father-more','Показати ще','btn more'):'')+(!matched.length?'<p class="sub">'+tr('Немає збігів.','No matches.')+'</p>':'');
+  const term=fold(fatherQuery).trim(),all=scopedFathers(),depth=fatherPath.length;
+  const rootAuthors=page.querySelector('.father-author-list');
+  if(rootAuthors)rootAuthors.hidden=!!term;
+  if(!depth&&!term){out.innerHTML='';return;}
+  if(term||depth>=3||(shortPathAuthor(fatherPath[0])&&depth===2)){
+    const matched=(term?all.filter(e=>fold(fatherName(e.authorId)+' '+workTitle(e)+' '+workCycle(e)+' '+passageLabel(e)).includes(term)||e.paragraphs.some(p=>fold(p).includes(term))):all).sort(naturalWorks);
+    const visible=matched.slice(0,fatherLimit);
+    let previous='',html=term?'<p class="sub father-results">'+esc(tr('Знайдено: ','Results: ')+matched.length)+'</p>':'';
+    for(const e of visible){
+      // Keep source order; chapter dividers only when the source explicitly supplies it.
+      const ch=checkedChapter(e),group=!term&&language==='en'&&e.authorId==='jerome'&&ch?tr('Глава ','Chapter ')+ch.chapter:'';
+      if(group&&group!==previous)html+='<h2 class="father-section">'+esc(group)+'</h2>';
+      previous=group;html+=workRow(e,depth<2||!!term&&depth===1);
+    }
+    out.innerHTML=html+(matched.length>fatherLimit?actButton('father-more','Показати ще','btn more'):'')+(!matched.length?'<p class="sub">'+tr('Немає збігів.','No matches.')+'</p>':'');
     return;
   }
   const groups=new Map();
@@ -590,11 +618,19 @@ function listFathers(){
     if(!groups.has(key))groups.set(key,[]);groups.get(key).push(e);
   }
   const order=[...groups.keys()].sort((a,b)=>fatherPath.length===1&&!byWorkAuthor(fatherPath[0])?(a==='other'?99:VOLUME_ORDER.indexOf(a))-(b==='other'?99:VOLUME_ORDER.indexOf(b)):groupOrder(a,b,groups));
-  out.innerHTML=order.map(key=>{
-    const works=groups.get(key),volume=fatherPath.length===1&&!byWorkAuthor(fatherPath[0]);
+  const volume=depth===1&&!byWorkAuthor(fatherPath[0]);
+  const row=key=>{
+    const works=groups.get(key);
     const names=volume?[...new Set(works.map(workCycle))].filter(n=>n!=='Інші твори').join(' · '):'';
     return fatherGroupRow((volume?'father-volume:':'father-cycle:')+encodeURIComponent(key),volume?(key==='other'?'Інші видання':(fatherPath[0]==='hippolytus'?'Книга ':'Том ')+key):key,fatherPath[0]==='hippolytus'?'':names,works.length);
-  }).join('')||'<p class="sub">'+tr('Немає творів.','No works.')+'</p>';
+  };
+  if(language==='en'&&depth===1){
+    out.innerHTML=['old','new','other'].map(s=>{
+      const keys=order.filter(k=>seriesSection(groups.get(k))===s);
+      return keys.length?'<section class="father-series"><h2 class="father-section">'+esc(sectionLabel(s))+'</h2>'+keys.map(row).join('')+'</section>':'';
+    }).join('');
+  }else out.innerHTML=order.map(row).join('');
+  if(!out.innerHTML)out.innerHTML='<p class="sub">'+tr('Немає творів.','No works.')+'</p>';
 }
 function matchingSections(e,b,c,v){
   if(!Array.isArray(e.verseSections))return [];
@@ -629,11 +665,11 @@ function commentaryHeading(entries,b,c,v=0){
 function commentaryAuthors(entries){
   const groups=new Map();
   for(const e of entries){
-    const key=e.authorId||'chrysostom',name=e.author||commentaryAuthor;
+    const key=e.authorId||'chrysostom',name=fatherName(key);
     if(!groups.has(key))groups.set(key,{key,name,entries:[]});
     groups.get(key).entries.push(e);
   }
-  return [...groups.values()].sort((a,b)=>(['tertullian','hippolytus','chrysostom'].indexOf(a.key))-(['tertullian','hippolytus','chrysostom'].indexOf(b.key))||a.name.localeCompare(b.name,'uk'));
+  return [...groups.values()].sort((a,b)=>authorRank(a.key)-authorRank(b.key)||a.name.localeCompare(b.name,workLocale()));
 }
 let chapterCommentaryFromVerse=false;
 function showCommentaries(verse=false,author=null,openSingle=false){
@@ -686,7 +722,7 @@ function workBody(e,verse=0,book=null,chapter=null){
     if(book!==null&&chapter!==null)return hippolytusSections(e,book,chapter,verse).map(({p,i,refs})=>'<section class="hippolytus-parallel"><p class="sub">'+esc(hippolytusRelations(refs))+'</p>'+passageMarkup(e,null,i)+'<article class="commentary-text hippolytus-text" data-citation="'+esc(e.author+' · '+e.cycleTitle+' · '+p.section)+'">'+hippolytusParagraph(e,i,true)+'</article></section>').join('');
     return '<article class="commentary-text hippolytus-text" data-citation="'+esc(e.author+' · '+e.cycleTitle+' · Книга '+volumeGroup(e)+' · '+e.title)+'">'+e.paragraphs.map((_,i)=>passageMarkup(e,null,i)+hippolytusParagraph(e,i)).join('')+'</article>';
   }
-  return '<article class="commentary-text" data-citation="'+esc([e.author||fatherName(e.authorId||'chrysostom'),(e.authorId==='tertullian')?workCycle(e):'',workTitle(e),workVolume(e)].filter(Boolean).join(' · '))+'">'+indices.map(i=>(e.authorId==='tertullian'?passageMarkup(e,null,i):'')+'<p>'+linkifyRefs(e.paragraphs[i],{entry:e,paragraph:i})+'</p>').join('')+'</article>'+(language==='en'?'<p class="sub">'+esc(e.edition)+'</p>':'')+(e.translator?'<p class="sub">'+esc('Переклад: '+e.translator)+'</p>':'')+(e.excerpt?'<p class="sub">'+esc(e.source+' · '+workCycle(e)+' · '+e.sourceSection)+'</p>':'');
+  return '<article class="commentary-text" data-citation="'+esc([e.author||fatherName(e.authorId||'chrysostom'),(e.authorId==='tertullian')?workCycle(e):'',workTitle(e),workVolume(e)].filter(Boolean).join(' · '))+'">'+indices.map(i=>(e.authorId==='tertullian'?passageMarkup(e,null,i):'')+'<p>'+(language==='en'?appendixText(e.paragraphs[i]):linkifyRefs(e.paragraphs[i],{entry:e,paragraph:i}))+'</p>').join('')+'</article>'+(language==='en'?'<p class="sub">'+esc(e.edition)+'</p>':'')+(e.translator?'<p class="sub">'+esc('Переклад: '+e.translator)+'</p>':'')+(e.excerpt?'<p class="sub">'+esc(e.source+' · '+workCycle(e)+' · '+e.sourceSection)+'</p>':'');
 }
 function openCommentarySource(i){
   const entry=commentaryEntries[i];if(!entry)return;
@@ -696,7 +732,7 @@ function openCommentarySource(i){
 function showCommentaryText(i){
   const e=commentaryEntries[i];if(!e||!isOffline(e))return;
   if(view==='fathers'&&overlay.hidden){
-    fatherGo(e.id,byWorkAuthor(e.authorId)?[e.authorId,workCycle(e),e.id]:e.authorId==='hippolytus'?['hippolytus',volumeGroup(e),e.id]:[e.authorId||'chrysostom',volumeGroup(e),workCycle(e),e.id]);return;
+    fatherGo(e.id,libraryPath(e));return;
   }
   const v=commentaryFromVerse&&current?current.ch.rows[selectedRow]?.[0]:0;
   if(commentaryFromVerse&&(!Number.isInteger(v)||v<=0)){closeSheet();return;}
@@ -1237,6 +1273,10 @@ function queueSearch(){
 function act(a){
   if(a.startsWith('commentary-author:')){showCommentaries(commentaryFromVerse,decodeURIComponent(a.slice('commentary-author:'.length)),true);return;}
   if(a.startsWith('commentary-text:')){showCommentaryText(Number(a.split(':')[1]));return;}
+  if(a.startsWith('father-turn:')){
+    const e=commentaryEntries[Number(a.slice('father-turn:'.length))];
+    if(e&&view==='fathers'&&isOffline(e)){fatherPath=libraryPath(e);showFathers();main.scrollTop=0;animateReading(page);}return;
+  }
   if(a.startsWith('father-select:')){fatherGo(decodeURIComponent(a.slice('father-select:'.length)));return;}
   if(a.startsWith('father-volume:')||a.startsWith('father-cycle:')){fatherGo(decodeURIComponent(a.slice(a.indexOf(':')+1)));return;}
   switch(a){

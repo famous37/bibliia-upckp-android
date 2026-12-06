@@ -614,3 +614,17 @@ body.is-scrolling #reader-chrome{box-shadow:none}
 .compact-notes .inline-note-group{display:inline}
 .compact-notes .bible-ref-link{line-height:inherit;white-space:normal}
 .verse-note-links .compact-notes{margin:5px 0}
+
+/* Shared patristic library hierarchy; no decorative cards or duplicate borders. */
+.father-section{font:650 .82rem/1.45 var(--ui);color:var(--green);margin:18px 0 4px;padding:0;overflow-wrap:anywhere}
+.father-series:first-child .father-section{margin-top:6px}
+.father-series .father-group,.father-author-list .father-group{min-height:58px;gap:10px;padding-block:9px;align-items:center}
+.father-group .row-main,.work-row .row-main{gap:3px}
+.father-group .count{flex:none;color:var(--muted);font-size:.82rem;font-weight:500}
+.father-results{margin:7px 0;color:var(--muted)}
+.father-back{min-height:44px;white-space:normal;overflow-wrap:anywhere}
+.father-turns{margin-top:16px;margin-bottom:8px}
+.father-turn{min-width:0;min-height:56px;text-align:start;gap:8px;white-space:normal;overflow-wrap:anywhere}
+.father-turn .sub{font-size:.8rem;line-height:1.4}
+.focus-reading .father-turns{display:none!important}
+.father-author-list[hidden]{display:none!important}
