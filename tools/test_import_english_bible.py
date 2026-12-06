@@ -24,8 +24,8 @@ class TestImport(unittest.TestCase):
         self.assertEqual(chapters[0]['rows'],[[1,'O Lord Almighty, the God of our fathers.'],[2,'Word, and another word.'],[3,'Lord Almighty.']])
     def test_native_notes_are_separate(self):
         code,chapters=parse_usfm(r"""\id JHN
-\c 3
-\v 16 For God \f + \fr 3:16 \ft A textual note.\f* so loved the world. \x - \xo 3:16 \xt John 6:40; Romans 5:8.\x*
+\c 1
+\v 16 For God \f + \fr 1:16 \ft A textual note.\f* so loved the world. \x - \xo 1:16 \xt John 6:40; Romans 5:8.\x*
 \v 17 Next verse.
 """)
         self.assertEqual(chapters[0]['rows'],[[16,'For God so loved the world.'],[17,'Next verse.']])
