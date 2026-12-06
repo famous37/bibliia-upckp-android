@@ -146,7 +146,7 @@ function refAliases(){
     for(const a of [b.title,...b.aliases])if(a)aliases.set(key(a.replace(/\.$/,'')),b.id);
   }
   if(language==='uk')for(const [a,b] of Object.entries({'Іоан':60,'Йо':60,'Матф':61,'Марк':62,'Лук':59,'Римл':73,'Флмн':85,'Євр':86,'Об':88,'Йоіл':46,'Іона':49,'Іон':49}))if(byId.has(b))aliases.set(key(a),b);
-  const quote=s=>s.replace(/[.*+?^$(){}|[\]\\]/g,'\\function passageLabel(e,context=null,paragraph=null){').replace(/ /g,'\\s+');
+  const quote=s=>s.replace(/[.*+?^$(){}|[\]\\]/g,ch=>'\\'+ch).replace(/ /g,'\\s+');
   const names=[...aliases.keys()].sort((a,b)=>b.length-a.length).map(quote).join('|');
   refAliasCache={catalog,aliases,key,pattern:new RegExp('(^|[^\\p{L}\\p{N}])('+names+')\\.?\\s+(\\d{1,3})\\s*[:,]\\s*(\\d{1,3})(?:\\s*[–—-]\\s*(\\d{1,3}))?','giu')};
   return refAliasCache;
