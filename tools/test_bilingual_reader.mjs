@@ -80,6 +80,7 @@ try{
  assert.deepEqual(await p.evaluate(()=>commentaryMatches(0,2,2).filter(e=>e.authorId==='hippolytus').flatMap(e=>hippolytusSections(e,0,2,2).map(x=>[x.p.section,hippolytusRelations(x.refs)]))),[['4.23.4','Алюзія']]);
  assert.equal(await p.evaluate(()=>commentaryMatches(0,2,1).some(e=>e.authorId==='hippolytus')),false);
  assert.equal(await authorRows.filter({hasText:'Феофілакт'}).count(),0);
+ assert.ok(await p.evaluate(()=>commentaryEntries.filter(e=>e.authorId==='chrysostom'&&checkedRanges(e).length).every(e=>passageLabel(e).includes('Тлумачення:'))));
  assert.match(await authorRows.filter({hasText:'Золотоустий'}).textContent(),/IV–V ст\./);
  await authorRows.filter({hasText:'Іполит'}).click();
  assert.deepEqual(await p.locator('#father-list .row-title').allTextContents(),['Книга I','Книга II','Книга III','Книга IV']);

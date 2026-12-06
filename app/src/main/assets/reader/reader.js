@@ -73,7 +73,6 @@ const historyStack=[], books=new Map(), indexed=new Map();
 let commentaryEntries=[], commentaryIndex=[], fatherQuery='', fatherLimit=60, fatherPath=[], fatherScroll=[], commentaryAuthor='Святитель Іоан Золотоустий';
 
 async function jsonFile(path){const res=await fetch(path);if(!res.ok)throw Error('Missing edition asset');return res.json();}
-function earlyAuthor(id){return false;}
 function byWorkAuthor(id){return id==='tertullian';}
 function shortPathAuthor(id){return id==='hippolytus'||byWorkAuthor(id);}
 function isOffline(e){return Array.isArray(e.paragraphs)&&e.paragraphs.length>0&&!!e.license;}
@@ -96,23 +95,8 @@ window.commentaryImportComplete=async ok=>{
 const CYCLE_NAMES={0:'Бесіди на книгу Буття',27:'Тлумачення псалмів',34:'Тлумачення на книгу пророка Ісаї',40:'Тлумачення на книгу пророка Даниїла',61:'Бесіди на Євангеліє від Матфея',60:'Бесіди на Євангеліє від Іоана',87:'Бесіди на Діяння апостолів',73:'Бесіди на Послання до римлян',74:'Бесіди на Перше послання до коринф’ян',75:'Бесіди на Друге послання до коринф’ян',76:'Тлумачення на Послання до галатів',77:'Бесіди на Послання до ефесян',78:'Бесіди на Послання до филип’ян',79:'Тлумачення на Послання до колосян',80:'Тлумачення на Перше послання до солунян',81:'Тлумачення на Друге послання до солунян',82:'Тлумачення на Перше послання до Тимофія',83:'Тлумачення на Друге послання до Тимофія',84:'Тлумачення на Послання до Тита',85:'Тлумачення на Послання до Филимона',86:'Бесіди на Послання до євреїв'};
 // Published Ukrainian edition: link metadata only; no offline redistribution licence established.
 // Keep online book-level references separate from the verified offline verse index.
-const THEOPHYLACT_AUTHOR='Блаженний Феофілакт Болгарський';
-const THEOPHYLACT_INDEX='https://blagovist.info/dukhovna-literatura/feofilakt-bolharskyy';
-const THEOPHYLACT_LINKS=new Map([[61,"https://blagovist.info/arkhiiepyskop-okhrydskyy/tlumachennia-na-yevanheliie-vid-matfeia"],[62,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-yevanheliie-vid-marka"],[59,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-yevanheliie-vid-luky"],[60,"https://blagovist.info/arkhiiepyskop-okhrydskyy/tlumachennia-na-yevanheliie-vid-ioanna"],[87,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-diiannia-sviatykh-apostoliv"],[65,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-pershe-soborne-poslannia-apostola-yakova"],[66,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-1-e-poslannia-apostola-petra"],[67,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-2-he-poslannia-sviatoho-apostola-petra"],[68,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-1-e-poslannia-sviatoho-apostola-ioanna"],[69,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-2-he-poslannia-sviatoho-apostola-ioanna"],[70,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-3-tie-poslannia-sviatoho-apostola-ioanna"],[71,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-sviatoho-apostola-iudy"],[73,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-rymlian-sviatoho-apostola-pavla"],[74,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-1-e-poslannia-do-korynfian-sviatoho-apostola-pavla"],[75,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-2-he-poslannia-do-korynfian-sviatoho-apostola-pavla"],[76,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-halativ-sviatoho-apostola-pavla"],[77,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-efesian-sviatoho-apostola-pavla"],[78,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-filippiytsiv-sviatoho-apostola-pavla"],[79,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-kolosian-sviatoho-apostola-pavla"],[80,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-1-e-poslannia-do-fessalonikiytsiv-sviatoho-apostola-pavla"],[81,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-2-he-poslannia-do-fessalonikiytsiv-sviatoho-apostola-pavla"],[82,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-1-e-poslannia-do-tymofiia-sviatoho-apostola-pavla"],[83,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-2-he-poslannia-do-tymofiia-sviatoho-apostola-pavla"],[84,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-tyta"],[85,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-sviatoho-apostola-pavla-do-fylymona"],[86,"https://blagovist.info/vybrani-pratsi-sviatykh/tlumachennia-na-poslannia-do-yevreiv"]]);
-function theophylactAvailable(b){return THEOPHYLACT_LINKS.has(b);}
-function fatherName(id){if(earlyAuthor(id))return commentaryEntries.find(e=>e.authorId===id)?.author||'';return id==='tertullian'?'Тертуліан':id==='hippolytus'?'Священномученик Іполит Римський':id==='theophylact'?THEOPHYLACT_AUTHOR:commentaryAuthor;}
-function fatherCentury(id){if(earlyAuthor(id)){const period=['early-didache','early-clement','early-ignatius','early-barnabas'].includes(id)?['I–II ст.','1st–2nd century']:['II ст.','2nd century'];return period[language==='en'?1:0];}const centuries={tertullian:['II–III ст.','2nd–3rd century'],hippolytus:['II–III ст.','2nd–3rd century'],theophylact:['XI–XII ст.','11th–12th century'],chrysostom:['IV–V ст.','4th–5th century']};return centuries[id]?.[language==='en'?1:0]||'';}
-function theophylactBookRow(b){
-  const book=byId.get(b);
-  return book&&theophylactAvailable(b)?fatherGroupRow('theophylact-book:'+b,book.title,'Благовіст · онлайн'):'';
-}
-function showTheophylactLibrary(){
-  page.innerHTML=actButton('father-back','Отці','btn father-back','prev')+heading(THEOPHYLACT_AUTHOR)+'<p class="sub">Українське видання «Благовіст». Для читання потрібен інтернет.</p>'+[...THEOPHYLACT_LINKS.keys()].map(theophylactBookRow).join('')+actButton('theophylact-index','Усі твори на Благовісті','action','next');
-}
-function showTheophylactReference(){
-  if(!current||!theophylactAvailable(current.b.id))return;
-  sheetOpen(THEOPHYLACT_AUTHOR,'<p class="ref">'+esc(ref(current.b,current.ch.n,0))+'</p>'+theophylactBookRow(current.b.id)+actButton('commentary-authors','До отців','action','prev'));
-}
+function fatherName(id){return id==='tertullian'?'Тертуліан':id==='hippolytus'?'Священномученик Іполит Римський':commentaryAuthor;}
+function fatherCentury(id){const centuries={tertullian:['II–III ст.','2nd–3rd century'],hippolytus:['II–III ст.','2nd–3rd century'],chrysostom:['IV–V ст.','4th–5th century']};return centuries[id]?.[language==='en'?1:0]||'';}
 const VOLUME_ORDER=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
 function workVolume(e){
   if(/^Том\s+[IVX]+(?:,\s*книга\s*\d+)?$/i.test(e.volume||''))return e.volume;
@@ -241,7 +225,7 @@ function groupOrder(a,b,groups){
 }
 function workRow(e,withCycle=false,context=null){
   const citation=[withCycle&&!context?workCycle(e):'',e.authorId==='hippolytus'?'Книга '+volumeGroup(e):workVolume(e),passageLabel(e,context)].filter(Boolean).join(' · ');
-  const title=context&&(e.authorId==='tertullian'||earlyAuthor(e.authorId))?workCycle(e)+' · '+workTitle(e):context&&context.verse>0&&e.authorId==='theophylact'?'Тлумачення вірша':workTitle(e);
+  const title=context&&(e.authorId==='tertullian')?workCycle(e)+' · '+workTitle(e):workTitle(e);
   return '<button class="row work-row" data-action="commentary-text:'+commentaryEntries.indexOf(e)+'"><span class="row-main"><span class="row-title">'+esc(title)+'</span>'+(citation?'<span class="sub work-citation">'+esc(citation)+'</span>':'')+'</span>'+icon('next','end')+'</button>';
 }
 function fatherGroupRow(action,title,subtitle,count){
@@ -284,7 +268,7 @@ function listFathers(){
   const out=$('father-list');if(!out)return;
   const term=fold(fatherQuery),all=scopedFathers();
   if(term||fatherPath.length>=3||(shortPathAuthor(fatherPath[0])&&fatherPath.length===2)){
-    const matched=(term?all.filter(e=>fold(workTitle(e)+' '+workCycle(e)+' '+workCitation(e)).includes(term)||e.paragraphs.some(p=>fold(p).includes(term))):all).sort(naturalWorks);
+    const matched=(term?all.filter(e=>fold(workTitle(e)+' '+workCycle(e)+' '+passageLabel(e)).includes(term)||e.paragraphs.some(p=>fold(p).includes(term))):all).sort(naturalWorks);
     out.innerHTML=matched.slice(0,fatherLimit).map(e=>workRow(e,fatherPath.length<3&&fatherPath[0]!=='hippolytus')).join('')+(matched.length>fatherLimit?actButton('father-more','Показати ще','btn more'):'')+(!matched.length?'<p class="sub">Немає збігів.</p>':'');
     return;
   }
@@ -305,22 +289,22 @@ function matchingSections(e,b,c,v){
   return e.verseSections.filter(s=>s&&Number.isInteger(s.start)&&Number.isInteger(s.end)&&s.start>=0&&s.end>s.start&&s.end<=e.paragraphs.length&&checkedRanges({referenceSchema:1,verseRanges:s.ranges}).some(r=>r.book===b&&r.chapter===c&&v>=r.first&&v<=r.last));
 }
 function chrysostomParallels(e,b,c,v=0){
-  if((!['chrysostom','tertullian'].includes(e.authorId||'chrysostom')&&!earlyAuthor(e.authorId))||!Array.isArray(e.biblicalParallels))return [];
+  if((!['chrysostom','tertullian'].includes(e.authorId||'chrysostom'))||!Array.isArray(e.biblicalParallels))return [];
   return e.biblicalParallels.filter(r=>r.evidence==='explicit-citation'&&r.book===b&&r.chapter===c&&Number.isInteger(r.first)&&Number.isInteger(r.last)&&r.first>0&&r.last>=r.first&&(!v||r.first<=v&&v<=r.last)&&Number.isInteger(r.paragraph)&&r.paragraph>=0&&r.paragraph<e.paragraphs.length);
 }
 function directCommentary(e,b,c,v=0){
-  if(e.authorId==='tertullian'||earlyAuthor(e.authorId))return chrysostomParallels(e,b,c,v).some(r=>r.relation==='commentary');
+  if(e.authorId==='tertullian')return chrysostomParallels(e,b,c,v).some(r=>r.relation==='commentary');
   if(e.authorId==='hippolytus')return hippolytusSections(e,b,c,v).some(x=>x.refs.some(r=>r.relation==='commentary'));
   const exact=checkedRanges(e).some(r=>r.book===b&&r.chapter===c&&(!v||r.first<=v&&v<=r.last));
   const chapter=checkedChapter(e);
-  return exact&&(!v||e.authorId!=='theophylact'||matchingSections(e,b,c,v).length>0)||!v&&!!chapter&&chapter.book===b&&chapter.chapter===c;
+  return exact||!v&&!!chapter&&chapter.book===b&&chapter.chapter===c;
 }
 function commentaryMatches(b,c,v=0){if(language==='en')return [];const bookId=b;
   return commentaryEntries.filter(e=>{
     if(!isOffline(e))return false;
     // Hippolytus has a section-level provisional index, not editorial-lemma ranges.
     if(e.authorId==='hippolytus')return hippolytusSections(e,b,c,v).length>0;
-    if(e.authorId==='tertullian'||earlyAuthor(e.authorId))return chrysostomParallels(e,b,c,v).length>0;
+    if(e.authorId==='tertullian')return chrysostomParallels(e,b,c,v).length>0;
     if(e.editorialStatus==='draft')return false;
     return directCommentary(e,b,c,v)||chrysostomParallels(e,b,c,v).length>0;
   }).sort((a,b)=>Number(directCommentary(b,bookId,c,v))-Number(directCommentary(a,bookId,c,v))||naturalWorks(a,b));
@@ -337,7 +321,7 @@ function commentaryAuthors(entries){
     if(!groups.has(key))groups.set(key,{key,name,entries:[]});
     groups.get(key).entries.push(e);
   }
-  return [...groups.values()].sort((a,b)=>(['tertullian','hippolytus','chrysostom','theophylact'].indexOf(a.key))-(['tertullian','hippolytus','chrysostom','theophylact'].indexOf(b.key))||a.name.localeCompare(b.name,'uk'));
+  return [...groups.values()].sort((a,b)=>(['tertullian','hippolytus','chrysostom'].indexOf(a.key))-(['tertullian','hippolytus','chrysostom'].indexOf(b.key))||a.name.localeCompare(b.name,'uk'));
 }
 function showCommentaries(verse=false,author=null,openSingle=false){
   if(!current)return;
@@ -381,13 +365,7 @@ function hippolytusRelations(refs){
 }
 function workBody(e,verse=0,book=null,chapter=null){
   let indices=e.paragraphs.map((_,i)=>i);
-  if(verse>0&&e.authorId==='theophylact'){
-    if(!Array.isArray(e.verseSections))return '';
-    const matches=matchingSections(e,book,chapter,verse);
-    if(!matches.length)return '';
-    indices=[...new Set(matches.flatMap(s=>Array.from({length:s.end-s.start},(_,i)=>i+s.start)))];
-  }
-  if(book!==null&&chapter!==null&&chrysostomParallels(e,book,chapter,verse).length&&(e.authorId==='tertullian'||earlyAuthor(e.authorId)||!directCommentary(e,book,chapter,verse))){
+  if(book!==null&&chapter!==null&&chrysostomParallels(e,book,chapter,verse).length&&(e.authorId==='tertullian'||!directCommentary(e,book,chapter,verse))){
     indices=[...new Set(chrysostomParallels(e,book,chapter,verse).map(r=>r.paragraph))].sort((a,b)=>a-b);
   }
   if(e.authorId==='hippolytus'){
@@ -395,7 +373,7 @@ function workBody(e,verse=0,book=null,chapter=null){
     if(book!==null&&chapter!==null)return hippolytusSections(e,book,chapter,verse).map(({p,i,refs})=>'<section class="hippolytus-parallel"><p class="sub">'+esc(hippolytusRelations(refs))+'</p>'+passageMarkup(e,{book,chapter,verse},i)+'<article class="commentary-text hippolytus-text" data-citation="'+esc(e.author+' · '+e.cycleTitle+' · '+p.section)+'">'+hippolytusParagraph(e,i,true)+'</article></section>').join('');
     return '<article class="commentary-text hippolytus-text" data-citation="'+esc(e.author+' · '+e.cycleTitle+' · Книга '+volumeGroup(e)+' · '+e.title)+'">'+e.paragraphs.map((_,i)=>passageMarkup(e,null,i)+hippolytusParagraph(e,i)).join('')+'</article>';
   }
-  return '<article class="commentary-text" data-citation="'+esc([e.author||fatherName(e.authorId||'chrysostom'),(e.authorId==='tertullian'||earlyAuthor(e.authorId))?workCycle(e):'',workTitle(e),workVolume(e)].filter(Boolean).join(' · '))+'">'+indices.map(i=>(e.authorId==='tertullian'?passageMarkup(e,book===null?null:{book,chapter,verse},i):'')+'<p>'+esc(e.paragraphs[i])+'</p>').join('')+'</article>'+(e.translator?'<p class="sub">'+esc('Переклад: '+e.translator)+'</p>':'')+(e.excerpt?'<p class="sub">'+esc(e.source+' · '+workCycle(e)+' · '+e.sourceSection)+'</p>':'');
+  return '<article class="commentary-text" data-citation="'+esc([e.author||fatherName(e.authorId||'chrysostom'),(e.authorId==='tertullian')?workCycle(e):'',workTitle(e),workVolume(e)].filter(Boolean).join(' · '))+'">'+indices.map(i=>(e.authorId==='tertullian'?passageMarkup(e,book===null?null:{book,chapter,verse},i):'')+'<p>'+esc(e.paragraphs[i])+'</p>').join('')+'</article>'+(e.translator?'<p class="sub">'+esc('Переклад: '+e.translator)+'</p>':'')+(e.excerpt?'<p class="sub">'+esc(e.source+' · '+workCycle(e)+' · '+e.sourceSection)+'</p>':'');
 }
 function openCommentarySource(i){
   const entry=commentaryEntries[i];if(!entry)return;
@@ -405,15 +383,15 @@ function openCommentarySource(i){
 function showCommentaryText(i){
   const e=commentaryEntries[i];if(!e||!isOffline(e))return;
   if(view==='fathers'&&overlay.hidden){
-    fatherGo(e.id,(e.authorId==='tertullian'||earlyAuthor(e.authorId))?[e.authorId,workCycle(e),e.id]:e.authorId==='theophylact'?['theophylact',workCycle(e),e.id]:e.authorId==='hippolytus'?['hippolytus',volumeGroup(e),e.id]:[e.authorId||'chrysostom',volumeGroup(e),workCycle(e),e.id]);return;
+    fatherGo(e.id,(e.authorId==='tertullian')?[e.authorId,workCycle(e),e.id]:e.authorId==='hippolytus'?['hippolytus',volumeGroup(e),e.id]:[e.authorId||'chrysostom',volumeGroup(e),workCycle(e),e.id]);return;
   }
   const v=commentaryFromVerse&&current?current.ch.rows[selectedRow]?.[0]:0;
   if(commentaryFromVerse&&(!Number.isInteger(v)||v<=0)){closeSheet();return;}
   const context=current?{book:current.b.id,chapter:current.ch.n,verse:v}:null;
-  const title=(e.authorId==='tertullian'||earlyAuthor(e.authorId))?workCycle(e)+' · '+workTitle(e):v>0&&e.authorId==='theophylact'?'Тлумачення вірша':workTitle(e);
+  const title=(e.authorId==='tertullian')?workCycle(e)+' · '+workTitle(e):workTitle(e);
   const citation=context?ref(current.b,current.ch.n,v):workCitation(e);
-  const metadata=[e.author||fatherName(e.authorId||'chrysostom'),e.authorId==='hippolytus'?'Книга '+volumeGroup(e):workVolume(e),(e.authorId==='tertullian'||earlyAuthor(e.authorId))&&context?(directCommentary(e,context.book,context.chapter,context.verse)?'Тлумачення':'Біблійні паралелі'):''].filter(Boolean).join(' · ');
-  sheetOpen(title,'<p class="ref commentary-reference">'+esc(citation)+'</p><p class="sub commentary-author">'+esc(metadata)+'</p>'+passageMarkup(e,context)+workBody(e,v,current?.b.id??null,current?.ch.n??null)+actButton('commentary-list-back','До тлумачень','action','prev'));
+  const metadata=[e.author||fatherName(e.authorId||'chrysostom'),e.authorId==='hippolytus'?'Книга '+volumeGroup(e):workVolume(e),(e.authorId==='tertullian')&&context?(directCommentary(e,context.book,context.chapter,context.verse)?'Тлумачення':'Біблійні паралелі'):''].filter(Boolean).join(' · ');
+  sheetOpen(title,'<p class="ref commentary-reference">'+esc(citation)+'</p><p class="sub commentary-author">'+esc(metadata)+'</p>'+(e.authorId==='tertullian'?'':passageMarkup(e,context))+workBody(e,v,current?.b.id??null,current?.ch.n??null)+actButton('commentary-list-back','До тлумачень','action','prev'));
   sheet.classList.add('reading-sheet');
 }
 const CANON_ARTICLE_ID=94;
@@ -737,7 +715,8 @@ function showSources(){
     ['American Standard Version Byzantine Text — eBible.org (суспільне надбання)','American Standard Version Byzantine Text — eBible.org (public domain)'],
     ['Бібліотека Української Православної Церкви Київського Патріархату','Library of the Ukrainian Orthodox Church of the Kyiv Patriarchate'],
     ['Наша Парафія — творіння святителя Іоана Золотоустого','Nasha Parafiia — works of St John Chrysostom'],
-    ['Благовіст — творіння Іоана Золотоустого та Феофілакта Болгарського','Blagovist — works of John Chrysostom and Theophylact of Ohrid'],
+    ['Благовіст — творіння Іоана Золотоустого','Blagovist — works of John Chrysostom'],
+    ['Тертуліан — український переклад з латини, Василь Шлемко, 2026. Вибрані уривки.','Tertullian — Ukrainian translation from Latin, Vasyl Shlemko, 2026. Selected excerpts.'],
     ['Іполит Римський. Тлумачення на книгу пророка Даниїла (CPG 1873). GCS N.F. 7, 2000; Patristic Text Archive (BBAW), 2020. Український переклад і біблійний покажчик — адаптація.','Hippolytus of Rome. Commentary on Daniel (CPG 1873). GCS N.F. 7, 2000; Patristic Text Archive (BBAW), 2020. Adapted Ukrainian translation and biblical index.']];
   sheetOpen(tr('Джерела','Sources'),names.map(([uk,en])=>'<p class="source-name">'+esc(tr(uk,en))+'</p>').join('')+actButton('hippolytus-source',tr('Іполит Римський · Грецький текст','Hippolytus of Rome · Greek text'),'action','next')+actButton('hippolytus-slavonic',tr('Слов’янська традиція · Німецький переклад','Slavonic tradition · German translation'),'action','next')+actButton('hippolytus-license','CC BY 4.0','action','next')+actButton('about-back',tr('Назад','Back'),'action','prev'));
 }
@@ -882,14 +861,10 @@ function act(a){
   if(a.startsWith('commentary-text:')){showCommentaryText(Number(a.split(':')[1]));return;}
   if(a.startsWith('father-select:')){fatherGo(decodeURIComponent(a.slice('father-select:'.length)));return;}
   if(a.startsWith('father-volume:')||a.startsWith('father-cycle:')){fatherGo(decodeURIComponent(a.slice(a.indexOf(':')+1)));return;}
-  if(a.startsWith('theophylact-book:')){const url=THEOPHYLACT_LINKS.get(Number(a.slice('theophylact-book:'.length)));if(url)openSourceUrl(url);return;}
   switch(a){
     case 'hippolytus-source':openSourceUrl('https://github.com/PatristicTextArchive/pta_data/blob/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0037/pta001/pta0037.pta001.pta-grc1.xml');break;
     case 'hippolytus-slavonic':openSourceUrl('https://github.com/PatristicTextArchive/pta_data/blob/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0037/pta001/pta0037.pta001.pta-deu1.xml');break;
     case 'hippolytus-license':openSourceUrl('https://creativecommons.org/licenses/by/4.0/');break;
-    case 'theophylact-author':fatherGo('theophylact');break;
-    case 'theophylact-reference':showTheophylactReference();break;
-    case 'theophylact-index':openSourceUrl(THEOPHYLACT_INDEX);break;
     case 'father-author':fatherGo('chrysostom');break;
     case 'father-back':fatherBack();break;
     case 'commentary-list-back':showCommentaries(commentaryFromVerse,commentaryAuthorSelected);break;
