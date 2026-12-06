@@ -402,6 +402,12 @@ try{
    await p.locator('[data-appendix="'+id+'"]').click();
    await p.waitForFunction(id=>view==='scans'&&appendixId===id&&!!document.querySelector('.appendix-document'),id);
    if(id!=='psalms')assert.ok(await p.locator('.appendix-document .bible-ref-link').count()>0,id+' English links');
+   if(id==='apostol'||id==='paremii'){
+     const body=await p.locator('.appendix-document').textContent();
+     assert.doesNotMatch(body,/[А-Яа-яІіЇїЄєҐґ\uFFFD]/);
+     assert.doesNotMatch(body,/\b(?:Kingdoms 2:1|Hebrews\. Mark)\b/);
+     assert.equal(await p.locator('.appendix-document .appendix-part').count(),id==='apostol'?53:17);
+   }
    if(id==='apostol'){
      const link=p.locator('.appendix-document [data-bible-ref="60:1:1:17"]').first();
      await link.click();

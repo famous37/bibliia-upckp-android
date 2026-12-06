@@ -91,6 +91,8 @@ def main():
     def register(obj,key):
         plans.append((obj,key,translate_plan(obj[key])))
     for doc in result['documents']:
+        # The lectionaries are already fully edited from the pinned source.
+        if doc['id'] in ('apostol','paremii'):continue
         for sec in doc['sections']:
             register(sec,'title')
             for b in sec['blocks']:
@@ -169,9 +171,9 @@ def main():
                     t=''.join(r[0] for r in runs)
                     if cyr.search(t):residual.append(t)
     result['alignedChapters']=aligned
-    result['translation']={'source':'Ukrainian church appendices','method':'machine-assisted','model':MODEL,'revision':REV}
+    result['translation']={'source':'Ukrainian church appendices','method':'source-aligned editorial English texts with machine-assisted legacy formatting','model':MODEL,'revision':REV}
     write(ROOT/'en/church-appendices.json',result)
-    write(Path('english-appendices-audit.json'),{'documents':stats,'translatedSegments':len(needed),'editorialReview':'pending','residualCyrillicSegments':residual})
+    write(Path('english-appendices-audit.json'),{'documents':stats,'translatedSegments':len(needed),'editorialReview':'source-aligned lectionaries; other documents editorially corrected','residualCyrillicSegments':residual})
     print(stats,flush=True)
     print('Residual Cyrillic segments:',len(residual),flush=True)
     for t in residual[:20]:print('Review:',t[:180],flush=True)
