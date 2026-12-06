@@ -410,7 +410,7 @@ function dismissReferenceBar(){
 }
 function captureReferenceOrigin(){
   const openNotes=[...page.querySelectorAll('details.notes')].map(n=>n.open);
-  const snapshot={openNotes,selectedRow,commentaryFromVerse,commentaryAuthorSelected,chapterCommentaryFromVerse,focusReading,scroll:main.scrollTop};
+  const snapshot={openNotes,selectedRow,commentaryFromVerse,commentaryAuthorSelected,focusReading,scroll:main.scrollTop};
   if(!overlay.hidden)snapshot.sheet={title:sheet.querySelector('#sheet-title')?.textContent||'',body:sheet.querySelector('.sheet-body')?.innerHTML||'',scroll:sheet.querySelector('.sheet-body')?.scrollTop||0,reading:sheet.classList.contains('reading-sheet'),info:!!sheet.querySelector('.info-menu'),backAction:sheet.querySelector('.sheet-back')?.dataset.action||''};
   return snapshot;
 }
@@ -444,7 +444,7 @@ function restoreReferenceOrigin(origin){
     [...page.querySelectorAll('details.notes')].forEach((d,i)=>{d.open=!!origin.openNotes[i];});
     syncReferenceReturn();
     main.scrollTop=origin.scroll;
-    selectedRow=origin.selectedRow;commentaryFromVerse=origin.commentaryFromVerse;commentaryAuthorSelected=origin.commentaryAuthorSelected;chapterCommentaryFromVerse=!!origin.chapterCommentaryFromVerse;
+    selectedRow=origin.selectedRow;commentaryFromVerse=origin.commentaryFromVerse;commentaryAuthorSelected=origin.commentaryAuthorSelected;
     if(origin.focusReading&&!focusReading)setFocusReading(true);
     if(origin.sheet){
       sheetOpen(origin.sheet.title,origin.sheet.body,{reading:origin.sheet.reading,scroll:origin.sheet.scroll,backAction:origin.sheet.backAction});
@@ -679,7 +679,6 @@ function commentaryAuthors(entries){
   }
   return [...groups.values()].sort((a,b)=>authorRank(a.key)-authorRank(b.key)||a.name.localeCompare(b.name,workLocale()));
 }
-let chapterCommentaryFromVerse=false;
 function showCommentaries(verse=false,author=null,openSingle=false){
   if(!current)return;
   const {b,ch}=current;
@@ -698,7 +697,7 @@ function showCommentaries(verse=false,author=null,openSingle=false){
   }else{
     html+=groups.map(g=>fatherGroupRow('commentary-author:'+encodeURIComponent(g.key),g.name,fatherCentury(g.key),g.entries.length)).join('');
 
-    if(verse||chapterCommentaryFromVerse)html+=actButton('commentary-back','До вірша','action','prev');
+    if(verse)html+=actButton('commentary-back','До вірша','action','prev');
   }
   sheetOpen(selected?selected.name:commentaryHeading(entries,b.id,ch.n,v),html);
 }
@@ -1027,10 +1026,10 @@ function picker(b,mode='chapter'){
 }
 function selectVerse(r){
   if(!current||!current.ch.rows[r])return;
-  selectedRow=r;chapterCommentaryFromVerse=false;
+  selectedRow=r;
   const c=current,[v,t]=c.ch.rows[r];
   const found=marks.some(x=>x.b===c.b.id&&x.c===c.ch.n&&x.r===r);
-  sheetOpen(ref(c.b,c.ch.n,v),'<blockquote>'+(c.b.section==='app'?appendixText(t,c.b.id):esc(t))+'</blockquote>'+verseNotesMarkup(c,v,t)+actButton('mark',found?'Прибрати із закладок':'Додати до закладок','action','saved')+actButton('copy','Скопіювати уривок','action','copy')+actButton('share','Поділитися','action','share')+(v>0&&commentaryMatches(c.b.id,c.ch.n,v).length?actButton('verse-commentary',commentaryHeading(commentaryMatches(c.b.id,c.ch.n,v),c.b.id,c.ch.n,v),'action','fathers'):'')+(v>0&&commentaryMatches(c.b.id,c.ch.n).length?actButton('chapter-from-verse',commentaryHeading(commentaryMatches(c.b.id,c.ch.n),c.b.id,c.ch.n),'action','fathers'):''));
+  sheetOpen(ref(c.b,c.ch.n,v),'<blockquote>'+(c.b.section==='app'?appendixText(t,c.b.id):esc(t))+'</blockquote>'+verseNotesMarkup(c,v,t)+actButton('mark',found?'Прибрати із закладок':'Додати до закладок','action','saved')+actButton('copy','Скопіювати уривок','action','copy')+actButton('share','Поділитися','action','share')+(v>0&&commentaryMatches(c.b.id,c.ch.n,v).length?actButton('verse-commentary',commentaryHeading(commentaryMatches(c.b.id,c.ch.n,v),c.b.id,c.ch.n,v),'action','fathers'):''));
 }
 function markOrSend(a){
   const {b,ch}=current,r=selectedRow,[v,t]=ch.rows[r], title=ref(b,ch.n,v);
@@ -1318,9 +1317,8 @@ function act(a){
     case 'source-blagovist':openSourceUrl('https://blagovist.info/');break;
     case 'import-commentaries':if(window.BibleAndroid)BibleAndroid.importCommentaries();break;
     case 'father-more':fatherLimit+=60;listFathers();break;
-    case 'chapter-from-verse':chapterCommentaryFromVerse=true;showCommentaries(false);break;
-    case 'chapter-commentary':chapterCommentaryFromVerse=false;showCommentaries();break;
-    case 'verse-commentary':chapterCommentaryFromVerse=false;showCommentaries(true);break;
+    case 'chapter-commentary':showCommentaries();break;
+    case 'verse-commentary':showCommentaries(true);break;
     case 'commentary-back':selectVerse(selectedRow);break;
     case 'close':closeSheet();break;
     case 'picker':picker(current.b);break;

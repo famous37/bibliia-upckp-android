@@ -62,7 +62,8 @@ try{
  assert.equal(await p.locator('[data-action="chapter-commentary"]').count(),1);
  await p.evaluate(()=>selectVerse(current.ch.rows.findIndex(([v])=>v===4)));
  assert.equal(await p.locator('#sheet [data-action="verse-commentary"]').count(),1);
- assert.equal(await p.locator('#sheet [data-action="chapter-from-verse"]').count(),1);
+ assert.equal(await p.locator('#sheet [data-action="chapter-from-verse"], #sheet [data-action="chapter-commentary"]').count(),0);
+ assert.equal(await p.locator('.hero + [data-action="chapter-commentary"]').count(),1);
  await p.locator('#sheet [data-action="verse-commentary"]').click();
  await p.locator('#sheet [data-action="commentary-author:chrysostom"]').click();
  if(await p.locator('#sheet .work-row').count())await p.locator('#sheet .work-row').first().click();
@@ -240,6 +241,7 @@ try{
  await p.waitForFunction(()=>current?.b.id===0&&current?.ch.n===1&&!freezing);
  await p.evaluate(()=>selectVerse(current.ch.rows.findIndex(([v])=>v===22)));
  assert.equal(await p.locator('[data-action="verse-commentary"]').textContent().then(t=>t.trim()),'Тлумачення вірша');
+ assert.equal(await p.locator('#sheet [data-action="chapter-from-verse"], #sheet [data-action="chapter-commentary"]').count(),0);
  assert.doesNotMatch(await p.locator('#sheet').textContent(),/індексовано/i);
  await p.click('[data-action="close"]');
  // Verify actual Filaret notes, inherited book names, verse-specific links and exact return.
@@ -355,6 +357,7 @@ try{
  assert.equal(await p.locator('.chapter-commentary').count(),1);
  assert.equal(await p.locator('[data-action="hippolytus-chapter"]').count(),0);
  await p.click('[data-action="chapter-commentary"]');
+ assert.equal(await p.locator('#sheet [data-action="commentary-back"]').count(),0);
  assert.equal(await p.locator('[data-action="commentary-author:hippolytus"] .sub').textContent(),'II–III ст.');
  await p.locator('[data-action="commentary-author:hippolytus"]').click();
  assert.deepEqual(await p.locator('#sheet .work-row .row-title').allTextContents(),['Глава 18','Глава 27','Глава 23']);
@@ -368,6 +371,7 @@ try{
  assert.equal(await p.locator('[data-action="hippolytus-verse"]').count(),0);
  assert.equal(await p.locator('[data-action="verse-commentary"]').count(),1);
  await p.click('[data-action="verse-commentary"]');
+ assert.equal(await p.locator('#sheet [data-action="commentary-back"]').count(),1);
  assert.equal(await p.locator('[data-action="commentary-author:hippolytus"] .sub').textContent(),'II–III ст.');
  await p.locator('[data-action="commentary-author:hippolytus"]').click();
  assert.deepEqual(await p.locator('#sheet .hippolytus-number').allTextContents(),['4.23.4']);
