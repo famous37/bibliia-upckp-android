@@ -189,7 +189,9 @@ jobs:
           python3 -m pip install Pillow==11.3.0
           python3 tools/build_bible_web.py dist/Bibliia-UPCKP-3.2.0.apk 3.2.0 dist/SHA256SUMS.txt
           for f in dist-web/*.js; do node --check "$f"; done
-          node tools/test-bible-browser.mjs
+          mkdir -p diagnostics
+          set -o pipefail
+          node tools/test-bible-browser.mjs 2>&1 | tee diagnostics/web-test.log
       - name: Verify APK and AAB reader assets match
         run: |
           python3 - <<'PY'

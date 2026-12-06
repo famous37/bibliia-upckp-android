@@ -21,7 +21,12 @@ try{
   assert.equal(await p.locator('#sheet .about-brand .sub').textContent(),expectedVersion);
   await p.locator('#sheet [data-action="close"]').click();
   assert.equal(await p.locator('#language-switch').count(),1);
-  assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+  const layout=await p.evaluate(()=>({viewport:innerWidth,document:document.documentElement.scrollWidth,body:document.body.scrollWidth,mainRight:document.querySelector('#main').getBoundingClientRect().right,navRight:document.querySelector('#nav').getBoundingClientRect().right}));
+  assert.ok(layout.document<=width&&layout.body<=width&&layout.mainRight<=width+1&&layout.navRight<=width+1,JSON.stringify(layout));
+  if(width>=1000&&height>=540){
+    const desktop=await p.evaluate(()=>({main:document.querySelector('#main').getBoundingClientRect().left,nav:document.querySelector('#nav').getBoundingClientRect().right}));
+    assert.ok(desktop.main>=desktop.nav-1,'Desktop sidebar overlaps the reading area: '+JSON.stringify(desktop));
+  }
   const counts=await p.evaluate(()=>Object.fromEntries(commentaryAuthors(commentaryEntries.filter(isOffline)).map(g=>[g.key,g.entries.length])));
   assert.ok(counts.chrysostom===299&&counts.tertullian>100&&counts.hippolytus===162&&!counts.theophylact,JSON.stringify(counts));
   if(expectedVersion==='3.2.0'){
@@ -92,6 +97,7 @@ try{
   await p.locator('#sheet [data-action="close"]').click();
   await p.locator('#fullscreen').click();assert.equal(await p.locator('#nav').isVisible(),false);
   await p.keyboard.press('Escape');assert.equal(await p.locator('#nav').isVisible(),true);
+  assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth&&document.querySelector('#main').getBoundingClientRect().right<=innerWidth+1),'Overflow after leaving fullscreen');
   await p.waitForFunction(()=>!!navigator.serviceWorker.controller,{},{timeout:90000});
   const cached=await p.evaluate(async()=>{const r=await caches.match(new URL('version.json',location.href).href);return r?await r.json():null;});
   assert.equal(cached?.version,expectedVersion);
