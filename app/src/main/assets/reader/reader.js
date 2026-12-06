@@ -756,7 +756,7 @@ function loadCatalogFor(lang){
   return Promise.all([jsonFile(root+'catalog.json'),jsonFile(root+'reference-targets.json').catch(()=>null)]).then(([list,targets])=>{
     if(targets?.schema===1&&targets.books)referenceTargets.set(lang,targets.books);
     const title=lang==='en'?'The Orthodox Bible: Text and Canon':'Православна Біблія: текст і канон';
-    return list.concat([{id:CANON_ARTICLE_ID,title,original:title,aliases:lang==='en'?['Septuagint','Canon','Orthodox Bible']:['Септуагінта','Канон','Православна Біблія'],section:'app',group:lang==='en'?'Appendices':'Додатки',count:1}]);
+    return list.map(b=>b.section==='app'?{...b,group:lang==='en'?'Appendices':'Додатки'}:b).concat([{id:CANON_ARTICLE_ID,title,original:title,aliases:lang==='en'?['Septuagint','Canon','Orthodox Bible']:['Септуагінта','Канон','Православна Біблія'],section:'app',group:lang==='en'?'Appendices':'Додатки',count:1}]);
   });
 }
 function getBook(id){
@@ -975,7 +975,7 @@ async function openChapter(id,n,r=null,opts={}){
         content+='<p class="note" data-row="'+i+'">'+noteMarkup(t,b,ch)+'</p>';return;
       }
       if(inNotes){content+='</details>';inNotes=false;}
-      if(app&&i===0&&fold(t)===fold(title))return;
+      if(app&&i===0)return; // the article title is already rendered in the shared hero
       if(app&&!(v>0)){
         content+='<p class="para appendix-paragraph'+(saved.has(i)?' marked':'')+'" data-row="'+i+'"><span class="words">'+appendixText(t,b.id)+'</span></p>';return;
       }
@@ -1119,7 +1119,7 @@ function listBooks(){
   list.sort((a,b)=>a.section===b.section?priority(a)-priority(b):0);
   let last='',str='';
   list.forEach(b=>{
-    const group=b.group||sections[b.section],name=f&&sections[b.section]!==group?sections[b.section]+' · '+group:group;
+    const group=b.section==='app'?sections.app:b.group||sections[b.section],name=f&&sections[b.section]!==group?sections[b.section]+' · '+group:group;
     if(last!==name){str+='<p class="label">'+esc(name)+'</p>';last=name;}
     const number=b.id===27?plural(b.count,'псалом','псалми','псалмів'):plural(b.count,'глава','глави','глав');
     str+=b.section==='app'?appendixRow('book',b.id,b.title):'<button class="row" data-book="'+b.id+'"><span class="row-main"><span class="row-title">'+esc(b.title)+'</span></span><span class="count">'+number+'</span>'+icon('next','end')+'</button>';
@@ -1472,7 +1472,8 @@ async function switchLanguage(){
   switchingLanguage=true;const toggle=$('language-switch');toggle.disabled=true;
   const next=language==='en'?'uk':'en',oldView=view,oldSection=section,oldQuery=query,oldFilter=filter;
   for(const animation of page.getAnimations())animation.cancel();
-  const articleSwitch=oldView==='article'&&current?.b.id===CANON_ARTICLE_ID;
+  const articleSwitch=oldView==='article'&&current?.b.section==='app';
+  const articleBook=articleSwitch?current.b.id:null;
   const articleAnchor=articleSwitch?currentPosition():null;
   const anchor=current&&view==='reader'?currentPosition():place;
   const verse=anchor?.r!=null&&current?.b.id===anchor.b?current.ch.rows[anchor.r]?.[0]:null;
@@ -1489,8 +1490,8 @@ async function switchLanguage(){
     configureLanguage(next);put('language',language);catalog=nextCatalog;byId=new Map(catalog.map(b=>[b.id,b]));
     await loadLanguageCorpus();
     if(mapped){books.set(mapped.b,Promise.resolve(data));place={b:mapped.b,c:mapped.c,r:row,y:row===null?0:anchor.y};put('position',place);}
-    if(articleSwitch){
-      section='app';await openChapter(CANON_ARTICLE_ID,1,articleAnchor?.r??null,{y:articleAnchor?.y??0,seamless:true});
+    if(articleSwitch&&byId.has(articleBook)){
+      section='app';await openChapter(articleBook,1,articleAnchor?.r??null,{y:articleAnchor?.y??0,seamless:true});
     }else if(oldView==='scans'){
       enter('scans');section='app';await showScans();
     }else if(oldView==='fathers'){
@@ -1500,7 +1501,7 @@ async function switchLanguage(){
       if(oldView==='books')showBooks();else if(oldView==='search')showSearch();else showMarks();
     }else{
       await openChapter(byId.has(place.b)?place.b:0,place.c,place.r,{y:place.y,seamless:true});
-      if(oldView==='fathers'||oldView==='article'||oldView==='scans')showToast(language==='en'?'This section is available in Ukrainian.':'Повернення до читання');
+      if(oldView==='article')showToast(tr('Повернення до читання','Back to reading'));
     }
   }catch(_){showToast(language==='en'?'Unable to load edition':'Не вдалося завантажити видання');}
   finally{switchingLanguage=false;toggle.disabled=false;}

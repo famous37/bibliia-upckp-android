@@ -121,6 +121,10 @@ def main():
     assert len(NT)==27 and total>30000,(len(NT),total)
     assert 'beginning' in json.loads((ROOT/'0.json').read_text())[0]['rows'][0][1].lower()
     assert any('god so loved' in t.lower() for v,t in json.loads((ROOT/'60.json').read_text())[2]['rows'])
+    # Keep the four traditional printed-edition articles in both languages.
+    for ident,title in [[89,"Monetary Units in the New Testament"],[90,"On Canonical and Non-canonical Books"],[92,"A Sermon on the Bible"],[93,"How to Read Holy Scripture"]]:
+        assert (ROOT/f'{ident}.json').is_file(),ident
+        catalog.append(dict(id=ident,title=title,original=title,aliases=[],section='app',group='Appendices',count=1))
     write(ROOT/'catalog.json',catalog)
     write(ROOT/'provenance.json',{'sources':provenance,'books':len(catalog),'rows':total,'versification':'source-native; no cross-edition verse mapping'})
     print('English books:',len(catalog),'verse rows:',total)

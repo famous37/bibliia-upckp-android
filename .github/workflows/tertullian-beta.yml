@@ -144,6 +144,11 @@ jobs:
               en=json.loads(z.read(base+'en/catalog.json'))
               assert sum(x['section']=='new' for x in en)==27
               assert sum(x['section']=='old' for x in uk)==50
+              assert {x['id'] for x in uk if x['section']=='app'}=={x['id'] for x in en if x['section']=='app'}=={89,90,92,93}
+              for ident in (89,90,92,93):
+                  u=json.loads(z.read(base+str(ident)+'.json'))[0]['rows']
+                  e=json.loads(z.read(base+'en/'+str(ident)+'.json'))[0]['rows']
+                  assert len(u)==len(e) and all(t.strip() for _,t in e)
               for prefix in ['', 'en/']:
                   article=json.loads(z.read(base+prefix+'94.json'))[0]
                   assert len(article['sources'])==14 and article['author'] and len(article['rows'])>30

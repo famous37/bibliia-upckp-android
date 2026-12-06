@@ -384,6 +384,20 @@ try{
  await p.click('[data-section="app"]');
  assert.equal(await p.locator('#list [data-book]').first().getAttribute('data-book'),'94');
  assert.equal(await p.locator('#list [data-appendix]').count(),5);
+ assert.deepEqual((await p.locator('#list [data-book]').evaluateAll(els=>els.map(e=>Number(e.dataset.book)))).sort((a,b)=>a-b),[89,90,92,93,94]);
+ for(const id of [89,90,92,93]){
+   await p.locator('[data-book="'+id+'"]').click();
+   await p.waitForFunction(id=>view==='article'&&current?.b.id===id&&!freezing,id);
+   assert.ok((await p.locator('.passage').textContent()).length>400);
+   assert.doesNotMatch(await p.locator('.passage').textContent(),/[А-Яа-яІіЇїЄє]/);
+   if(id===89)assert.ok(await p.locator('.passage [data-bible-ref="61:26:15:15"]').count());
+   await p.click('#language-switch');
+   await p.waitForFunction(id=>language==='uk'&&view==='article'&&current?.b.id===id&&!freezing,id);
+   await p.click('#language-switch');
+   await p.waitForFunction(id=>language==='en'&&view==='article'&&current?.b.id===id&&!freezing,id);
+   await p.locator('[data-action="contents"]').first().click();
+   await p.waitForFunction(()=>view==='books'&&section==='app');
+ }
  for(const id of ['apostol','paremii','harmony','calendar','psalms']){
    await p.locator('[data-appendix="'+id+'"]').click();
    await p.waitForFunction(id=>view==='scans'&&appendixId===id&&!!document.querySelector('.appendix-document'),id);
