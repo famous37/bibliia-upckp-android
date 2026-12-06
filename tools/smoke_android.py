@@ -24,6 +24,7 @@ def find(label, timeout=75):
         if start >= 0 and end > start:
             nodes = ElementTree.fromstring(raw[start : end + len("</hierarchy>")])
             names = []
+            parents = {child: parent for parent in nodes.iter() for child in parent}
             for node in nodes.iter("node"):
                 if node.get("package") != PACKAGE:
                     continue
@@ -37,6 +38,20 @@ def find(label, timeout=75):
                     bounds = re.fullmatch(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", node.get("bounds", ""))
                     if bounds:
                         left, top, right, bottom = map(int, bounds.groups())
+                        # WebView exposes partially clipped accessibility nodes.
+                        # Intersect with every scrollable ancestor before selecting a tap.
+                        original_height = bottom - top
+                        ancestor = parents.get(node)
+                        while ancestor is not None:
+                            if ancestor.get("scrollable") == "true":
+                                clip = re.fullmatch(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", ancestor.get("bounds", ""))
+                                if clip:
+                                    x1, y1, x2, y2 = map(int, clip.groups())
+                                    left, top = max(left,x1), max(top,y1)
+                                    right, bottom = min(right,x2), min(bottom,y2)
+                            ancestor = parents.get(ancestor)
+                        if node.get("clickable") == "true" and bottom-top < min(48, original_height*0.7):
+                            continue
                         if right > left and bottom > top:
                             return (left + right) // 2, (top + bottom) // 2
         time.sleep(0.5)
@@ -55,7 +70,7 @@ def find_scrolling(label, max_swipes=12):
                 raise
             adb("shell", "input", "swipe", str(w//2), str(int(h*.77)),
                 str(w//2), str(int(h*.32)), "400")
-            time.sleep(.5)
+            time.sleep(1)
 
 
 def tap(label):
